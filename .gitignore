@@ -36,3 +36,7 @@ local/state.json
 local/.lock-*
 node_modules/
 .ci-*.log
+
+# local renders (videos go to media/ and GitLab packages, never into git)
+out/
+*/out/
