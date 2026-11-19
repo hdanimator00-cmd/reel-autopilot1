@@ -1,0 +1,227 @@
+{
+ "title": "The Romanov Jewels",
+ "tag": "TRUE STORY",
+ "look": "slate",
+ "voice": "Carl (Cartesia ed82c17b-4704-4d34-be43-5d19065acdf1)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "text": "The richest family in Russia had diamonds sewn into their clothes.",
+     "spoken": "The richest family in Russia had diamonds sewn into their clothes.",
+     "hero": "photo: P01",
+     "typed": "SEWN INTO THEIR CLOTHES",
+     "show": [
+      {
+       "photo": "P01",
+       "label": "THE RICHEST FAMILY IN RUSSIA",
+       "label_word": "family"
+      },
+      {
+       "stamp": "SEWN INTO THEIR CLOTHES",
+       "word": "sewn",
+       "size": 230
+      }
+     ],
+     "id": 1
+    },
+    {
+     "text": "On their last night, the diamonds did not save them.",
+     "spoken": "On their last night, the diamonds did not save them.",
+     "hero": "big: THEIR LAST NIGHT",
+     "typed": "THEIR LAST NIGHT",
+     "show": [
+      {
+       "big": "THEIR LAST NIGHT",
+       "word": "last",
+       "color": "red"
+      }
+     ],
+     "same": true,
+     "gap_after": 0.6,
+     "id": 2
+    }
+   ]
+  },
+  {
+   "take": "T02_captive",
+   "lines": [
+    {
+     "text": "1918. The Tsar had been overthrown. His family were prisoners of the Bolsheviks.",
+     "spoken": "Nineteen eighteen. The Tsar had been overthrown. His family were prisoners of the Bolsheviks.",
+     "hero": "year: 1918",
+     "typed": "1918 · PRISONERS",
+     "show": [
+      {
+       "year": "1918"
+      },
+      {
+       "stamp": "PRISONERS",
+       "word": "prisoners"
+      }
+     ],
+     "id": 3
+    },
+    {
+     "text": "They were moved to a merchant's house in Yekaterinburg, with the windows painted over.",
+     "spoken": "They were moved to a merchant's house in Yekaterinburg, with the windows painted over.",
+     "hero": "photo: P02",
+     "typed": "",
+     "show": [
+      {
+       "photo": "P02",
+       "word": "house",
+       "label": "A MERCHANT'S HOUSE IN YEKATERINBURG",
+       "label_word": "Yekaterinburg"
+      }
+     ],
+     "id": 4
+    },
+    {
+     "text": "The daughters secretly sewed their jewels into their corsets and clothes.",
+     "spoken": "The daughters secretly sewed their jewels into their corsets and clothes.",
+     "hero": "big: INTO THEIR\nCORSETS",
+     "typed": "INTO THEIR CORSETS",
+     "show": [
+      {
+       "big": "INTO THEIR\nCORSETS",
+       "word": "corsets",
+       "color": "yellow"
+      }
+     ],
+     "id": 5
+    },
+    {
+     "text": "If they escaped, the jewels could pay for a new life.",
+     "spoken": "If they escaped, the jewels could pay for a new life.",
+     "hero": "stamp: A NEW LIFE",
+     "typed": "A NEW LIFE",
+     "show": [
+      {
+       "stamp": "A NEW LIFE",
+       "word": "new"
+      }
+     ],
+     "same": true,
+     "id": 6
+    }
+   ]
+  },
+  {
+   "take": "T03_the_night",
+   "lines": [
+    {
+     "text": "Late on July 16, the family was woken and taken down to the basement.",
+     "spoken": "Late on July sixteenth, the family was woken and taken down to the basement.",
+     "hero": "year: JULY 16",
+     "typed": "JULY 16",
+     "show": [
+      {
+       "year": "JULY 16",
+       "word": "July"
+      },
+      {
+       "photo": "P03",
+       "word": "basement",
+       "label": "THE BASEMENT",
+       "label_word": "basement"
+      }
+     ],
+     "id": 7
+    },
+    {
+     "text": "The guards opened fire.",
+     "spoken": "The guards opened fire.",
+     "hero": "stamp: THE GUARDS OPENED FIRE",
+     "typed": "THE GUARDS OPENED FIRE",
+     "show": [
+      {
+       "stamp": "THE GUARDS OPENED FIRE",
+       "word": "fire"
+      }
+     ],
+     "same": true,
+     "id": 8
+    },
+    {
+     "text": "Witnesses later said some bullets bounced off the daughters' clothes. The hidden diamonds acted like armor.",
+     "spoken": "Witnesses later said some bullets bounced off the daughters' clothes. The hidden diamonds acted like armor.",
+     "hero": "big: ACTED LIKE\nARMOR",
+     "typed": "ACTED LIKE ARMOR",
+     "show": [
+      {
+       "big": "ACTED LIKE\nARMOR",
+       "word": "armor",
+       "color": "white"
+      }
+     ],
+     "id": 9
+    },
+    {
+     "text": "It only made the killing take longer.",
+     "spoken": "It only made the killing take longer.",
+     "hero": "stamp: TAKE LONGER",
+     "typed": "TAKE LONGER",
+     "show": [
+      {
+       "stamp": "TAKE LONGER",
+       "word": "longer"
+      }
+     ],
+     "same": true,
+     "id": 10
+    }
+   ]
+  },
+  {
+   "take": "T04_close",
+   "lines": [
+    {
+     "text": "The killers later reported recovering about 18 pounds of diamonds.",
+     "spoken": "The killers later reported recovering about eighteen pounds of diamonds.",
+     "hero": "count: 18",
+     "typed": "",
+     "show": [
+      {
+       "count": 18,
+       "suffix": " POUNDS",
+       "word": "eighteen",
+       "caption": "OF DIAMONDS",
+       "color": "yellow",
+       "size": 800
+      }
+     ],
+     "id": 11
+    },
+    {
+     "text": "A fortune in jewels, and not one of them bought a single day.",
+     "spoken": "A fortune in jewels, and not one of them bought a single day.",
+     "hero": "big: A FORTUNE IN JEWELS",
+     "typed": "A FORTUNE IN JEWELS · NOT ONE OF THEM",
+     "show": [
+      {
+       "big": "A FORTUNE IN JEWELS",
+       "word": "fortune",
+       "color": "yellow"
+      },
+      {
+       "big": "NOT ONE OF THEM",
+       "word": "not",
+       "color": "red"
+      }
+     ],
+     "id": 12
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "The imperial family was held at the Ipatiev House in Yekaterinburg from April-May 1918; windows were whitewashed (Rappaport).",
+  "The daughters sewed jewels into corsets and clothing (Rappaport; Massie).",
+  "Night of 16-17 July 1918 the family was taken to the basement and shot (Rappaport).",
+  "Yurovsky wrote that bullets ricocheted off the daughters' jewel-filled corsets (Yurovsky note; Massie).",
+  "Yurovsky reported about 18 lb (8 kg) of diamonds recovered from the clothing (Massie)."
+ ],
+ "build": 3
+}

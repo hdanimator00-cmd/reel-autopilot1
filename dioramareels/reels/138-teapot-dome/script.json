@@ -1,0 +1,244 @@
+{
+ "title": "Teapot Dome",
+ "tag": "TRUE STORY",
+ "look": "slate",
+ "voice": "Carl (Cartesia ed82c17b-4704-4d34-be43-5d19065acdf1)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "text": "A cabinet secretary leased the Navy's oil to his friends.",
+     "spoken": "A cabinet secretary leased the Navy's oil to his friends.",
+     "hero": "photo: P01",
+     "typed": "THE NAVY'S OIL",
+     "show": [
+      {
+       "photo": "P01",
+       "label": "A CABINET SECRETARY",
+       "label_word": "secretary"
+      },
+      {
+       "stamp": "THE NAVY'S OIL",
+       "word": "oil"
+      }
+     ],
+     "id": 1
+    },
+    {
+     "text": "Then a little black bag full of cash showed up.",
+     "spoken": "Then a little black bag full of cash showed up.",
+     "hero": "stamp: A LITTLE BLACK BAG",
+     "typed": "A LITTLE BLACK BAG",
+     "show": [
+      {
+       "stamp": "A LITTLE BLACK BAG",
+       "word": "bag",
+       "dy": 0.45
+      }
+     ],
+     "same": true,
+     "gap_after": 0.6,
+     "id": 2
+    }
+   ]
+  },
+  {
+   "take": "T02_the_deal",
+   "lines": [
+    {
+     "text": "1921. Albert Fall became Secretary of the Interior under President Harding.",
+     "spoken": "Nineteen twenty-one. Albert Fall became Secretary of the Interior under President Harding.",
+     "hero": "year: 1921",
+     "typed": "1921 · ALBERT FALL · SECRETARY OF THE INTERIOR",
+     "show": [
+      {
+       "year": "1921"
+      },
+      {
+       "big": "ALBERT FALL",
+       "word": "Albert",
+       "color": "white"
+      },
+      {
+       "stamp": "SECRETARY OF THE INTERIOR",
+       "word": "Secretary"
+      }
+     ],
+     "id": 3
+    },
+    {
+     "text": "He took control of the Navy's emergency oil reserves.",
+     "spoken": "He took control of the Navy's emergency oil reserves.",
+     "hero": "card: {'title': \"THE NAVY'S EMERGENCY OIL RESERVES\", 'lines': ['He took control'",
+     "typed": "",
+     "show": [
+      {
+       "card": {
+        "title": "THE NAVY'S EMERGENCY OIL RESERVES",
+        "lines": [
+         "He took control"
+        ]
+       },
+       "word": "control"
+      }
+     ],
+     "id": 4
+    },
+    {
+     "text": "In 1922, he leased them to two oil tycoons, with no competitive bidding.",
+     "spoken": "In nineteen twenty-two, he leased them to two oil tycoons, with no competitive bidding.",
+     "hero": "photo: P03",
+     "typed": "NO COMPETITIVE BIDDING",
+     "show": [
+      {
+       "photo": "P03",
+       "word": "leased",
+       "label": "TWO OIL TYCOONS",
+       "label_word": "tycoons"
+      },
+      {
+       "stamp": "NO COMPETITIVE BIDDING",
+       "word": "bidding"
+      }
+     ],
+     "id": 5
+    },
+    {
+     "text": "Harry Sinclair got Teapot Dome.",
+     "spoken": "Harry Sinclair got Teapot Dome.",
+     "hero": "photo: P02",
+     "typed": "",
+     "show": [
+      {
+       "photo": "P02",
+       "word": "Harry",
+       "label": "HARRY SINCLAIR",
+       "label_word": "Teapot"
+      }
+     ],
+     "id": 6
+    },
+    {
+     "text": "Edward Doheny got Elk Hills, and sent Fall $100,000 in cash.",
+     "spoken": "Edward Doheny got Elk Hills, and sent Fall one hundred thousand dollars in cash.",
+     "hero": "big: EDWARD DOHENY",
+     "typed": "EDWARD DOHENY",
+     "show": [
+      {
+       "big": "EDWARD DOHENY",
+       "word": "Edward",
+       "color": "white"
+      },
+      {
+       "count": 100000,
+       "prefix": "$",
+       "word": "hundred",
+       "caption": "IN CASH",
+       "color": "yellow"
+      }
+     ],
+     "id": 7
+    },
+    {
+     "text": "Sinclair sent bonds, cash, and a herd of cattle for Fall's ranch.",
+     "spoken": "Sinclair sent bonds, cash, and a herd of cattle for Fall's ranch.",
+     "hero": "big: A HERD OF CATTLE",
+     "typed": "A HERD OF CATTLE",
+     "show": [
+      {
+       "big": "A HERD OF CATTLE",
+       "word": "herd",
+       "color": "white"
+      }
+     ],
+     "id": 8
+    }
+   ]
+  },
+  {
+   "take": "T03_caught",
+   "lines": [
+    {
+     "text": "Neighbors noticed Fall's broke ranch suddenly looked very rich.",
+     "spoken": "Neighbors noticed Fall's broke ranch suddenly looked very rich.",
+     "hero": "stamp: VERY RICH",
+     "typed": "VERY RICH",
+     "show": [
+      {
+       "stamp": "VERY RICH",
+       "word": "rich"
+      }
+     ],
+     "same": true,
+     "id": 9
+    },
+    {
+     "text": "In 1929, he became the first cabinet member convicted of a crime in office.",
+     "spoken": "In nineteen twenty-nine, he became the first cabinet member convicted of a crime in office.",
+     "hero": "year: 1929",
+     "typed": "1929 · CONVICTED",
+     "show": [
+      {
+       "year": "1929",
+       "word": "nineteen"
+      },
+      {
+       "stamp": "CONVICTED",
+       "word": "convicted",
+       "size": 380
+      }
+     ],
+     "id": 10
+    },
+    {
+     "text": "Doheny was acquitted of giving the very bribe Fall was convicted of taking.",
+     "spoken": "Doheny was acquitted of giving the very bribe Fall was convicted of taking.",
+     "hero": "stamp: ACQUITTED",
+     "typed": "ACQUITTED",
+     "show": [
+      {
+       "stamp": "ACQUITTED",
+       "word": "acquitted",
+       "color": "green"
+      }
+     ],
+     "same": true,
+     "id": 11
+    }
+   ]
+  },
+  {
+   "take": "T04_close",
+   "lines": [
+    {
+     "text": "Taking the money was a crime. Giving it, apparently, was not.",
+     "spoken": "Taking the money was a crime. Giving it, apparently, was not.",
+     "hero": "big: TAKING THE MONEY\nWAS A CRIME",
+     "typed": "TAKING THE MONEY WAS A CRIME · GIVING IT WAS NOT",
+     "show": [
+      {
+       "big": "TAKING THE MONEY\nWAS A CRIME",
+       "word": "Taking",
+       "color": "red"
+      },
+      {
+       "big": "GIVING IT\nWAS NOT",
+       "word": "Giving",
+       "color": "white"
+      }
+     ],
+     "id": 12
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Fall, Interior Secretary from March 1921, got the naval oil reserves transferred to Interior and leased Teapot Dome (WY) to Sinclair's Mammoth Oil and Elk Hills (CA) to Doheny in 1922 without competitive bidding (Britannica; McCartney).",
+  "Doheny's son delivered $100,000 in cash to Fall in a black bag (McCartney; Senate hearings).",
+  "Sinclair gave Fall Liberty Bonds, cash and livestock for his ranch (McCartney).",
+  "Fall's sudden prosperity at his New Mexico ranch raised suspicion (Britannica).",
+  "Fall convicted of bribery in 1929, first US cabinet member imprisoned for crimes in office; Doheny acquitted in 1930 of giving the bribe (Britannica)."
+ ],
+ "build": 3
+}

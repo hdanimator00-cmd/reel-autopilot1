@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Protein powder is just milk that hired a marketing team.",
+   "say": "Protein powder is just milk that hired a marketing team."
+  },
+  {
+   "shot": "promise",
+   "cap": "The number that actually matters is at the end.",
+   "say": "The number that actually matters is at the end."
+  },
+  {
+   "shot": "tub",
+   "cap": "The tub says anabolic, hardcore, mass monster. He feels stronger just holding it.",
+   "say": "The tub says anabolic, hardcore, mass monster. He feels stronger just holding it."
+  },
+  {
+   "shot": "inside",
+   "cap": "Inside? Mostly protein from milk. Dried and flavoured.",
+   "say": "Inside? Mostly protein from milk. Dried and flavoured."
+  },
+  {
+   "shot": "total",
+   "cap": "Your muscles do not care if protein came from a tub or a chicken. They care about the total.",
+   "say": "Your muscles do not care if protein came from a tub or a chicken. They care about the total."
+  },
+  {
+   "shot": "number",
+   "cap": "For most lifters, gains level off around 1.6 grams per kilo of body weight a day.",
+   "say": "For most lifters, gains level off around one point six grams per kilo of body weight a day."
+  },
+  {
+   "shot": "handy",
+   "cap": "So powder is handy when you are busy. Not magic. Just milk with a great agent.",
+   "say": "So powder is handy when you are busy. Not magic. Just milk with a great agent."
+  },
+  {
+   "shot": "comment",
+   "cap": "Powder or real food? Comment which.",
+   "say": "Powder or real food? Comment which."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because protein powder is just milk that hired a marketing team.",
+   "say": "Because protein powder is just milk that hired a marketing team."
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "kind": "fiction",
+ "title": "No Reflection",
+ "tail": 4.5,
+ "format": "16:9",
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "rule01",
+   "chapter": "rule",
+   "cap": "My grandma only ever gave me one rule.",
+   "say": "My grandma only ever gave me one rule."
+  },
+  {
+   "shot": "rule02",
+   "chapter": "rule",
+   "cap": "Never say 'come in' after dark. Not to anyone. Not even to people you know.",
+   "say": "Never say 'come in' after dark. Not to anyone. Not even to people you know."
+  },
+  {
+   "shot": "rule03",
+   "chapter": "rule",
+   "cap": "She made me promise. Every single night, before bed, she'd make me say it back to her.",
+   "say": "She made me promise. Every single night, before bed, she'd make me say it back to her."
+  },
+  {
+   "shot": "rule04",
+   "chapter": "rule",
+   "cap": "I thought she was just old and strange. She also hung garlic over every window.",
+   "say": "I thought she was just old and strange. She also hung garlic over every window."
+  },
+  {
+   "shot": "rule05",
+   "chapter": "rule",
+   "cap": "Then, last winter, Grandma died. And I forgot the rule.",
+   "say": "Then, last winter, Grandma died. And I forgot the rule."
+  },
+  {
+   "shot": "friend01",
+   "chapter": "friend",
+   "cap": "In the spring, a girl called Mia moved in across the street.",
+   "say": "In the spring, a girl called Mia moved in across the street."
+  },
+  {
+   "shot": "friend02",
+   "chapter": "friend",
+   "cap": "She only came out after sunset. She said the sun burned her skin.",
+   "say": "She only came out after sunset. She said the sun burned her skin."
+  },
+  {
+   "shot": "friend03",
+   "chapter": "friend",
+   "cap": "She was funny and pretty, and everyone at school wanted to be her friend.",
+   "say": "She was funny and pretty, and everyone at school wanted to be her friend."
+  },
+  {
+   "shot": "friend04",
+   "chapter": "friend",
+   "cap": "She came round every evening. But she never ate at our house. She said she wasn't hungry.",
+   "say": "She came round every evening. But she never ate at our house. She said she wasn't hungry."
+  },
+  {
+   "shot": "friend05",
+   "chapter": "friend",
+   "cap": "And she always stared at my little sister, Lily. At her neck.",
+   "say": "And she always stared at my little sister, Lily. At her neck."
+  },
+  {
+   "shot": "friend06",
+   "chapter": "friend",
+   "cap": "Once, Lily cut her finger on a can. Mia had to leave the room. She was shaking.",
+   "say": "Once, Lily cut her finger on a can. Mia had to leave the room. She was shaking."
+  },
+  {
+   "shot": "knock01",
+   "chapter": "knock",
+   "cap": "Last night, Mum and Dad went out. I was babysitting Lily.",
+   "say": "Last night, Mum and Dad went out. I was babysitting Lily."
+  },
+  {
+   "shot": "knock02",
+   "chapter": "knock",
+   "cap": "Just after midnight, someone knocked on the front door.",
+   "say": "Just after midnight, someone knocked on the front door."
+  },
+  {
+   "shot": "knock03",
+   "chapter": "knock",
+   "cap": "Three slow knocks. Then nothing.",
+   "say": "Three slow knocks. Then nothing."
+  },
+  {
+   "shot": "knock04",
+   "chapter": "knock",
+   "cap": "I opened it a crack. It was Mia. Barefoot. Shivering. Her lips were blue.",
+   "say": "I opened it a crack. It was Mia. Barefoot. Shivering. Her lips were blue."
+  },
+  {
+   "shot": "knock05",
+   "chapter": "knock",
+   "cap": "\"Can I come in?\" she asked. \"Please. It's so cold out here.\"",
+   "say": "\"Can I come in?\" she asked. \"Please. It's so cold out here.\""
+  },
+  {
+   "shot": "mirror01",
+   "chapter": "mirror",
+   "cap": "I almost said yes. I had the door half open.",
+   "say": "I almost said yes. I had the door half open."
+  },
+  {
+   "shot": "mirror02",
+   "chapter": "mirror",
+   "cap": "Then I looked at the big mirror in the hall.",
+   "say": "Then I looked at the big mirror in the hall."
+  },
+  {
+   "shot": "mirror03",
+   "chapter": "mirror",
+   "cap": "I could see myself in it. I could see the open door, and the street, and the streetlight.",
+   "say": "I could see myself in it. I could see the open door, and the street, and the streetlight."
+  },
+  {
+   "shot": "mirror04",
+   "chapter": "mirror",
+   "cap": "But the doorway in the mirror was empty.",
+   "say": "But the doorway in the mirror was empty."
+  },
+  {
+   "shot": "mirror05",
+   "chapter": "mirror",
+   "cap": "There was no one standing there. No one at all.",
+   "say": "There was no one standing there. No one at all."
+  },
+  {
+   "shot": "smile01",
+   "chapter": "smile",
+   "cap": "My mouth went dry. I said no. I said Mum doesn't let people in this late.",
+   "say": "My mouth went dry. I said no. I said Mum doesn't let people in this late."
+  },
+  {
+   "shot": "smile02",
+   "chapter": "smile",
+   "cap": "Mia smiled. And her smile kept growing. Wider than a mouth should go.",
+   "say": "Mia smiled. And her smile kept growing. Wider than a mouth should go."
+  },
+  {
+   "shot": "smile03",
+   "chapter": "smile",
+   "cap": "Her teeth were long and thin. Like needles.",
+   "say": "Her teeth were long and thin. Like needles."
+  },
+  {
+   "shot": "smile04",
+   "chapter": "smile",
+   "cap": "She leaned in until her face almost touched the gap in the door. Her breath was ice cold.",
+   "say": "She leaned in until her face almost touched the gap in the door. Her breath was ice cold."
+  },
+  {
+   "shot": "smile05",
+   "chapter": "smile",
+   "cap": "\"That's okay,\" she whispered. \"I'll ask someone else.\"",
+   "say": "\"That's okay,\" she whispered. \"I'll ask someone else.\""
+  },
+  {
+   "shot": "smile06",
+   "chapter": "smile",
+   "cap": "Then she walked backwards into the dark, still smiling.",
+   "say": "Then she walked backwards into the dark, still smiling."
+  },
+  {
+   "shot": "morning01",
+   "chapter": "morning",
+   "cap": "I locked the door and sat with my back against it all night.",
+   "say": "I locked the door and sat with my back against it all night."
+  },
+  {
+   "shot": "morning02",
+   "chapter": "morning",
+   "cap": "This morning, my phone buzzed. A message from Mia.",
+   "say": "This morning, my phone buzzed. A message from Mia."
+  },
+  {
+   "shot": "morning03",
+   "chapter": "morning",
+   "cap": "\"Why didn't you let me in? I was so hungry.\"",
+   "say": "\"Why didn't you let me in? I was so hungry.\""
+  },
+  {
+   "shot": "morning04",
+   "chapter": "morning",
+   "cap": "Then another one.",
+   "say": "Then another one."
+  },
+  {
+   "shot": "morning05",
+   "chapter": "morning",
+   "cap": "\"It's okay. Your little sister did.\"",
+   "say": "\"It's okay. Your little sister did.\""
+  },
+  {
+   "shot": "morning06",
+   "chapter": "morning",
+   "cap": "I ran to Lily's room. Her window was wide open. The curtains were blowing.",
+   "say": "I ran to Lily's room. Her window was wide open. The curtains were blowing."
+  },
+  {
+   "shot": "morning07",
+   "chapter": "morning",
+   "cap": "Her bed was empty.",
+   "say": "Her bed was empty."
+  },
+  {
+   "shot": "morning08",
+   "chapter": "morning",
+   "cap": "And on the glass were two small handprints. On the outside.",
+   "say": "And on the glass were two small handprints. On the outside."
+  }
+ ]
+}

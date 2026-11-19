@@ -1,0 +1,240 @@
+{
+ "title": "The Man Who Bailed Out America",
+ "tag": "TRUE STORY",
+ "look": "slate",
+ "voice": "Carl (Cartesia ed82c17b-4704-4d34-be43-5d19065acdf1)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "text": "In 1907, America's banks were collapsing.",
+     "spoken": "In nineteen oh seven, America's banks were collapsing.",
+     "hero": "year: 1907",
+     "typed": "1907 · COLLAPSING",
+     "show": [
+      {
+       "year": "1907"
+      },
+      {
+       "stamp": "COLLAPSING",
+       "word": "collapsing",
+       "size": 360
+      }
+     ],
+     "id": 1
+    },
+    {
+     "text": "So one banker locked the others in his library, until they paid.",
+     "spoken": "So one banker locked the others in his library, until they paid.",
+     "hero": "photo: P02",
+     "typed": "LOCKED",
+     "show": [
+      {
+       "photo": "P02",
+       "word": "library",
+       "label": "HIS LIBRARY",
+       "label_word": "library"
+      },
+      {
+       "stamp": "LOCKED",
+       "word": "locked"
+      }
+     ],
+     "gap_after": 0.6,
+     "id": 2
+    }
+   ]
+  },
+  {
+   "take": "T02_the_panic",
+   "lines": [
+    {
+     "text": "October 1907. A famous New York bank, the Knickerbocker Trust, ran out of cash.",
+     "spoken": "October nineteen oh seven. A famous New York bank, the Knickerbocker Trust, ran out of cash.",
+     "hero": "year: OCTOBER 1907",
+     "typed": "OCTOBER 1907",
+     "show": [
+      {
+       "year": "OCTOBER 1907",
+       "word": "October"
+      },
+      {
+       "card": {
+        "title": "THE KNICKERBOCKER TRUST",
+        "lines": [
+         "A famous New York bank",
+         "Ran out of cash"
+        ]
+       },
+       "word": "Knickerbocker"
+      }
+     ],
+     "id": 3
+    },
+    {
+     "text": "Crowds lined up outside other banks, desperate to get their money out.",
+     "spoken": "Crowds lined up outside other banks, desperate to get their money out.",
+     "hero": "big: DESPERATE",
+     "typed": "DESPERATE",
+     "show": [
+      {
+       "big": "DESPERATE",
+       "word": "desperate",
+       "color": "red"
+      }
+     ],
+     "id": 4
+    },
+    {
+     "text": "And America had no central bank to stop it.",
+     "spoken": "And America had no central bank to stop it.",
+     "hero": "stamp: NO CENTRAL BANK",
+     "typed": "NO CENTRAL BANK",
+     "show": [
+      {
+       "stamp": "NO CENTRAL BANK",
+       "word": "central"
+      }
+     ],
+     "same": true,
+     "id": 5
+    }
+   ]
+  },
+  {
+   "take": "T03_morgan",
+   "lines": [
+    {
+     "text": "Except one man. John Pierpont Morgan, 70 years old.",
+     "spoken": "Except one man. John Pierpont Morgan, seventy years old.",
+     "hero": "photo: P01",
+     "typed": "",
+     "show": [
+      {
+       "photo": "P01",
+       "word": "John",
+       "label": "JOHN PIERPONT MORGAN",
+       "label_word": "Morgan"
+      },
+      {
+       "count": 70,
+       "word": "seventy",
+       "caption": "YEARS OLD",
+       "size": 800
+      }
+     ],
+     "id": 6
+    },
+    {
+     "text": "He decided which banks would be saved, and which would fail.",
+     "spoken": "He decided which banks would be saved, and which would fail.",
+     "hero": "stamp: WHICH WOULD FAIL",
+     "typed": "WHICH WOULD FAIL",
+     "show": [
+      {
+       "stamp": "WHICH WOULD FAIL",
+       "word": "fail"
+      }
+     ],
+     "same": true,
+     "id": 7
+    },
+    {
+     "text": "On the night of November 2, he called the bank bosses to his private library.",
+     "spoken": "On the night of November second, he called the bank bosses to his private library.",
+     "hero": "year: NOVEMBER 2",
+     "typed": "NOVEMBER 2 · THE BANK BOSSES",
+     "show": [
+      {
+       "year": "NOVEMBER 2",
+       "word": "November"
+      },
+      {
+       "big": "THE BANK BOSSES",
+       "word": "bosses",
+       "color": "white"
+      }
+     ],
+     "id": 8
+    },
+    {
+     "text": "Then he locked the door, and put the key in his pocket.",
+     "spoken": "Then he locked the door, and put the key in his pocket.",
+     "hero": "stamp: HE LOCKED THE DOOR",
+     "typed": "HE LOCKED THE DOOR",
+     "show": [
+      {
+       "stamp": "HE LOCKED THE DOOR",
+       "word": "locked"
+      }
+     ],
+     "same": true,
+     "id": 9
+    },
+    {
+     "text": "No one could leave until they pledged $25 million to save the weaker banks.",
+     "spoken": "No one could leave until they pledged twenty-five million dollars to save the weaker banks.",
+     "hero": "count: 25000000",
+     "typed": "",
+     "show": [
+      {
+       "count": 25000000,
+       "prefix": "$",
+       "word": "twenty",
+       "caption": "TO SAVE THE WEAKER BANKS",
+       "size": 700
+      }
+     ],
+     "id": 10
+    }
+   ]
+  },
+  {
+   "take": "T04_close",
+   "lines": [
+    {
+     "text": "Near dawn, they signed. The panic began to ease.",
+     "spoken": "Near dawn, they signed. The panic began to ease.",
+     "hero": "stamp: THEY SIGNED",
+     "typed": "THEY SIGNED",
+     "show": [
+      {
+       "stamp": "THEY SIGNED",
+       "word": "signed"
+      }
+     ],
+     "same": true,
+     "id": 11
+    },
+    {
+     "text": "Six years later, Congress made sure one man would never have to do that again. It created the Federal Reserve.",
+     "spoken": "Six years later, Congress made sure one man would never have to do that again. It created the Federal Reserve.",
+     "hero": "big: SIX YEARS LATER",
+     "typed": "SIX YEARS LATER · THE FEDERAL RESERVE",
+     "show": [
+      {
+       "big": "SIX YEARS LATER",
+       "word": "Six",
+       "color": "white"
+      },
+      {
+       "big": "THE FEDERAL\nRESERVE",
+       "word": "Federal",
+       "color": "yellow"
+      }
+     ],
+     "id": 12
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Knickerbocker Trust suspended payments 22 Oct 1907 after a run (Federal Reserve History).",
+  "No central bank in 1907; no federal deposit insurance until 1933.",
+  "Morgan was 70 (born 1837).",
+  "Night of 2-3 Nov 1907: Morgan gathered trust company presidents in his library, locked the doors and kept the key until they agreed to a $25 million fund to support weaker trusts; they signed about 4:45 am (Strouse; Bruner & Carr).",
+  "The panic led to the National Monetary Commission and the Federal Reserve Act of 1913 (Federal Reserve History)."
+ ],
+ "build": 3
+}

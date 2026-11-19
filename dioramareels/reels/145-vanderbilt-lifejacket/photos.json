@@ -1,0 +1,26 @@
+{
+ "grade": "bw",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Alfred Gwynne Vanderbilt, 1915",
+   "kind": "photo",
+   "commons": "File:A.G. Vanderbilt.jpg",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "RMS Lusitania coming into port, about 1907-13",
+   "kind": "photo",
+   "commons": "File:RMS Lusitania coming into port, possibly in New York, 1907-13-crop.jpg"
+  }
+ ],
+ "recreations": [
+  "German Embassy warning notice, 1 May 1915: the quoted sentence is from the real notice; the page is typeset in code."
+ ]
+}

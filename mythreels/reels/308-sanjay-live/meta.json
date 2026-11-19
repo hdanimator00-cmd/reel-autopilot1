@@ -1,0 +1,33 @@
+{
+ "title": "दुनिया का पहला लाइव टेलीकास्ट, महाभारत में हुआ था 📺 | अनसुनी कथा",
+ "caption": "जिसे गीता की कोई लाइन याद है, उसे भेजिए 📺🙏",
+ "hashtags": [
+  "hindumythology",
+  "sanatandharma",
+  "theory",
+  "mythology",
+  "animation",
+  "hindi",
+  "reels",
+  "kahani",
+  "bhakti",
+  "facts",
+  "mahabharat",
+  "gita",
+  "sanjay"
+ ],
+ "first_comment": "गीता की अपनी पसंदीदा लाइन लिखिए 👇",
+ "cover_t": 1.2,
+ "series": "अनसुनी कथा",
+ "part": 8,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js"
+ ],
+ "sources": [
+  "Mahabharata, Bhishma Parva (Vyasa grants Sanjaya divine sight; he narrates the war, and the Gita, to Dhritarashtra)",
+  "The rest is our own invented theory, labelled as such"
+ ],
+ "standalone": true
+}

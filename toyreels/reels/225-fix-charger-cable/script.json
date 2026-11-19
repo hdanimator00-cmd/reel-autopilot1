@@ -1,0 +1,89 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "WHY DOES YOUR CHARGER|ALWAYS *BREAK",
+   "say": "Why does your charger always break"
+  },
+  {
+   "shot": "hook",
+   "cap": "AT THE *NECK?",
+   "say": "right at the neck?"
+  },
+  {
+   "shot": "fix",
+   "cap": "LET'S *FIX THAT.",
+   "say": "Let's fix that."
+  },
+  {
+   "shot": "b1",
+   "cap": "SO *STOP BENDING IT.",
+   "say": "So stop bending it."
+  },
+  {
+   "shot": "b1",
+   "cap": "NOW IT *WON'T REACH|YOUR BED.",
+   "say": "Now it won't reach your bed."
+  },
+  {
+   "shot": "b2",
+   "cap": "SO *TAPE IT UP.",
+   "say": "So tape it up."
+  },
+  {
+   "shot": "b2",
+   "cap": "NOW IT'S A|*STICKY MESS.",
+   "say": "Now it's a sticky mess."
+  },
+  {
+   "shot": "b3",
+   "cap": "SO WRAP IT IN A|*SPRING.",
+   "say": "So wrap it in a spring."
+  },
+  {
+   "shot": "b3",
+   "cap": "THE SPRING *SHOOTS OFF.",
+   "say": "The spring shoots off."
+  },
+  {
+   "shot": "b4",
+   "cap": "SO BUY A|*10 METRE CABLE.",
+   "say": "So buy a ten metre cable."
+  },
+  {
+   "shot": "b4",
+   "cap": "YOU *TRIP. THE PHONE|FLIES.",
+   "say": "You trip. The phone flies."
+  },
+  {
+   "shot": "b5",
+   "cap": "SO GO *WIRELESS.",
+   "say": "So go wireless."
+  },
+  {
+   "shot": "b5",
+   "cap": "IT SLIDES OFF|*AT 3 AM.",
+   "say": "It slides off the pad at three a.m."
+  },
+  {
+   "shot": "b6",
+   "cap": "SO *NEVER UNPLUG IT.",
+   "say": "So never unplug it."
+  },
+  {
+   "shot": "b6",
+   "cap": "NOW YOU *LIVE|ON THE FLOOR.",
+   "say": "Now you live on the floor."
+  },
+  {
+   "shot": "twist",
+   "cap": "FINALLY. *NO BREAKS!",
+   "say": "Finally. It never breaks!"
+  },
+  {
+   "shot": "close",
+   "cap": "THE *PLUG BROKE.",
+   "say": "The plug broke instead."
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "kind": "fiction",
+ "title": "The quiet street",
+ "tail": 3.2,
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "On Monday, everyone on my street stopped talking.",
+   "say": "On Monday, everyone on my street stopped talking.",
+   "gap": 0.4
+  },
+  {
+   "shot": "gardens",
+   "cap": "They just stand in their gardens. Not moving. Facing our house.",
+   "say": "They just stand in their gardens. Not moving. Facing our house.",
+   "gap": 0.6
+  },
+  {
+   "shot": "mum",
+   "cap": "Mum says don't look at them. Keep the curtains shut.",
+   "say": "Mum says don't look at them. Keep the curtains shut.",
+   "gap": 0.7
+  },
+  {
+   "shot": "silent",
+   "cap": "Tonight, Mum stopped talking too.",
+   "say": "Tonight, Mum stopped talking too.",
+   "gap": 0.8
+  },
+  {
+   "shot": "garden",
+   "cap": "She's in the garden now. Facing the window.",
+   "say": "She's in the garden now. Facing the window.",
+   "gap": 0.9
+  },
+  {
+   "shot": "end",
+   "cap": "Facing me.",
+   "say": "Facing me.",
+   "gap": 0
+  }
+ ],
+ "hook": [
+  "MY *WHOLE* STREET",
+  "STOPPED *TALKING*"
+ ]
+}

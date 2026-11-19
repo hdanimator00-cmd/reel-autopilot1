@@ -1,0 +1,31 @@
+{
+ "title": "दुर्योधन का शरीर वज्र का, सिर्फ़ जांघ क्यों नहीं? 💪 | ऐसा क्यों हुआ?",
+ "caption": "माँ की एक नज़र से पूरा शरीर वज्र... पर एक जगह कमज़ोर रह गई। 💪\nये कथा पहले सुनी थी? 👇",
+ "hashtags": [
+  "mahabharat",
+  "krishna",
+  "arjun",
+  "pandav",
+  "kaurav",
+  "hindumythology",
+  "sanatandharma",
+  "animation",
+  "hindi",
+  "reels"
+ ],
+ "first_comment": "जय श्री कृष्ण 🙏 लिखें",
+ "cover_t": 1.2,
+ "series": "ऐसा क्यों हुआ?",
+ "part": 6,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js"
+ ],
+ "sources": [
+  "Popular tradition, told as कहते हैं (not in the Critical Edition): Gandhari's gaze makes Duryodhana's body like vajra; Krishna makes him cover his loins",
+  "Mahabharata, Sabha Parva (Duryodhana bares his thigh to Draupadi; Bhima vows to break it)",
+  "Mahabharata, Shalya Parva (the mace duel; Bhima strikes the thigh)"
+ ],
+ "standalone": true
+}

@@ -1,0 +1,31 @@
+{
+ "title": "हनुमान जी को ताक़त नहीं, ज्ञान का सागर क्यों कहा? 🌊 | पूरी चालीसा, भाग 3/43",
+ "caption": "📿 पूरी हनुमान चालीसा, अर्थ सहित। ये भाग 3/43 है। फ़ॉलो कीजिए ताकि कोई भाग न छूटे 🙏\n\nउसे भेजिए जो रोज़ हनुमान चालीसा पढ़ता है 🚩\n\nजय हनुमान ज्ञान गुन सागर।\nजय कपीस तिहुँ लोक उजागर॥",
+ "hashtags": [
+  "hanumanchalisa",
+  "hanuman",
+  "jaishreeram",
+  "bajrangbali",
+  "hanumanji",
+  "chalisa",
+  "bhakti",
+  "sanatandharma",
+  "hindi",
+  "reels"
+ ],
+ "first_comment": "जय हनुमान 🚩 लिखिए",
+ "cover_t": 1.2,
+ "series": "पूरी हनुमान चालीसा · अर्थ सहित",
+ "part": 3,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js"
+ ],
+ "sources": [
+  "Hanuman Chalisa by Goswami Tulsidas, chaupai 1 (public domain text)",
+  "Meaning as in Gita Press, Gorakhpur: Shri Hanuman Chalisa with Hindi meaning",
+  "Hanuman learning the scriptures from Surya: Puranic tradition, told as a story"
+ ],
+ "standalone": true
+}

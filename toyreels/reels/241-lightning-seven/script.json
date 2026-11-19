@@ -1,0 +1,11 @@
+{
+ "lines": [
+  {"shot": "hook", "cap": "This man was struck by lightning seven times. He survived every single one.", "say": "This man was struck by lightning seven times. He survived every single one."},
+  {"shot": "odds", "cap": "Most people will never be hit once. The odds are about one in a million a year.", "say": "Most people will never be hit once. The odds are about one in a million a year."},
+  {"shot": "ranger", "cap": "Roy Sullivan was a park ranger in Virginia.", "say": "Roy Sullivan was a park ranger in Virginia."},
+  {"shot": "strikes", "cap": "1942, it burned off a toenail. 1969, his eyebrows. 1972, his hair caught fire.", "say": "Nineteen forty two, it burned off a toenail. Nineteen sixty nine, his eyebrows. Nineteen seventy two, his hair caught fire."},
+  {"shot": "more", "cap": "Then again. And again. Seven strikes by 1977.", "say": "Then again. And again. Seven strikes by nineteen seventy seven."},
+  {"shot": "twist", "cap": "He's in the Guinness World Records. Two of his burned hats ended up in their museums.", "say": "He's in the Guinness World Records. Two of his burned hats ended up in their museums."},
+  {"shot": "outro", "cap": "Send this to the unluckiest person you know.", "say": "Send this to the unluckiest person you know."}
+ ]
+}

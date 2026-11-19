@@ -1,0 +1,243 @@
+{
+ "kind": "fiction",
+ "title": "The Chain",
+ "tail": 4.5,
+ "format": "16:9",
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "borrow01",
+   "chapter": "borrow",
+   "cap": "Every full moon, my neighbour Mr. Hale knocks on our door.",
+   "say": "Every full moon, my neighbour Mr. Hale knocks on our door."
+  },
+  {
+   "shot": "borrow02",
+   "chapter": "borrow",
+   "cap": "Always at sunset. Always polite. And always the same question.",
+   "say": "Always at sunset. Always polite. And always the same question."
+  },
+  {
+   "shot": "borrow03",
+   "chapter": "borrow",
+   "cap": "\"Can I borrow your chain?\"",
+   "say": "\"Can I borrow your chain?\""
+  },
+  {
+   "shot": "borrow04",
+   "chapter": "borrow",
+   "cap": "Dad keeps a heavy chain in the garage. I never knew why.",
+   "say": "Dad keeps a heavy chain in the garage. I never knew why."
+  },
+  {
+   "shot": "borrow05",
+   "chapter": "borrow",
+   "cap": "Mr. Hale says it's for his dog.",
+   "say": "Mr. Hale says it's for his dog."
+  },
+  {
+   "shot": "borrow06",
+   "chapter": "borrow",
+   "cap": "But we've lived next door to him for six years. I have never seen a dog.",
+   "say": "But we've lived next door to him for six years. I have never seen a dog."
+  },
+  {
+   "shot": "borrow07",
+   "chapter": "borrow",
+   "cap": "And every morning after a full moon, he brings the chain back. Scratched. Bent. Covered in grey fur.",
+   "say": "And every morning after a full moon, he brings the chain back. Scratched. Bent. Covered in grey fur."
+  },
+  {
+   "shot": "sounds01",
+   "chapter": "sounds",
+   "cap": "On the nights he borrows it, I hear things.",
+   "say": "On the nights he borrows it, I hear things."
+  },
+  {
+   "shot": "sounds02",
+   "chapter": "sounds",
+   "cap": "A chain dragging across concrete. Something pulling. Hard.",
+   "say": "A chain dragging across concrete. Something pulling. Hard."
+  },
+  {
+   "shot": "sounds03",
+   "chapter": "sounds",
+   "cap": "Then a sound like a man crying... that slowly turns into a howl.",
+   "say": "Then a sound like a man crying... that slowly turns into a howl."
+  },
+  {
+   "shot": "sounds04",
+   "chapter": "sounds",
+   "cap": "In the morning, Mr. Hale always looks tired. His knuckles are raw. His smile is too wide.",
+   "say": "In the morning, Mr. Hale always looks tired. His knuckles are raw. His smile is too wide."
+  },
+  {
+   "shot": "sounds05",
+   "chapter": "sounds",
+   "cap": "And the dogs on our street don't bark at him anymore. They just hide.",
+   "say": "And the dogs on our street don't bark at him anymore. They just hide."
+  },
+  {
+   "shot": "night01",
+   "chapter": "night",
+   "cap": "Last month, Dad sold the chain. He said it was junk.",
+   "say": "Last month, Dad sold the chain. He said it was junk."
+  },
+  {
+   "shot": "night02",
+   "chapter": "night",
+   "cap": "That night was a full moon.",
+   "say": "That night was a full moon."
+  },
+  {
+   "shot": "night03",
+   "chapter": "night",
+   "cap": "Sunset came. No knock.",
+   "say": "Sunset came. No knock."
+  },
+  {
+   "shot": "night04",
+   "chapter": "night",
+   "cap": "I watched Mr. Hale's house from my window. Every light was off.",
+   "say": "I watched Mr. Hale's house from my window. Every light was off."
+  },
+  {
+   "shot": "night05",
+   "chapter": "night",
+   "cap": "At midnight, his back door burst open.",
+   "say": "At midnight, his back door burst open."
+  },
+  {
+   "shot": "night06",
+   "chapter": "night",
+   "cap": "Something came out on all fours. Bigger than a man. Much bigger.",
+   "say": "Something came out on all fours. Bigger than a man. Much bigger."
+  },
+  {
+   "shot": "night07",
+   "chapter": "night",
+   "cap": "It sniffed the air. And it turned towards our house.",
+   "say": "It sniffed the air. And it turned towards our house."
+  },
+  {
+   "shot": "roof01",
+   "chapter": "roof",
+   "cap": "I ran to wake Dad. His bed was empty. The garage door was wide open.",
+   "say": "I ran to wake Dad. His bed was empty. The garage door was wide open."
+  },
+  {
+   "shot": "roof02",
+   "chapter": "roof",
+   "cap": "Something heavy landed on our roof. The whole house shook.",
+   "say": "Something heavy landed on our roof. The whole house shook."
+  },
+  {
+   "shot": "roof03",
+   "chapter": "roof",
+   "cap": "I locked myself in the bathroom.",
+   "say": "I locked myself in the bathroom."
+  },
+  {
+   "shot": "roof04",
+   "chapter": "roof",
+   "cap": "Above me was the skylight. And claws, dragging slowly across the glass.",
+   "say": "Above me was the skylight. And claws, dragging slowly across the glass."
+  },
+  {
+   "shot": "roof05",
+   "chapter": "roof",
+   "cap": "It pressed its face to the window and looked straight down at me.",
+   "say": "It pressed its face to the window and looked straight down at me."
+  },
+  {
+   "shot": "roof06",
+   "chapter": "roof",
+   "cap": "Then it spoke. In Mr. Hale's voice.",
+   "say": "Then it spoke. In Mr. Hale's voice."
+  },
+  {
+   "shot": "roof07",
+   "chapter": "roof",
+   "cap": "\"Where... is... the chain?\"",
+   "say": "\"Where... is... the chain?\""
+  },
+  {
+   "shot": "dad01",
+   "chapter": "dad",
+   "cap": "Headlights swung into the drive. It was Dad.",
+   "say": "Headlights swung into the drive. It was Dad."
+  },
+  {
+   "shot": "dad02",
+   "chapter": "dad",
+   "cap": "He wasn't scared. He walked into the garden carrying something heavy.",
+   "say": "He wasn't scared. He walked into the garden carrying something heavy."
+  },
+  {
+   "shot": "dad03",
+   "chapter": "dad",
+   "cap": "A brand new chain.",
+   "say": "A brand new chain."
+  },
+  {
+   "shot": "dad04",
+   "chapter": "dad",
+   "cap": "\"Come on, Tom,\" he said softly. \"Let's get you home.\"",
+   "say": "\"Come on, Tom,\" he said softly. \"Let's get you home.\""
+  },
+  {
+   "shot": "dad05",
+   "chapter": "dad",
+   "cap": "The creature climbed down from the roof. It let Dad put the chain around its neck. Like they'd done it a hundred times.",
+   "say": "The creature climbed down from the roof. It let Dad put the chain around its neck. Like they'd done it a hundred times."
+  },
+  {
+   "shot": "dad06",
+   "chapter": "dad",
+   "cap": "Dad led it back next door. I watched them disappear into Mr. Hale's garage.",
+   "say": "Dad led it back next door. I watched them disappear into Mr. Hale's garage."
+  },
+  {
+   "shot": "morning01",
+   "chapter": "morning",
+   "cap": "In the morning, Dad was making breakfast like nothing had happened.",
+   "say": "In the morning, Dad was making breakfast like nothing had happened."
+  },
+  {
+   "shot": "morning02",
+   "chapter": "morning",
+   "cap": "I asked him how he knew.",
+   "say": "I asked him how he knew."
+  },
+  {
+   "shot": "morning03",
+   "chapter": "morning",
+   "cap": "He said Mr. Hale is his brother. My uncle. Nobody ever told me.",
+   "say": "He said Mr. Hale is his brother. My uncle. Nobody ever told me."
+  },
+  {
+   "shot": "morning04",
+   "chapter": "morning",
+   "cap": "He said it runs in the family. It skips some of us.",
+   "say": "He said it runs in the family. It skips some of us."
+  },
+  {
+   "shot": "morning05",
+   "chapter": "morning",
+   "cap": "Then he looked down at my hands.",
+   "say": "Then he looked down at my hands."
+  },
+  {
+   "shot": "morning06",
+   "chapter": "morning",
+   "cap": "I hadn't noticed the grey fur growing on my knuckles.",
+   "say": "I hadn't noticed the grey fur growing on my knuckles."
+  },
+  {
+   "shot": "morning07",
+   "chapter": "morning",
+   "cap": "\"Next full moon,\" he said, \"we're going to need two chains.\"",
+   "say": "\"Next full moon,\" he said, \"we're going to need two chains.\""
+  }
+ ]
+}

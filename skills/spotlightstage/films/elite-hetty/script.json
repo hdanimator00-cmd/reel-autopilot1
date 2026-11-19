@@ -1,0 +1,33 @@
+{
+ "title": "Hetty Green",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "America's richest woman lived like she was broke."
+    },
+    {
+     "id": 2,
+     "spoken": "Hetty Green turned her inheritance into over one hundred million dollars, on Wall Street."
+    },
+    {
+     "id": 3,
+     "spoken": "She wore the same old black dress, and moved between cheap rented rooms to dodge the tax collector."
+    },
+    {
+     "id": 4,
+     "spoken": "Newspapers called her the Witch of Wall Street."
+    },
+    {
+     "id": 5,
+     "spoken": "But in 1907, when the banks ran dry, she lent New York City over a million dollars."
+    },
+    {
+     "id": 6,
+     "spoken": "Send this to the cheapest friend you have."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "title": "Rasputin",
+ "tag": "TRUE STORY",
+ "look": "slate",
+ "voice": "Carl (Cartesia ed82c17b-4704-4d34-be43-5d19065acdf1)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "text": "He was the royal family's healer.",
+     "spoken": "He was the royal family's healer.",
+     "hero": "photo: P01",
+     "typed": "",
+     "show": [
+      {
+       "photo": "P01",
+       "label": "THE ROYAL FAMILY'S HEALER",
+       "label_word": "healer"
+      }
+     ],
+     "id": 1
+    },
+    {
+     "text": "The richest men in Russia decided he had to go.",
+     "spoken": "The richest men in Russia decided he had to go.",
+     "hero": "stamp: HE HAD TO GO",
+     "typed": "HE HAD TO GO",
+     "show": [
+      {
+       "stamp": "HE HAD TO GO",
+       "word": "go"
+      }
+     ],
+     "same": true,
+     "gap_after": 0.6,
+     "id": 2
+    }
+   ]
+  },
+  {
+   "take": "T02_the_healer",
+   "lines": [
+    {
+     "text": "He was a peasant from Siberia, with no title and no fortune.",
+     "spoken": "He was a peasant from Siberia, with no title and no fortune.",
+     "hero": "stamp: A PEASANT FROM SIBERIA",
+     "typed": "A PEASANT FROM SIBERIA",
+     "show": [
+      {
+       "stamp": "A PEASANT FROM SIBERIA",
+       "word": "peasant",
+       "dy": 1.02
+      }
+     ],
+     "same": true,
+     "id": 3
+    },
+    {
+     "text": "But the Tsar's only son had hemophilia, and Rasputin seemed to calm him when doctors could not.",
+     "spoken": "But the Tsar's only son had hemophilia, and Rasputin seemed to calm him when doctors could not.",
+     "hero": "photo: P02",
+     "typed": "HEMOPHILIA",
+     "show": [
+      {
+       "photo": "P02",
+       "word": "son",
+       "label": "THE TSAR'S ONLY SON",
+       "label_word": "son"
+      },
+      {
+       "stamp": "HEMOPHILIA",
+       "word": "hemophilia"
+      }
+     ],
+     "id": 4
+    },
+    {
+     "text": "So the Empress trusted him completely.",
+     "spoken": "So the Empress trusted him completely.",
+     "hero": "big: TRUSTED HIM\nCOMPLETELY",
+     "typed": "TRUSTED HIM COMPLETELY",
+     "show": [
+      {
+       "big": "TRUSTED HIM\nCOMPLETELY",
+       "word": "trusted",
+       "color": "white"
+      }
+     ],
+     "id": 5
+    },
+    {
+     "text": "Russia's elite believed ministers rose and fell on his word.",
+     "spoken": "Russia's elite believed ministers rose and fell on his word.",
+     "hero": "stamp: ON HIS WORD",
+     "typed": "ON HIS WORD",
+     "show": [
+      {
+       "stamp": "ON HIS WORD",
+       "word": "word"
+      }
+     ],
+     "same": true,
+     "id": 6
+    }
+   ]
+  },
+  {
+   "take": "T03_the_night",
+   "lines": [
+    {
+     "text": "One prince had had enough. Felix Yusupov, heir to one of Russia's biggest fortunes.",
+     "spoken": "One prince had had enough. Felix Yusupov, heir to one of Russia's biggest fortunes.",
+     "hero": "photo: P03",
+     "typed": "HAD ENOUGH",
+     "show": [
+      {
+       "photo": "P03",
+       "word": "Felix",
+       "label": "FELIX YUSUPOV",
+       "label_word": "Yusupov"
+      },
+      {
+       "stamp": "HAD ENOUGH",
+       "word": "enough"
+      }
+     ],
+     "id": 7
+    },
+    {
+     "text": "December 1916. He invited Rasputin to his palace, late at night.",
+     "spoken": "December nineteen sixteen. He invited Rasputin to his palace, late at night.",
+     "hero": "year: DECEMBER 1916",
+     "typed": "DECEMBER 1916 · LATE AT NIGHT",
+     "show": [
+      {
+       "year": "DECEMBER 1916",
+       "word": "December"
+      },
+      {
+       "big": "LATE AT NIGHT",
+       "word": "late",
+       "color": "white"
+      }
+     ],
+     "id": 8
+    },
+    {
+     "text": "Yusupov later claimed he served him poisoned cakes, and nothing happened.",
+     "spoken": "Yusupov later claimed he served him poisoned cakes, and nothing happened.",
+     "hero": "stamp: POISONED CAKES",
+     "typed": "POISONED CAKES",
+     "show": [
+      {
+       "stamp": "POISONED CAKES",
+       "word": "poisoned"
+      }
+     ],
+     "same": true,
+     "id": 9
+    },
+    {
+     "text": "So they shot him, and threw his body into a frozen river.",
+     "spoken": "So they shot him, and threw his body into a frozen river.",
+     "hero": "big: A FROZEN RIVER",
+     "typed": "A FROZEN RIVER",
+     "show": [
+      {
+       "big": "A FROZEN RIVER",
+       "word": "frozen",
+       "color": "red"
+      }
+     ],
+     "id": 10
+    }
+   ]
+  },
+  {
+   "take": "T04_close",
+   "lines": [
+    {
+     "text": "Yusupov was never put on trial. He was sent away to his country estate.",
+     "spoken": "Yusupov was never put on trial. He was sent away to his country estate.",
+     "hero": "stamp: NEVER PUT ON TRIAL",
+     "typed": "NEVER PUT ON TRIAL",
+     "show": [
+      {
+       "stamp": "NEVER PUT ON TRIAL",
+       "word": "trial"
+      }
+     ],
+     "same": true,
+     "id": 11
+    },
+    {
+     "text": "Ten weeks later, the revolution began. Killing Rasputin saved no one.",
+     "spoken": "Ten weeks later, the revolution began. Killing Rasputin saved no one.",
+     "hero": "big: THE REVOLUTION\nBEGAN",
+     "typed": "THE REVOLUTION BEGAN · SAVED NO ONE",
+     "show": [
+      {
+       "big": "THE REVOLUTION\nBEGAN",
+       "word": "revolution",
+       "color": "white"
+      },
+      {
+       "big": "SAVED NO ONE",
+       "word": "saved",
+       "color": "yellow"
+      }
+     ],
+     "id": 12
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Rasputin, a Siberian peasant, gained the Empress's trust by appearing to ease Tsarevich Alexei's haemophilia (Smith; Britannica).",
+  "Widely believed to influence ministerial appointments ('ministerial leapfrog') (Smith).",
+  "Killed night of 16-17 (Old Style) / 29-30 December 1916 at Yusupov's Moika Palace by Yusupov, Grand Duke Dmitri Pavlovich and Purishkevich; shot; body thrown into the Malaya Nevka (Smith).",
+  "Poisoned cakes come from Yusupov's own account; the autopsy is disputed, so 'claimed'.",
+  "Yusupov exiled to his estate at Rakitnoye; no trial (Smith).",
+  "February Revolution began 8 March (NS) 1917, about ten weeks later."
+ ],
+ "build": 3
+}

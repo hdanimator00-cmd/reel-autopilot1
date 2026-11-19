@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Skip leg day for a year. Congratulations. You're a light bulb on 2 toothpicks.",
+   "say": "Skip leg day for a year. Congratulations. You're a light bulb on two toothpicks."
+  },
+  {
+   "shot": "promise",
+   "cap": "Wait for the number. It is bigger than you think.",
+   "say": "Wait for the number. It is bigger than you think."
+  },
+  {
+   "shot": "chest",
+   "cap": "Monday, chest. Tuesday, arms. Wednesday, chest again. Legs? Next week. Forever.",
+   "say": "Monday, chest. Tuesday, arms. Wednesday, chest again. Legs? Next week. Forever."
+  },
+  {
+   "shot": "half",
+   "cap": "But your legs hold about half of all the muscle in your body.",
+   "say": "But your legs hold about half of all the muscle in your body."
+  },
+  {
+   "shot": "lose",
+   "cap": "Skip them, and you skip half your strength, half your power, and most of your speed.",
+   "say": "Skip them, and you skip half your strength, half your power, and most of your speed."
+  },
+  {
+   "shot": "bulb",
+   "cap": "12 months later. Huge on top. Toothpicks below. One gust of wind and he is gone.",
+   "say": "Twelve months later. Huge on top. Toothpicks below. One gust of wind and he is gone."
+  },
+  {
+   "shot": "tip",
+   "cap": "2 leg days a week. Squats, lunges, deadlifts. Your knees will thank you at 70.",
+   "say": "Two leg days a week. Squats, lunges, deadlifts. Your knees will thank you at seventy."
+  },
+  {
+   "shot": "comment",
+   "cap": "When did you last train legs? Comment honestly.",
+   "say": "When did you last train legs? Comment honestly."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because skip leg day for a year, and you are a light bulb on 2 toothpicks.",
+   "say": "Because skip leg day for a year, and you are a light bulb on two toothpicks."
+  }
+ ]
+}

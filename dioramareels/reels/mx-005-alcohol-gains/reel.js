@@ -1,0 +1,12 @@
+// mx-005-alcohol-gains Musclyth (Your Body on Drugs #1), kit mbright.js MX.reel template. Narrator only.
+MX.reel({ pal: 'sunset', shots: {
+  hook: [{ set: 'party', who: [['hero', 'dance', 'love', 0, 0.1, 0, 'bottle']], cam: 'mid', move: 'push', text: [['hook', 'GET DRUNK TONIGHT.\nYOUR MUSCLES *STRIKE*.']] }, { set: 'inside', text: [['hook', 'GET DRUNK TONIGHT.\nYOUR MUSCLES *STRIKE*.'], ['slam', '-1/3 REPAIR', { y: 700, size: 80 }]] }],
+  promise: { set: 'bedroom', who: [['hero', 'sleep', 'sleep', 0.4]], cam: 'wide', text: [['bounce', 'YOUR SLEEP GETS ROBBED TOO 😴', { c: 'violet' }]] },
+  gym: [{ set: 'gym', who: [['hero', 'squat', 'angry', 0, 0, 0.2, 'barbell']], cam: 'low', text: [['card', 'LEG DAY ✓', { c: 'green' }]] }, { set: 'gym', who: [['hero', 'celebrate', 'starry']], cam: 'mid', fx: 'confetti', text: [['card', 'PERSONAL BEST 🏆', { c: 'gold' }]] }],
+  bar: [{ set: 'party', who: [['hero', 'drink', 'happy', 0, 0.1, 0, 'bottle'], ['woman', 'dance', 'happy', 0.9, -0.5]], cam: 'mid', text: [['counter', 'DRINKS', [1, 8]]] }, { set: 'party', who: [['hero', 'dance', 'love']], cam: 'low', fx: 'confetti', text: [['card', 'ON A TABLE HE DOES NOT OWN', { c: 'pink' }]] }],
+  repair: [{ set: 'inside', text: [['card', 'TONIGHT: REBUILD SHIFT 🔧', { c: 'blue' }]] }, { set: 'inside', text: [['slam', 'ON STRIKE ✊', { size: 90, c: '#ffd23f' }]] }],
+  study: [{ set: 'stage', pal: 'alarm', bars: [['NO ALCOHOL', 1.0, 'green'], ['ALCOHOL', 0.66, 'red']], text: [['card', 'MUSCLE BUILDING AFTER TRAINING', { c: 'dark' }]] }, { set: 'stage', pal: 'alarm', props: ['beer', 'shaker'], text: [['slam', 'EVEN WITH PROTEIN', { size: 70 }]] }],
+  sleep: [{ set: 'bedroom', who: [['hero', 'sleep', 'sleep', 0.4]], cam: 'top', text: [['card', 'DEEP SLEEP = REPAIR TIME', { c: 'blue' }]] }, { set: 'stage', pal: 'violet', gauge: [0.9, 0.3], text: [['card', 'DEEP SLEEP ↓', { c: 'red' }]] }],
+  mirror: [{ set: 'gym', who: [['hero', 'flex', 'wink']], cam: 'mid', text: [['card', 'TRAINED LIKE A BEAST 🦁', { c: 'green' }]] }, { set: 'bedroom', who: [['hero', 'tired', 'tired', 0, -0.5]], cam: 'wide', text: [['card', 'RECOVERED LIKE A SOFA 🛋️', { c: 'red' }]] }],
+  comment: { set: 'party', who: [['hero', 'shrug', 'sideeye']], cam: 'wide', text: [['yesno', 'GYM, THEN DRINKS?']] },
+  loop: { set: 'party', who: [['hero', 'dance', 'happy', 0, 0.1, 0, 'bottle']], cam: 'mid', move: 'pull', text: [['card', 'TONIGHT YOUR MUSCLES STRIKE…', { c: 'dark' }]] } } });

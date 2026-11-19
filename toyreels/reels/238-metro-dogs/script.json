@@ -1,0 +1,39 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Some stray dogs in Moscow ride the metro. On their own.",
+   "say": "Some stray dogs in Moscow ride the metro. On their own."
+  },
+  {
+   "shot": "cold",
+   "cap": "Moscow winters are freezing. So hundreds of street dogs live inside the metro stations.",
+   "say": "Moscow winters are freezing. So hundreds of street dogs live inside the metro stations."
+  },
+  {
+   "shot": "ride",
+   "cap": "Scientists say about 20 of them have learned to ride the trains.",
+   "say": "Scientists say about twenty of them have learned to ride the trains."
+  },
+  {
+   "shot": "stop",
+   "cap": "They get on, have a nap, and get off at the right stop.",
+   "say": "They get on, have a nap, and get off at the right stop."
+  },
+  {
+   "shot": "people",
+   "cap": "Nobody chases them. People just make space.",
+   "say": "Nobody chases them. People just make space."
+  },
+  {
+   "shot": "twist",
+   "cap": "One of them, a dog called Malchik, now has a bronze statue in his station.",
+   "say": "One of them, a dog called Malchik, now has a bronze statue in his station."
+  },
+  {
+   "shot": "cta",
+   "cap": "Send this to a dog lover.",
+   "say": "Send this to a dog lover."
+  }
+ ]
+}

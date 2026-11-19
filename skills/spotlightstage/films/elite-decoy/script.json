@@ -1,0 +1,33 @@
+{
+ "title": "The Decoy Price",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "There's an option on price lists that nobody is meant to buy. It exists only to make you pay more. Here's how to spot it."
+    },
+    {
+     "id": 2,
+     "spoken": "The Economist offered three deals. Online, fifty-nine dollars. Print, one twenty-five. Print and online, also one twenty-five."
+    },
+    {
+     "id": 3,
+     "spoken": "Nobody wanted print only. But with it on the list, eighty-four percent chose the expensive deal."
+    },
+    {
+     "id": 4,
+     "spoken": "Then they removed the useless option. And most people switched to the cheap one."
+    },
+    {
+     "id": 5,
+     "spoken": "Restaurants do it too. One wildly expensive dish on the menu makes the second most expensive one look reasonable."
+    },
+    {
+     "id": 6,
+     "spoken": "The useless option was a decoy. When one choice looks pointless, ask who it's there to push. Have you ever fallen for one? Because there's an option on price lists..."
+    }
+   ]
+  }
+ ]
+}

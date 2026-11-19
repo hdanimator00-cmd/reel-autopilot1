@@ -1,0 +1,24 @@
+{
+ "grade": "bw",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "John Law, portrait by Casimir Balthazar",
+   "kind": "photo",
+   "commons": "File:John Law-Casimir Balthazar mg 8450.jpg",
+   "crop": [
+    0.05,
+    0.0,
+    0.95,
+    0.7
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "Rue Quincampoix in 1720, engraving",
+   "kind": "photo",
+   "commons": "File:Rue Quincampoix En l'année 1720, G.13190.jpg"
+  }
+ ],
+ "recreations": []
+}

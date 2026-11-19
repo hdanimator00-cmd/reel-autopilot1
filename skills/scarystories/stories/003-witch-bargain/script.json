@@ -1,0 +1,47 @@
+{
+ "kind": "fiction",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "The witch in the woods asks one thing for a wish. A single hair.",
+   "say": "The witch in the woods asks one thing for a wish. A single hair.",
+   "gap": 0.4
+  },
+  {
+   "shot": "wish",
+   "cap": "I gave her one. I wished my bully would disappear.",
+   "say": "I gave her one. I wished my bully would disappear.",
+   "gap": 0.5
+  },
+  {
+   "shot": "gone",
+   "cap": "The next day, he was gone. Nobody could find him.",
+   "say": "The next day, he was gone. Nobody could find him.",
+   "gap": 0.6
+  },
+  {
+   "shot": "doll",
+   "cap": "That night, there was a doll on my pillow. Made of sticks. Wrapped in my hair.",
+   "say": "That night, there was a doll on my pillow. Made of sticks. Wrapped in my hair.",
+   "gap": 0.6
+  },
+  {
+   "shot": "walk",
+   "cap": "Its little stick legs were walking... towards the woods.",
+   "say": "Its little stick legs were walking... towards the woods.",
+   "gap": 0.7
+  },
+  {
+   "shot": "end",
+   "cap": "And so were mine.",
+   "say": "And so were mine.",
+   "gap": 0
+  }
+ ],
+ "title": "The hair doll",
+ "tail": 3.0,
+ "hook": [
+  "THE *WITCH* WANTS",
+  "JUST ONE *HAIR*"
+ ]
+}

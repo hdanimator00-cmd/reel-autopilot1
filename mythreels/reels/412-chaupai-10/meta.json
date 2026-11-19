@@ -1,0 +1,30 @@
+{
+ "title": "हनुमान चालीसा का भीम रूप, महाभारत का भीम नहीं है! 💥 | पूरी चालीसा, भाग 12/43",
+ "caption": "📿 पूरी हनुमान चालीसा, अर्थ सहित। ये भाग 12/43 है। फ़ॉलो कीजिए ताकि कोई भाग न छूटे 🙏\n\nउसे भेजिए जो रोज़ हनुमान चालीसा पढ़ता है 🚩\n\nभीम रूप धरि असुर सँहारे।\nरामचंद्र के काज सँवारे॥",
+ "hashtags": [
+  "hanumanchalisa",
+  "hanuman",
+  "jaishreeram",
+  "bajrangbali",
+  "hanumanji",
+  "chalisa",
+  "bhakti",
+  "sanatandharma",
+  "hindi",
+  "reels"
+ ],
+ "first_comment": "जय बजरंगबली 💥 लिखिए",
+ "cover_t": 1.2,
+ "series": "पूरी हनुमान चालीसा · अर्थ सहित",
+ "part": 12,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js"
+ ],
+ "sources": [
+  "Hanuman Chalisa by Goswami Tulsidas, chaupai 10 (public domain text)",
+  "Meaning as in Gita Press, Gorakhpur: Shri Hanuman Chalisa with Hindi meaning"
+ ],
+ "standalone": true
+}

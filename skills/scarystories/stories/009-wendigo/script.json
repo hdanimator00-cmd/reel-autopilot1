@@ -1,0 +1,59 @@
+{
+ "kind": "folklore",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Up north, there's one rule: if the woods call your name, don't answer.",
+   "say": "Up north, there's one rule: if the woods call your name, don't answer.",
+   "gap": 0.35
+  },
+  {
+   "shot": "uncle",
+   "cap": "Last winter, my uncle went hunting alone.",
+   "say": "Last winter, my uncle went hunting alone.",
+   "gap": 0.35
+  },
+  {
+   "shot": "call",
+   "cap": "That night, we heard him in the trees: \"Help me. I'm hurt.\"",
+   "say": "That night, we heard him in the trees: \"Help me. I'm hurt.\"",
+   "gap": 0.45
+  },
+  {
+   "shot": "phone",
+   "cap": "Then Dad's phone rang. It was my uncle.",
+   "say": "Then Dad's phone rang. It was my uncle.",
+   "gap": 0.3
+  },
+  {
+   "shot": "hospital",
+   "cap": "\"I'm at the hospital. Who's out there?\"",
+   "say": "\"I'm at the hospital. Who's out there?\"",
+   "gap": 0.6
+  },
+  {
+   "shot": "end",
+   "cap": "Something laughed. In my uncle's voice.",
+   "say": "Something laughed. In my uncle's voice.",
+   "gap": 0.6
+  },
+  {
+   "shot": "knock",
+   "cap": "Dad went to look. An hour later, someone knocked. \"Open up. It's Dad.\"",
+   "say": "Dad went to look. An hour later, someone knocked. \"Open up. It's Dad.\"",
+   "gap": 0.6
+  },
+  {
+   "shot": "window",
+   "cap": "But through the window, Dad was standing in the trees. Shaking his head.",
+   "say": "But through the window, Dad was standing in the trees. Shaking his head.",
+   "gap": 0
+  }
+ ],
+ "title": "Wendigo",
+ "tail": 3.2,
+ "hook": [
+  "*DON'T* ANSWER",
+  "THE *WOODS*"
+ ]
+}

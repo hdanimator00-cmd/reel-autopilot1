@@ -1,0 +1,27 @@
+{
+ "title": "For years Nvidia spent billions on something nobody used 🎮",
+ "caption": "CUDA let graphics chips do maths, not just games. Investors hated it. Then in 2012 an AI trained on two gaming cards changed everything.\nPart 3/4 of the Jensen Huang story. Would you have kept betting? 👇",
+ "hashtags": [
+  "jensenhuang",
+  "nvidia",
+  "truestory",
+  "business",
+  "motivation",
+  "3danimation",
+  "tech",
+  "didyouknow",
+  "ai"
+ ],
+ "first_comment": "Part 4: the man who sold the shovels ⛏️ Follow for it",
+ "cover_t": 1.2,
+ "format": "cinestory3d",
+ "kind": "truestory",
+ "series": "jensen",
+ "part": 3,
+ "potential": 9,
+ "sources": [
+  "NVIDIA, CUDA launched 2006-2007 (general-purpose computing on GPUs)",
+  "Krizhevsky A, Sutskever I, Hinton GE. ImageNet classification with deep convolutional neural networks. NeurIPS 2012 (trained on two GTX 580 GPUs)",
+  "NVIDIA blog (2016): Jensen Huang delivers the first DGX-1 AI supercomputer to OpenAI"
+ ]
+}

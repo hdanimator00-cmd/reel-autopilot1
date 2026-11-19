@@ -1,0 +1,31 @@
+{
+ "title": "यमराज की एक अलग किताब है, जिसमें सिर्फ़ एक तरह के लोग हैं 🐕 | अनसुनी कथा",
+ "caption": "जिसने कभी किसी भूखे कुत्ते को रोटी दी है, उसे ये ज़रूर भेजिए 🐕🙏",
+ "hashtags": [
+  "hindumythology",
+  "sanatandharma",
+  "theory",
+  "mythology",
+  "animation",
+  "hindi",
+  "reels",
+  "kahani",
+  "bhakti",
+  "facts",
+  "dogs"
+ ],
+ "first_comment": "किसी भूखे को खिलाया है? 🙏 लिखिए",
+ "cover_t": 1.2,
+ "series": "अनसुनी कथा",
+ "part": 1,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js"
+ ],
+ "sources": [
+  "Rigveda 10.14 (Yama's two four-eyed dogs, Shyama and Shabala)",
+  "The rest is our own invented theory, labelled as such"
+ ],
+ "standalone": true
+}

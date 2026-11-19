@@ -1,0 +1,33 @@
+{
+ "music-0d10faffe826.mp3": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "music_length_ms": 49380,
+  "model_id": "music_v1",
+  "force_instrumental": true
+ },
+ "sfx-0db4a465b15f.mp3": {
+  "text": "a divine shimmer and chariot wheels humming",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-5c31983d990e.mp3": {
+  "text": "an elephant trumpet and a heavy thud",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-82bd829bba48.mp3": {
+  "text": "many conch shells blowing loudly",
+  "duration_seconds": 2.0,
+  "prompt_influence": 0.5
+ },
+ "sfx-3cbdb8cfc6c7.mp3": {
+  "text": "a chariot slamming down onto the earth",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-affbfc0ea191.mp3": {
+  "text": "a soft temple bell and a gentle rising chime",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ }
+}

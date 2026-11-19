@@ -1,0 +1,9 @@
+{
+ "provider": "cartesia",
+ "one_take": false,
+ "model_id": "sonic-3.6-2026-08-27",
+ "voice_id": "e85a2d3b-727a-48c5-95dd-ed89ef5e9f3c",
+ "line_gap": 0.14,
+ "shot_gap": 0.22,
+ "_voices": "narrator only (owner, 15 Nov): the toy reels Cartesia voice speaks every line, no organ voices"
+}

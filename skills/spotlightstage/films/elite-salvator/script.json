@@ -1,0 +1,33 @@
+{
+ "title": "The $450 Million Painting",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "Someone bought this painting for $1,175. Twelve years later, it sold for $450 million."
+    },
+    {
+     "id": 2,
+     "spoken": "2005. Two art dealers spot a damaged old painting at a small auction in New Orleans. Overpainted. Cracked. Ignored."
+    },
+    {
+     "id": 3,
+     "spoken": "Restorers peel back the layers. Under the paint, experts see a hand they recognise: Leonardo da Vinci."
+    },
+    {
+     "id": 4,
+     "spoken": "2017. Christie's, New York. Nineteen minutes of bidding."
+    },
+    {
+     "id": 5,
+     "spoken": "Four hundred and fifty million dollars. The most expensive painting ever sold. And today, nobody knows exactly where it is."
+    },
+    {
+     "id": 6,
+     "spoken": "Send this to someone who loves a bargain."
+    }
+   ]
+  }
+ ]
+}

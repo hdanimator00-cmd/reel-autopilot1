@@ -1,0 +1,4 @@
+// tb3d-068-online-class Thought Bubble 3D (k.tb template): 'Am I audible?' 💻
+STORY((k) => k.tb({ hook: "'AM I *AUDIBLE*?'", tag: 'SEND TO YOUR CLASS GROUP 👇', punch: { sky: '#9ab8ff' }, cast: { teacher: { body: 'm', look: 'f', costume: 'old' }, aman: { body: 'm', look: 'a' }, riya: { body: 'f', look: 'c' } },
+  sets: { cls: { type: 'classroom', at: { teacher: [0, -1.9, 0], riya: [-1.2, 1.1, 0.2], aman: [0.6, 1.1, -0.2] } } },
+  shots: { hook: { set: 'cls', noBubble: true, cam: 'wide' }, fake: { set: 'cls', counter: ['BUFFERING', '3 WEEKS'] }, test: { set: 'cls', card: '📝 SURPRISE TEST', cardBg: '#d8504a' }, twist: { set: 'cls', boom: ['📼', 0.6] } } }), { assets: [...(window.TB_ASSETS || []), 'mini/male-a', 'mini/male-b', 'mini/male-c', 'mini/male-d', 'mini/male-e', 'mini/male-f', 'mini/female-a', 'mini/female-b', 'mini/female-c', 'mini/female-d', 'mini/female-e', 'mini/female-f', 'humans/ual1'] });

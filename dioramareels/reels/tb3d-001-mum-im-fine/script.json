@@ -1,0 +1,111 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Riya comes home and says, I'm fine. Her mum hears something else. And the ghost in the hallway? He's seen it all.",
+   "say": "Riya comes home and says, I'm fine. Her mum hears something else. And the ghost in the hallway? He's seen it all."
+  },
+  {
+   "shot": "bag",
+   "cap": "Riya drops her bag. A little too hard.",
+   "say": "Riya drops her bag. A little too hard."
+  },
+  {
+   "shot": "bag",
+   "cap": "Bag drop. Level seven.",
+   "say": "Bag drop. Level seven.",
+   "who": "mum",
+   "emotion": "sarcastic"
+  },
+  {
+   "shot": "bag",
+   "cap": "Level eight. I've haunted this house since eighteen twenty four.",
+   "say": "Level eight. I've haunted this house since eighteen twenty four.",
+   "who": "ghost",
+   "emotion": "proud"
+  },
+  {
+   "shot": "hungry",
+   "cap": "I'm not hungry.",
+   "say": "I'm not hungry.",
+   "who": "riya",
+   "emotion": "sad"
+  },
+  {
+   "shot": "hungry",
+   "cap": "Not hungry? Code red.",
+   "say": "Not hungry? Code red.",
+   "who": "mum",
+   "emotion": "anxious"
+  },
+  {
+   "shot": "cook",
+   "cap": "So Mum starts cooking. Everything. All of it.",
+   "say": "So Mum starts cooking. Everything. All of it."
+  },
+  {
+   "shot": "cook",
+   "cap": "I can't even eat. And I'm jealous.",
+   "say": "I can't even eat. And I'm jealous.",
+   "who": "ghost",
+   "emotion": "sad"
+  },
+  {
+   "shot": "room",
+   "cap": "Riya goes to her room. Door shut.",
+   "say": "Riya goes to her room. Door shut."
+  },
+  {
+   "shot": "room",
+   "cap": "Don't knock. Don't knock.",
+   "say": "Don't knock. Don't knock.",
+   "who": "mum",
+   "emotion": "anxious"
+  },
+  {
+   "shot": "knock",
+   "cap": "Need anything?",
+   "say": "Need anything?",
+   "who": "mum",
+   "emotion": "calm"
+  },
+  {
+   "shot": "knock",
+   "cap": "No.",
+   "say": "No.",
+   "who": "riya",
+   "emotion": "sad"
+  },
+  {
+   "shot": "knock",
+   "cap": "No means yes. Even I know that.",
+   "say": "No means yes. Even I know that.",
+   "who": "ghost",
+   "emotion": "sarcastic"
+  },
+  {
+   "shot": "plate",
+   "cap": "At midnight, Riya opens her door. A plate. Still warm. And a note.",
+   "say": "At midnight, Riya opens her door. A plate. Still warm. And a note."
+  },
+  {
+   "shot": "note",
+   "cap": "I'm fine too. Eat.",
+   "say": "I'm fine too. Eat.",
+   "who": "mum",
+   "emotion": "content"
+  },
+  {
+   "shot": "note",
+   "cap": "Best family I've ever haunted. Don't tell them.",
+   "say": "Best family I've ever haunted. Don't tell them.",
+   "who": "ghost",
+   "emotion": "content"
+  },
+  {
+   "shot": "outro",
+   "cap": "Tag the one who always knows. Because when Riya comes home and says, I'm fine.",
+   "say": "Tag the one who always knows. Because when Riya comes home and says, I'm fine."
+  }
+ ]
+}

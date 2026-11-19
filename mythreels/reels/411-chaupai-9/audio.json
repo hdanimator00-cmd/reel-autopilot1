@@ -1,0 +1,25 @@
+{
+ "music": {
+  "prompt": "very soft calm devotional background: gentle tanpura drone and a slow quiet bansuri, no drums, no vocals, peaceful",
+  "gain": -20,
+  "tail": 3
+ },
+ "sfx": [
+  {
+   "beat": "h1",
+   "word": "छोटे",
+   "prompt": "one soft distant temple bell",
+   "gain": -24,
+   "dur": 1.6
+  },
+  {
+   "beat": "b06",
+   "word": "ताक़त",
+   "prompt": "one soft distant temple bell",
+   "gain": -24,
+   "dur": 1.6
+  }
+ ],
+ "sfx_gain": -14,
+ "fx_gain": -14
+}

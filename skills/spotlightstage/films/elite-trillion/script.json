@@ -1,0 +1,33 @@
+{
+ "title": "A Trillion Dollars Tall",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "Stack one trillion dollars in hundred-dollar notes, and the pile leaves the atmosphere. Watch how fast it gets there."
+    },
+    {
+     "id": 2,
+     "spoken": "One million dollars. A stack about one metre tall. You could carry it."
+    },
+    {
+     "id": 3,
+     "spoken": "One billion. About one kilometre. Taller than the tallest building on Earth."
+    },
+    {
+     "id": 4,
+     "spoken": "And one trillion? Keep watching the meter..."
+    },
+    {
+     "id": 5,
+     "spoken": "About eleven hundred kilometres. Far past the Space Station."
+    },
+    {
+     "id": 6,
+     "spoken": "Spend a million dollars every day since the year one, and you still wouldn't reach a trillion. Your brain can't feel big numbers. Did you think a billion was close? Because one trillion dollars..."
+    }
+   ]
+  }
+ ]
+}

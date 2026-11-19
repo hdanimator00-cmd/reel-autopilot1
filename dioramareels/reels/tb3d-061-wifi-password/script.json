@@ -1,0 +1,54 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Mom! The Wi-Fi is not working!",
+   "say": "Mom! The Wi-Fi is not working!",
+   "who": "kid",
+   "bubble": "WI-FI IS NOT WORKING! 😱"
+  },
+  {
+   "shot": "hook",
+   "cap": "I changed the password.",
+   "say": "I changed the password.",
+   "who": "mom",
+   "bubble": "I CHANGED THE PASSWORD. 😌"
+  },
+  {
+   "shot": "ask",
+   "cap": "What is it?",
+   "say": "What is it?",
+   "who": "kid",
+   "bubble": "WHAT IS IT?"
+  },
+  {
+   "shot": "ask",
+   "cap": "Clean your room first.",
+   "say": "Clean your room first.",
+   "who": "mom",
+   "bubble": "CLEAN YOUR ROOM FIRST."
+  },
+  {
+   "shot": "clean",
+   "cap": "Fine. Done. Now tell me.",
+   "say": "Fine. Done. Now tell me.",
+   "who": "kid",
+   "bubble": "FINE. DONE. TELL ME. 🧹"
+  },
+  {
+   "shot": "twist",
+   "cap": "Clean your room first. All small letters. No spaces.",
+   "say": "Clean your room first. All small letters. No spaces.",
+   "who": "mom",
+   "bubble": "cleanyourroomfirst 🔑"
+  },
+  {
+   "shot": "twist",
+   "cap": "She was telling me the password the whole time.",
+   "say": "She was telling me the password the whole time.",
+   "who": "kid",
+   "bubble": "SHE WAS TELLING ME THE WHOLE TIME. 💀",
+   "think": true
+  }
+ ]
+}

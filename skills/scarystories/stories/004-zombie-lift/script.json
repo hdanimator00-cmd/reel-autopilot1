@@ -1,0 +1,47 @@
+{
+ "kind": "fiction",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Our lift has a button nobody presses. Floor thirteen.",
+   "say": "Our lift has a button nobody presses. Floor thirteen.",
+   "gap": 0.4
+  },
+  {
+   "shot": "press",
+   "cap": "Last night, I pressed it by accident.",
+   "say": "Last night, I pressed it by accident.",
+   "gap": 0.4
+  },
+  {
+   "shot": "doors",
+   "cap": "The doors opened on a dark hallway. It smelled of wet earth.",
+   "say": "The doors opened on a dark hallway. It smelled of wet earth.",
+   "gap": 0.5
+  },
+  {
+   "shot": "crowd",
+   "cap": "Everyone who ever died in our building was standing there. Facing the wall.",
+   "say": "Everyone who ever died in our building was standing there. Facing the wall.",
+   "gap": 0.7
+  },
+  {
+   "shot": "turn",
+   "cap": "My neighbour from flat twelve turned around. We buried him last week.",
+   "say": "My neighbour from flat twelve turned around. We buried him last week.",
+   "gap": 0.7
+  },
+  {
+   "shot": "end",
+   "cap": "He stepped in, smiled, and said: \"Thanks for pressing thirteen. Now take us to your floor.\"",
+   "say": "He stepped in, smiled, and said: \"Thanks for pressing thirteen. Now take us to your floor.\"",
+   "gap": 0
+  }
+ ],
+ "title": "Floor 13",
+ "tail": 3.2,
+ "hook": [
+  "*NOBODY* PRESSES",
+  "FLOOR *13*"
+ ]
+}

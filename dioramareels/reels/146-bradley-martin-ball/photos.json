@@ -1,0 +1,24 @@
+{
+ "grade": "bw",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "The Bradley Martin Ball, Harper's Weekly, 1897",
+   "kind": "photo",
+   "commons": "File:The Bradley Martin Ball. Harper's Weekly 1897.jpg"
+  },
+  {
+   "id": "P02",
+   "what": "Elisha Dyer Jr. and Mrs. Bradley Martin leading the cotillion, 1897",
+   "kind": "photo",
+   "commons": "File:Elisha Dyer, Jr. and Mrs. Bradley Martin leading the Cotillon.jpg",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.8
+   ]
+  }
+ ],
+ "recreations": []
+}

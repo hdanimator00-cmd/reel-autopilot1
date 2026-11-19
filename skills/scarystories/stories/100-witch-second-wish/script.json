@@ -1,0 +1,478 @@
+{
+ "kind": "fiction",
+ "title": "The Witch's Second Wish",
+ "tail": 4.0,
+ "format": "16:9",
+ "lines": [
+  {
+   "shot": "deal01",
+   "chapter": "deal",
+   "cap": "There's a witch who lives in the woods behind my town.",
+   "say": "There's a witch who lives in the woods behind my town.",
+   "gap": 0.55
+  },
+  {
+   "shot": "deal02",
+   "chapter": "deal",
+   "cap": "Everyone knows the deal. She'll grant you one wish... for one thing. A single hair.",
+   "say": "Everyone knows the deal. She'll grant you one wish... for one thing. A single hair.",
+   "gap": 0.55
+  },
+  {
+   "shot": "deal03",
+   "chapter": "deal",
+   "cap": "There was a boy at my school who made my life hell. Every single day.",
+   "say": "There was a boy at my school who made my life hell. Every single day.",
+   "gap": 0.55
+  },
+  {
+   "shot": "deal04",
+   "chapter": "deal",
+   "cap": "So one night, I went into the woods to find her.",
+   "say": "So one night, I went into the woods to find her.",
+   "gap": 0.55
+  },
+  {
+   "shot": "deal05",
+   "chapter": "deal",
+   "cap": "She was sitting by a fire, stirring a black pot.",
+   "say": "She was sitting by a fire, stirring a black pot.",
+   "gap": 0.55
+  },
+  {
+   "shot": "deal06",
+   "chapter": "deal",
+   "cap": "I pulled out one hair, dropped it in. And I wished my bully would disappear.",
+   "say": "I pulled out one hair, dropped it in. And I wished my bully would disappear.",
+   "gap": 0.55
+  },
+  {
+   "shot": "deal07",
+   "chapter": "deal",
+   "cap": "The next day, he was gone. Nobody could find him.",
+   "say": "The next day, he was gone. Nobody could find him.",
+   "gap": 0.55
+  },
+  {
+   "shot": "deal08",
+   "chapter": "deal",
+   "cap": "The police searched the woods for a week. They found nothing.",
+   "say": "The police searched the woods for a week. They found nothing.",
+   "gap": 0.55
+  },
+  {
+   "shot": "deal09",
+   "chapter": "deal",
+   "cap": "That night, there was a doll on my pillow. Made of sticks. Wrapped in my hair.",
+   "say": "That night, there was a doll on my pillow. Made of sticks. Wrapped in my hair.",
+   "gap": 0.55
+  },
+  {
+   "shot": "deal10",
+   "chapter": "deal",
+   "cap": "Its little stick legs started walking... towards the woods.",
+   "say": "Its little stick legs started walking... towards the woods.",
+   "gap": 0.55
+  },
+  {
+   "shot": "deal11",
+   "chapter": "deal",
+   "cap": "And so did mine.",
+   "say": "And so did mine.",
+   "gap": 1.6
+  },
+  {
+   "shot": "woods05",
+   "chapter": "woods",
+   "cap": "I couldn't stop my legs. I could only watch them move.",
+   "say": "I couldn't stop my legs. I could only watch them move.",
+   "gap": 0.55
+  },
+  {
+   "shot": "woods06",
+   "chapter": "woods",
+   "cap": "The trees leaned closer. The moon got smaller.",
+   "say": "The trees leaned closer. The moon got smaller.",
+   "gap": 0.55
+  },
+  {
+   "shot": "woods07",
+   "chapter": "woods",
+   "cap": "Branches scratched my arms, but I didn't feel a thing.",
+   "say": "Branches scratched my arms, but I didn't feel a thing.",
+   "gap": 0.55
+  },
+  {
+   "shot": "woods08",
+   "chapter": "woods",
+   "cap": "And the doll never looked back. Not once.",
+   "say": "And the doll never looked back. Not once.",
+   "gap": 0.55
+  },
+  {
+   "shot": "woods09",
+   "chapter": "woods",
+   "cap": "After an hour, it stopped in front of a cottage I had never seen before.",
+   "say": "After an hour, it stopped in front of a cottage I had never seen before.",
+   "gap": 0.55
+  },
+  {
+   "shot": "woods10",
+   "chapter": "woods",
+   "cap": "The windows glowed green. The chimney breathed slow puffs of smoke.",
+   "say": "The windows glowed green. The chimney breathed slow puffs of smoke.",
+   "gap": 0.55
+  },
+  {
+   "shot": "woods11",
+   "chapter": "woods",
+   "cap": "And the door was already open.",
+   "say": "And the door was already open.",
+   "gap": 1.6
+  },
+  {
+   "shot": "jars01",
+   "chapter": "jars",
+   "cap": "Inside, every wall was covered in jars.",
+   "say": "Inside, every wall was covered in jars.",
+   "gap": 0.55
+  },
+  {
+   "shot": "jars02",
+   "chapter": "jars",
+   "cap": "Hundreds of them. On shelves, on the floor, hanging from the ceiling.",
+   "say": "Hundreds of them. On shelves, on the floor, hanging from the ceiling.",
+   "gap": 0.55
+  },
+  {
+   "shot": "jars03",
+   "chapter": "jars",
+   "cap": "Each one held a single hair.",
+   "say": "Each one held a single hair.",
+   "gap": 0.55
+  },
+  {
+   "shot": "jars04",
+   "chapter": "jars",
+   "cap": "And each one had a name scratched into the glass.",
+   "say": "And each one had a name scratched into the glass.",
+   "gap": 0.55
+  },
+  {
+   "shot": "jars05",
+   "chapter": "jars",
+   "cap": "I read them by candlelight. Kids from my school. People from my street. My whole town.",
+   "say": "I read them by candlelight. Kids from my school. People from my street. My whole town.",
+   "gap": 0.55
+  },
+  {
+   "shot": "jars06",
+   "chapter": "jars",
+   "cap": "Some of the names I knew. Some of them had been missing for years.",
+   "say": "Some of the names I knew. Some of them had been missing for years.",
+   "gap": 0.55
+  },
+  {
+   "shot": "jars07",
+   "chapter": "jars",
+   "cap": "Then I found a jar with my bully's name on it. His hair was inside. It was moving.",
+   "say": "Then I found a jar with my bully's name on it. His hair was inside. It was moving.",
+   "gap": 0.55
+  },
+  {
+   "shot": "jars08",
+   "chapter": "jars",
+   "cap": "Behind me, something laughed. Soft. Like dry leaves.",
+   "say": "Behind me, something laughed. Soft. Like dry leaves.",
+   "gap": 0.55
+  },
+  {
+   "shot": "jars09",
+   "chapter": "jars",
+   "cap": "She was sitting in the corner. She'd been there the whole time.",
+   "say": "She was sitting in the corner. She'd been there the whole time.",
+   "gap": 1.6
+  },
+  {
+   "shot": "offer01",
+   "chapter": "offer",
+   "cap": "\"You feel bad about the boy,\" she said. \"You want him back.\"",
+   "say": "\"You feel bad about the boy,\" she said. \"You want him back.\"",
+   "gap": 0.55
+  },
+  {
+   "shot": "offer02",
+   "chapter": "offer",
+   "cap": "I nodded. I couldn't speak.",
+   "say": "I nodded. I couldn't speak.",
+   "gap": 0.55
+  },
+  {
+   "shot": "offer03",
+   "chapter": "offer",
+   "cap": "\"Second wishes are cheaper,\" she smiled. \"No hair this time.\"",
+   "say": "\"Second wishes are cheaper,\" she smiled. \"No hair this time.\"",
+   "gap": 0.55
+  },
+  {
+   "shot": "offer04",
+   "chapter": "offer",
+   "cap": "\"All you have to do... is choose someone to take his place.\"",
+   "say": "\"All you have to do... is choose someone to take his place.\"",
+   "gap": 0.55
+  },
+  {
+   "shot": "offer05",
+   "chapter": "offer",
+   "cap": "She put an empty jar in my hands. It was ice cold.",
+   "say": "She put an empty jar in my hands. It was ice cold.",
+   "gap": 0.55
+  },
+  {
+   "shot": "offer06",
+   "chapter": "offer",
+   "cap": "\"Write a name on the glass before sunrise,\" she said.",
+   "say": "\"Write a name on the glass before sunrise,\" she said.",
+   "gap": 0.55
+  },
+  {
+   "shot": "offer07",
+   "chapter": "offer",
+   "cap": "\"Or the jar will choose for you.\"",
+   "say": "\"Or the jar will choose for you.\"",
+   "gap": 0.55
+  },
+  {
+   "shot": "offer08",
+   "chapter": "offer",
+   "cap": "Then the candles went out. And I was standing in my bedroom.",
+   "say": "Then the candles went out. And I was standing in my bedroom.",
+   "gap": 1.6
+  },
+  {
+   "shot": "choice01",
+   "chapter": "choice",
+   "cap": "The doll was sitting on my desk. Watching me.",
+   "say": "The doll was sitting on my desk. Watching me.",
+   "gap": 0.55
+  },
+  {
+   "shot": "choice02",
+   "chapter": "choice",
+   "cap": "I held the jar and thought of every name I knew.",
+   "say": "I held the jar and thought of every name I knew.",
+   "gap": 0.55
+  },
+  {
+   "shot": "choice03",
+   "chapter": "choice",
+   "cap": "The kid who laughed at me in class. The neighbour who yells at his dog. My maths teacher.",
+   "say": "The kid who laughed at me in class. The neighbour who yells at his dog. My maths teacher.",
+   "gap": 0.55
+  },
+  {
+   "shot": "choice04",
+   "chapter": "choice",
+   "cap": "But every time I tried to write a name, the glass wiped itself clean.",
+   "say": "But every time I tried to write a name, the glass wiped itself clean.",
+   "gap": 0.55
+  },
+  {
+   "shot": "choice05",
+   "chapter": "choice",
+   "cap": "The jar didn't want strangers.",
+   "say": "The jar didn't want strangers.",
+   "gap": 0.55
+  },
+  {
+   "shot": "choice06",
+   "chapter": "choice",
+   "cap": "It wanted someone I loved.",
+   "say": "It wanted someone I loved.",
+   "gap": 0.55
+  },
+  {
+   "shot": "choice07",
+   "chapter": "choice",
+   "cap": "At four in the morning, I heard tiny footsteps in the hall.",
+   "say": "At four in the morning, I heard tiny footsteps in the hall.",
+   "gap": 0.55
+  },
+  {
+   "shot": "choice08",
+   "chapter": "choice",
+   "cap": "The doll was gone from my desk.",
+   "say": "The doll was gone from my desk.",
+   "gap": 0.55
+  },
+  {
+   "shot": "choice09",
+   "chapter": "choice",
+   "cap": "It was walking towards my little brother's room.",
+   "say": "It was walking towards my little brother's room.",
+   "gap": 1.6
+  },
+  {
+   "shot": "trick01",
+   "chapter": "trick",
+   "cap": "I grabbed the jar and ran after it.",
+   "say": "I grabbed the jar and ran after it.",
+   "gap": 0.55
+  },
+  {
+   "shot": "trick02",
+   "chapter": "trick",
+   "cap": "It was standing on his pillow, pulling a hair from his head with its stick fingers.",
+   "say": "It was standing on his pillow, pulling a hair from his head with its stick fingers.",
+   "gap": 0.55
+  },
+  {
+   "shot": "trick03",
+   "chapter": "trick",
+   "cap": "I caught it. I snapped its legs. I threw it into the fireplace.",
+   "say": "I caught it. I snapped its legs. I threw it into the fireplace.",
+   "gap": 0.55
+  },
+  {
+   "shot": "trick04",
+   "chapter": "trick",
+   "cap": "It screamed as it burned. In my voice.",
+   "say": "It screamed as it burned. In my voice.",
+   "gap": 0.55
+  },
+  {
+   "shot": "trick05",
+   "chapter": "trick",
+   "cap": "Then I pulled a hair from my own head and dropped it in the jar.",
+   "say": "Then I pulled a hair from my own head and dropped it in the jar.",
+   "gap": 0.55
+  },
+  {
+   "shot": "trick06",
+   "chapter": "trick",
+   "cap": "If someone had to go, it would be me.",
+   "say": "If someone had to go, it would be me.",
+   "gap": 0.55
+  },
+  {
+   "shot": "trick07",
+   "chapter": "trick",
+   "cap": "I wrote my own name on the glass.",
+   "say": "I wrote my own name on the glass.",
+   "gap": 0.55
+  },
+  {
+   "shot": "trick08",
+   "chapter": "trick",
+   "cap": "The lid twisted shut by itself.",
+   "say": "The lid twisted shut by itself.",
+   "gap": 0.55
+  },
+  {
+   "shot": "trick09",
+   "chapter": "trick",
+   "cap": "And everything went quiet.",
+   "say": "And everything went quiet.",
+   "gap": 1.6
+  },
+  {
+   "shot": "morning01",
+   "chapter": "morning",
+   "cap": "I woke up in my bed. The sun was shining.",
+   "say": "I woke up in my bed. The sun was shining.",
+   "gap": 0.55
+  },
+  {
+   "shot": "morning02",
+   "chapter": "morning",
+   "cap": "At school, my bully was sitting at his desk. Alive. Like nothing ever happened.",
+   "say": "At school, my bully was sitting at his desk. Alive. Like nothing ever happened.",
+   "gap": 0.55
+  },
+  {
+   "shot": "morning03",
+   "chapter": "morning",
+   "cap": "My brother was fine. The fireplace was cold. There was no doll anywhere.",
+   "say": "My brother was fine. The fireplace was cold. There was no doll anywhere.",
+   "gap": 0.55
+  },
+  {
+   "shot": "morning04",
+   "chapter": "morning",
+   "cap": "I thought it was over. I thought I'd won.",
+   "say": "I thought it was over. I thought I'd won.",
+   "gap": 0.55
+  },
+  {
+   "shot": "morning05",
+   "chapter": "morning",
+   "cap": "Then I went to say good morning to Mum.",
+   "say": "Then I went to say good morning to Mum.",
+   "gap": 0.55
+  },
+  {
+   "shot": "morning06",
+   "chapter": "morning",
+   "cap": "She was still asleep.",
+   "say": "She was still asleep.",
+   "gap": 0.55
+  },
+  {
+   "shot": "morning07",
+   "chapter": "morning",
+   "cap": "And on her pillow... there was a doll.",
+   "say": "And on her pillow... there was a doll.",
+   "gap": 0.55
+  },
+  {
+   "shot": "morning08",
+   "chapter": "morning",
+   "cap": "Made of sticks. Wrapped in her hair.",
+   "say": "Made of sticks. Wrapped in her hair.",
+   "gap": 0.55
+  },
+  {
+   "shot": "morning09",
+   "chapter": "morning",
+   "cap": "I looked at the jar on my desk.",
+   "say": "I looked at the jar on my desk.",
+   "gap": 0.55
+  },
+  {
+   "shot": "morning10",
+   "chapter": "morning",
+   "cap": "The name on the glass wasn't mine anymore.",
+   "say": "The name on the glass wasn't mine anymore.",
+   "gap": 0.55
+  },
+  {
+   "shot": "morning11",
+   "chapter": "morning",
+   "cap": "It was hers.",
+   "say": "It was hers.",
+   "gap": 0.55
+  },
+  {
+   "shot": "morning12",
+   "chapter": "morning",
+   "cap": "The witch never said the jar would take the person I chose.",
+   "say": "The witch never said the jar would take the person I chose.",
+   "gap": 0.55
+  },
+  {
+   "shot": "morning13",
+   "chapter": "morning",
+   "cap": "Only that it would take someone I love.",
+   "say": "Only that it would take someone I love.",
+   "gap": 0.55
+  },
+  {
+   "shot": "morning14",
+   "chapter": "morning",
+   "cap": "Sleep well.",
+   "say": "Sleep well.",
+   "gap": 0
+  }
+ ],
+ "onetake": "all"
+}

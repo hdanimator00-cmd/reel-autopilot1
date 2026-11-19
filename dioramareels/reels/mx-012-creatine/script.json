@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Creatine. The only supplement that isn't lying to you.",
+   "say": "Creatine. The only supplement that isn't lying to you."
+  },
+  {
+   "shot": "promise",
+   "cap": "And stay for the myth that scares people off it.",
+   "say": "And stay for the myth that scares people off it."
+  },
+  {
+   "shot": "shelf",
+   "cap": "The supplement shelf is a shelf of liars. Fat burners. Test boosters. Magic beans.",
+   "say": "The supplement shelf is a shelf of liars. Fat burners. Test boosters. Magic beans."
+  },
+  {
+   "shot": "works",
+   "cap": "Creatine refills your muscles' quick energy, so you squeeze out an extra rep or two.",
+   "say": "Creatine refills your muscles' quick energy, so you squeeze out an extra rep or two."
+  },
+  {
+   "shot": "gains",
+   "cap": "More reps over months means more muscle. Hundreds of studies agree.",
+   "say": "More reps over months means more muscle. Hundreds of studies agree."
+  },
+  {
+   "shot": "myth",
+   "cap": "The myth? It wrecks your kidneys. In healthy people, research keeps finding it does not.",
+   "say": "The myth? It wrecks your kidneys. In healthy people, research keeps finding it does not."
+  },
+  {
+   "shot": "dose",
+   "cap": "3 to 5 grams a day. Every day. No loading, no magic timing.",
+   "say": "Three to five grams a day. Every day. No loading, no magic timing."
+  },
+  {
+   "shot": "comment",
+   "cap": "Do you take creatine? Comment yes or no.",
+   "say": "Do you take creatine? Comment yes or no."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because creatine is the only supplement that isn't lying to you.",
+   "say": "Because creatine is the only supplement that isn't lying to you."
+  }
+ ]
+}

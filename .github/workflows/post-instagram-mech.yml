@@ -1,0 +1,97 @@
+name: Post Gears & Glitches reels (Instagram + YouTube)
+# Posts to the Thought Bubble (formerly Gears & Glitches) Instagram AND YouTube (same item, same minute) at 01:00, 06:00, 13:30 and 20:30 IST (19:30, 00:30, 08:00 and 15:00 UTC), alternating a Dave
+# reel (davereels, in davereels/schedule.json order) and a mechanic Short (mechreels, in folder order). GitHub starts scheduled runs late (90-125 minutes measured on this repo,
+# Oct 2026), so every slot has three runs, 4, 3 and 2 hours before it. The first to start uploads the MP4 from its
+# davereel-<id> Release so Instagram has it processed, then publishes on the exact minute; the later runs see the slot
+# is posted and stop. A slot whose Release does not exist yet is skipped.
+# Needs the IG_GG_ACCESS_TOKEN and IG_GG_USER_ID secrets. The token is renewed every Monday (needs GH_PAT to save it).
+on:
+  schedule:
+    # 23:00 IST slot (17:30 UTC), owner 15 Nov 2026: runs 4, 3 and 2 hours early
+    - cron: '30 13 * * *'
+    - cron: '30 14 * * *'
+    - cron: '30 15 * * *'
+    # 01:00 IST slot (19:30 UTC)
+    - cron: '27 15 * * *'
+    - cron: '27 16 * * *'
+    - cron: '27 17 * * *'
+    # 07:00 IST slot (01:30 UTC), owner 16 Nov 2026: Thought Bubble's best time
+    - cron: '27 21 * * *'
+    - cron: '27 22 * * *'
+    - cron: '27 23 * * *'
+    # 13:30 IST slot (08:00 UTC), added 13 Nov 2026: 4 Thought Bubble reels a day
+    - cron: '3 4 * * *'
+    - cron: '3 5 * * *'
+    - cron: '3 6 * * *'
+    # 20:30 IST slot (15:00 UTC)
+    - cron: '53 10 * * *'
+    - cron: '53 11 * * *'
+    - cron: '53 12 * * *'
+    # Monday: renew the Instagram token
+    - cron: '10 3 * * 1'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only show what would be posted (checks the token and the video link)'
+        type: boolean
+        default: true
+      short:
+        description: 'Post this now: a Dave reel id (02-hitler-maus-tank) or mechreel-<id> (empty = whatever is due)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: post-instagram-mech
+  cancel-in-progress: false
+
+jobs:
+  post:
+    if: github.event.schedule != '10 3 * * 1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install -q requests
+      - name: Post the reel that is due
+        env:
+          IG_GG_ACCESS_TOKEN: ${{ secrets.IG_GG_ACCESS_TOKEN }}
+          IG_GG_USER_ID: ${{ secrets.IG_GG_USER_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git pull -q --rebase || true
+          python tools/ig_mech_post.py ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '--dry-run' || '' }} ${{ (github.event_name == 'workflow_dispatch' && inputs.short != '') && format('--id {0}', inputs.short) || '' }}
+          python tools/yt_fix_meta.py pov || true  # fix older Thought Bubble Shorts' category (13 Nov 2026)
+      - name: Record it in ig_posted.json
+        if: always()
+        run: |
+          git config user.name "instagram-bot"; git config user.email "instagram-bot@users.noreply.github.com"
+          git add ig_posted.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Instagram post [skip ci]"
+            for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i * 5)); done
+          fi
+
+  refresh-token:
+    if: github.event.schedule == '10 3 * * 1'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Renew and store the Gears & Glitches Instagram token
+        env:
+          IG_GG_ACCESS_TOKEN: ${{ secrets.IG_GG_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          if [ -z "$IG_GG_ACCESS_TOKEN" ]; then echo "No IG_GG_ACCESS_TOKEN yet; nothing to renew."; exit 0; fi
+          NEW=$(curl -sf "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${IG_GG_ACCESS_TOKEN}" | python3 -c "import sys,json; print(json.load(sys.stdin)['access_token'])")
+          echo "::add-mask::$NEW"
+          if [ -z "$GH_TOKEN" ]; then echo "::warning::Token renewed with Instagram but not saved: add a GH_PAT secret (Secrets: read and write)."; exit 0; fi
+          gh secret set IG_GG_ACCESS_TOKEN --body "$NEW" --repo "$GITHUB_REPOSITORY"
+          echo "Token renewed and saved."

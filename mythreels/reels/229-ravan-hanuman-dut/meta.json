@@ -1,0 +1,31 @@
+{
+ "title": "रावण ने हनुमान जी को मारा क्यों नहीं? 🐒🔥 | ऐसा क्यों हुआ?",
+ "caption": "हनुमान जी बंधे खड़े थे, रावण ने मौत का आदेश दे दिया था... फिर एक नियम बीच में आ गया। 🔥\nक्या आप ये जानते थे? 👇",
+ "hashtags": [
+  "ravan",
+  "ramayan",
+  "ram",
+  "hanuman",
+  "ramayana",
+  "hindumythology",
+  "sanatandharma",
+  "animation",
+  "hindi",
+  "reels"
+ ],
+ "first_comment": "जय श्री राम 🙏 लिखें",
+ "cover_t": 1.2,
+ "series": "ऐसा क्यों हुआ?",
+ "part": 1,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js"
+ ],
+ "sources": [
+  "Valmiki Ramayana, Sundara Kanda 47-48 (Hanuman kills Akshaya; Indrajit binds him with the Brahmastra)",
+  "Valmiki Ramayana, Sundara Kanda 52 (Vibhishana: an envoy must not be killed; Ravana orders the tail set on fire)",
+  "Valmiki Ramayana, Sundara Kanda 53-54 (the burning of Lanka)"
+ ],
+ "standalone": true
+}

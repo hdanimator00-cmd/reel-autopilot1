@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Weed knocks you out. Then it steals the dream sleep your brain needs.",
+   "say": "Weed knocks you out. Then it steals the dream sleep your brain needs."
+  },
+  {
+   "shot": "promise",
+   "cap": "The part when you stop is the weirdest.",
+   "say": "The part when you stop is the weirdest."
+  },
+  {
+   "shot": "night",
+   "cap": "He smokes, he sinks into the sofa, he is asleep before the movie starts.",
+   "say": "He smokes, he sinks into the sofa, he is asleep before the movie starts."
+  },
+  {
+   "shot": "stages",
+   "cap": "But sleep has stages. One is REM. Dream sleep. Your brain files memories and fixes your mood there.",
+   "say": "But sleep has stages. One is REM. Dream sleep. Your brain files memories and fixes your mood there."
+  },
+  {
+   "shot": "steal",
+   "cap": "THC cuts REM sleep. He sleeps, but his brain misses the night shift.",
+   "say": "THC cuts REM sleep. He sleeps, but his brain misses the night shift."
+  },
+  {
+   "shot": "stop",
+   "cap": "And when heavy users stop? REM comes back like a flood. Vivid, strange, sometimes scary dreams.",
+   "say": "And when heavy users stop? REM comes back like a flood. Vivid, strange, sometimes scary dreams."
+  },
+  {
+   "shot": "gains",
+   "cap": "Bad sleep means worse recovery, worse mood and worse training.",
+   "say": "Bad sleep means worse recovery, worse mood and worse training."
+  },
+  {
+   "shot": "comment",
+   "cap": "Ever noticed you stop dreaming? Comment yes or no.",
+   "say": "Ever noticed you stop dreaming? Comment yes or no."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because weed knocks you out, then steals your dream sleep.",
+   "say": "Because weed knocks you out, then steals your dream sleep."
+  }
+ ]
+}

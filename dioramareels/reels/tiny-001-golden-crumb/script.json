@@ -1,0 +1,11 @@
+{
+ "lines": [
+  {"shot": "hook", "cap": "There's a whole civilisation living under your fridge.", "say": "There's a whole civilisation living under your fridge."},
+  {"shot": "hook", "cap": "And tonight, they found something.", "say": "And tonight, they found something."},
+  {"shot": "crumb", "cap": "A crumb. The biggest discovery in a hundred years.", "say": "A crumb. The biggest discovery in a hundred years."},
+  {"shot": "elder", "cap": "The elders name it. The Golden Biscuit.", "say": "The elders name it. The Golden Biscuit."},
+  {"shot": "shake", "cap": "Then the ground starts to shake.", "say": "Then... the ground starts to shake."},
+  {"shot": "beast", "cap": "The Beast is back.", "say": "The Beast is back.", "emotion": "scared"},
+  {"shot": "outro", "cap": "Send this to someone who drops crumbs everywhere.", "say": "Send this to someone who drops crumbs everywhere."}
+ ]
+}

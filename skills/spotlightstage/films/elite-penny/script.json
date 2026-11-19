@@ -1,0 +1,33 @@
+{
+ "title": "The Penny Challenge",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "One million dollars right now, or one penny that doubles every day for a month. Pick one in your head. Most people pick wrong."
+    },
+    {
+     "id": 2,
+     "spoken": "Day one, one cent. Day ten, five dollars. Bad choice?"
+    },
+    {
+     "id": 3,
+     "spoken": "Day twenty, about five thousand dollars. Still terrible. This is exactly where most people quit."
+    },
+    {
+     "id": 4,
+     "spoken": "But watch the last few days. Day twenty-eight, one point three million."
+    },
+    {
+     "id": 5,
+     "spoken": "Day thirty, five point three seven million dollars. Most of it arrived in the last three days."
+    },
+    {
+     "id": 6,
+     "spoken": "That's compounding. Slow, then sudden. Most people quit on day twenty. So, which one did you pick? Because one million dollars right now..."
+    }
+   ]
+  }
+ ]
+}

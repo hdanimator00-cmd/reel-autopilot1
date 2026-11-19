@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "US spies say his close friend worked for China. China says that is nonsense. His own company says, we will check.",
+   "say": "US spies say his close friend worked for China. China says that is nonsense. His own company says, we will check."
+  },
+  {
+   "shot": "promise",
+   "cap": "Jensen's Downfall. Part 2. The memo.",
+   "say": "Jensen's Downfall. Part two. The memo."
+  },
+  {
+   "shot": "company",
+   "cap": "She ran a company in Singapore called Megaspeed. It bought Nvidia chips. A lot of Nvidia chips.",
+   "say": "She ran a company in Singapore called Megaspeed. It bought Nvidia chips. A lot of Nvidia chips."
+  },
+  {
+   "shot": "ban",
+   "cap": "Why does that matter? Since 2022, America has banned its best AI chips from going to China. It fears they could power China's military AI.",
+   "say": "Why does that matter? Since 2022, America has banned its best AI chips from going to China. It fears they could power China's military AI."
+  },
+  {
+   "shot": "memo",
+   "cap": "News reports say US spies believe China's spy agency had recruited her. And they warned the White House in a secret memo.",
+   "say": "News reports say US spies believe China's spy agency had recruited her. And they warned the White House in a secret memo."
+  },
+  {
+   "shot": "deny",
+   "cap": "China says there is no proof. Singapore says it never checked her. Nothing has been proven.",
+   "say": "China says there is no proof. Singapore says it never checked her. Nothing has been proven."
+  },
+  {
+   "shot": "irony",
+   "cap": "The most protected chips on Earth. Bans. Locked factories. Guards. And the weak spot, they claim, was not a hacker. It was a friend.",
+   "say": "The most protected chips on Earth. Bans. Locked factories. Guards. And the weak spot, they claim, was not a hacker. It was a friend."
+  },
+  {
+   "shot": "rules",
+   "cap": "We will not name her, and we will not show her. That is not respect. That is our lawyer, sweating.",
+   "say": "We will not name her, and we will not show her. That is not respect. That is our lawyer, sweating."
+  },
+  {
+   "shot": "cliff",
+   "cap": "Then someone started counting the chips. And the numbers did not add up. Part 3 is next.",
+   "say": "Then someone started counting the chips. And the numbers did not add up. Part three is next."
+  }
+ ]
+}

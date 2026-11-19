@@ -1,0 +1,48 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Day one. New me. Nothing can stop me.",
+   "say": "Day one. New me. Nothing can stop me.",
+   "who": "neha",
+   "bubble": "DAY 1. NEW ME. 💪"
+  },
+  {
+   "shot": "train",
+   "cap": "Today is leg day. One hundred squats.",
+   "say": "Today is leg day. One hundred squats.",
+   "who": "trainer",
+   "bubble": "LEG DAY. 100 SQUATS. 🦵"
+  },
+  {
+   "shot": "train",
+   "cap": "Easy. I was born for this.",
+   "say": "Easy. I was born for this.",
+   "who": "neha",
+   "bubble": "EASY. BORN FOR THIS. 😤",
+   "think": true
+  },
+  {
+   "shot": "day2",
+   "cap": "Day two. I can't sit down. I can't stand up.",
+   "say": "Day two. I can't sit down. I can't stand up.",
+   "who": "neha",
+   "bubble": "DAY 2. CAN'T SIT. CAN'T STAND. 🥲"
+  },
+  {
+   "shot": "twist",
+   "cap": "Great. Today is also leg day.",
+   "say": "Great. Today is also leg day.",
+   "who": "trainer",
+   "bubble": "TODAY IS ALSO LEG DAY. 😁"
+  },
+  {
+   "shot": "twist",
+   "cap": "Old me was fine, honestly.",
+   "say": "Old me was fine, honestly.",
+   "who": "neha",
+   "bubble": "OLD ME WAS FINE. 🛋️",
+   "think": true
+  }
+ ]
+}

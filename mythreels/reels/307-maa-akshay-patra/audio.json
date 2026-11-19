@@ -1,0 +1,37 @@
+{
+ "music": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "gain": -7,
+  "tail": 3
+ },
+ "sfx": [
+  {
+   "beat": "h1",
+   "word": "पात्र",
+   "prompt": "a warm bubbling pot and a soft bell",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "b1",
+   "word": "सूर्य",
+   "prompt": "a bright divine sunrise swell",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "b3",
+   "word": "माँ",
+   "prompt": "kitchen sounds and a gentle flute",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "end",
+   "word": "आख़िर",
+   "prompt": "a tender emotional shehnai",
+   "dur": 2.2,
+   "gain": -8
+  }
+ ]
+}

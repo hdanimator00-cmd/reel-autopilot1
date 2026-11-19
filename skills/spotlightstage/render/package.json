@@ -1,0 +1,2 @@
+{ "name": "spotlightstage-render", "private": true, "type": "module",
+  "dependencies": { "three": "0.187.0", "@fontsource/oswald": "5.1.0", "@fontsource/playfair-display": "5.1.0", "playwright-core": "1.48.2" } }

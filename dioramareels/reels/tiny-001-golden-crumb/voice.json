@@ -1,0 +1,8 @@
+{
+ "provider": "cartesia",
+ "one_take": false,
+ "model_id": "sonic-3.6-2026-08-27",
+ "voice_id": "ed82c17b-4704-4d34-be43-5d19065acdf1",
+ "line_gap": 0.18,
+ "shot_gap": 0.3
+}

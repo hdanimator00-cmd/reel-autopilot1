@@ -1,0 +1,11 @@
+// mx-020-protein-powder Musclyth (Supplements: Scam or Not #5), kit mbright.js MX.reel template. Narrator only.
+MX.reel({ pal: 'ocean', shots: {
+  hook: [{ set: 'gym', who: [['big', 'drink', 'smug', 0, 0, 0.2, 'whey']], cam: 'mid', move: 'push', text: [['hook', 'PROTEIN POWDER IS MILK\nWITH A *MARKETING TEAM*.']] }, { set: 'office', who: [['ceo', 'point', 'smug', 0, -2.4]], cam: 'wide', text: [['hook', 'PROTEIN POWDER IS MILK\nWITH A *MARKETING TEAM*.']] }],
+  promise: { set: 'gym', who: [['skinny', 'shock', 'shock']], cam: 'mid', text: [['bounce', 'THE NUMBER THAT MATTERS 👀', { c: 'blue' }]] },
+  tub: [{ set: 'stage', pal: 'alarm', props: ['whey'], text: [['card', 'ANABOLIC 💥', { c: 'red' }], ['card', 'HARDCORE 💥', { c: 'gold', at: 0.3 }], ['card', 'MASS MONSTER 💥', { c: 'pink', at: 0.6 }]] }, { set: 'gym', who: [['skinny', 'flex', 'smug', 0, 0, 0, 'whey']], cam: 'mid', text: [['card', 'FEELS STRONGER HOLDING IT 💪', { c: 'dark' }]] }],
+  inside: { set: 'stage', pal: 'ocean', donut: 0.8, text: [['card', 'MOSTLY MILK PROTEIN 🥛', { c: 'blue' }], ['card', 'DRIED + FLAVOURED', { c: 'dark', at: 0.5 }]] },
+  total: [{ set: 'stage', pal: 'lime', props: ['whey', 'chicken', 'eggs'], text: [['card', 'TUB = CHICKEN = EGGS', { c: 'green' }]] }, { set: 'stage', pal: 'lime', bars: [['POWDER', 1.0, 'cyan'], ['FOOD', 1.0, 'green']], text: [['slam', 'TOTAL MATTERS', { size: 80, c: '#3ee08a' }]] }],
+  number: { set: 'stage', pal: 'gold', line: true, text: [['slam', '~1.6 G / KG / DAY', { size: 74, c: '#ffd23f' }], ['card', 'WHERE GAINS LEVEL OFF', { c: 'dark', at: 0.4 }]] },
+  handy: [{ set: 'office', who: [['hero', 'drink', 'happy', 0.95, -0.4, -1.4, 'shaker']], cam: 'mid', text: [['card', 'BUSY? HANDY ✓', { c: 'green' }]] }, { set: 'city', who: [['ceo', 'celebrate', 'starry', 0.8, 0.3]], cam: 'wide', text: [['card', 'MILK WITH A GREAT AGENT 🕴️', { c: 'dark' }]] }],
+  comment: { set: 'gym', who: [['hero', 'slowclap', 'unimpressed']], cam: 'wide', text: [['big', 'POWDER OR FOOD?', { y: 230 }], ['card', 'COMMENT WHICH 👇', { c: 'dark', y: 1000 }]] },
+  loop: { set: 'gym', who: [['big', 'drink', 'smug', 0, 0, 0.2, 'whey']], cam: 'mid', move: 'pull', text: [['card', 'MILK WITH A MARKETING TEAM…', { c: 'dark' }]] } } });

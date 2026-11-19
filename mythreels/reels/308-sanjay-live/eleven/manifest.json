@@ -1,0 +1,28 @@
+{
+ "music-6346546eec63.mp3": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "music_length_ms": 31900,
+  "model_id": "music_v1",
+  "force_instrumental": true
+ },
+ "sfx-6cffdcf77404.mp3": {
+  "text": "a TV news sting with war drums",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-0d23c9ee9440.mp3": {
+  "text": "a divine shimmer",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-800e46348940.mp3": {
+  "text": "a deep dramatic hit",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-b00a1da686ef.mp3": {
+  "text": "a calm conch and soft bells",
+  "duration_seconds": 2.2,
+  "prompt_influence": 0.5
+ }
+}

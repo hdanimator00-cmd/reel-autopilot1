@@ -1,0 +1,128 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;background:#000;display:flex;flex-wrap:wrap;width:1620px}canvas{display:block}</style></head><body>
+<script>
+// one scene in six looks, drawn with curves, cel shadows, rim light and texture: a bedroom at 3:13 a.m., a girl hiding under
+// the blanket with her phone, and a tall wolf-vampire leaning in through the half-open door.
+const W = 540, H = 960, TAU = Math.PI * 2;
+const rng = (s) => () => ((s = (s * 16807) % 2147483647) / 2147483647);
+const P = (g, d) => { g.beginPath(); const p = new Path2D(d); return p; };   // SVG path data in 540x960 space
+// ---------------------------------------------------------------- shapes (SVG paths)
+const S = {
+  room: 'M0 0 H540 V700 H0 Z',
+  floor: 'M0 700 L540 700 L540 960 L0 960 Z',
+  window: 'M52 150 Q52 120 82 120 L208 120 Q238 120 238 150 L238 380 L52 380 Z',
+  curtainL: 'M30 100 Q60 240 40 420 Q70 430 92 420 Q74 250 96 100 Z',
+  curtainR: 'M260 100 Q230 240 250 420 Q222 432 196 420 Q214 250 192 100 Z',
+  doorFrame: 'M318 170 L512 150 L512 712 L318 708 Z',
+  doorGap: 'M340 186 L470 172 L470 708 L340 706 Z',
+  doorLeaf: 'M318 170 L372 196 L372 714 L318 708 Z',
+  // the creature: hunched wolf head with long ears, cape collar, thin long arms, claws on the door edge
+  beastBody: 'M352 708 C350 600 356 520 372 470 C380 440 368 418 372 392 C376 370 396 356 410 350 C428 346 448 350 460 368 C470 388 466 420 470 450 C486 520 488 610 486 708 Z',
+  beastHead: 'M378 330 C376 300 380 268 392 250 L384 196 L410 236 C418 232 432 232 442 236 L464 194 L462 252 C474 270 476 300 470 326 C466 350 450 366 424 368 C398 366 382 352 378 330 Z',
+  cape: 'M372 392 C340 420 330 520 322 708 L356 708 C360 560 366 470 380 420 Z M466 392 C494 430 500 540 504 708 L470 708 C470 560 466 470 456 420 Z',
+  armL: 'M376 430 C352 470 336 520 330 560 C328 572 336 576 342 566 C352 520 366 478 386 448 Z',
+  bed: 'M18 610 Q18 586 44 586 L300 586 Q320 586 320 610 L320 760 L18 760 Z',
+  headboard: 'M10 520 Q10 490 40 490 L70 490 Q90 490 90 520 L90 760 L10 760 Z',
+  blanket: 'M40 624 C70 560 150 548 210 560 C260 570 300 590 314 628 L314 700 L40 700 Z',
+  hand: 'M150 600 C150 590 168 588 172 596 L176 606 L150 610 Z',
+  phone: 'M154 586 L190 586 Q194 586 194 590 L194 626 Q194 630 190 630 L154 630 Q150 630 150 626 L150 590 Q150 586 154 586 Z',
+  eyesHide: 'M96 612 C104 600 122 598 134 606 C130 616 104 620 96 612 Z',
+};
+// ---------------------------------------------------------------- the six looks
+const LOOKS = [
+  { name: 'BLOOD MOON CUT-OUT', bg: ['#3a0610', '#0a0206'], wall: null, floor: '#0a0206', line: '#050103', lineW: 0, glowLine: 0, moon: '#ff3a2a', beast: '#070103', beastRim: '#ff5a3a', eyes: '#ffd23a', bed: '#0a0206', blanket: '#0a0206', phone: '#ffd8b0', title: '#ffd8c8', sub: '#ff8a6a', paper: true, paperCols: ['#ff6a3a', '#c8141c', '#5a0614', '#12020a'], font: 'Georgia, serif' },
+  { name: 'CANDLELIT GOTHIC', bg: ['#081a20', '#030a0e'], wall: '#0c2028', floor: '#04090c', line: '#020507', lineW: 3, glowLine: 0, moon: '#cfe8ff', beast: '#020406', beastRim: '#ffb060', eyes: '#7affe8', bed: '#2a1a14', blanket: '#3a2418', phone: '#ffe0b0', title: '#ffcf8a', sub: '#7affe8', candle: true, beam: true, font: 'Georgia, serif' },
+  { name: 'STORM NIGHT', bg: ['#0a0f1e', '#1a2438'], wall: '#101828', floor: '#060a12', line: '#02040a', lineW: 3, glowLine: 0, moon: '#dfe8ff', beast: '#02030a', beastRim: '#c8dcff', eyes: '#ff2a3a', bed: '#2a3448', blanket: '#3a4660', phone: '#e8f0ff', title: '#e8f0ff', sub: '#9ab4e8', rain: true, storm: true, fog: true, font: 'Georgia, serif' },
+  { name: 'DUSK SHADOW PUPPETS', bg: ['#ff9a5a', '#4a1a5a'], wall: null, floor: '#14081a', line: '#0a040e', lineW: 0, glowLine: 0, moon: '#fff0c8', beast: '#0e0612', beastRim: '#ffb07a', eyes: '#ff4a8a', bed: '#14081a', blanket: '#14081a', phone: '#fff0c8', title: '#fff0d8', sub: '#ffc8e8', paper: true, paperCols: ['#ffd08a', '#ff7a5a', '#a83a7a', '#2a0e3a'], haze: true, font: 'Georgia, serif' },
+  { name: 'NEON HORROR', bg: ['#0a0418', '#1a0638'], wall: '#14082a', floor: '#07030f', line: '#ff2bd6', lineW: 4, glowLine: 26, moon: '#f4f0ff', beast: '#020106', beastRim: '#39ff6a', eyes: '#ff1a3c', bed: '#1e0c40', blanket: '#2c1460', phone: '#39ff6a', title: '#ff1a3c', sub: '#39ff6a', grid: true, font: 'Impact, Arial Black' },
+  { name: 'INK & BLOOD COMIC', bg: ['#f3ede0', '#e8e0cc'], wall: '#f3ede0', floor: '#141414', line: '#0d0d0d', lineW: 6, glowLine: 0, moon: '#f3ede0', beast: '#0d0d0d', beastRim: '#f3ede0', eyes: '#d4141c', bed: '#f3ede0', blanket: '#f3ede0', phone: '#ffffff', title: '#d4141c', sub: '#0d0d0d', hatch: true, halftone: true, font: 'Impact, Arial Black' },
+  { name: 'CANDY NIGHTMARE', bg: ['#ffb8d8', '#ffd9a8'], wall: '#ffe7a8', floor: '#8a4a2a', line: '#2a1440', lineW: 7, glowLine: 0, moon: '#fff36a', beast: '#7a2aa8', beastRim: '#c87aff', eyes: '#ffffff', bed: '#ff6aa8', blanket: '#6ad0ff', phone: '#fff36a', title: '#ffffff', sub: '#2a1440', stripes: true, cel: true, font: 'Arial Black' },
+  { name: 'PAPER THEATRE', bg: ['#ffb14a', '#7a1a3a'], wall: null, floor: '#1a0812', line: '#0f040a', lineW: 0, glowLine: 0, moon: '#ffe8b0', beast: '#14060e', beastRim: '#ff8a3a', eyes: '#ff3a1a', bed: '#1a0812', blanket: '#1a0812', phone: '#ffe08a', title: '#ffe8c8', sub: '#ffe8c8', paper: true, font: 'Georgia, serif' },
+  { name: 'MOONLIT GOTHIC', bg: ['#0a1430', '#1e3a6a'], wall: '#14243e', floor: '#0a1020', line: '#06080e', lineW: 3, glowLine: 0, moon: '#e8f0ff', beast: '#05070c', beastRim: '#9ac8ff', eyes: '#ffd23a', bed: '#2a3a5a', blanket: '#3a4e74', phone: '#d8ecff', title: '#e8f0ff', sub: '#9ac8ff', beam: true, fog: true, font: 'Georgia, serif' },
+  { name: 'TOXIC VHS', bg: ['#0c0a14', '#1a2a12'], wall: '#121a10', floor: '#080a06', line: '#b6ff2a', lineW: 3, glowLine: 14, moon: '#e8ffd0', beast: '#030402', beastRim: '#b6ff2a', eyes: '#ff2a6a', bed: '#1a2a1a', blanket: '#24361e', phone: '#b6ff2a', title: '#b6ff2a', sub: '#ff2a6a', vhs: true, font: 'Courier New, monospace' },
+];
+function draw(c, L, idx, t = 3) {
+  const g = c.getContext('2d'), r = rng(idx * 97 + 11);
+  const ez = (u) => u * u * (3 - 2 * u), lean = 90 * (1 - ez(Math.min(1, t / 2.6))), breathe = 1 + 0.018 * Math.sin(t * 3.1), tilt = 0.05 * Math.sin(t * 1.4), blink = (t % 2.9) > 2.72 ? 0.12 : 1, look = Math.sin(t * 2.2), tap = Math.max(0, Math.sin(t * 9)) * 5, flick = 0.8 + 0.2 * Math.sin(t * 23) * Math.sin(t * 7);
+  g.clearRect(0, 0, W, H);
+  const fill = (d, col, o = {}) => { const p = new Path2D(d); g.save(); if (o.shadow) { g.shadowColor = o.shadow; g.shadowBlur = o.blur || 20; g.shadowOffsetX = o.dx || 0; g.shadowOffsetY = o.dy || 0; } g.fillStyle = col; g.fill(p); g.restore(); return p; };
+  const line = (p, col = L.line, w = L.lineW) => { if (!w) return; g.save(); g.lineJoin = 'round'; g.lineWidth = w; g.strokeStyle = col; if (L.glowLine) { g.shadowColor = col; g.shadowBlur = L.glowLine; } g.stroke(p); g.restore(); };
+  // background
+  const bg = g.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, L.bg[0]); bg.addColorStop(1, L.bg[1]); g.fillStyle = bg; g.fillRect(0, 0, W, H);
+  if (L.paper) { const rg = g.createRadialGradient(270, 380, 30, 270, 380, 560); const pc = L.paperCols || ['#ffe08a', '#ff8a2a', '#a8203a', '#2a0818']; rg.addColorStop(0, pc[0]); rg.addColorStop(0.35, pc[1]); rg.addColorStop(0.75, pc[2]); rg.addColorStop(1, pc[3]); g.fillStyle = rg; g.fillRect(0, 0, W, H); }
+  if (L.wall) { const p = fill(S.room, L.wall); if (L.stripes) { g.save(); g.clip(p); for (let x = -40; x < W; x += 54) { g.fillStyle = '#ffc8e0'; g.beginPath(); g.moveTo(x, 0); g.lineTo(x + 24, 0); g.lineTo(x + 4, 700); g.lineTo(x - 20, 700); g.fill(); } g.restore(); } }
+  if (L.hatch) { g.save(); g.strokeStyle = 'rgba(13,13,13,0.18)'; g.lineWidth = 1.2; for (let i = -H; i < W; i += 7) { g.beginPath(); g.moveTo(i, 0); g.lineTo(i + H * 0.6, H); g.stroke(); } g.restore(); }
+  // window: sky, moon, bars, curtains
+  const win = new Path2D(S.window); g.save(); g.clip(win); const sky = g.createLinearGradient(0, 120, 0, 380); sky.addColorStop(0, L.paper ? '#ffe8b0' : L.stripes ? '#2a1460' : L.hatch ? '#0d0d0d' : '#0a1030'); sky.addColorStop(1, L.paper ? '#ffb14a' : L.stripes ? '#5a2aa8' : L.hatch ? '#1a1a1a' : '#1e2a5a'); g.fillStyle = sky; g.fillRect(40, 110, 220, 280);
+  g.fillStyle = L.moon; g.shadowColor = L.moon; g.shadowBlur = L.hatch ? 0 : 50; g.beginPath(); g.arc(150, 200, 44, 0, TAU); g.fill(); g.shadowBlur = 0; if (!L.paper) { g.fillStyle = 'rgba(0,0,0,0.12)'; [[136, 190, 9], [160, 214, 6], [168, 186, 4]].forEach(([x, y, rr]) => { g.beginPath(); g.arc(x, y, rr, 0, TAU); g.fill(); }); }
+  g.fillStyle = L.paper ? '#14060e' : '#000000'; for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(40 + i * 60, 380); g.quadraticCurveTo(60 + i * 60, 300, 50 + i * 55, 250 + (i % 2) * 30); g.lineTo(58 + i * 55, 250 + (i % 2) * 30); g.quadraticCurveTo(76 + i * 60, 300, 64 + i * 60, 380); g.fill(); }   // dead branches
+  g.restore(); line(win); g.save(); g.strokeStyle = L.line || '#000'; g.lineWidth = Math.max(4, L.lineW); g.beginPath(); g.moveTo(145, 120); g.lineTo(145, 380); g.moveTo(52, 250); g.lineTo(238, 250); g.stroke(); g.restore();
+  const curC = L.paper ? '#1a0812' : L.stripes ? '#ff6aa8' : L.hatch ? '#0d0d0d' : L.vhs ? '#1a2a12' : '#2a1040';
+  [S.curtainL, S.curtainR].forEach((d) => { const p = fill(d, curC, { shadow: L.paper ? 'rgba(0,0,0,0.6)' : null, blur: 18, dx: 6, dy: 8 }); line(p); });
+  // moonbeam across the floor
+  if (L.beam || L.paper || L.vhs) { g.save(); g.globalAlpha = L.paper ? 0.18 : 0.22; g.fillStyle = L.moon; g.beginPath(); g.moveTo(52, 140); g.lineTo(238, 140); g.lineTo(420, 900); g.lineTo(60, 900); g.fill(); g.restore(); }
+  // floor
+  const fl = fill(S.floor, L.floor); if (L.grid) { g.save(); g.clip(fl); g.strokeStyle = '#ff2bd6'; g.lineWidth = 2; g.shadowColor = '#ff2bd6'; g.shadowBlur = 12; for (let x = -600; x < W + 600; x += 70) { g.beginPath(); g.moveTo(270, 700); g.lineTo(x, H); g.stroke(); } for (let y = 720, s = 18; y < H; y += s, s *= 1.35) { g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke(); } g.restore(); }
+  if (!L.grid && !L.hatch) { g.save(); g.clip(fl); g.strokeStyle = 'rgba(255,255,255,0.05)'; for (let y = 720; y < H; y += 26) { g.beginPath(); g.moveTo(0, y); g.lineTo(W, y + 8); g.stroke(); } g.restore(); }
+  // the doorway: black inside, the door leaf, a red light spilling from the gap
+  line(fill(S.doorFrame, L.paper ? '#1a0812' : L.stripes ? '#a0522d' : L.hatch ? '#f3ede0' : '#0e0a18'));
+  const gapP = fill(S.doorGap, '#000000'); g.save(); g.clip(gapP); const gr = g.createRadialGradient(424, 360, 10, 424, 360, 260); gr.addColorStop(0, L.hatch ? 'rgba(212,20,28,0.0)' : 'rgba(255,40,60,0.35)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = gr; g.fillRect(330, 170, 150, 540); g.restore();
+  // the beast: rim-lit silhouette, cape, ears, thin arm, claws gripping the door, glowing slit eyes, a long grin of teeth
+  g.save(); g.clip(gapP); g.translate(lean, 0); g.translate(424, 708); g.rotate(tilt); g.scale(1, breathe); g.translate(-424, -708);
+  const capeP = fill(S.cape, L.stripes ? '#c8201e' : L.hatch ? '#d4141c' : L.vhs ? '#1a0408' : '#1a0208');
+  const bodyP = fill(S.beastBody, L.beast); const headP = fill(S.beastHead, L.beast);
+  [bodyP, headP].forEach((p) => { g.save(); g.clip(p); g.lineWidth = 10; g.strokeStyle = L.beastRim; g.globalAlpha = L.hatch ? 0 : 0.55; g.translate(-5, -2); g.stroke(p); g.restore(); });
+  if (L.cel) { g.save(); g.clip(bodyP); g.fillStyle = 'rgba(0,0,0,0.25)'; g.fillRect(430, 300, 80, 420); g.restore(); g.save(); g.clip(headP); g.fillStyle = 'rgba(0,0,0,0.25)'; g.fillRect(430, 180, 60, 200); g.restore(); }
+  if (L.hatch) { g.save(); g.clip(bodyP); g.strokeStyle = 'rgba(243,237,224,0.35)'; g.lineWidth = 1.5; for (let i = 0; i < 40; i++) { g.beginPath(); g.moveTo(360 + i * 4, 380); g.lineTo(350 + i * 4, 700); g.stroke(); } g.restore(); }
+  line(capeP); line(bodyP, L.hatch ? '#f3ede0' : L.line, L.lineW ? Math.max(2, L.lineW - 2) : 0); line(headP, L.hatch ? '#f3ede0' : L.line, L.lineW ? Math.max(2, L.lineW - 2) : 0);
+  g.restore();
+  g.save(); g.translate(lean, 0); g.translate(424, 708); g.rotate(tilt); g.scale(1, breathe); g.translate(-424, -708);
+  const armP = fill(S.armL, L.beast); line(armP, L.hatch ? '#f3ede0' : L.line, Math.max(2, L.lineW - 2));
+  for (let i = 0; i < 4; i++) { g.save(); g.strokeStyle = L.stripes ? '#2a1440' : L.hatch ? '#0d0d0d' : L.eyes; g.lineWidth = 4; g.lineCap = 'round'; g.beginPath(); g.moveTo(340 - i * 2, 560 + i * 9 - (i === Math.floor(t * 4) % 4 ? tap : 0)); g.quadraticCurveTo(326 - i * 2, 566 + i * 10, 322 - i, 578 + i * 11 - (i === Math.floor(t * 4) % 4 ? tap : 0)); g.stroke(); g.restore(); }   // claws on the door
+  [[408, 300, -0.25], [440, 300, 0.25]].forEach(([x, y, a]) => { g.save(); g.translate(x, y); g.rotate(a); g.fillStyle = L.eyes; g.shadowColor = L.eyes; g.shadowBlur = L.hatch ? 0 : 26; g.beginPath(); g.ellipse(0, 0, L.stripes ? 12 : 11, (L.stripes ? 14 : 4.5) * blink, 0, 0, TAU); g.fill(); g.shadowBlur = 0; if (L.stripes) { g.fillStyle = '#c8201e'; g.beginPath(); g.arc(2, 3, 5, 0, TAU); g.fill(); } else { g.fillStyle = '#000'; g.fillRect(-1.2, -4, 2.4, 8); } g.restore(); });
+  g.save(); g.fillStyle = L.hatch ? '#f3ede0' : '#f4f0e8'; g.beginPath(); g.moveTo(398, 334); g.quadraticCurveTo(424, 350, 452, 334); g.quadraticCurveTo(424, 344, 398, 334); g.fill(); for (let i = 0; i < 7; i++) { g.beginPath(); const x = 402 + i * 7; g.moveTo(x, 336); g.lineTo(x + 3, 346 + (i === 1 || i === 5 ? 6 : 0)); g.lineTo(x + 6, 337); g.fill(); } g.restore();
+  g.restore();   // end of the beast transform
+  // the bed, the girl hiding under the blanket, her eyes and the phone glow
+  line(fill(S.headboard, L.paper ? '#1a0812' : L.stripes ? '#a0522d' : L.hatch ? '#0d0d0d' : '#120a20')); const bedP = fill(S.bed, L.bed); line(bedP);
+  const blP = fill(S.blanket, L.blanket, { shadow: L.paper ? 'rgba(0,0,0,0.5)' : null, blur: 16, dy: 6 }); if (L.cel) { g.save(); g.clip(blP); g.fillStyle = 'rgba(0,0,0,0.15)'; g.beginPath(); g.ellipse(250, 690, 120, 60, 0, 0, TAU); g.fill(); g.restore(); }
+  if (L.hatch) { g.save(); g.clip(blP); g.strokeStyle = 'rgba(13,13,13,0.5)'; for (let i = 0; i < 30; i++) { g.beginPath(); g.moveTo(40 + i * 10, 640); g.quadraticCurveTo(60 + i * 10, 660, 40 + i * 10, 700); g.stroke(); } g.restore(); }
+  line(blP);
+  // phone glow cone onto her face and the ceiling
+  g.save(); const pg = g.createRadialGradient(172, 600, 4, 172, 600, 140); pg.addColorStop(0, L.phone); pg.addColorStop(1, 'rgba(0,0,0,0)'); g.globalAlpha = (L.hatch ? 0.25 : 0.55) * flick; g.fillStyle = pg; g.beginPath(); g.arc(172, 600, 140, 0, TAU); g.fill(); g.restore();
+  const eyesP = fill(S.eyesHide, '#f4f0e8'); line(eyesP, L.line, 2); g.fillStyle = '#000'; [[110, 609], [124, 609]].forEach(([x, y]) => { g.beginPath(); g.arc(x + look * 4, y, 3.2, 0, TAU); g.fill(); });
+  const phP = fill(S.phone, '#0a0a0a'); line(phP, L.line, 2); fill('M156 591 L188 591 L188 624 L156 624 Z', L.phone, { shadow: L.phone, blur: L.hatch ? 0 : 30 });
+  g.fillStyle = '#000'; g.font = '700 9px Arial'; g.textAlign = 'center'; g.fillText('3:13', 172, 604); g.fillText('1 NEW', 172, 616);
+  fill(S.hand, L.stripes ? '#ffd0a8' : L.hatch ? '#f3ede0' : '#c89878');
+  // paper theatre: torn edges and layer shadows over everything
+  if (L.paper) { g.save(); g.fillStyle = '#1a0812'; g.beginPath(); g.moveTo(0, 0); for (let x = 0; x <= W; x += 18) g.lineTo(x, 26 + r() * 14); g.lineTo(W, 0); g.fill(); g.beginPath(); g.moveTo(0, H); for (let x = 0; x <= W; x += 18) g.lineTo(x, 760 + r() * 10); g.lineTo(W, H); g.fill(); g.restore(); }
+  // candle on the nightstand: flame, warm pool of light that flickers
+  if (L.candle) { const fx = 300, fy = 548, fl = 1 + 0.12 * Math.sin(t * 17) * Math.sin(t * 5.3); fill('M282 560 L318 560 L318 586 L282 586 Z', '#2a1a10'); fill('M294 520 L306 520 L306 560 L294 560 Z', '#e8dcc0');
+    g.save(); const cg = g.createRadialGradient(fx, fy, 4, fx, fy, 260 * fl); cg.addColorStop(0, 'rgba(255,190,90,0.55)'); cg.addColorStop(1, 'rgba(255,140,40,0)'); g.globalCompositeOperation = 'lighter'; g.fillStyle = cg; g.fillRect(0, 300, 560, 520); g.restore();
+    g.save(); g.fillStyle = '#ffd27a'; g.shadowColor = '#ffb040'; g.shadowBlur = 30; g.beginPath(); g.ellipse(fx, fy - 32 + Math.sin(t * 13) * 1.5, 5 * fl, 12 * fl, Math.sin(t * 9) * 0.15, 0, TAU); g.fill(); g.restore(); }
+  // rain streaks over everything, and a lightning flash every few seconds
+  if (L.rain) { g.save(); g.strokeStyle = 'rgba(200,220,255,0.35)'; g.lineWidth = 1.2; const rr = rng(5); for (let i = 0; i < 160; i++) { const x = rr() * W, y = ((rr() * H + t * 900) % H); g.beginPath(); g.moveTo(x, y); g.lineTo(x - 6, y + 22); g.stroke(); } g.restore(); }
+  if (L.storm) { const ph = t % 3.2, f = ph > 1.6 && ph < 1.68 ? 0.75 : ph > 1.74 && ph < 1.8 ? 0.5 : 0; if (f) { g.fillStyle = `rgba(220,235,255,${f})`; g.fillRect(0, 0, W, H); } }
+  // haze between the paper layers
+  if (L.haze) { g.save(); g.globalAlpha = 0.18; g.fillStyle = '#ffb0d0'; g.fillRect(0, 420, W, 120); g.globalAlpha = 0.12; g.fillRect(0, 560, W, 80); g.restore(); }
+  // fog
+  if (L.fog) { for (let i = 0; i < 6; i++) { g.save(); g.globalAlpha = 0.08; g.fillStyle = '#9ac8ff'; g.beginPath(); g.ellipse(80 + i * 90, 700 + (i % 2) * 20, 140, 26, 0, 0, TAU); g.fill(); g.restore(); } }
+  // halftone dots for the comic
+  if (L.halftone) { g.save(); g.fillStyle = 'rgba(212,20,28,0.85)'; for (let y = 160; y < 700; y += 9) for (let x = 330; x < 480; x += 9) { const d = Math.max(0, 1 - Math.hypot(x - 424, y - 360) / 200) * 3.2; if (d > 0.3) { g.beginPath(); g.arc(x, y, d, 0, TAU); g.fill(); } } g.restore(); }
+  // caption block
+  g.fillStyle = L.hatch ? '#0d0d0d' : L.stripes ? '#2a1440' : 'rgba(0,0,0,0.0)'; if (L.hatch || L.stripes) g.fillRect(0, 760, W, 200);
+  g.save(); g.textAlign = 'center'; g.font = `900 ${L.font.includes('Courier') ? 50 : 58}px ${L.font}`; g.fillStyle = L.title;
+  if (L.stripes) { g.lineWidth = 12; g.strokeStyle = '#2a1440'; g.strokeText("DON'T LOOK", W / 2, 84); } if (L.hatch) { g.lineWidth = 8; g.strokeStyle = '#0d0d0d'; g.strokeText("DON'T LOOK", W / 2, 84); }
+  g.shadowColor = L.title; g.shadowBlur = L.glowLine ? 26 : L.beam ? 20 : 0; g.fillText("DON'T LOOK", W / 2, 84); g.shadowBlur = 0;
+  g.font = `700 26px ${L.font.includes('Georgia') ? 'Georgia, serif' : 'Arial'}`; g.fillStyle = L.hatch || L.stripes ? '#ffffff' : L.sub; g.fillText("at the door. It knows you're awake.", W / 2, 840);
+  g.font = '800 20px Arial'; g.fillStyle = L.hatch || L.stripes ? '#ffd23a' : 'rgba(255,255,255,0.55)'; g.fillText(`LOOK ${idx + 1} · ${L.name}`, W / 2, 920); g.restore();
+  // VHS: scanlines, colour split, timestamp
+  if (L.vhs) { const im = g.getImageData(0, 0, W, H), d = im.data, out = new Uint8ClampedArray(d); for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const i = (y * W + x) * 4, j = (y * W + Math.min(W - 1, x + 4)) * 4; out[i] = d[j]; } im.data.set(out); g.putImageData(im, 0, 0);
+    g.fillStyle = 'rgba(0,0,0,0.25)'; for (let y = 0; y < H; y += 3) g.fillRect(0, y, W, 1); g.fillStyle = '#e8ffd0'; g.font = '700 22px Courier New'; g.textAlign = 'left'; g.fillText('PLAY ▶  03:13:07', 24, 150); g.fillText('NOV 18 2026', 24, 176); }
+  // grain on everything
+  g.save(); for (let i = 0; i < 9000; i++) { g.fillStyle = r() > 0.5 ? 'rgba(255,255,255,0.035)' : 'rgba(0,0,0,0.05)'; g.fillRect(r() * W, r() * H, 1.6, 1.6); } g.restore();
+  // vignette
+  const vg = g.createRadialGradient(W / 2, H / 2, 260, W / 2, H / 2, 640); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, L.hatch || L.stripes ? 'rgba(0,0,0,0.15)' : 'rgba(0,0,0,0.6)'); g.fillStyle = vg; g.fillRect(0, 0, W, H);
+}
+const q = new URLSearchParams(location.search); if (q.has('look')) { const c = document.createElement('canvas'); c.width = W; c.height = H; document.body.appendChild(c); window.frame = (t) => draw(c, LOOKS[+q.get('look')], +q.get('look'), t); window.frame(0); }
+else LOOKS.forEach((L, i) => { const c = document.createElement('canvas'); c.width = W; c.height = H; document.body.appendChild(c); draw(c, L, i); });
+window.DONE = 1;
+</script></body></html>

@@ -1,0 +1,28 @@
+{
+ "music-2851decc0b08.mp3": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "music_length_ms": 34940,
+  "model_id": "music_v1",
+  "force_instrumental": true
+ },
+ "sfx-0fedb1c203e5.mp3": {
+  "text": "a heavy old book opening in a dark hall",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-b2d604d790d8.mp3": {
+  "text": "a deep echoing dog bark in a vast hall",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-fead611cddf0.mp3": {
+  "text": "a gentle warm flute",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-2dc3f9ad26ad.mp3": {
+  "text": "an emotional swelling shehnai and a soft bell",
+  "duration_seconds": 2.2,
+  "prompt_influence": 0.5
+ }
+}

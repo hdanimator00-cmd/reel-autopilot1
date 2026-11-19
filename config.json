@@ -1,0 +1,13 @@
+{
+  "queue": "riddles",
+  "voice": {
+    "voice_id": "s3TPKV1kjDlVtZbl4Ksh",
+    "model_id": "eleven_v4",
+    "voice_settings": null
+  },
+  "instagram": {
+    "api_version": "v26.0",
+    "post_times_ist": ["19:00"],
+    "default_hashtags": ["riddle", "paheli", "hindi", "brainteaser", "puzzle", "dimaag", "reels"]
+  }
+}

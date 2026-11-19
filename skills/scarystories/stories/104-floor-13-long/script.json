@@ -1,0 +1,225 @@
+{
+ "kind": "fiction",
+ "title": "Floor 13",
+ "tail": 4.5,
+ "format": "16:9",
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "b01",
+   "chapter": "building",
+   "cap": "I live on the twelfth floor of an old tower block. Twenty floors, thirty years old.",
+   "say": "I live on the twelfth floor of an old tower block. Twenty floors, thirty years old."
+  },
+  {
+   "shot": "b02",
+   "chapter": "building",
+   "cap": "Our lift has a button nobody presses. Floor thirteen.",
+   "say": "Our lift has a button nobody presses. Floor thirteen."
+  },
+  {
+   "shot": "b03",
+   "chapter": "building",
+   "cap": "There is no thirteenth floor. The stairs go from twelve, straight to fourteen.",
+   "say": "There is no thirteenth floor. The stairs go from twelve, straight to fourteen."
+  },
+  {
+   "shot": "b04",
+   "chapter": "building",
+   "cap": "On my first day, the caretaker, Mr Okafor, told me: never press it. Not even as a joke.",
+   "say": "On my first day, the caretaker, Mr Okafor, told me: never press it. Not even as a joke."
+  },
+  {
+   "shot": "h01",
+   "chapter": "hale",
+   "cap": "My neighbour in flat twelve B was an old man called Mr Hale.",
+   "say": "My neighbour in flat twelve B was an old man called Mr Hale."
+  },
+  {
+   "shot": "h02",
+   "chapter": "hale",
+   "cap": "He played chess with me every Sunday, and he always let me win.",
+   "say": "He played chess with me every Sunday, and he always let me win."
+  },
+  {
+   "shot": "h03",
+   "chapter": "hale",
+   "cap": "Last week, Mr Hale died in his sleep.",
+   "say": "Last week, Mr Hale died in his sleep."
+  },
+  {
+   "shot": "h04",
+   "chapter": "hale",
+   "cap": "We buried him on Friday. I threw a white rose onto his coffin.",
+   "say": "We buried him on Friday. I threw a white rose onto his coffin."
+  },
+  {
+   "shot": "n01",
+   "chapter": "night",
+   "cap": "On Saturday night, I came home late. The lift was empty.",
+   "say": "On Saturday night, I came home late. The lift was empty."
+  },
+  {
+   "shot": "n02",
+   "chapter": "night",
+   "cap": "I was tired. I was texting. I reached for twelve,",
+   "say": "I was tired. I was texting. I reached for twelve,"
+  },
+  {
+   "shot": "n03",
+   "chapter": "night",
+   "cap": "and my finger slipped. Thirteen.",
+   "say": "and my finger slipped. Thirteen."
+  },
+  {
+   "shot": "n04",
+   "chapter": "night",
+   "cap": "The button lit up red. And the lift started to move. Not up. Down.",
+   "say": "The button lit up red. And the lift started to move. Not up. Down."
+  },
+  {
+   "shot": "n05",
+   "chapter": "night",
+   "cap": "The display flickered. Twelve. Eleven. Ten. Then just, thirteen.",
+   "say": "The display flickered. Twelve. Eleven. Ten. Then just, thirteen."
+  },
+  {
+   "shot": "d01",
+   "chapter": "doors",
+   "cap": "The doors opened on a hallway I had never seen.",
+   "say": "The doors opened on a hallway I had never seen."
+  },
+  {
+   "shot": "d02",
+   "chapter": "doors",
+   "cap": "The walls were soil. The floor was wet earth. It smelled like a fresh grave.",
+   "say": "The walls were soil. The floor was wet earth. It smelled like a fresh grave."
+  },
+  {
+   "shot": "d03",
+   "chapter": "doors",
+   "cap": "The light flickered. And in the flicker, I saw them.",
+   "say": "The light flickered. And in the flicker, I saw them."
+  },
+  {
+   "shot": "c01",
+   "chapter": "crowd",
+   "cap": "People. Dozens of them, standing in rows down the hallway.",
+   "say": "People. Dozens of them, standing in rows down the hallway."
+  },
+  {
+   "shot": "c02",
+   "chapter": "crowd",
+   "cap": "All of them facing the wall. Perfectly still.",
+   "say": "All of them facing the wall. Perfectly still."
+  },
+  {
+   "shot": "c03",
+   "chapter": "crowd",
+   "cap": "I knew some of them. The lady from the ninth floor who died at Christmas. The boy from the photo in the lobby.",
+   "say": "I knew some of them. The lady from the ninth floor who died at Christmas. The boy from the photo in the lobby."
+  },
+  {
+   "shot": "c04",
+   "chapter": "crowd",
+   "cap": "Everyone who ever died in our building was standing there.",
+   "say": "Everyone who ever died in our building was standing there."
+  },
+  {
+   "shot": "t01",
+   "chapter": "turn",
+   "cap": "I pressed twelve. Again and again. The doors would not close.",
+   "say": "I pressed twelve. Again and again. The doors would not close."
+  },
+  {
+   "shot": "t02",
+   "chapter": "turn",
+   "cap": "Then the man nearest the lift turned around.",
+   "say": "Then the man nearest the lift turned around."
+  },
+  {
+   "shot": "t03",
+   "chapter": "turn",
+   "cap": "It was Mr Hale. There was still soil on his shoulders, and a white rose in his hand.",
+   "say": "It was Mr Hale. There was still soil on his shoulders, and a white rose in his hand."
+  },
+  {
+   "shot": "t04",
+   "chapter": "turn",
+   "cap": "He smiled at me. The same smile from chess on Sundays.",
+   "say": "He smiled at me. The same smile from chess on Sundays."
+  },
+  {
+   "shot": "t05",
+   "chapter": "turn",
+   "cap": "Hello, kiddo, he said. You pressed thirteen.",
+   "say": "Hello, kiddo, he said. You pressed thirteen."
+  },
+  {
+   "shot": "t06",
+   "chapter": "turn",
+   "cap": "Behind him, one by one, they all turned around.",
+   "say": "Behind him, one by one, they all turned around."
+  },
+  {
+   "shot": "e01",
+   "chapter": "escape",
+   "cap": "The doors finally slammed shut, and the lift shot up so fast my ears popped.",
+   "say": "The doors finally slammed shut, and the lift shot up so fast my ears popped."
+  },
+  {
+   "shot": "e02",
+   "chapter": "escape",
+   "cap": "I ran to my flat, locked the door, and hid under my duvet until the sun came up.",
+   "say": "I ran to my flat, locked the door, and hid under my duvet until the sun came up."
+  },
+  {
+   "shot": "e03",
+   "chapter": "escape",
+   "cap": "In the morning, I told Mr Okafor everything. He went very pale.",
+   "say": "In the morning, I told Mr Okafor everything. He went very pale."
+  },
+  {
+   "shot": "e04",
+   "chapter": "escape",
+   "cap": "He asked me one question. When the doors closed, were you alone in the lift?",
+   "say": "He asked me one question. When the doors closed, were you alone in the lift?"
+  },
+  {
+   "shot": "e05",
+   "chapter": "escape",
+   "cap": "I said yes. Of course I was.",
+   "say": "I said yes. Of course I was."
+  },
+  {
+   "shot": "x01",
+   "chapter": "end",
+   "cap": "That night, I heard someone in flat twelve B. Mr Hale's empty flat.",
+   "say": "That night, I heard someone in flat twelve B. Mr Hale's empty flat."
+  },
+  {
+   "shot": "x02",
+   "chapter": "end",
+   "cap": "A chair scraping. The click of chess pieces, being set up on a board.",
+   "say": "A chair scraping. The click of chess pieces, being set up on a board."
+  },
+  {
+   "shot": "x03",
+   "chapter": "end",
+   "cap": "Then a soft knock on my door, and a voice I knew. Sunday, kiddo. Your move.",
+   "say": "Then a soft knock on my door, and a voice I knew. Sunday, kiddo. Your move."
+  },
+  {
+   "shot": "x04",
+   "chapter": "end",
+   "cap": "On my doormat, there was a white rose. Covered in soil.",
+   "say": "On my doormat, there was a white rose. Covered in soil."
+  },
+  {
+   "shot": "x05",
+   "chapter": "end",
+   "cap": "And down in the lobby, the button for thirteen is still lit. Waiting for whoever comes home late next.",
+   "say": "And down in the lobby, the button for thirteen is still lit. Waiting for whoever comes home late next."
+  }
+ ]
+}

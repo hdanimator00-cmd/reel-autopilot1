@@ -1,0 +1,33 @@
+{
+ "title": "The Empty Frames",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "Half a billion dollars of art, stolen in 81 minutes. The empty frames are still hanging on the wall."
+    },
+    {
+     "id": 2,
+     "spoken": "Boston, 1990. Two men dressed as police knock on the Isabella Stewart Gardner Museum's door, at night."
+    },
+    {
+     "id": 3,
+     "spoken": "The guard lets them in. Minutes later, both guards are handcuffed in the basement."
+    },
+    {
+     "id": 4,
+     "spoken": "They cut a Rembrandt and a Vermeer right out of their frames. Thirteen works in all."
+    },
+    {
+     "id": 5,
+     "spoken": "The reward is ten million dollars. It has never been claimed. Nobody has ever been charged."
+    },
+    {
+     "id": 6,
+     "spoken": "Send this to the detective in your group."
+    }
+   ]
+  }
+ ]
+}

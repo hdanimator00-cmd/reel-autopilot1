@@ -1,0 +1,54 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Get drunk tonight and your muscles go on strike. A third of the repair job, gone.",
+   "say": "Get drunk tonight and your muscles go on strike. A third of the repair job, gone."
+  },
+  {
+   "shot": "promise",
+   "cap": "Stay for the end. Your sleep gets robbed too.",
+   "say": "Stay for the end. Your sleep gets robbed too."
+  },
+  {
+   "shot": "gym",
+   "cap": "Leg day, done. Personal best. He deserves a drink.",
+   "say": "Leg day, done. Personal best. He deserves a drink."
+  },
+  {
+   "shot": "bar",
+   "cap": "One drink becomes 8. He is dancing on a table he does not own.",
+   "say": "One drink becomes eight. He is dancing on a table he does not own."
+  },
+  {
+   "shot": "repair",
+   "cap": "Meanwhile, his muscles were supposed to rebuild tonight.",
+   "say": "Meanwhile, his muscles were supposed to rebuild tonight."
+  },
+  {
+   "shot": "study",
+   "cap": "In one study, alcohol after training cut muscle building by up to about a third. Even with protein.",
+   "say": "In one study, alcohol after training cut muscle building by up to about a third. Even with protein."
+  },
+  {
+   "shot": "sleep",
+   "cap": "And alcohol wrecks deep sleep, when your body repairs the most.",
+   "say": "And alcohol wrecks deep sleep, when your body repairs the most."
+  },
+  {
+   "shot": "mirror",
+   "cap": "So he trained like a beast and recovered like a sofa.",
+   "say": "So he trained like a beast and recovered like a sofa."
+  },
+  {
+   "shot": "comment",
+   "cap": "Gym, then drinks. Worth it? Comment yes or no.",
+   "say": "Gym, then drinks. Worth it? Comment yes or no."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because tonight, your muscles go on strike.",
+   "say": "Because tonight, your muscles go on strike."
+  }
+ ]
+}

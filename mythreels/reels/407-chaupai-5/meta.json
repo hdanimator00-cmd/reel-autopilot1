@@ -1,0 +1,30 @@
+{
+ "title": "हनुमान चालीसा में गदा नहीं, बज्र लिखा है! 🚩 | पूरी चालीसा, भाग 7/43",
+ "caption": "📿 पूरी हनुमान चालीसा, अर्थ सहित। ये भाग 7/43 है। फ़ॉलो कीजिए ताकि कोई भाग न छूटे 🙏\n\nउसे भेजिए जो रोज़ हनुमान चालीसा पढ़ता है 🚩\n\nहाथ बज्र औ ध्वजा बिराजै।\nकाँधे मूँज जनेऊ साजै॥",
+ "hashtags": [
+  "hanumanchalisa",
+  "hanuman",
+  "jaishreeram",
+  "bajrangbali",
+  "hanumanji",
+  "chalisa",
+  "bhakti",
+  "sanatandharma",
+  "hindi",
+  "reels"
+ ],
+ "first_comment": "जय श्री राम 🚩 लिखिए",
+ "cover_t": 1.2,
+ "series": "पूरी हनुमान चालीसा · अर्थ सहित",
+ "part": 7,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js"
+ ],
+ "sources": [
+  "Hanuman Chalisa by Goswami Tulsidas, chaupai 5 (public domain text)",
+  "Meaning as in Gita Press, Gorakhpur: Shri Hanuman Chalisa with Hindi meaning (बज्र is read as vajra or a mace-like weapon; ध्वजा = flag; मूँज = munja grass)"
+ ],
+ "standalone": true
+}

@@ -1,0 +1,54 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "2 weeks on the sofa, and your legs start eating themselves.",
+   "say": "Two weeks on the sofa, and your legs start eating themselves."
+  },
+  {
+   "shot": "promise",
+   "cap": "Day 5 is where it starts. Watch.",
+   "say": "Day five is where it starts. Watch."
+  },
+  {
+   "shot": "sofa",
+   "cap": "He found a new show. 12 seasons. He will not move.",
+   "say": "He found a new show. Twelve seasons. He will not move."
+  },
+  {
+   "shot": "signal",
+   "cap": "No steps, no lifting. Your muscles get no reason to stay.",
+   "say": "No steps, no lifting. Your muscles get no reason to stay."
+  },
+  {
+   "shot": "eat",
+   "cap": "So your body breaks them down faster than it builds them. Muscle becomes spare parts.",
+   "say": "So your body breaks them down faster than it builds them. Muscle becomes spare parts."
+  },
+  {
+   "shot": "study",
+   "cap": "In studies, just 5 days of no leg use cost young men measurable thigh muscle. 2 weeks cost more.",
+   "say": "In studies, just five days of no leg use cost young men measurable thigh muscle. Two weeks cost more."
+  },
+  {
+   "shot": "older",
+   "cap": "And for older people, 2 weeks of fewer steps can make the muscle harder to build back.",
+   "say": "And for older people, two weeks of fewer steps can make the muscle harder to build back."
+  },
+  {
+   "shot": "tip",
+   "cap": "Injured? Sick? Still walk. Still move the parts that can move.",
+   "say": "Injured? Sick? Still walk. Still move the parts that can move."
+  },
+  {
+   "shot": "comment",
+   "cap": "Longest break you have taken? Comment the weeks.",
+   "say": "Longest break you have taken? Comment the weeks."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because 2 weeks on the sofa, and your legs start eating themselves.",
+   "say": "Because two weeks on the sofa, and your legs start eating themselves."
+  }
+ ]
+}

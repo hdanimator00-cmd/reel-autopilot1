@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Testosterone boosters boost one thing. The seller's Lamborghini fund.",
+   "say": "Testosterone boosters boost one thing. The seller's Lamborghini fund."
+  },
+  {
+   "shot": "promise",
+   "cap": "Wait for the ingredient that does the opposite.",
+   "say": "Wait for the ingredient that does the opposite."
+  },
+  {
+   "shot": "ad",
+   "cap": "The ad shows a lion, a sports car and a man who has never been tired.",
+   "say": "The ad shows a lion, a sports car and a man who has never been tired."
+  },
+  {
+   "shot": "study",
+   "cap": "Researchers checked 50 popular boosters. Only about a quarter of the ingredients had proof they raise testosterone.",
+   "say": "Researchers checked fifty popular boosters. Only about a quarter of the ingredients had proof they raise testosterone."
+  },
+  {
+   "shot": "opposite",
+   "cap": "And some contained ingredients that could lower it. You paid to shrink.",
+   "say": "And some contained ingredients that could lower it. You paid to shrink."
+  },
+  {
+   "shot": "seller",
+   "cap": "Meanwhile, the seller just bought another car.",
+   "say": "Meanwhile, the seller just bought another car."
+  },
+  {
+   "shot": "real",
+   "cap": "Want more testosterone? Sleep 7 to 9 hours, lift, lose extra fat, and eat enough.",
+   "say": "Want more testosterone? Sleep seven to nine hours, lift, lose extra fat, and eat enough."
+  },
+  {
+   "shot": "comment",
+   "cap": "Ever tried one? Comment yes or no.",
+   "say": "Ever tried one? Comment yes or no."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because testosterone boosters boost one thing. The seller's Lamborghini fund.",
+   "say": "Because testosterone boosters boost one thing. The seller's Lamborghini fund."
+  }
+ ]
+}

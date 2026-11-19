@@ -1,0 +1,37 @@
+{
+ "music": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "gain": -7,
+  "tail": 3
+ },
+ "sfx": [
+  {
+   "beat": "h1",
+   "word": "पत्थर",
+   "prompt": "ocean waves and a stone splashing",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "b1",
+   "word": "राम",
+   "prompt": "a divine shimmer and a temple bell",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "b4",
+   "word": "पत्थर",
+   "prompt": "something rising from deep water with a glow",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "end",
+   "word": "पुल",
+   "prompt": "an uplifting devotional swell with shehnai",
+   "dur": 2.2,
+   "gain": -8
+  }
+ ]
+}

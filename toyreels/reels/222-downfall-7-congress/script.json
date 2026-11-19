@@ -1,0 +1,54 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "He is gone. The chips are not. And now Congress wants a word.",
+   "say": "He is gone. The chips are not. And now Congress wants a word."
+  },
+  {
+   "shot": "promise",
+   "cap": "Jensen's Downfall. The final part. What happens next.",
+   "say": "Jensen's Downfall. The final part. What happens next."
+  },
+  {
+   "shot": "results",
+   "cap": "On November 17th, Nvidia shares its first results without him. Wall Street will read every number like a will.",
+   "say": "On November 17th, Nvidia shares its first results without him. Wall Street will read every number like a will."
+  },
+  {
+   "shot": "congress",
+   "cap": "The next day, three top US lawmakers want him at a private meeting. No cameras. No leather jacket stage.",
+   "say": "The next day, three top US lawmakers want him at a private meeting. No cameras. No leather jacket stage."
+  },
+  {
+   "shot": "watch",
+   "cap": "So here is what to watch. Results on the 17th. Lawmakers on the 18th. The investigation, still running. And the chips, reportedly still in China.",
+   "say": "So here is what to watch. Results on the 17th. Lawmakers on the 18th. The investigation, still running. And the chips, reportedly still in China."
+  },
+  {
+   "shot": "voice",
+   "cap": "Experts say Nvidia just lost its loudest voice against chip bans. In Washington, silence is very expensive.",
+   "say": "Experts say Nvidia just lost its loudest voice against chip bans. In Washington, silence is very expensive."
+  },
+  {
+   "shot": "irony",
+   "cap": "He survived reform school. He survived bankruptcy. He survived Wall Street. In the end, it was a memo.",
+   "say": "He survived reform school. He survived bankruptcy. He survived Wall Street. In the end, it was a memo."
+  },
+  {
+   "shot": "fair",
+   "cap": "Remember. These are news reports and claims. Nothing is proven, and he says he never put security at risk.",
+   "say": "Remember. These are news reports and claims. Nothing is proven, and he says he never put security at risk."
+  },
+  {
+   "shot": "comment",
+   "cap": "So. Was he set up, or was it his own fault? Comment.",
+   "say": "So. Was he set up, or was it his own fault? Comment."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because once, it was reform school. Dishwasher at Denny's. 30 days from going broke. Nothing could kill him.",
+   "say": "Because once, it was reform school. Dishwasher at Denny's. 30 days from going broke. Nothing could kill him."
+  }
+ ]
+}

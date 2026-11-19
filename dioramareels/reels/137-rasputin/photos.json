@@ -1,0 +1,36 @@
+{
+ "grade": "bw",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Grigori Rasputin",
+   "kind": "photo",
+   "commons": "File:Rasputin PA.jpg",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.72
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "Tsarevich Alexei, 1913",
+   "kind": "photo",
+   "commons": "File:Alexei Nikolaevich, Tsarevich of Russia.jpg",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.75
+   ]
+  },
+  {
+   "id": "P03",
+   "what": "Prince Felix Yusupov, 1914",
+   "kind": "photo",
+   "commons": "File:Prince Felix Yusupov.jpg"
+  }
+ ],
+ "recreations": []
+}

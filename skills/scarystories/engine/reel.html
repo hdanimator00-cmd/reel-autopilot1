@@ -1,0 +1,55 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// Scary stories engine, look "BLOOD MOON CUT-OUT" (owner pick, 18 Nov 2026). Everything is drawn in a 540x960 space (scaled x2).
+// Layout contract (owner: nothing overlaps): the picture lives in y 0-790; captions only in the band y 800-940; nothing else
+// draws in the band, and the picture never draws text. window.render(t) draws one frame; it is deterministic (no Math.random).
+const W = 540, H = 960, TAU = Math.PI * 2, BAND = 800;
+const cv = document.getElementById('c'), g = cv.getContext('2d'); g.scale(2, 2);
+// 16:9 mode (?wide=1, owner 19 Nov 2026: "I want a real 16:9 video"): the same 540x960 scene space, extended sideways. The canvas is 1920x1080
+// and shows x XL..XR; every full-width fill, clip rect and edge path stretches to the new edges, so the world continues left and right.
+const WIDE = new URLSearchParams(location.search).get('wide') === '1', XO = WIDE ? 583.33 : 0, XL = -XO, XR = W + XO;
+if (WIDE) { cv.width = 1920; cv.height = 1080; const k = 1080 / 960; g.setTransform(k, 0, 0, k, XO * k, 0);
+  const fr = g.fillRect.bind(g), rc = g.rect.bind(g), cr = g.clearRect.bind(g), ext = (x, w) => (x <= 0 && x + w >= W - 0.5) ? [XL, XR - XL] : [x, w];
+  g.fillRect = (x, y, w, h) => { const [a, b] = ext(x, w); fr(a, y, b, h); }; g.rect = (x, y, w, h) => { const [a, b] = ext(x, w); rc(a, y, b, h); }; g.clearRect = (x, y, w, h) => { const [a, b] = ext(x, w); cr(a, y, b, h); }; }
+const C = { sky0: '#ff6a3a', sky1: '#c8141c', sky2: '#5a0614', sky3: '#12020a', ink: '#0a0206', ink2: '#16040a', rim: '#ff5a3a', eye: '#ffd23a', moon: '#ff3a2a', lit: '#ffb04a' };
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)), ez = (u) => { u = clamp(u); return u * u * (3 - 2 * u); }, seg = (t, a, b) => ez((t - a) / (b - a));
+const hash = (n) => { const x = Math.sin(n * 127.1) * 43758.5453; return x - Math.floor(x); };
+// ---------------------------------------------------------------- shared painting
+function sky(t, moon = { x: 400, y: 230, r: 70 }, o = {}) { // the full moon is always clear: pale disc, warm halo, nothing drawn over it by default
+  const rg = g.createRadialGradient(moon.x, moon.y, moon.r * 0.5, moon.x, moon.y, 760); rg.addColorStop(0, o.c0 || C.sky0); rg.addColorStop(0.3, o.c1 || C.sky1); rg.addColorStop(0.7, o.c2 || C.sky2); rg.addColorStop(1, o.c3 || C.sky3); g.fillStyle = rg; g.fillRect(0, 0, W, BAND);
+  if (o.noMoon) return; const halo = g.createRadialGradient(moon.x, moon.y, moon.r * 0.9, moon.x, moon.y, moon.r * 2.1); halo.addColorStop(0, 'rgba(255,200,150,0.55)'); halo.addColorStop(1, 'rgba(255,120,60,0)'); g.fillStyle = halo; g.fillRect(0, 0, W, BAND);
+  g.save(); g.shadowColor = '#ffd0a0'; g.shadowBlur = 50; const md = g.createRadialGradient(moon.x - moon.r * 0.3, moon.y - moon.r * 0.3, moon.r * 0.1, moon.x, moon.y, moon.r); md.addColorStop(0, '#fffaf0'); md.addColorStop(1, '#ffdcb0'); g.fillStyle = md; g.beginPath(); g.arc(moon.x, moon.y, moon.r, 0, TAU); g.fill(); g.restore();
+  g.fillStyle = 'rgba(214,150,110,0.32)'; [[-30, -18, 16], [18, 22, 12], [28, -26, 8], [-8, 30, 7], [-40, 18, 6]].forEach(([dx, dy, r]) => { g.beginPath(); g.arc(moon.x + dx * moon.r / 90, moon.y + dy * moon.r / 90, r * moon.r / 90, 0, TAU); g.fill(); }); }
+function cloud(x, y, s) { g.save(); g.fillStyle = 'rgba(18,2,10,0.75)'; g.beginPath(); [[0, 0, 1], [0.7, -0.25, 0.8], [1.35, 0.05, 0.7], [-0.6, 0.1, 0.65]].forEach(([dx, dy, r]) => { g.moveTo(x + dx * s + r * s * 0.6, y + dy * s); g.arc(x + dx * s, y + dy * s, r * s * 0.6, 0, TAU); }); g.fill(); g.restore(); }
+function path(d, fill, o = {}) { if (WIDE && /[ML]540 /.test(d)) d = d.replace(/([ML])0 /g, `$1${XL} `).replace(/([ML])540 /g, `$1${XR} `); const p = new Path2D(d); g.save(); if (o.shadow !== false) { g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowBlur = o.blur || 14; g.shadowOffsetX = o.dx || 5; g.shadowOffsetY = o.dy || 6; } g.fillStyle = fill; g.fill(p, o.rule || 'nonzero'); g.restore(); if (o.rim) { g.save(); g.clip(p); g.lineWidth = o.rimW || 6; g.strokeStyle = o.rim; g.globalAlpha = o.rimA || 0.6; g.translate(o.rimX == null ? -3 : o.rimX, -2); g.stroke(p); g.restore(); } return p; }
+function hills(y, col, amp, seed, par = 0) { g.save(); g.fillStyle = col; g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 16; g.shadowOffsetY = -4; g.beginPath(); g.moveTo(XL, BAND); for (let x = XL; x <= XR + 10; x += 10) g.lineTo(x, y - amp * (0.5 + 0.5 * Math.sin(x * 0.012 + seed + par)) - amp * 0.3 * Math.sin(x * 0.037 + seed * 2)); g.lineTo(XR, BAND); g.fill(); g.restore(); }
+function house(x, y, w, h, o = {}) { const roof = h * 0.55; path(`M${x} ${y} L${x} ${y - h} L${x + w / 2} ${y - h - roof} L${x + w} ${y - h} L${x + w} ${y} Z`, o.col || C.ink, { rim: o.rim, rimA: 0.35 });
+  if (o.chimney) path(`M${x + w * 0.7} ${y - h - roof * 0.4} L${x + w * 0.7} ${y - h - roof * 0.9} L${x + w * 0.82} ${y - h - roof * 0.9} L${x + w * 0.82} ${y - h - roof * 0.2} Z`, o.col || C.ink, { shadow: false });
+  (o.windows || []).forEach(([wx, wy, ww, wh, on]) => { g.save(); g.fillStyle = on ? C.lit : '#1a060c'; if (on) { g.shadowColor = C.lit; g.shadowBlur = 24; } g.fillRect(x + wx * w, y - h + wy * h, ww * w, wh * h); g.restore(); g.fillStyle = C.ink; g.fillRect(x + (wx + ww / 2) * w - 1, y - h + wy * h, 2, wh * h); }); }
+function torn() { g.save(); g.fillStyle = C.sky3; g.beginPath(); g.moveTo(XL, 0); for (let x = XL; x <= XR + 16; x += 16) g.lineTo(x, 14 + hash(x) * 12); g.lineTo(XR, 0); g.fill(); g.beginPath(); g.moveTo(XL, BAND); for (let x = XL; x <= XR + 16; x += 16) g.lineTo(x, BAND - 12 - hash(x + 9) * 12); g.lineTo(XR, BAND); g.fill(); g.restore(); }
+function finish(t, f) { // grain (moves per frame, seeded) and vignette over the picture only
+  g.save(); g.beginPath(); g.rect(0, 0, W, BAND); g.clip(); for (let i = 0; i < 1600; i++) { const a = hash(i + f * 7.13), b = hash(i * 3.7 + f * 1.91); g.fillStyle = (i % 2) ? 'rgba(255,220,200,0.05)' : 'rgba(0,0,0,0.08)'; g.fillRect(XL + a * (XR - XL), b * BAND, 1.5, 1.5); }
+  const vg = g.createRadialGradient(W / 2, BAND * 0.45, 200, W / 2, BAND * 0.45, WIDE ? 1000 : 560); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.65)'); g.fillStyle = vg; g.fillRect(0, 0, W, BAND); g.restore(); }
+// ---------------------------------------------------------------- captions (own band only, never over the picture)
+let TL = null; function caption(t) { g.save(); const bg = g.createLinearGradient(0, BAND, 0, H); bg.addColorStop(0, '#12020a'); bg.addColorStop(1, '#050103'); g.fillStyle = bg; g.fillRect(0, BAND, W, H - BAND);
+  const L = [...TL.lines].reverse().find((l) => t >= l.t0 - 0.05 && t <= l.t1 + 0.3); /* the newest line wins when lines touch */ if (L) { const words = L.say.split(' '), tot = words.reduce((a, w) => a + w.length + 1, 0); let acc = 0; const wt = L.words && L.words.length === words.length ? L.words.map((x) => x[1]) : words.map((w) => { const a = L.t0 + (L.t1 - L.t0) * acc / tot; acc += w.length + 1; return a; }); // exact word times when the voice has them
+    g.font = '800 27px Georgia, serif'; const rows = [[]]; let rw = 0; words.forEach((w, i) => { const ww = g.measureText(w + ' ').width; if (rw + ww > W - 60 && rows[rows.length - 1].length) { rows.push([]); rw = 0; } rows[rows.length - 1].push(i); rw += ww; });
+    const shown = rows.length > 2 ? rows.slice(Math.max(0, rows.findIndex((r) => r.includes(wt.filter((x) => x <= t).length - 1)) - 1), undefined).slice(0, 2) : rows;
+    shown.forEach((r, ri) => { const line = r.map((i) => words[i]).join(' '); let x = (W - g.measureText(line).width) / 2; const y = BAND + 52 + ri * 40 + (shown.length === 1 ? 20 : 0);
+      r.forEach((i) => { const on = t >= wt[i], cur = on && (i === words.length - 1 || t < wt[i + 1]); g.fillStyle = cur ? '#ffd23a' : on ? '#ffe8dc' : 'rgba(255,232,220,0.28)'; g.fillText(words[i], x, y); x += g.measureText(words[i] + ' ').width; }); }); }
+  g.restore(); }
+// the story's scenes live in stories/<id>/scene.js (window.SCENE(t)); characters in engine/rigs.js. Load: reel.html?s=<story folder>
+// hook card (owner 19 Nov 2026, "Zero View Jail" checklist): Shorts open on a moving picture with a 2-line hook at the top from frame 1,
+// the 2 key words (*marked*) in yellow and red; it fades out once the first line is spoken. Long-form (wide) has no hook card.
+function hookCard(t) { const hk = TL && TL.hook; if (!hk || WIDE) return; const end = Math.max(2.6, TL.lines[0].t1 + 0.3), a = 1 - clamp((t - end) / 0.4); if (a <= 0) return;
+  g.save(); g.globalAlpha = a; const bg = g.createLinearGradient(0, 0, 0, 230); bg.addColorStop(0, 'rgba(0,0,0,0.78)'); bg.addColorStop(0.7, 'rgba(0,0,0,0.45)'); bg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = bg; g.fillRect(0, 0, W, 230);
+  g.font = '900 38px Georgia, serif'; const fit = Math.min(1, (W - 60) / Math.max(...hk.map((l) => g.measureText(l.replace(/\*/g, '')).width))); g.font = `900 ${Math.floor(38 * fit)}px Georgia, serif`; g.textBaseline = 'alphabetic'; let k = 0; const HC = ['#ffd23a', '#ff3a3a'];
+  hk.forEach((line, i) => { const words = line.split(' '), sp = g.measureText(' ').width, wd = words.map((w) => g.measureText(w.replace(/\*/g, '')).width), tot = wd.reduce((x, y) => x + y, 0) + sp * (words.length - 1); let x = (W - tot) / 2; const y = 104 + i * 50;
+    words.forEach((w, j) => { const hot = w.startsWith('*'); g.fillStyle = hot ? HC[Math.min(k++, 1)] : '#ffffff'; g.shadowColor = 'rgba(0,0,0,0.9)'; g.shadowBlur = 10; g.lineWidth = 5; g.strokeStyle = 'rgba(0,0,0,0.85)'; const ww = w.replace(/\*/g, ''); g.strokeText(ww, x, y); g.fillText(ww, x, y); x += wd[j] + sp; }); });
+  g.restore(); }
+window.render = (t, f = 0) => { g.clearRect(0, 0, W, H); g.save(); g.beginPath(); g.rect(0, 0, W, BAND); g.clip(); window.SCENE(t); g.restore(); finish(t, f); hookCard(t); caption(t); };
+(() => { const sid = new URLSearchParams(location.search).get('s'); const add = (src, next) => { const el = document.createElement('script'); el.src = src; el.onload = next; document.body.appendChild(el); };
+  add('rigs.js', () => add(`../stories/${sid}/scene.js`, () => { window.LOADED = true; })); })();
+window.setTiming = (tl) => { TL = tl; window.READY = true; };
+</script></body></html>

@@ -1,0 +1,33 @@
+{
+ "title": "Why Prices End in .99",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "Every shop you've ever walked into has been tricking your brain, with one single cent. Once you see it, you can't unsee it."
+    },
+    {
+     "id": 2,
+     "spoken": "Three ninety-nine. Your brain reads a price from left to right."
+    },
+    {
+     "id": 3,
+     "spoken": "It sees the three first, and decides it's three-something, before it even reaches the ninety-nine."
+    },
+    {
+     "id": 4,
+     "spoken": "Scientists call it the left-digit effect. Shops use it everywhere."
+    },
+    {
+     "id": 5,
+     "spoken": "It even works on cars. Used cars sell for noticeably less, the moment the mileage ticks past a round number."
+    },
+    {
+     "id": 6,
+     "spoken": "One cent less feels like a whole dollar cheaper. It isn't. Round every price up before you decide. Does nine ninety-nine still feel cheaper than ten? Because every shop you've ever walked into..."
+    }
+   ]
+  }
+ ]
+}

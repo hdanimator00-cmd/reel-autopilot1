@@ -1,0 +1,4 @@
+// tb3d-061-wifi-password Thought Bubble 3D (k.tb template): Mom changed the Wi-Fi password 📶😤
+STORY((k) => k.tb({ hook: "MOM CHANGED THE\n*WI-FI* PASSWORD.", tag: 'SEND TO SOMEONE WITH A MESSY ROOM 👇', punch: { sky: '#7ad8ff' }, cast: { kid: { body: 'm', look: 'b' }, mom: { body: 'f', look: 'd' } },
+  sets: { liv: { type: 'living', at: { kid: [-0.7, 0.5, 0.5], mom: [0.7, 0.5, -0.5] }, props: [['sofa', 0, 0, -1.4, 0]] } }, shots: { hook: { set: 'liv', noBubble: true, cam: 'two' }, ask: { set: 'liv' }, clean: { set: 'liv', counter: ['ROOM CLEAN', (u) => Math.round(u * 100) + '%'] },
+  twist: { set: 'liv', boom: ['🔑', 0.5] } } }), { assets: [...(window.TB_ASSETS || []), 'mini/male-a', 'mini/male-b', 'mini/male-c', 'mini/male-d', 'mini/male-e', 'mini/male-f', 'mini/female-a', 'mini/female-b', 'mini/female-c', 'mini/female-d', 'mini/female-e', 'mini/female-f', 'humans/ual1'] });

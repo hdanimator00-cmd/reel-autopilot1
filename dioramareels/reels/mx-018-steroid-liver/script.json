@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Steroid pills go straight to your liver. Your liver starts picking out a coffin.",
+   "say": "Steroid pills go straight to your liver. Your liver starts picking out a coffin."
+  },
+  {
+   "shot": "promise",
+   "cap": "The last one on the list is the scary one.",
+   "say": "The last one on the list is the scary one."
+  },
+  {
+   "shot": "swallow",
+   "cap": "He swallows the pill. First stop for everything you swallow? The liver.",
+   "say": "He swallows the pill. First stop for everything you swallow? The liver."
+  },
+  {
+   "shot": "armour",
+   "cap": "Many steroid pills are built to survive the liver. That armour is exactly what hurts it.",
+   "say": "Many steroid pills are built to survive the liver. That armour is exactly what hurts it."
+  },
+  {
+   "shot": "jam",
+   "cap": "Bile can back up. Skin and eyes can turn yellow.",
+   "say": "Bile can back up. Skin and eyes can turn yellow."
+  },
+  {
+   "shot": "cysts",
+   "cap": "Blood-filled cysts can form inside the liver.",
+   "say": "Blood-filled cysts can form inside the liver."
+  },
+  {
+   "shot": "tumour",
+   "cap": "And long-term use is linked to liver tumours.",
+   "say": "And long-term use is linked to liver tumours."
+  },
+  {
+   "shot": "comment",
+   "cap": "Did you know this? Comment yes or no.",
+   "say": "Did you know this? Comment yes or no."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because steroid pills go straight to your liver.",
+   "say": "Because steroid pills go straight to your liver."
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "title": "Clause 14",
+ "tag": "FICTION",
+ "look": "slate",
+ "voice": "Carl (Cartesia ed82c17b-4704-4d34-be43-5d19065acdf1)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "text": "A billionaire's will leaves everything to whoever finds clause 14.",
+     "spoken": "A billionaire's will leaves everything to whoever finds clause fourteen.",
+     "hero": "doc: {'header': [['LAST WILL AND TESTAMENT', 120, 'serif'], ['AUGUSTUS WREN', 80",
+     "typed": "CLAUSE 14",
+     "show": [
+      {
+       "doc": {
+        "header": [
+         [
+          "LAST WILL AND TESTAMENT",
+          120,
+          "serif"
+         ],
+         [
+          "AUGUSTUS WREN",
+          80,
+          "mono"
+         ]
+        ],
+        "rows": 14
+       }
+      },
+      {
+       "stamp": "CLAUSE 14",
+       "word": "fourteen"
+      }
+     ],
+     "id": 1
+    },
+    {
+     "text": "The will only has 13.",
+     "spoken": "The will only has thirteen.",
+     "hero": "stamp: ONLY HAS 13",
+     "typed": "ONLY HAS 13",
+     "show": [
+      {
+       "stamp": "ONLY HAS 13",
+       "word": "thirteen",
+       "dy": 0.42
+      }
+     ],
+     "same": true,
+     "gap_after": 0.6,
+     "id": 2
+    }
+   ]
+  },
+  {
+   "take": "T02_the_hunt",
+   "lines": [
+    {
+     "text": "Augustus Wren left $4.2 billion.",
+     "spoken": "Augustus Wren left four point two billion dollars.",
+     "hero": "big: AUGUSTUS WREN",
+     "typed": "AUGUSTUS WREN",
+     "show": [
+      {
+       "big": "AUGUSTUS WREN",
+       "word": "Augustus",
+       "color": "white"
+      },
+      {
+       "count": 4200000000,
+       "prefix": "$",
+       "word": "four",
+       "color": "yellow",
+       "size": 520
+      }
+     ],
+     "id": 3
+    },
+    {
+     "text": "His three children tore the mansion apart. Behind paintings. Under floors.",
+     "spoken": "His three children tore the mansion apart. Behind paintings. Under floors.",
+     "hero": "card: {'title': 'TORE THE MANSION APART', 'lines': ['Behind paintings', 'Under f",
+     "typed": "",
+     "show": [
+      {
+       "card": {
+        "title": "TORE THE MANSION APART",
+        "lines": [
+         "Behind paintings",
+         "Under floors"
+        ]
+       },
+       "word": "mansion"
+      }
+     ],
+     "id": 4
+    },
+    {
+     "text": "They hired lawyers, then detectives, then a psychic.",
+     "spoken": "They hired lawyers, then detectives, then a psychic.",
+     "hero": "big: THEN A PSYCHIC",
+     "typed": "THEN A PSYCHIC",
+     "show": [
+      {
+       "big": "THEN A PSYCHIC",
+       "word": "psychic",
+       "color": "white"
+      }
+     ],
+     "id": 5
+    }
+   ]
+  },
+  {
+   "take": "T03_the_twist",
+   "lines": [
+    {
+     "text": "Nobody noticed the lawyer who read the will out loud.",
+     "spoken": "Nobody noticed the lawyer who read the will out loud.",
+     "hero": "stamp: THE LAWYER",
+     "typed": "THE LAWYER",
+     "show": [
+      {
+       "stamp": "THE LAWYER",
+       "word": "lawyer"
+      }
+     ],
+     "id": 6
+    },
+    {
+     "text": "He had stopped reading at clause 13.",
+     "spoken": "He had stopped reading at clause thirteen.",
+     "hero": "big: STOPPED READING",
+     "typed": "STOPPED READING",
+     "show": [
+      {
+       "big": "STOPPED READING",
+       "word": "stopped",
+       "color": "red"
+      }
+     ],
+     "same": true,
+     "id": 7
+    },
+    {
+     "text": "Clause 14 was printed on the back of the last page, in tiny letters.",
+     "spoken": "Clause fourteen was printed on the back of the last page, in tiny letters.",
+     "hero": "doc: {'header': [['14.', 140, 'serif']], 'rows': 6, 'sentence_row': 1, 'sentence",
+     "typed": "IN TINY LETTERS",
+     "show": [
+      {
+       "doc": {
+        "header": [
+         [
+          "14.",
+          140,
+          "serif"
+         ]
+        ],
+        "rows": 6,
+        "sentence_row": 1,
+        "sentence": "Everything I own goes to the first person who reads this clause.",
+        "mark": "the first person who reads this clause.",
+        "mark_word": "tiny"
+       },
+       "word": "back"
+      },
+      {
+       "stamp": "IN TINY LETTERS",
+       "word": "tiny",
+       "dy": 0.6
+      }
+     ],
+     "id": 8
+    }
+   ]
+  },
+  {
+   "take": "T04_close",
+   "lines": [
+    {
+     "text": "Two weeks later, the lawyer retired. To a private island.",
+     "spoken": "Two weeks later, the lawyer retired. To a private island.",
+     "hero": "stamp: THE LAWYER RETIRED",
+     "typed": "THE LAWYER RETIRED · A PRIVATE ISLAND",
+     "show": [
+      {
+       "stamp": "THE LAWYER RETIRED",
+       "word": "retired",
+       "color": "green"
+      },
+      {
+       "big": "A PRIVATE ISLAND",
+       "word": "island",
+       "color": "yellow"
+      }
+     ],
+     "id": 9
+    },
+    {
+     "text": "Always read the back of the page.",
+     "spoken": "Always read the back of the page.",
+     "hero": "big: READ THE BACK\nOF THE PAGE",
+     "typed": "READ THE BACK OF THE PAGE",
+     "show": [
+      {
+       "big": "READ THE BACK\nOF THE PAGE",
+       "word": "back",
+       "color": "white"
+      }
+     ],
+     "id": 10
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Fiction: every person, place and event is invented."
+ ],
+ "build": 4
+}

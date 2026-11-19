@@ -1,0 +1,77 @@
+name: Post Hanuman Chalisa reels (Instagram + YouTube)
+# The Hanuman Chalisa channel (owner 17 Nov 2026): parts in mythreels/chalisa_schedule.json order, 1 a day at 18:00 IST
+# (12:30 UTC), on Instagram and YouTube at the same moment, from their mythreel-<id> Releases.
+# Same poster as Lokvara (tools/myth_post.py with MYTH_CHANNEL=chalisa). Runs 4, 3 and 2 hours before each slot because
+# GitHub starts scheduled runs late. Does nothing until the IG_CHALISA_* and YT_CHALISA_* secrets exist.
+on:
+  schedule:
+    # 18:00 IST slot (12:30 UTC), the only slot: one post a day (owner, 17 Nov 2026)
+    - cron: '33 8 * * *'
+    - cron: '33 9 * * *'
+    - cron: '33 10 * * *'
+    - cron: '33 11 * * *'
+    # Monday: renew the Instagram token
+    - cron: '50 3 * * 1'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only show what would be posted (checks both sign-ins)'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: post-chalisa
+  cancel-in-progress: false
+
+jobs:
+  post:
+    if: github.event.schedule != '50 3 * * 1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install -q requests
+      - name: Post the Chalisa part that is due
+        env:
+          MYTH_CHANNEL: chalisa
+          IG_MYTH_ACCESS_TOKEN: ${{ secrets.IG_CHALISA_ACCESS_TOKEN }}
+          IG_MYTH_USER_ID: ${{ secrets.IG_CHALISA_USER_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CHALISA_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CHALISA_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_CHALISA_REFRESH_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$IG_MYTH_ACCESS_TOKEN" ] || [ -z "$YT_REFRESH_TOKEN" ]; then echo "Chalisa accounts not connected yet (IG_CHALISA_* / YT_CHALISA_* secrets); nothing to do."; exit 0; fi
+          git pull -q --rebase || true
+          python tools/myth_post.py ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '--dry-run' || '' }}
+      - name: Record it in mythreels/chalisa_posted.json
+        if: always()
+        run: |
+          git config user.name "chalisa-bot"; git config user.email "chalisa-bot@users.noreply.github.com"
+          git add mythreels/chalisa_posted.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Chalisa reel posted [skip ci]"
+            for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i * 5)); done
+          fi
+
+  refresh-token:
+    if: github.event.schedule == '50 3 * * 1'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Renew and store the Chalisa Instagram token
+        env:
+          TOKEN: ${{ secrets.IG_CHALISA_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          if [ -z "$TOKEN" ]; then echo "No IG_CHALISA_ACCESS_TOKEN yet; nothing to renew."; exit 0; fi
+          NEW=$(curl -sf "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${TOKEN}" | python3 -c "import sys,json; print(json.load(sys.stdin)['access_token'])")
+          echo "::add-mask::$NEW"
+          if [ -z "$GH_TOKEN" ]; then echo "::warning::Token renewed with Instagram but not saved: add a GH_PAT secret."; exit 0; fi
+          gh secret set IG_CHALISA_ACCESS_TOKEN --body "$NEW" --repo "$GITHUB_REPOSITORY"
+          echo "Token renewed and saved."

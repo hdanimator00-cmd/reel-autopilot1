@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Eat only protein for 30 days, and you can starve, with a full stomach.",
+   "say": "Eat only protein for thirty days, and you can starve, with a full stomach."
+  },
+  {
+   "shot": "promise",
+   "cap": "Explorers have a name for it. Stay for it.",
+   "say": "Explorers have a name for it. Stay for it."
+  },
+  {
+   "shot": "plan",
+   "cap": "Day 1. Chicken. Day 2. Chicken. Day 3. He is clucking.",
+   "say": "Day one. Chicken. Day two. Chicken. Day three. He is clucking."
+  },
+  {
+   "shot": "liver",
+   "cap": "Your liver can only turn so much protein into energy. Past that, it is overwhelmed.",
+   "say": "Your liver can only turn so much protein into energy. Past that, it is overwhelmed."
+  },
+  {
+   "shot": "starve",
+   "cap": "So with no fat and no carbs, you get hungry, weak and sick, even while eating all day.",
+   "say": "So with no fat and no carbs, you get hungry, weak and sick, even while eating all day."
+  },
+  {
+   "shot": "name",
+   "cap": "Old explorers living on lean rabbit meat had a name for it. Rabbit starvation.",
+   "say": "Old explorers living on lean rabbit meat had a name for it. Rabbit starvation."
+  },
+  {
+   "shot": "tip",
+   "cap": "Protein builds muscle. But it needs fats and carbs on the team.",
+   "say": "Protein builds muscle. But it needs fats and carbs on the team."
+  },
+  {
+   "shot": "comment",
+   "cap": "Could you eat only chicken for 30 days? Comment yes or no.",
+   "say": "Could you eat only chicken for thirty days? Comment yes or no."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because only protein for 30 days, and you can starve with a full stomach.",
+   "say": "Because only protein for thirty days, and you can starve with a full stomach."
+  }
+ ]
+}

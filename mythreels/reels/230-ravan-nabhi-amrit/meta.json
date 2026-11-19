@@ -1,0 +1,30 @@
+{
+ "title": "रावण की नाभि में अमृत क्यों था? 🏹 | ऐसा क्यों हुआ?",
+ "caption": "राम जी रावण के सिर काटते, और वो फिर उग आते। फिर विभीषण ने एक राज़ बताया। 🏹\nआपने कौन सी कथा सुनी है? 👇",
+ "hashtags": [
+  "ravan",
+  "ramayan",
+  "ram",
+  "hanuman",
+  "ramayana",
+  "hindumythology",
+  "sanatandharma",
+  "animation",
+  "hindi",
+  "reels"
+ ],
+ "first_comment": "जय श्री राम 🙏 लिखें",
+ "cover_t": 1.2,
+ "series": "ऐसा क्यों हुआ?",
+ "part": 2,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js"
+ ],
+ "sources": [
+  "Ramcharitmanas, Lanka Kand (heads and arms grow back; Vibhishana: नाभिकुंड पियूष बस याकें; Ram looses thirty-one arrows)",
+  "Different tellings give different origins for the amrit; told here as \"कथाएँ\""
+ ],
+ "standalone": true
+}

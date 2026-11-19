@@ -1,0 +1,37 @@
+{
+ "music": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "gain": -7,
+  "tail": 3
+ },
+ "sfx": [
+  {
+   "beat": "h1",
+   "word": "लाइव",
+   "prompt": "a TV news sting with war drums",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "b1",
+   "word": "दिव्य",
+   "prompt": "a divine shimmer",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "b4",
+   "word": "हम",
+   "prompt": "a deep dramatic hit",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "end",
+   "word": "गीता",
+   "prompt": "a calm conch and soft bells",
+   "dur": 2.2,
+   "gain": -8
+  }
+ ]
+}

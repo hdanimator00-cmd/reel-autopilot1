@@ -1,0 +1,33 @@
+{
+ "music-c750cd5631d3.mp3": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "music_length_ms": 43460,
+  "model_id": "music_v1",
+  "force_instrumental": true
+ },
+ "sfx-a3cce64292d4.mp3": {
+  "text": "loud war drums and an elephant trumpet",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-7ae233ea8149.mp3": {
+  "text": "a dramatic drum hit",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-5d45debd8768.mp3": {
+  "text": "a heroic horn and war drums swell",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-34571856925b.mp3": {
+  "text": "a giant falling, the ground shaking",
+  "duration_seconds": 2.0,
+  "prompt_influence": 0.5
+ },
+ "sfx-affbfc0ea191.mp3": {
+  "text": "a soft temple bell and a gentle rising chime",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ }
+}

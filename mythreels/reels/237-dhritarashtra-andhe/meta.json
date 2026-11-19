@@ -1,0 +1,29 @@
+{
+ "title": "धृतराष्ट्र अंधे क्यों पैदा हुए? 👁️ | ऐसा क्यों हुआ?",
+ "caption": "एक रानी ने डर से आँखें बंद कीं... और हस्तिनापुर का राजा अंधा पैदा हुआ। 👁️\nक्या आप ये जानते थे? 👇",
+ "hashtags": [
+  "mahabharat",
+  "krishna",
+  "arjun",
+  "pandav",
+  "kaurav",
+  "hindumythology",
+  "sanatandharma",
+  "animation",
+  "hindi",
+  "reels"
+ ],
+ "first_comment": "जय श्री कृष्ण 🙏 लिखें",
+ "cover_t": 1.2,
+ "series": "ऐसा क्यों हुआ?",
+ "part": 9,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js"
+ ],
+ "sources": [
+  "Mahabharata, Adi Parva (Vichitravirya dies childless; Satyavati calls Vyasa; Ambika shuts her eyes, Ambalika turns pale: Dhritarashtra born blind, Pandu pale)"
+ ],
+ "standalone": true
+}

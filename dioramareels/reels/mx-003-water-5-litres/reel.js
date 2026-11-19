@@ -1,0 +1,12 @@
+// mx-003-water-5-litres Musclyth (What Happens If… #1), kit mbright.js MX.reel template. Narrator only.
+MX.reel({ pal: 'ocean', shots: {
+  hook: [{ set: 'kitchen', who: [['hero', 'drink', 'happy', 0, -1.6, 0, 'bottle']], cam: 'mid', move: 'push', text: [['hook', 'DRINK 5 LITRES AT ONCE.\nYOUR BRAIN *SWELLS*.']] }, { set: 'stage', pal: 'ocean', organ: 'brain', text: [['hook', 'DRINK 5 LITRES AT ONCE.\nYOUR BRAIN *SWELLS*.']] }],
+  promise: { set: 'kitchen', who: [['skinny', 'shock', 'shock', -0.5, -1.6], ['woman', 'drink', 'happy', 0.5, -1.7, 0, 'bottle']], cam: 'wide', text: [['bounce', 'IT HAPPENS TO HEALTHY PEOPLE 😳', { c: 'red' }]] },
+  chug: [{ set: 'kitchen', who: [['hero', 'drink', 'happy', 0, -1.6, 0, 'bottle']], cam: 'close', text: [['counter', 'BOTTLES', [1, 2]]] }, { set: 'kitchen', who: [['hero', 'drink', 'disgust', 0, -1.6, 0, 'bottle']], cam: 'face', fx: 'sweat', text: [['counter', 'BOTTLES', [2, 5]]] }],
+  kidney: [{ set: 'stage', pal: 'ocean', organ: 'stomach', text: [['card', 'KIDNEYS: ~1 LITRE AN HOUR', { c: 'blue' }]] }, { set: 'stage', pal: 'ocean', gauge: [0.3, 1.0], text: [['slam', 'NOWHERE TO GO', { size: 76 }]] }],
+  salt: [{ set: 'stage', pal: 'teal', bars: [['NORMAL SALT', 1.0, 'cyan'], ['DILUTED', 0.45, 'red']], text: [['card', 'BLOOD SALT ↓', { c: 'red' }]] }, { set: 'stage', pal: 'teal', props: ['salt', 'bottle'], text: [['card', 'HYPONATREMIA', { c: 'dark' }]] }],
+  brain: [{ set: 'stage', pal: 'alarm', organ: 'brain', shake: 0.01, text: [['slam', 'BRAIN SWELLS', { size: 84 }]] }, { set: 'stage', pal: 'alarm', organ: 'brain', move: 'push', text: [['card', 'THE SKULL DOES NOT STRETCH', { c: 'red' }]] }],
+  signs: [{ set: 'kitchen', who: [['hero', 'facepalm', 'cry', 0, -1.6]], cam: 'mid', text: [['card', 'HEADACHE 🤕', { c: 'dark' }], ['card', 'CONFUSION 😵', { c: 'violet', at: 0.3 }], ['card', 'VOMITING 🤢', { c: 'green', at: 0.6 }]] }, { set: 'kitchen', who: [['hero', 'faint', 'dead', 0, -1.6]], cam: 'wide', text: [['slam', 'SEIZURES', { size: 80 }]] }],
+  tip: { set: 'park', who: [['hero', 'drink', 'happy', 0, -0.4, 0.3, 'bottle']], cam: 'mid', text: [['card', 'DRINK WHEN THIRSTY ✓', { c: 'green' }], ['tick', '']] },
+  comment: { set: 'kitchen', who: [['hero', 'slowclap', 'unimpressed', 0, -1.6]], cam: 'wide', text: [['yesno', 'DID YOU KNOW?']] },
+  loop: { set: 'kitchen', who: [['hero', 'drink', 'happy', 0, -1.6, 0, 'bottle']], cam: 'mid', move: 'pull', text: [['card', '5 LITRES AT ONCE…', { c: 'dark' }]] } } });

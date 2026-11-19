@@ -1,0 +1,89 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "WHY DOES YOUR TOAST|ALWAYS LAND *BUTTER",
+   "say": "Why does your toast always land butter"
+  },
+  {
+   "shot": "hook",
+   "cap": "*SIDE DOWN?",
+   "say": "side down?"
+  },
+  {
+   "shot": "fix",
+   "cap": "LET'S *FIX THAT.",
+   "say": "Let's fix that."
+  },
+  {
+   "shot": "b1",
+   "cap": "SO BUTTER *BOTH SIDES.",
+   "say": "So butter both sides."
+  },
+  {
+   "shot": "b1",
+   "cap": "NOW YOU *CAN'T HOLD IT.",
+   "say": "Now you can't even hold it."
+  },
+  {
+   "shot": "b2",
+   "cap": "SO *GLUE IT|TO THE PLATE.",
+   "say": "So glue it to the plate."
+  },
+  {
+   "shot": "b2",
+   "cap": "THE *PLATE BREAKS.",
+   "say": "The plate breaks instead."
+  },
+  {
+   "shot": "b3",
+   "cap": "SO GIVE IT A|TINY *PARACHUTE.",
+   "say": "So give it a tiny parachute."
+  },
+  {
+   "shot": "b3",
+   "cap": "IT FLOATS *UNDER|THE FRIDGE.",
+   "say": "It floats under the fridge."
+  },
+  {
+   "shot": "b4",
+   "cap": "SO EAT OVER A|*TRAMPOLINE.",
+   "say": "So eat over a trampoline."
+  },
+  {
+   "shot": "b4",
+   "cap": "IT BOUNCES INTO|YOUR *FACE.",
+   "say": "It bounces into your face."
+  },
+  {
+   "shot": "b5",
+   "cap": "SO BUILD A|*TALLER TABLE.",
+   "say": "So build a taller table."
+  },
+  {
+   "shot": "b5",
+   "cap": "NOW IT DOES A|*FULL FLIP.",
+   "say": "Now it does a full flip."
+  },
+  {
+   "shot": "b6",
+   "cap": "SO EAT IT|ON THE *FLOOR.",
+   "say": "So eat it on the floor."
+  },
+  {
+   "shot": "b6",
+   "cap": "YOUR *MUM WALKS IN.",
+   "say": "Your mum walks in."
+  },
+  {
+   "shot": "twist",
+   "cap": "FINALLY. *BUTTER|SIDE UP!",
+   "say": "Finally. Butter side up!"
+  },
+  {
+   "shot": "close",
+   "cap": "THE *DOG GOT IT.",
+   "say": "The dog got it."
+  }
+ ]
+}

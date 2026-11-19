@@ -1,0 +1,238 @@
+{
+ "title": "The Great Diamond Hoax",
+ "tag": "TRUE STORY",
+ "look": "slate",
+ "voice": "Carl (Cartesia ed82c17b-4704-4d34-be43-5d19065acdf1)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "text": "Two miners fooled Tiffany and the richest bankers in San Francisco, with one bag of diamonds.",
+     "spoken": "Two miners fooled Tiffany and the richest bankers in San Francisco, with one bag of diamonds.",
+     "hero": "big: ONE BAG OF\nDIAMONDS",
+     "typed": "ONE BAG OF DIAMONDS · FOOLED TIFFANY",
+     "show": [
+      {
+       "big": "ONE BAG OF\nDIAMONDS",
+       "color": "yellow"
+      },
+      {
+       "stamp": "FOOLED TIFFANY",
+       "word": "fooled"
+      }
+     ],
+     "id": 1
+    },
+    {
+     "text": "Every stone was real. The mine was not.",
+     "spoken": "Every stone was real. The mine was not.",
+     "hero": "stamp: THE MINE WAS NOT",
+     "typed": "THE MINE WAS NOT",
+     "show": [
+      {
+       "stamp": "THE MINE WAS NOT",
+       "word": "mine"
+      }
+     ],
+     "same": true,
+     "gap_after": 0.6,
+     "id": 2
+    }
+   ]
+  },
+  {
+   "take": "T02_the_bait",
+   "lines": [
+    {
+     "text": "San Francisco, 1872. Two cousins, Philip Arnold and John Slack, walked into a bank.",
+     "spoken": "San Francisco, eighteen seventy-two. Two cousins, Philip Arnold and John Slack, walked into a bank.",
+     "hero": "year: SAN FRANCISCO, 1872",
+     "typed": "SAN FRANCISCO, 1872",
+     "show": [
+      {
+       "year": "SAN FRANCISCO, 1872",
+       "word": "San"
+      },
+      {
+       "card": {
+        "title": "TWO COUSINS",
+        "lines": [
+         "Philip Arnold",
+         "John Slack"
+        ]
+       },
+       "word": "cousins"
+      }
+     ],
+     "id": 3
+    },
+    {
+     "text": "They left a bag of uncut diamonds and rubies, and said they had found a field of them out west.",
+     "spoken": "They left a bag of uncut diamonds and rubies, and said they had found a field of them out west.",
+     "hero": "stamp: A FIELD OF THEM",
+     "typed": "A FIELD OF THEM",
+     "show": [
+      {
+       "stamp": "A FIELD OF THEM",
+       "word": "field"
+      }
+     ],
+     "same": true,
+     "id": 4
+    },
+    {
+     "text": "The bankers sent the stones to New York, to Charles Tiffany himself.",
+     "spoken": "The bankers sent the stones to New York, to Charles Tiffany himself.",
+     "hero": "big: CHARLES TIFFANY",
+     "typed": "CHARLES TIFFANY",
+     "show": [
+      {
+       "big": "CHARLES TIFFANY",
+       "word": "Charles",
+       "color": "white"
+      }
+     ],
+     "id": 5
+    },
+    {
+     "text": "His appraiser valued a sample at $150,000.",
+     "spoken": "His appraiser valued a sample at one hundred and fifty thousand dollars.",
+     "hero": "count: 150000",
+     "typed": "",
+     "show": [
+      {
+       "count": 150000,
+       "prefix": "$",
+       "word": "hundred",
+       "caption": "A SAMPLE",
+       "color": "yellow"
+      }
+     ],
+     "same": true,
+     "id": 6
+    },
+    {
+     "text": "An expert visited the site, and found diamonds right in the dirt.",
+     "spoken": "An expert visited the site, and found diamonds right in the dirt.",
+     "hero": "stamp: RIGHT IN THE DIRT",
+     "typed": "RIGHT IN THE DIRT",
+     "show": [
+      {
+       "stamp": "RIGHT IN THE DIRT",
+       "word": "dirt",
+       "color": "green"
+      }
+     ],
+     "id": 7
+    },
+    {
+     "text": "The investors paid the cousins about $600,000 to buy them out.",
+     "spoken": "The investors paid the cousins about six hundred thousand dollars to buy them out.",
+     "hero": "count: 600000",
+     "typed": "",
+     "show": [
+      {
+       "count": 600000,
+       "prefix": "$",
+       "word": "six",
+       "caption": "TO BUY THEM OUT",
+       "color": "red"
+      }
+     ],
+     "id": 8
+    }
+   ]
+  },
+  {
+   "take": "T03_exposed",
+   "lines": [
+    {
+     "text": "Then a government geologist, Clarence King, found the field himself.",
+     "spoken": "Then a government geologist, Clarence King, found the field himself.",
+     "hero": "photo: P01",
+     "typed": "",
+     "show": [
+      {
+       "photo": "P01",
+       "word": "Clarence",
+       "label": "CLARENCE KING",
+       "label_word": "King"
+      }
+     ],
+     "id": 9
+    },
+    {
+     "text": "Diamonds sat on anthills. One stone even had cutting marks on it.",
+     "spoken": "Diamonds sat on anthills. One stone even had cutting marks on it.",
+     "hero": "stamp: CUTTING MARKS",
+     "typed": "CUTTING MARKS",
+     "show": [
+      {
+       "stamp": "CUTTING MARKS",
+       "word": "marks"
+      }
+     ],
+     "same": true,
+     "id": 10
+    },
+    {
+     "text": "The cousins had bought cheap gems in London and scattered them in the ground.",
+     "spoken": "The cousins had bought cheap gems in London and scattered them in the ground.",
+     "hero": "big: CHEAP GEMS\nIN LONDON",
+     "typed": "CHEAP GEMS IN LONDON",
+     "show": [
+      {
+       "big": "CHEAP GEMS\nIN LONDON",
+       "word": "cheap",
+       "color": "white"
+      }
+     ],
+     "id": 11
+    }
+   ]
+  },
+  {
+   "take": "T04_close",
+   "lines": [
+    {
+     "text": "Arnold went home to Kentucky, and opened a bank.",
+     "spoken": "Arnold went home to Kentucky, and opened a bank.",
+     "hero": "big: OPENED A BANK",
+     "typed": "OPENED A BANK",
+     "show": [
+      {
+       "big": "OPENED A BANK",
+       "word": "bank",
+       "color": "yellow"
+      }
+     ],
+     "id": 12
+    },
+    {
+     "text": "The richest men in California had been beaten by two prospectors.",
+     "spoken": "The richest men in California had been beaten by two prospectors.",
+     "hero": "stamp: TWO PROSPECTORS",
+     "typed": "TWO PROSPECTORS",
+     "show": [
+      {
+       "stamp": "TWO PROSPECTORS",
+       "word": "prospectors"
+      }
+     ],
+     "same": true,
+     "id": 13
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Philip Arnold and John Slack, Kentucky cousins, deposited uncut stones at a San Francisco bank in 1872 and claimed a diamond field (Smithsonian).",
+  "Stones were shown to Charles Lewis Tiffany; his appraiser valued a sample at about $150,000 (Smithsonian; Harpending).",
+  "Mining engineer Henry Janin visited the salted site and endorsed it (Smithsonian).",
+  "Investors (William Ralston and others) paid the cousins about $600,000-$660,000 in total (Smithsonian).",
+  "Clarence King of the Fortieth Parallel Survey found the site in Nov 1872: stones on anthills, one with lapidary cuts; exposed as salted (USGS history).",
+  "The gems had been bought in London (and Amsterdam); Arnold returned to Kentucky, settled a suit, and became a banker (Smithsonian)."
+ ],
+ "build": 4
+}

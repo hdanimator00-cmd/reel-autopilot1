@@ -1,0 +1,39 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "He lived in an airport for 18 years.",
+   "say": "He lived in an airport for eighteen years."
+  },
+  {
+   "shot": "who",
+   "cap": "Mehran Karimi Nasseri lost his refugee papers. In 1988 he landed in Paris, and could not leave.",
+   "say": "Mehran Karimi Nasseri lost his refugee papers. In nineteen eighty eight he landed in Paris, and could not leave."
+  },
+  {
+   "shot": "life",
+   "cap": "He slept on a red bench in Terminal One. He washed in the toilets, and wrote his diary every day.",
+   "say": "He slept on a red bench in Terminal One. He washed in the toilets, and wrote his diary every day."
+  },
+  {
+   "shot": "film",
+   "cap": "His story inspired a Hollywood film, The Terminal.",
+   "say": "His story inspired a Hollywood film, The Terminal."
+  },
+  {
+   "shot": "leave",
+   "cap": "In 2006 he got sick, and finally left.",
+   "say": "In two thousand six he got sick, and finally left."
+  },
+  {
+   "shot": "twist",
+   "cap": "16 years later, he came back to the same airport. And died there.",
+   "say": "Sixteen years later, he came back to the same airport. And died there."
+  },
+  {
+   "shot": "cta",
+   "cap": "Send this to someone who is always at the airport.",
+   "say": "Send this to someone who is always at the airport."
+  }
+ ]
+}

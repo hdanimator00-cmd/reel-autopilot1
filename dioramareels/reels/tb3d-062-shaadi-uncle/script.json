@@ -1,0 +1,56 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Beta, when is your turn?",
+   "say": "Beta, when is your turn?",
+   "who": "uncle",
+   "bubble": "BETA, WHEN IS YOUR TURN? 😏"
+  },
+  {
+   "shot": "hook",
+   "cap": "Every wedding. Every single wedding.",
+   "say": "Every wedding. Every single wedding.",
+   "who": "riya",
+   "bubble": "EVERY. SINGLE. WEDDING. 🙄",
+   "think": true
+  },
+  {
+   "shot": "again",
+   "cap": "Next year, okay? We want to eat at your wedding!",
+   "say": "Next year, okay? We want to eat at your wedding!",
+   "who": "uncle",
+   "bubble": "NEXT YEAR! WE WANT TO EAT! 🍛"
+  },
+  {
+   "shot": "plan",
+   "cap": "Okay. Revenge.",
+   "say": "Okay. Revenge.",
+   "who": "riya",
+   "bubble": "OKAY. REVENGE. 😈",
+   "think": true
+  },
+  {
+   "shot": "twist",
+   "cap": "Uncle, at the next funeral, I'll ask you the same thing.",
+   "say": "Uncle, at the next funeral, I'll ask you the same thing.",
+   "who": "riya",
+   "bubble": "AT THE NEXT FUNERAL… YOUR TURN? ⚰️"
+  },
+  {
+   "shot": "twist",
+   "cap": "Hmm.",
+   "say": "Hmm.",
+   "who": "uncle",
+   "bubble": "…😶"
+  },
+  {
+   "shot": "twist",
+   "cap": "He has not asked me since.",
+   "say": "He has not asked me since.",
+   "who": "riya",
+   "bubble": "HE HAS NOT ASKED SINCE. 😌",
+   "think": true
+  }
+ ]
+}

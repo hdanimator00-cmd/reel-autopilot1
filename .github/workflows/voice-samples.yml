@@ -1,0 +1,27 @@
+name: Voice samples
+# Makes voice samples for the owner to choose from (never posts anything). Runs when a samples/*.json file is pushed.
+on:
+  push:
+    paths: ['samples/*.json']
+  workflow_dispatch:
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: sudo apt-get install -y -q ffmpeg >/dev/null && pip install -q requests
+      - env:
+          CARTESIA_API_KEY: ${{ secrets.CARTESIA_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for f in $(git diff --name-only HEAD~1 HEAD -- 'samples/*.json' 2>/dev/null || ls samples/*.json); do
+            n=$(basename "$f" .json)
+            python tools/voice_samples.py "$f"
+            gh release delete "voice-samples-$n" --yes --cleanup-tag >/dev/null 2>&1 || true
+            gh release create "voice-samples-$n" out/samples/$n/*.mp3 out/samples/$n/list.json --title "voice samples $n" --notes "Voice samples for the owner. Not posted anywhere."
+          done

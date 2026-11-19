@@ -1,0 +1,38 @@
+{
+ "grade": "bw",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Pierpont Morgan, photographed by Edward Steichen, 1903",
+   "kind": "photo",
+   "commons": "File:Edward Steichen - Photographic portrait of Pierpont Morgan (1837-1913).jpg",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.75
+   ],
+   "file": "P01_Edward_Steichen_Photographic_portrait_of_Pierpon.jpg",
+   "credit": "Edward Steichen",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Edward_Steichen_-_Photographic_portrait_of_Pierpont_Morgan_(1837-1913).jpg",
+   "license_url": "",
+   "date": "1903",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "The Morgan Library, East 36th Street, New York (2011)",
+   "kind": "photo",
+   "commons": "File:The Pierpont Morgan Library & Museum, East 36th St. in Murray Hill, NYC (2011).jpg",
+   "file": "P02_The_Pierpont_Morgan_Library_Museum_East_36th_St_.jpg",
+   "credit": "(vincent desjardins) from Paris, France",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Pierpont_Morgan_Library_%26_Museum,_East_36th_St._in_Murray_Hill,_NYC_(2011).jpg",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011-01-29 19:40",
+   "license_ok": true
+  }
+ ],
+ "recreations": []
+}

@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "One Monday, Nvidia lost about 190 billion dollars. In one day.",
+   "say": "One Monday, Nvidia lost about a hundred and ninety billion dollars. In one day."
+  },
+  {
+   "shot": "promise",
+   "cap": "Jensen's Downfall. Part 5. The money.",
+   "say": "Jensen's Downfall. Part five. The money."
+  },
+  {
+   "shot": "drop",
+   "cap": "On November 9th, the stock fell more than 4 percent, to about 179 dollars. A quarter below its record.",
+   "say": "On November 9th, the stock fell more than 4 percent, to about 179 dollars. A quarter below its record."
+  },
+  {
+   "shot": "compare",
+   "cap": "190 billion dollars. Split it between every person on Earth, and each one gets about 23 dollars. Gone before dinner.",
+   "say": "190 billion dollars. Split it between every person on Earth, and each one gets about 23 dollars. Gone before dinner."
+  },
+  {
+   "shot": "lawyers",
+   "cap": "The same day, an investor sued. When the money disappears, the lawyers appear.",
+   "say": "The same day, an investor sued. When the money disappears, the lawyers appear."
+  },
+  {
+   "shot": "suit",
+   "cap": "The lawsuit claims Nvidia and Jensen hid a big risk from investors. It covers people who bought shares in the year before the news.",
+   "say": "The lawsuit claims Nvidia and Jensen hid a big risk from investors. It covers people who bought shares in the year before the news."
+  },
+  {
+   "shot": "second",
+   "cap": "The next day, the chip smuggling report came out. The stock fell again. Every gain of 2026, gone.",
+   "say": "The next day, the chip smuggling report came out. The stock fell again. Every gain of 2026, gone."
+  },
+  {
+   "shot": "bagholder",
+   "cap": "Somewhere, a man who bought at the top still calls it a long term investment. Very long. Maybe his grandkids' problem.",
+   "say": "Somewhere, a man who bought at the top still calls it a long term investment. Very long. Maybe his grandkids' problem."
+  },
+  {
+   "shot": "cliff",
+   "cap": "Two days later, the board made its decision. Part 6 is next.",
+   "say": "Two days later, the board made its decision. Part six is next."
+  }
+ ]
+}

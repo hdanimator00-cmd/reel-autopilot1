@@ -1,0 +1,50 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Wait. We had these biscuits the whole time?",
+   "say": "Wait. We had these biscuits the whole time?",
+   "who": "kid",
+   "bubble": "WE HAD THESE THE WHOLE TIME?! 🍪",
+   "think": true
+  },
+  {
+   "shot": "serve",
+   "cap": "Please, have more. Have more!",
+   "say": "Please, have more. Have more!",
+   "who": "mom",
+   "bubble": "HAVE MORE! HAVE MORE! 🍪"
+  },
+  {
+   "shot": "serve",
+   "cap": "One. Just one.",
+   "say": "One. Just one.",
+   "who": "kid",
+   "bubble": "JUST ONE… 🥺"
+  },
+  {
+   "shot": "serve",
+   "cap": "Those are for guests.",
+   "say": "Those are for guests.",
+   "who": "mom",
+   "bubble": "THOSE ARE FOR GUESTS. 👁️",
+   "think": true,
+   "emotion": "angry"
+  },
+  {
+   "shot": "twist",
+   "cap": "No no, I'm on a diet.",
+   "say": "No no, I'm on a diet.",
+   "who": "aunty",
+   "bubble": "NO NO, I'M ON A DIET. 🙅‍♀️"
+  },
+  {
+   "shot": "twist",
+   "cap": "They went back in the box. Until the next guests. In six months.",
+   "say": "They went back in the box. Until the next guests. In six months.",
+   "who": "kid",
+   "bubble": "BACK IN THE BOX. 6 MONTHS. 📦💀",
+   "think": true
+  }
+ ]
+}

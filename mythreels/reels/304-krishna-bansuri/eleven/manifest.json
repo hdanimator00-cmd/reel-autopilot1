@@ -1,0 +1,28 @@
+{
+ "music-52bcb5fdf9ce.mp3": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "music_length_ms": 34300,
+  "model_id": "music_v1",
+  "force_instrumental": true
+ },
+ "sfx-5aabcb764923.mp3": {
+  "text": "a soft solo bansuri melody",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-5f569d60c2d2.mp3": {
+  "text": "cow bells and a village evening",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-f2de29c38b52.mp3": {
+  "text": "a gentle lullaby hum on flute",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-651d595bcfe3.mp3": {
+  "text": "a nostalgic emotional flute swell",
+  "duration_seconds": 2.2,
+  "prompt_influence": 0.5
+ }
+}

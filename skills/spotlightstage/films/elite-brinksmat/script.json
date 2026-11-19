@@ -1,0 +1,33 @@
+{
+ "title": "The Gold Robbery",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "Robbers came for three million pounds in cash. They found twenty-six million in gold."
+    },
+    {
+     "id": 2,
+     "spoken": "London, 1983. A warehouse near Heathrow airport. An inside man, a security guard, lets six robbers in."
+    },
+    {
+     "id": 3,
+     "spoken": "The vault has no cash. Just gold bars. Nearly seven thousand of them. Three tonnes."
+    },
+    {
+     "id": 4,
+     "spoken": "They load it all into a van, and drive away with the biggest robbery in British history at the time."
+    },
+    {
+     "id": 5,
+     "spoken": "The gold was melted down and sold back into the market. Most of it has never been found."
+    },
+    {
+     "id": 6,
+     "spoken": "Send this to someone who always wants more."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "music-e1b133abbdbe.mp3": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "music_length_ms": 37020,
+  "model_id": "music_v1",
+  "force_instrumental": true
+ },
+ "sfx-ee2f11ce99d2.mp3": {
+  "text": "cold mountain wind",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-377000879933.mp3": {
+  "text": "a divine reveal shimmer and gong",
+  "duration_seconds": 2.0,
+  "prompt_influence": 0.5
+ },
+ "sfx-b3e1b47ef5be.mp3": {
+  "text": "a soft dog whine and a warm flute",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-0f62a09da1d7.mp3": {
+  "text": "an emotional uplifting swell",
+  "duration_seconds": 2.2,
+  "prompt_influence": 0.5
+ }
+}

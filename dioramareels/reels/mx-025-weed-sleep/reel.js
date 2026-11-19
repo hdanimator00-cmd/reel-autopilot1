@@ -1,0 +1,11 @@
+// mx-025-weed-sleep Musclyth (Your Body on Drugs #6), kit mbright.js MX.reel template. Narrator only.
+MX.reel({ pal: 'lime', shots: {
+  hook: [{ set: 'apartment', who: [['you', 'sit', 'sleep', 0.4, -2.2]], cam: 'mid', move: 'push', fx: 'smoke', text: [['hook', 'WEED KNOCKS YOU OUT.\nTHEN STEALS YOUR *DREAMS*.']] }, { set: 'stage', pal: 'lime', organ: 'brain', text: [['hook', 'WEED KNOCKS YOU OUT.\nTHEN STEALS YOUR *DREAMS*.']] }],
+  promise: { set: 'bedroom', who: [['you', 'sit', 'shock', 0.4, -1.6]], cam: 'mid', text: [['bounce', 'WHEN YOU STOP… 👀', { c: 'green' }]] },
+  night: [{ set: 'apartment', who: [['you', 'sit', 'happy', 0.4, -2.2]], cam: 'wide', fx: 'smoke', text: [['card', 'SOFA SINK 🛋️', { c: 'dark' }]] }, { set: 'apartment', who: [['you', 'sleep', 'sleep', 0.4, -2.3]], cam: 'top', text: [['card', 'ASLEEP BEFORE THE MOVIE 😴', { c: 'violet' }]] }],
+  stages: [{ set: 'stage', pal: 'violet', bars: [['LIGHT', 0.5, 'cyan'], ['DEEP', 0.4, 'violet'], ['REM', 0.3, 'gold']], text: [['card', 'SLEEP STAGES', { c: 'dark' }]] }, { set: 'stage', pal: 'violet', organ: 'brain', text: [['card', 'REM: MEMORY + MOOD 🧠', { c: 'gold' }]] }],
+  steal: [{ set: 'stage', pal: 'alarm', bars: [['NO THC', 0.3, 'gold'], ['THC', 0.12, 'red']], text: [['card', 'REM SLEEP ↓', { c: 'red' }]] }, { set: 'bedroom', who: [['you', 'sleep', 'sleep', 0.4]], cam: 'top', text: [['slam', 'NIGHT SHIFT MISSED', { size: 64 }]] }],
+  stop: [{ set: 'bedroom', who: [['you', 'sleep', 'sleep', 0.4], ['ghost', 'wave', 'happy', -0.8, -1.2]], cam: 'wide', text: [['slam', 'REM FLOOD 🌊', { size: 90, c: '#9a6aff' }]] }, { set: 'bedroom', who: [['you', 'shiver', 'nervous', 0.4, -1.4]], cam: 'close', shake: 0.02, text: [['card', 'VIVID · WEIRD · SCARY', { c: 'violet' }]] }],
+  gains: { set: 'gym', who: [['you', 'tired', 'tired']], cam: 'mid', text: [['card', 'WORSE RECOVERY', { c: 'red' }], ['card', 'WORSE TRAINING', { c: 'dark', at: 0.4 }]] },
+  comment: { set: 'apartment', who: [['you', 'shrug', 'sideeye', 0, -1.6]], cam: 'wide', text: [['yesno', 'STOPPED DREAMING?']] },
+  loop: { set: 'apartment', who: [['you', 'sit', 'sleep', 0.4, -2.2]], cam: 'mid', move: 'pull', text: [['card', 'IT STEALS YOUR DREAMS…', { c: 'dark' }]] } } });

@@ -1,0 +1,11 @@
+// mx-007-no-sleep-3-days Musclyth (What Happens If… #2), kit mbright.js MX.reel template. Narrator only.
+MX.reel({ pal: 'violet', shots: {
+  hook: [{ set: 'bedroom', who: [['hero', 'tired', 'tired', 0.4, -0.6]], cam: 'mid', move: 'push', text: [['hook', "DAY 3 WITHOUT SLEEP:\nYOU'RE *HALLUCINATING*."]] }, { set: 'bedroom', who: [['hero', 'shiver', 'nervous', 0.4, -0.6], ['ghost', 'wave', 'happy', -0.6, -1.4]], cam: 'wide', text: [['hook', "DAY 3 WITHOUT SLEEP:\nYOU'RE *HALLUCINATING*."]] }],
+  promise: { set: 'bedroom', who: [['hero', 'idle', 'shock', 0.4, -0.6]], cam: 'close', text: [['bounce', 'DAY 3 GETS WEIRD 👀', { c: 'violet' }]] },
+  day1: [{ set: 'office', who: [['hero', 'sit', 'tired', 0.95, -0.4, -1.4]], cam: 'mid', text: [['counter', 'HOURS AWAKE', [16, 24]]] }, { set: 'stage', pal: 'gold', bars: [['RESTED', 1.0, 'green'], ['24 H AWAKE', 0.6, 'red']], text: [['card', 'REACTIONS LIKE A DRUNK DRIVER 🍺', { c: 'red' }]] }],
+  day2: [{ set: 'office', who: [['hero', 'sit', 'sleep', 0.95, -0.4, -1.4]], cam: 'close', text: [['counter', 'HOURS AWAKE', [24, 48]]] }, { set: 'stage', pal: 'violet', organ: 'brain', text: [['card', 'MICRO-SLEEPS: SECONDS AT A TIME', { c: 'violet' }]] }],
+  day3: [{ set: 'apartment', who: [['hero', 'shiver', 'nervous', 0, -1.6], ['ghost', 'wave', 'happy', 0.8, -2.4]], cam: 'wide', text: [['counter', 'HOURS AWAKE', [48, 72]]] }, { set: 'apartment', who: [['hero', 'headshake', 'confused', 0, -1.6]], cam: 'close', shake: 0.02, text: [['slam', '"NOBODY CALLED YOU"', { size: 70, c: '#9a6aff' }]] }],
+  gains: [{ set: 'inside', text: [['card', 'LESS REPAIR 🔧', { c: 'red' }]] }, { set: 'stage', pal: 'alarm', gauge: [0.3, 0.9], text: [['card', 'STRESS HORMONE ↑', { c: 'red' }]] }],
+  tip: { set: 'bedroom', who: [['hero', 'sleep', 'sleep', 0.4]], cam: 'top', text: [['card', '7-9 HOURS 😴', { c: 'blue' }], ['card', 'CHEAPEST SUPPLEMENT ✓', { c: 'green', at: 0.4 }]] },
+  comment: { set: 'bedroom', who: [['hero', 'point', 'smirk', 0.4, -0.6]], cam: 'wide', text: [['big', 'LONGEST AWAKE?', { y: 230 }], ['card', 'COMMENT THE NUMBER 👇', { c: 'dark', y: 1000 }]] },
+  loop: { set: 'bedroom', who: [['hero', 'tired', 'tired', 0.4, -0.6]], cam: 'mid', move: 'pull', text: [['card', 'DAY 3…', { c: 'dark' }]] } } });

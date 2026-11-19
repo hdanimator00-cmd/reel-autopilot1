@@ -1,0 +1,51 @@
+{
+ "music": {
+  "prompt": "Indian mythological cinematic underscore, sorrowful and intimate: solo bansuri over tanpura drone, soft tabla, low strings, swelling shehnai at the river farewell, no vocals",
+  "gain": -7,
+  "tail": 3
+ },
+ "sfx": [
+  {
+   "beat": "h1",
+   "word": "नदी",
+   "prompt": "gentle night river water flowing",
+   "dur": 2.5,
+   "gain": -8
+  },
+  {
+   "beat": "b3",
+   "word": "सूर्य",
+   "prompt": "divine rising brass swell with bright light",
+   "dur": 2,
+   "gain": -5
+  },
+  {
+   "beat": "b4",
+   "word": "आ",
+   "prompt": "soft newborn cry with a warm golden chime",
+   "dur": 1.5,
+   "gain": -6
+  },
+  {
+   "beat": "b6",
+   "word": "सीने",
+   "prompt": "a mother's soft breath and a quiet sob",
+   "dur": 2,
+   "gain": -9
+  },
+  {
+   "beat": "b7",
+   "word": "छोड़",
+   "prompt": "wooden box sliding gently into water",
+   "dur": 1.5,
+   "gain": -6
+  },
+  {
+   "beat": "nx",
+   "word": "नदी",
+   "prompt": "distant flute note fading over water",
+   "dur": 2,
+   "gain": -8
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "title": "कलियुग की एक घड़ी है, जो आज भी चल रही है ⏳ | अनसुनी कथा",
+ "caption": "उस दोस्त को भेजिए जो कभी झूठ नहीं बोलता 😄⏳",
+ "hashtags": [
+  "hindumythology",
+  "sanatandharma",
+  "theory",
+  "mythology",
+  "animation",
+  "hindi",
+  "reels",
+  "kahani",
+  "bhakti",
+  "facts",
+  "kaliyug"
+ ],
+ "first_comment": "आज एक सच बोला? ✅ लिखिए",
+ "cover_t": 1.2,
+ "series": "अनसुनी कथा",
+ "part": 3,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js"
+ ],
+ "sources": [
+  "Puranic tradition: Kali Yuga lasts 432,000 years",
+  "The clock is our own invented theory, labelled as such"
+ ],
+ "standalone": true
+}

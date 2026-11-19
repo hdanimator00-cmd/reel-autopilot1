@@ -1,0 +1,40 @@
+{
+ "kind": "fiction",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Rules for the night shift at the petrol station. Rule one: never answer the knock at three thirteen.",
+   "say": "Rules for the night shift at the petrol station. Rule one: never answer the knock at three thirteen."
+  },
+  {
+   "shot": "rule2",
+   "cap": "Rule two: if a customer has no shadow, give them whatever they want. Don't charge them.",
+   "say": "Rule two: if a customer has no shadow, give them whatever they want. Don't charge them."
+  },
+  {
+   "shot": "rule3",
+   "cap": "Rule three: the man in the yellow coat is not a customer. Do not let him see you.",
+   "say": "Rule three: the man in the yellow coat is not a customer. Do not let him see you."
+  },
+  {
+   "shot": "night",
+   "cap": "Tonight a woman comes in. No shadow. She wants the cigarettes. You give them to her.",
+   "say": "Tonight a woman comes in. No shadow. She wants the cigarettes. You give them to her."
+  },
+  {
+   "shot": "knock",
+   "cap": "Three thirteen. Knock knock. It's the man in the yellow coat. He's already inside.",
+   "say": "Three thirteen. Knock knock. It's the man in the yellow coat. He's already inside."
+  },
+  {
+   "shot": "twist",
+   "cap": "He leans in and whispers: you missed rule four. Rule four: there is no night shift. You died here.",
+   "say": "He leans in and whispers: you missed rule four. Rule four: there is no night shift. You died here."
+  },
+  {
+   "shot": "outro",
+   "cap": "Follow for more rules.",
+   "say": "Follow for more rules."
+  }
+ ]
+}

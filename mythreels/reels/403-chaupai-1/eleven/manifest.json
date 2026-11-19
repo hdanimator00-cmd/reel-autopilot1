@@ -1,0 +1,19 @@
+{
+ "music-3d36d130c2f5.mp3": {
+  "prompt": "very soft calm devotional background: gentle tanpura drone and a slow quiet bansuri, no drums, no vocals, peaceful",
+  "music_length_ms": 47480,
+  "model_id": "music_v1",
+  "force_instrumental": true
+ },
+ "sfx-925f4e08365a.mp3": {
+  "text": "one soft distant temple bell",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "music-5f78773f98db.mp3": {
+  "prompt": "very soft calm devotional background: gentle tanpura drone and a slow quiet bansuri, no drums, no vocals, peaceful",
+  "music_length_ms": 47720,
+  "model_id": "music_v1",
+  "force_instrumental": true
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "He survived both atomic bombs.",
+   "say": "He survived both atomic bombs."
+  },
+  {
+   "shot": "first",
+   "cap": "6 August 1945. Tsutomu Yamaguchi was in Hiroshima for work, when the first bomb fell.",
+   "say": "August sixth, nineteen forty five. Tsutomu Yamaguchi was in Hiroshima for work, when the first bomb fell."
+  },
+  {
+   "shot": "hurt",
+   "cap": "Burned and half deaf, he took a train home. To Nagasaki.",
+   "say": "Burned and half deaf, he took a train home. To Nagasaki."
+  },
+  {
+   "shot": "second",
+   "cap": "3 days later, he was telling his boss about the bomb. Then, the same white flash.",
+   "say": "Three days later, he was telling his boss about the bomb. Then, the same white flash."
+  },
+  {
+   "shot": "again",
+   "cap": "He survived that too.",
+   "say": "He survived that too."
+  },
+  {
+   "shot": "twist",
+   "cap": "He lived to 93. And spent his life telling the world: never again.",
+   "say": "He lived to ninety three. And spent his life telling the world: never again."
+  },
+  {
+   "shot": "cta",
+   "cap": "Send this to the luckiest person you know.",
+   "say": "Send this to the luckiest person you know."
+  }
+ ]
+}

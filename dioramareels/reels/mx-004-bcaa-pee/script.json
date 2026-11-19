@@ -1,0 +1,54 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "BCAAs. The most expensive way to flavour your pee.",
+   "say": "BCAAs. The most expensive way to flavour your pee."
+  },
+  {
+   "shot": "promise",
+   "cap": "And the last part will make you check your cupboard.",
+   "say": "And the last part will make you check your cupboard."
+  },
+  {
+   "shot": "buy",
+   "cap": "He pays 40 dollars a tub. Sips it all day. Feels like a scientist.",
+   "say": "He pays forty dollars a tub. Sips it all day. Feels like a scientist."
+  },
+  {
+   "shot": "nine",
+   "cap": "But muscle needs all 9 essential amino acids. BCAAs are only 3 of them.",
+   "say": "But muscle needs all nine essential amino acids. BCAAs are only three of them."
+  },
+  {
+   "shot": "brick",
+   "cap": "Building a wall with 3 kinds of brick. The wall does not get built.",
+   "say": "Building a wall with three kinds of brick. The wall does not get built."
+  },
+  {
+   "shot": "food",
+   "cap": "If you already eat enough protein, studies show BCAAs add almost nothing.",
+   "say": "If you already eat enough protein, studies show BCAAs add almost nothing."
+  },
+  {
+   "shot": "pee",
+   "cap": "Your body burns the extras, and the leftovers leave the way all expensive things leave.",
+   "say": "Your body burns the extras, and the leftovers leave the way all expensive things leave."
+  },
+  {
+   "shot": "tip",
+   "cap": "Spend the money on food, or plain whey. It has all 9.",
+   "say": "Spend the money on food, or plain whey. It has all nine."
+  },
+  {
+   "shot": "comment",
+   "cap": "Still buying BCAAs? Comment yes or no.",
+   "say": "Still buying BCAAs? Comment yes or no."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because BCAAs are the most expensive way to flavour your pee.",
+   "say": "Because BCAAs are the most expensive way to flavour your pee."
+  }
+ ]
+}

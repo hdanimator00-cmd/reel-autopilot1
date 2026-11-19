@@ -1,0 +1,61 @@
+{
+ "music-680c847e657a.mp3": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "music_length_ms": 43580,
+  "model_id": "music_v1",
+  "force_instrumental": true
+ },
+ "sfx-d35e65aaead8.mp3": {
+  "text": "a temple bell and a soft conch",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-8e80ffe7b3bb.mp3": {
+  "text": "a calm tanpura drone with soft bells",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-6a08abffc7fe.mp3": {
+  "text": "a magical shimmer, glass being polished",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-c0bb45210434.mp3": {
+  "text": "a divine swelling choir-free shehnai",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-5827fe844e61.mp3": {
+  "text": "devotional uplifting swell with bells and dhol",
+  "duration_seconds": 2.2,
+  "prompt_influence": 0.5
+ },
+ "sfx-6c583edf15d1.mp3": {
+  "text": "a bright temple bell",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "music-163ed0d0b0fb.mp3": {
+  "prompt": "very soft calm devotional background: gentle tanpura drone and a slow quiet bansuri, no drums, no vocals, peaceful",
+  "music_length_ms": 43580,
+  "model_id": "music_v1",
+  "force_instrumental": true
+ },
+ "sfx-925f4e08365a.mp3": {
+  "text": "one soft distant temple bell",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "music-0b30a0edb49a.mp3": {
+  "prompt": "very soft calm devotional background: gentle tanpura drone and a slow quiet bansuri, no drums, no vocals, peaceful",
+  "music_length_ms": 49340,
+  "model_id": "music_v1",
+  "force_instrumental": true
+ },
+ "music-0c9dbb3f1457.mp3": {
+  "prompt": "very soft calm devotional background: gentle tanpura drone and a slow quiet bansuri, no drums, no vocals, peaceful",
+  "music_length_ms": 50380,
+  "model_id": "music_v1",
+  "force_instrumental": true
+ }
+}

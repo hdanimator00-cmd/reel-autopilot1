@@ -1,0 +1,33 @@
+{
+ "title": "Escobar's Prison",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "Pablo Escobar agreed to go to prison. As long as he could build it himself."
+    },
+    {
+     "id": 2,
+     "spoken": "1991. Colombia makes a deal. He surrenders, they promise not to send him to America."
+    },
+    {
+     "id": 3,
+     "spoken": "His prison, La Catedral, sat on a mountain above his hometown. He picked the guards."
+    },
+    {
+     "id": 4,
+     "spoken": "Inside: a football pitch, a bar, a jacuzzi, even a waterfall. He kept running his business from there."
+    },
+    {
+     "id": 5,
+     "spoken": "When the government tried to move him to a real prison in 1992, he simply walked out. Free for over a year."
+    },
+    {
+     "id": 6,
+     "spoken": "Send this to someone who always gets their own way."
+    }
+   ]
+  }
+ ]
+}

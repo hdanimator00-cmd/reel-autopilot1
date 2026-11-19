@@ -1,0 +1,53 @@
+{
+ "kind": "fiction",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "The parents left the babysitter one note.",
+   "say": "The parents left the babysitter one note.",
+   "gap": 0.3
+  },
+  {
+   "shot": "rule",
+   "cap": "If the kids want hide and seek after midnight, say no.",
+   "say": "If the kids want hide and seek after midnight, say no.",
+   "gap": 0.5
+  },
+  {
+   "shot": "ask",
+   "cap": "At midnight, they asked. She said no.",
+   "say": "At midnight, they asked. She said no.",
+   "gap": 0.4
+  },
+  {
+   "shot": "giggle",
+   "cap": "\"Too late,\" they giggled. \"We're already hiding.\"",
+   "say": "\"Too late,\" they giggled. \"We're already hiding.\"",
+   "gap": 0.6
+  },
+  {
+   "shot": "three",
+   "cap": "She heard three giggles. From three different rooms.",
+   "say": "She heard three giggles. From three different rooms.",
+   "gap": 0.7
+  },
+  {
+   "shot": "end",
+   "cap": "Then she read the bottom of the note: \"P.S. We only have two kids.\"",
+   "say": "Then she read the bottom of the note: \"P.S. We only have two kids.\"",
+   "gap": 0.7
+  },
+  {
+   "shot": "found",
+   "cap": "Then a small, cold hand took hers. \"Found you,\" it whispered.",
+   "say": "Then a small, cold hand took hers. \"Found you,\" it whispered.",
+   "gap": 0
+  }
+ ],
+ "title": "Third kid",
+ "tail": 3.2,
+ "hook": [
+  "WE ONLY HAVE",
+  "*TWO* *KIDS*"
+ ]
+}

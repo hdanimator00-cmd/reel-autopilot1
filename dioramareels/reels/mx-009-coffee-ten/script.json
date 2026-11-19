@@ -1,0 +1,54 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Coffee number 10 isn't energy. It's your heart typing its resignation letter.",
+   "say": "Coffee number ten isn't energy. It's your heart typing its resignation letter."
+  },
+  {
+   "shot": "promise",
+   "cap": "Count the cups with me. Number 6 is where it turns.",
+   "say": "Count the cups with me. Number six is where it turns."
+  },
+  {
+   "shot": "morning",
+   "cap": "Cup 1. He is a genius. Cup 2. He is a CEO.",
+   "say": "Cup one. He is a genius. Cup two. He is a CEO."
+  },
+  {
+   "shot": "limit",
+   "cap": "About 4 cups a day is fine for most healthy adults.",
+   "say": "About four cups a day is fine for most healthy adults."
+  },
+  {
+   "shot": "six",
+   "cap": "Past that, the jitters start. Racing heart. Sweaty hands. A brain that will not shut up.",
+   "say": "Past that, the jitters start. Racing heart. Sweaty hands. A brain that will not shut up."
+  },
+  {
+   "shot": "ten",
+   "cap": "By cup 10, his heart is hammering like it wants to leave his body.",
+   "say": "By cup ten, his heart is hammering like it wants to leave his body."
+  },
+  {
+   "shot": "sleep",
+   "cap": "And caffeine 6 hours before bed still steals about an hour of sleep.",
+   "say": "And caffeine six hours before bed still steals about an hour of sleep."
+  },
+  {
+   "shot": "tip",
+   "cap": "So drink it early, keep it under 4, and let your heart keep its job.",
+   "say": "So drink it early, keep it under four, and let your heart keep its job."
+  },
+  {
+   "shot": "comment",
+   "cap": "How many cups do you drink? Comment the number.",
+   "say": "How many cups do you drink? Comment the number."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because coffee number 10 isn't energy.",
+   "say": "Because coffee number ten isn't energy."
+  }
+ ]
+}

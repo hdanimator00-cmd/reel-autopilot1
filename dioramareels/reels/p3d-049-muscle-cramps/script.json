@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Why do muscles cramp?",
+   "say": "Why do muscles cramp?"
+  },
+  {
+   "shot": "hook",
+   "cap": "Why Does This Happen? #12",
+   "say": "Why does this happen, number twelve."
+  },
+  {
+   "shot": "salt",
+   "cap": "Everyone blames salt and water. But the evidence for that is weaker than you think.",
+   "say": "Everyone blames salt and water. But the evidence for that is weaker than you think."
+  },
+  {
+   "shot": "signal",
+   "cap": "The leading idea now: when a muscle gets very tired, the signals that switch it on get louder, and the signals that switch it off get weaker.",
+   "say": "The leading idea now: when a muscle gets very tired, the signals that switch it on get louder, and the signals that switch it off get weaker."
+  },
+  {
+   "shot": "stuck",
+   "cap": "So the muscle gets stuck on.",
+   "say": "So the muscle gets stuck on."
+  },
+  {
+   "shot": "pickle",
+   "cap": "Here's the weird proof. In one study, a sip of pickle juice stopped cramps in about 85 seconds. Faster than water.",
+   "say": "Here's the weird proof. In one study, a sip of pickle juice stopped cramps in about eighty five seconds. Faster than water."
+  },
+  {
+   "shot": "reflex",
+   "cap": "That's too fast to be the salt reaching your muscle. It's probably a reflex from the taste.",
+   "say": "That's too fast to be the salt reaching your muscle. It's probably a reflex from the taste."
+  },
+  {
+   "shot": "stretch",
+   "cap": "The fix right now: gently stretch the cramping muscle. That turns the off signal back on.",
+   "say": "The fix right now: gently stretch the cramping muscle. That turns the off signal back on."
+  },
+  {
+   "shot": "next",
+   "cap": "Next: why soreness hits 2 days later.",
+   "say": "Next: why soreness hits two days later."
+  }
+ ]
+}

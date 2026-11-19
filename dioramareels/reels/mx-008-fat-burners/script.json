@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Fat burners burn exactly one thing. Your bank account.",
+   "say": "Fat burners burn exactly one thing. Your bank account."
+  },
+  {
+   "shot": "promise",
+   "cap": "The last part is why doctors hate them.",
+   "say": "The last part is why doctors hate them."
+  },
+  {
+   "shot": "buy",
+   "cap": "The label says shred. Torch. Inferno. He buys 3.",
+   "say": "The label says shred. Torch. Inferno. He buys three."
+  },
+  {
+   "shot": "inside",
+   "cap": "Inside, it is mostly caffeine with a gym membership.",
+   "say": "Inside, it is mostly caffeine with a gym membership."
+  },
+  {
+   "shot": "proof",
+   "cap": "Reviews of the ingredients found little proof they burn real fat. You just feel jittery and think it is working.",
+   "say": "Reviews of the ingredients found little proof they burn real fat. You just feel jittery and think it is working."
+  },
+  {
+   "shot": "hidden",
+   "cap": "And some products were caught with hidden drugs that were not on the label.",
+   "say": "And some products were caught with hidden drugs that were not on the label."
+  },
+  {
+   "shot": "truth",
+   "cap": "What actually burns fat? Eating a little less, moving a little more, and sleep. Boring. Free.",
+   "say": "What actually burns fat? Eating a little less, moving a little more, and sleep. Boring. Free."
+  },
+  {
+   "shot": "comment",
+   "cap": "Ever bought a fat burner? Comment yes or no.",
+   "say": "Ever bought a fat burner? Comment yes or no."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because fat burners burn exactly one thing.",
+   "say": "Because fat burners burn exactly one thing."
+  }
+ ]
+}

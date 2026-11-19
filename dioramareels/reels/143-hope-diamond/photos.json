@@ -1,0 +1,24 @@
+{
+ "grade": "bw",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "The Hope Diamond (Smithsonian)",
+   "kind": "photo",
+   "commons": "File:The Hope Diamond - SIA.jpg"
+  },
+  {
+   "id": "P02",
+   "what": "Evalyn Walsh McLean, 1914",
+   "kind": "photo",
+   "commons": "File:Evalyn Walsh McLean, 1886-1947 LCCN2003662097.jpg",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.7
+   ]
+  }
+ ],
+ "recreations": []
+}

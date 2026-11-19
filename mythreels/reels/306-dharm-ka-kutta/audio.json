@@ -1,0 +1,37 @@
+{
+ "music": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "gain": -7,
+  "tail": 3
+ },
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "गिर",
+   "prompt": "cold mountain wind",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "b2",
+   "word": "धर्मराज",
+   "prompt": "a divine reveal shimmer and gong",
+   "dur": 2.0,
+   "gain": -8
+  },
+  {
+   "beat": "b3",
+   "word": "कुत्ता",
+   "prompt": "a soft dog whine and a warm flute",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "end",
+   "word": "परीक्षा",
+   "prompt": "an emotional uplifting swell",
+   "dur": 2.2,
+   "gain": -8
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "music": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "gain": -7,
+  "tail": 3
+ },
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "नगाड़े",
+   "prompt": "loud war drums and an elephant trumpet",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "b3",
+   "word": "गलती",
+   "prompt": "a dramatic drum hit",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "b5",
+   "word": "लड़ूँगा",
+   "prompt": "a heroic horn and war drums swell",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "end",
+   "word": "गिरा",
+   "prompt": "a giant falling, the ground shaking",
+   "dur": 2.0,
+   "gain": -8
+  },
+  {
+   "beat": "cta",
+   "word": "सही",
+   "prompt": "a soft temple bell and a gentle rising chime",
+   "dur": 1.6,
+   "gain": -8
+  }
+ ]
+}

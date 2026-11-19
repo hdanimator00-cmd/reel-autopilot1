@@ -1,0 +1,147 @@
+{
+ "kind": "fiction",
+ "title": "The Quiet Street",
+ "tail": 4.5,
+ "format": "16:9",
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "m01",
+   "chapter": "mon",
+   "cap": "On Monday, everyone on my street stopped talking.",
+   "say": "On Monday, everyone on my street stopped talking."
+  },
+  {
+   "shot": "m02",
+   "chapter": "mon",
+   "cap": "Mr Patel at number four was watering his roses. He just stopped. Mid-step. Hose still running.",
+   "say": "Mr Patel at number four was watering his roses. He just stopped. Mid-step. Hose still running."
+  },
+  {
+   "shot": "m03",
+   "chapter": "mon",
+   "cap": "By lunchtime, it was all of them. The postman. The twins from number nine. Old Mrs Green.",
+   "say": "By lunchtime, it was all of them. The postman. The twins from number nine. Old Mrs Green."
+  },
+  {
+   "shot": "m04",
+   "chapter": "mon",
+   "cap": "They just stood in their gardens. Not moving. Not blinking. All of them facing our house.",
+   "say": "They just stood in their gardens. Not moving. Not blinking. All of them facing our house."
+  },
+  {
+   "shot": "t01",
+   "chapter": "tue",
+   "cap": "Mum said don't look at them. She shut every curtain and locked every door.",
+   "say": "Mum said don't look at them. She shut every curtain and locked every door."
+  },
+  {
+   "shot": "t02",
+   "chapter": "tue",
+   "cap": "The phones stopped working. The TV only showed static.",
+   "say": "The phones stopped working. The TV only showed static."
+  },
+  {
+   "shot": "t03",
+   "chapter": "tue",
+   "cap": "Nobody ever saw them move. But every time I looked, they were closer to the fence.",
+   "say": "Nobody ever saw them move. But every time I looked, they were closer to the fence."
+  },
+  {
+   "shot": "w01",
+   "chapter": "wed",
+   "cap": "On Wednesday, Dad went out to talk to Mr Patel.",
+   "say": "On Wednesday, Dad went out to talk to Mr Patel."
+  },
+  {
+   "shot": "w02",
+   "chapter": "wed",
+   "cap": "We watched from the window. Dad stood in front of him and said his name. Again and again.",
+   "say": "We watched from the window. Dad stood in front of him and said his name. Again and again."
+  },
+  {
+   "shot": "w03",
+   "chapter": "wed",
+   "cap": "Then Dad stopped talking.",
+   "say": "Then Dad stopped talking."
+  },
+  {
+   "shot": "w04",
+   "chapter": "wed",
+   "cap": "He turned around, slowly, and stood with the others. Facing the house.",
+   "say": "He turned around, slowly, and stood with the others. Facing the house."
+  },
+  {
+   "shot": "h01",
+   "chapter": "thu",
+   "cap": "Mum didn't cry. She held me, and kept the curtains shut.",
+   "say": "Mum didn't cry. She held me, and kept the curtains shut."
+  },
+  {
+   "shot": "h02",
+   "chapter": "thu",
+   "cap": "Whatever happens, she said, don't answer them. It's the talking that lets them in.",
+   "say": "Whatever happens, she said, don't answer them. It's the talking that lets them in."
+  },
+  {
+   "shot": "h03",
+   "chapter": "thu",
+   "cap": "That night, someone tapped on the glass. Dad's voice. Let me in. I'm better now.",
+   "say": "That night, someone tapped on the glass. Dad's voice. Let me in. I'm better now."
+  },
+  {
+   "shot": "h04",
+   "chapter": "thu",
+   "cap": "Mum put her hand over my mouth.",
+   "say": "Mum put her hand over my mouth."
+  },
+  {
+   "shot": "n01",
+   "chapter": "now",
+   "cap": "Tonight, Mum stopped talking too.",
+   "say": "Tonight, Mum stopped talking too."
+  },
+  {
+   "shot": "n02",
+   "chapter": "now",
+   "cap": "I asked her a question, and she didn't answer. She just stood up, opened the front door, and went outside.",
+   "say": "I asked her a question, and she didn't answer. She just stood up, opened the front door, and went outside."
+  },
+  {
+   "shot": "n03",
+   "chapter": "now",
+   "cap": "She's in the garden now. Facing the window.",
+   "say": "She's in the garden now. Facing the window."
+  },
+  {
+   "shot": "n04",
+   "chapter": "now",
+   "cap": "Facing me.",
+   "say": "Facing me."
+  },
+  {
+   "shot": "e01",
+   "chapter": "end",
+   "cap": "I've been silent all day. I haven't said a word.",
+   "say": "I've been silent all day. I haven't said a word."
+  },
+  {
+   "shot": "e02",
+   "chapter": "end",
+   "cap": "But they're all at the glass now. The whole street. Pressed against the window.",
+   "say": "But they're all at the glass now. The whole street. Pressed against the window."
+  },
+  {
+   "shot": "e03",
+   "chapter": "end",
+   "cap": "So if you can hear me, keep talking. Whatever you do, don't stop talking.",
+   "say": "So if you can hear me, keep talking. Whatever you do, don't stop talking."
+  },
+  {
+   "shot": "e04",
+   "chapter": "end",
+   "cap": "Because I just tried to say my own name. And nothing came out.",
+   "say": "Because I just tried to say my own name. And nothing came out."
+  }
+ ]
+}

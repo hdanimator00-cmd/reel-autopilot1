@@ -1,0 +1,39 @@
+# Posting runs here; rendering runs on the PC (local/push_media.py uploads the finished reels).
+# Pipeline schedules (Build > Pipeline schedules, timezone Asia/Kolkata):
+#   "post"     cron 45 18 * * *   variable TASK=post     -> every channel publishes at 19:00 IST
+#   "refresh"  cron 30 9 * * 1    variable TASK=refresh  -> renews the Instagram tokens every Monday
+# Run pipeline by hand with TASK=dry-run to see what would post.
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule" || $CI_PIPELINE_SOURCE == "web"
+
+default:
+  image: python:3.12
+
+variables:
+  GIT_DEPTH: "20"
+  PIP_DISABLE_PIP_VERSION_CHECK: "1"
+
+post:
+  rules:
+    - if: $TASK == "post"
+  resource_group: posting          # never two posting runs at once
+  timeout: 50m
+  script:
+    - pip install -q requests
+    - git checkout -B "$CI_COMMIT_BRANCH"
+    - python -X utf8 local/ci.py post
+
+dry-run:
+  rules:
+    - if: $TASK == "dry-run"
+  script:
+    - pip install -q requests
+    - python -X utf8 local/ci.py dry-run
+
+refresh:
+  rules:
+    - if: $TASK == "refresh"
+  script:
+    - pip install -q requests
+    - python -X utf8 local/ci.py refresh

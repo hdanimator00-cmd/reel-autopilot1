@@ -1,0 +1,11 @@
+// mx-008-fat-burners Musclyth (Supplements: Scam or Not #2), kit mbright.js MX.reel template. Narrator only.
+MX.reel({ pal: 'alarm', shots: {
+  hook: [{ set: 'kitchen', who: [['hero', 'eat', 'happy', 0, -1.6, 0, 'pills']], cam: 'mid', move: 'push', text: [['hook', 'FAT BURNERS BURN ONE\nTHING: YOUR *MONEY*.']] }, { set: 'stage', pal: 'alarm', props: ['pills', 'preworkout', 'pills'], fx: 'sparks', text: [['hook', 'FAT BURNERS BURN ONE\nTHING: YOUR *MONEY*.']] }],
+  promise: { set: 'office', who: [['doctor', 'headshake', 'eyeroll', 0, -1.6]], cam: 'mid', text: [['bounce', 'WHY DOCTORS HATE THEM 👀', { c: 'red' }]] },
+  buy: [{ set: 'stage', pal: 'sunset', props: ['pills', 'preworkout', 'pills'], text: [['card', 'SHRED 🔥', { c: 'red' }], ['card', 'TORCH 🔥', { c: 'gold', at: 0.3 }], ['card', 'INFERNO 🔥', { c: 'pink', at: 0.6 }]] }, { set: 'gym', who: [['skinny', 'celebrate', 'starry']], cam: 'wide', text: [['counter', 'TUBS BOUGHT', [0, 3]]] }],
+  inside: [{ set: 'stage', pal: 'gold', donut: 0.8, text: [['card', 'MOSTLY CAFFEINE ☕', { c: 'gold' }]] }, { set: 'stage', pal: 'gold', props: ['coffee', 'pills'], text: [['card', 'WITH A GYM MEMBERSHIP 😂', { c: 'dark' }]] }],
+  proof: [{ set: 'stage', pal: 'teal', bars: [['CLAIMED', 1.0, 'gold'], ['PROVEN', 0.12, 'red']], text: [['card', 'REAL FAT BURNED', { c: 'dark' }]] }, { set: 'gym', who: [['skinny', 'shiver', 'nervous']], cam: 'close', text: [['card', 'JITTERY ≠ WORKING', { c: 'red' }]] }],
+  hidden: [{ set: 'stage', pal: 'alarm', props: ['pills', 'vial'], shake: 0.01, text: [['slam', 'HIDDEN DRUGS', { size: 84 }]] }, { set: 'office', who: [['doctor', 'facepalm', 'eyeroll', 0, -1.6]], cam: 'mid', text: [['card', 'NOT ON THE LABEL ⚠', { c: 'gold' }]] }],
+  truth: [{ set: 'kitchen', who: [['hero', 'eat', 'happy', 0, -1.6, 0, 'apple']], cam: 'mid', text: [['card', 'EAT A LITTLE LESS', { c: 'green' }]] }, { set: 'park', who: [['hero', 'run', 'happy', 0, -0.4, 0.4]], cam: 'wide', text: [['card', 'MOVE A LITTLE MORE', { c: 'green' }], ['card', 'BORING. FREE. ✓', { c: 'dark', at: 0.5 }]] }],
+  comment: { set: 'gym', who: [['skinny', 'slowclap', 'unimpressed']], cam: 'wide', text: [['yesno', 'EVER BOUGHT ONE?']] },
+  loop: { set: 'kitchen', who: [['hero', 'eat', 'happy', 0, -1.6, 0, 'pills']], cam: 'mid', move: 'pull', text: [['card', 'THEY BURN ONE THING…', { c: 'dark' }]] } } });

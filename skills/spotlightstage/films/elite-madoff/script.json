@@ -1,0 +1,33 @@
+{
+ "title": "Madoff's Sons",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "He ran the biggest fraud in history. His own sons turned him in."
+    },
+    {
+     "id": 2,
+     "spoken": "Bernie Madoff was a Wall Street legend. He had even been chairman of the Nasdaq."
+    },
+    {
+     "id": 3,
+     "spoken": "His clients got steady profits, year after year. It was fake. Old investors were paid with new investors' money."
+    },
+    {
+     "id": 4,
+     "spoken": "December 2008. The money runs out. He tells his two sons: it's all just one big lie."
+    },
+    {
+     "id": 5,
+     "spoken": "The next day, they report him. Sixty-five billion dollars, on paper. He was sentenced to 150 years."
+    },
+    {
+     "id": 6,
+     "spoken": "Send this to someone who trusts too easily."
+    }
+   ]
+  }
+ ]
+}

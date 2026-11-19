@@ -1,0 +1,58 @@
+{
+ "m1": {
+  "id": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+  "name": "Diego",
+  "description": "Lively young adult male voice for energetic, natural-sounding conversations and product-forward moments.",
+  "gender": "masculine",
+  "search": "find:energetic young|masculine"
+ },
+ "m2": {
+  "id": "47c38ca4-5f35-497b-b1a3-415245fb35e1",
+  "name": "Daniel",
+  "description": "Clear, crisp male voice for digital assistants and system interactions",
+  "gender": "masculine",
+  "search": "find:sarcastic|masculine"
+ },
+ "m3": {
+  "id": "bfd3644b-d561-4b1c-a01f-d9af98cb67c0",
+  "name": "Matt",
+  "description": "High pitched, silly male for fun characters and entertainment use cases",
+  "gender": "masculine",
+  "search": "find:high pitched|masculine"
+ },
+ "m4": {
+  "id": "fbf7d2ec-ebea-49f2-8889-a482b9b0a7ed",
+  "name": "Wade 2.0",
+  "description": "Warm male voice with an unhurried, slightly playful charm, built for telling a story.",
+  "gender": "masculine",
+  "search": "find:playful excited|masculine"
+ },
+ "f1": {
+  "id": "735287ee-ce91-4b08-8de4-63315c5ba1fb",
+  "name": "Emmanuelle",
+  "description": "Energetic, upbeat young adult female great for friendly conversations",
+  "gender": "feminine",
+  "search": "find:energetic young|feminine"
+ },
+ "f2": {
+  "id": "db6b0ed5-d5d3-463d-ae85-518a07d3c2b4",
+  "name": "Skylar",
+  "description": "Approachable American female ideal for customer care and support.",
+  "gender": "feminine",
+  "search": "find:sarcastic|feminine"
+ },
+ "f3": {
+  "id": "4dd4630e-19e0-4243-bca0-676ff85119b7",
+  "name": "Haeun",
+  "description": "Refined and smooth articulation for high-quality corporate messaging.",
+  "gender": "feminine",
+  "search": "find:high pitched|feminine"
+ },
+ "f4": {
+  "id": "62ae83ad-4f6a-430b-af41-a9bede9286ca",
+  "name": "Gemma",
+  "description": "Confident, emotive British female for professional assistance",
+  "gender": "feminine",
+  "search": "find:playful excited|feminine"
+ }
+}

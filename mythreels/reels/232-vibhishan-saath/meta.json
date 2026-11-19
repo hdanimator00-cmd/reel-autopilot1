@@ -1,0 +1,30 @@
+{
+ "title": "विभीषण ने भाई रावण का साथ क्यों छोड़ा? 💔 | ऐसा क्यों हुआ?",
+ "caption": "पूरे दरबार में सिर्फ़ एक आवाज़ सच बोली... और उसे लात मिली। 💔\nभाई का साथ छोड़ना सही था या गलत? 👇",
+ "hashtags": [
+  "ravan",
+  "ramayan",
+  "ram",
+  "hanuman",
+  "ramayana",
+  "hindumythology",
+  "sanatandharma",
+  "animation",
+  "hindi",
+  "reels"
+ ],
+ "first_comment": "जय श्री राम 🙏 लिखें",
+ "cover_t": 1.2,
+ "series": "ऐसा क्यों हुआ?",
+ "part": 4,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js"
+ ],
+ "sources": [
+  "Valmiki Ramayana, Yuddha Kanda 9-16 (Vibhishana urges Ravana to return Sita; Ravana insults him; he leaves for Rama)",
+  "Ramcharitmanas, Sundar Kand (Ravana kicks Vibhishana in the court; Rama receives him and anoints him lord of Lanka)"
+ ],
+ "standalone": true
+}

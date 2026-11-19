@@ -1,0 +1,29 @@
+{
+ "title": "The $1 Salary",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "Steve Jobs was paid one dollar a year. One. And he died worth over ten billion. Stay to the end, because you can copy what he did."
+    },
+    {
+     "id": 2,
+     "spoken": "The salary was real. One dollar from Apple, every single year."
+    },
+    {
+     "id": 3,
+     "spoken": "But here's the part nobody tells you. He owned millions of shares, in Apple and in Disney. Every time they grew, he grew."
+    },
+    {
+     "id": 4,
+     "spoken": "Then others copied him. Mark Zuckerberg, one dollar. Larry Page, one dollar."
+    },
+    {
+     "id": 5,
+     "spoken": "Because a salary pays you for your time, but owning pays you while you sleep. So own a piece of something, even a tiny piece. That's how Steve Jobs got rich, on one dollar a year."
+    }
+   ]
+  }
+ ]
+}

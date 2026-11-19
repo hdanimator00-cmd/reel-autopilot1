@@ -1,0 +1,39 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "For twenty years, this town had a cat as its mayor.",
+   "say": "For twenty years, this town had a cat as its mayor."
+  },
+  {
+   "shot": "town",
+   "cap": "Talkeetna is a tiny town in Alaska. It has no real mayor at all.",
+   "say": "Talkeetna is a tiny town in Alaska. It has no real mayor at all."
+  },
+  {
+   "shot": "kitten",
+   "cap": "In 1997, the townspeople liked a little orange kitten so much, they made him the honorary mayor. His name was Stubbs.",
+   "say": "In 1997, the townspeople liked a little orange kitten so much, they made him the honorary mayor. His name was Stubbs."
+  },
+  {
+   "shot": "job",
+   "cap": "His office was the general store. His main jobs were naps and getting stroked.",
+   "say": "His office was the general store. His main jobs were naps and getting stroked."
+  },
+  {
+   "shot": "fans",
+   "cap": "Tourists came from around the world just to meet him. He got letters from fans.",
+   "say": "Tourists came from around the world just to meet him. He got letters from fans."
+  },
+  {
+   "shot": "record",
+   "cap": "He held the job until he died in 2017, at twenty years old. No scandals. No broken promises.",
+   "say": "He held the job until he died in 2017, at twenty years old. No scandals. No broken promises."
+  },
+  {
+   "shot": "cta",
+   "cap": "Honestly, better than most. Would you vote for a cat? Comment.",
+   "say": "Honestly, better than most. Would you vote for a cat? Comment."
+  }
+ ]
+}

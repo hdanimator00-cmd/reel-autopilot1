@@ -1,0 +1,59 @@
+{
+ "kind": "fiction",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Grandma had one rule: never say 'come in' after dark.",
+   "say": "Grandma had one rule: never say 'come in' after dark.",
+   "gap": 0.4
+  },
+  {
+   "shot": "knock",
+   "cap": "Last night, someone knocked. It was my best friend.",
+   "say": "Last night, someone knocked. It was my best friend.",
+   "gap": 0.4
+  },
+  {
+   "shot": "ask",
+   "cap": "\"Can I come in?\" she asked.",
+   "say": "\"Can I come in?\" she asked.",
+   "gap": 0.5
+  },
+  {
+   "shot": "mirror",
+   "cap": "I almost said yes. Then I looked at the mirror in the hall.",
+   "say": "I almost said yes. Then I looked at the mirror in the hall.",
+   "gap": 0.4
+  },
+  {
+   "shot": "empty",
+   "cap": "The doorway in the mirror was empty.",
+   "say": "The doorway in the mirror was empty.",
+   "gap": 0.7
+  },
+  {
+   "shot": "smile",
+   "cap": "I said no. She smiled... too wide.",
+   "say": "I said no. She smiled... too wide.",
+   "gap": 0.7
+  },
+  {
+   "shot": "end",
+   "cap": "This morning she texted: \"Why didn't you let me in? I was so hungry.\"",
+   "say": "This morning she texted: \"Why didn't you let me in? I was so hungry.\"",
+   "gap": 0.7
+  },
+  {
+   "shot": "sister",
+   "cap": "Then another text: \"It's okay. Your little sister did.\"",
+   "say": "Then another text: \"It's okay. Your little sister did.\"",
+   "gap": 0
+  }
+ ],
+ "title": "No reflection",
+ "tail": 3.2,
+ "hook": [
+  "NEVER SAY *COME IN*",
+  "AFTER *DARK*"
+ ]
+}

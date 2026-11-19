@@ -1,0 +1,29 @@
+{
+ "title": "Buy, Borrow, Die",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "America's twenty-five richest people paid a true tax rate of three point four percent. Legally. It takes three steps, and step three is the one that breaks your brain."
+    },
+    {
+     "id": 2,
+     "spoken": "Step one, buy. They buy shares, and they never sell them. Selling means paying tax."
+    },
+    {
+     "id": 3,
+     "spoken": "But they still need cash. So, step two, borrow. They borrow against the shares. A loan isn't income, so there's no tax."
+    },
+    {
+     "id": 4,
+     "spoken": "Step three, die. In America, when they die, all the growth from their whole life is never taxed. Ever."
+    },
+    {
+     "id": 5,
+     "spoken": "So the lesson: own things that grow, not just a salary. Would you sell, or borrow? Because America's twenty-five richest people already chose."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+[
+ {
+  "batch": 1,
+  "ids": [
+   "riddle-goliyan",
+   "riddle-namaste",
+   "riddle-roti",
+   "riddle-tota-udaan",
+   "riddle-nadi-paar",
+   "riddle-laddoo-chor"
+  ],
+  "status": "done"
+ },
+ {
+  "batch": 2,
+  "ids": [
+   "riddle-bakriyan",
+   "riddle-teen-haathi",
+   "riddle-nau-laddoo",
+   "riddle-28-din",
+   "riddle-rui-loha",
+   "riddle-chhata-chor",
+   "riddle-bijli-gul",
+   "riddle-dopahar-parchhai",
+   "riddle-kitne-trikon",
+   "riddle-pahiye",
+   "riddle-sher-umar",
+   "riddle-agla-number",
+   "riddle-72-ghante",
+   "riddle-sikke-35",
+   "riddle-kitne-nau"
+  ],
+  "status": "done",
+  "note": "owner 4 Nov: 10 days for every account; answers proved by script",
+  "updated": "2026-11-04T07:53:35Z"
+ },
+ {
+  "batch": 3,
+  "ids": [
+   "riddle-do-sikke-15",
+   "riddle-behen-umar",
+   "riddle-pahad-khargosh",
+   "riddle-line-sher",
+   "riddle-aadha-laddoo",
+   "riddle-badh-ghat",
+   "riddle-aath-hazaar",
+   "riddle-chor-nishan",
+   "riddle-kursi-char",
+   "riddle-sheesha-ghadi",
+   "riddle-pasa-chhupe",
+   "riddle-hotel-30",
+   "riddle-jadu-square",
+   "riddle-gauss-100",
+   "riddle-khamba-bandar",
+   "riddle-ghadi-milan",
+   "riddle-baat-chaar",
+   "riddle-andhera-sikke",
+   "riddle-ret-ghadi",
+   "riddle-kitne-chaukor",
+   "riddle-rangeen-cube"
+  ],
+  "status": "done",
+  "note": "21 reels, answers proved by script (riddle-batch 6 Nov 2026)"
+ }
+]

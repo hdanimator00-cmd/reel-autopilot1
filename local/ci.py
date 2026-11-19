@@ -1,0 +1,94 @@
+"""What the GitLab pipeline runs (see .gitlab-ci.yml).
+
+  python local/ci.py post      every active channel posts its reel due at 19:00 IST (all in parallel, one job),
+                               then the posted logs are committed back to the repo
+  python local/ci.py dry-run   show what would post; posts nothing
+  python local/ci.py refresh   renew the Instagram tokens and save them as CI/CD variables (needs GITLAB_API_TOKEN)
+"""
+import os, subprocess, sys, threading, urllib.parse
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+import run  # noqa: E402
+
+
+def sh(*a, check=True):
+    return subprocess.run(list(a), cwd=ROOT, check=check, capture_output=True, text=True)
+
+
+def post(dry=False):
+    out, threads = {}, []
+    for name in run.CHANNELS:
+        path = os.path.join(ROOT, f'.ci-{name}.log')
+        out[name] = path
+
+        def job(name=name, path=path):
+            with open(path, 'w', encoding='utf-8') as f:
+                if dry:
+                    run.run_channel(name, dry=True, out=f)
+                else:
+                    run.run_channel(name, out=f)
+        t = threading.Thread(target=job)
+        t.start()
+        threads.append(t)
+    for t in threads:
+        t.join()
+    for name, path in out.items():
+        print(f'\n==================== {name}: {run.CHANNELS[name]["what"]}')
+        print(open(path, encoding='utf-8').read())
+        os.remove(path)
+    if not dry:
+        save_logs()
+
+
+def save_logs():
+    """Commit the posted logs (only files already in the repo) and push them with the job token."""
+    sh('git', 'config', 'user.name', 'reel-bot')
+    sh('git', 'config', 'user.email', 'reel-bot@users.noreply.gitlab.com')
+    sh('git', 'add', '-u')
+    if sh('git', 'diff', '--cached', '--quiet', check=False).returncode == 0:
+        print('nothing new to record')
+        return
+    sh('git', 'commit', '-q', '-m', 'Posted reels [skip ci]')
+    url = f"https://gitlab-ci-token:{os.environ['CI_JOB_TOKEN']}@{os.environ['CI_SERVER_HOST']}/{os.environ['CI_PROJECT_PATH']}.git"
+    branch = os.environ.get('CI_COMMIT_BRANCH') or os.environ.get('CI_DEFAULT_BRANCH', 'main')
+    for i in range(5):
+        sh('git', 'pull', '-q', '--rebase', url, branch, check=False)
+        if sh('git', 'push', '-q', url, f'HEAD:{branch}', check=False).returncode == 0:
+            print('posted logs saved')
+            return
+    sys.exit('could not save the posted logs (is "Allow Git push requests" on under Settings > CI/CD > Job token permissions?)')
+
+
+def refresh():
+    import requests
+    api = os.environ.get('GITLAB_API_TOKEN')
+    base = f"{os.environ['CI_API_V4_URL']}/projects/{os.environ['CI_PROJECT_ID']}/variables/"
+    for key in run.REFRESH:
+        tok = os.environ.get(key)
+        if not tok:
+            print(f'{key}: not set, skipped')
+            continue
+        r = requests.get('https://graph.instagram.com/refresh_access_token', params={'grant_type': 'ig_refresh_token', 'access_token': tok}, timeout=60)
+        new = r.json().get('access_token') if r.ok else None
+        if not new:
+            print(f'{key}: renewal FAILED ({r.status_code})')
+            continue
+        if not api:
+            print(f'{key}: renewed with Instagram but NOT saved (add a GITLAB_API_TOKEN variable)')
+            continue
+        s = requests.put(base + urllib.parse.quote(key), headers={'PRIVATE-TOKEN': api}, data={'value': new, 'masked': 'true', 'protected': 'true'}, timeout=60)
+        print(f'{key}: renewed and saved' if s.ok else f'{key}: renewed but saving failed ({s.status_code})')
+
+
+if __name__ == '__main__':
+    cmd = sys.argv[1] if len(sys.argv) > 1 else ''
+    if cmd == 'post':
+        post()
+    elif cmd == 'dry-run':
+        post(dry=True)
+    elif cmd == 'refresh':
+        refresh()
+    else:
+        sys.exit(__doc__)

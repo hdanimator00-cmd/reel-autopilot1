@@ -1,0 +1,231 @@
+{
+ "kind": "fiction",
+ "title": "The Babysitter",
+ "tail": 4.5,
+ "format": "16:9",
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hired01",
+   "chapter": "hired",
+   "cap": "Mum and Dad hired a babysitter the week we moved in.",
+   "say": "Mum and Dad hired a babysitter the week we moved in."
+  },
+  {
+   "shot": "hired02",
+   "chapter": "hired",
+   "cap": "Her name was Clara. She only ever worked after dark.",
+   "say": "Her name was Clara. She only ever worked after dark."
+  },
+  {
+   "shot": "hired03",
+   "chapter": "hired",
+   "cap": "She had a soft voice, cold hands, and the kindest smile I had ever seen.",
+   "say": "She had a soft voice, cold hands, and the kindest smile I had ever seen."
+  },
+  {
+   "shot": "rules01",
+   "chapter": "rules",
+   "cap": "She had three rules. Bed by nine. No lights after ten.",
+   "say": "She had three rules. Bed by nine. No lights after ten."
+  },
+  {
+   "shot": "rules02",
+   "chapter": "rules",
+   "cap": "And never, ever open your bedroom door if you hear her humming.",
+   "say": "And never, ever open your bedroom door if you hear her humming."
+  },
+  {
+   "shot": "rules03",
+   "chapter": "rules",
+   "cap": "My little brother Sam loved her. He said she told the best stories in the world.",
+   "say": "My little brother Sam loved her. He said she told the best stories in the world."
+  },
+  {
+   "shot": "dog01",
+   "chapter": "dog",
+   "cap": "Our dog, Biscuit, did not love her.",
+   "say": "Our dog, Biscuit, did not love her."
+  },
+  {
+   "shot": "dog02",
+   "chapter": "dog",
+   "cap": "He growled the second she walked in. Then he hid under the stairs and shook all night.",
+   "say": "He growled the second she walked in. Then he hid under the stairs and shook all night."
+  },
+  {
+   "shot": "dog03",
+   "chapter": "dog",
+   "cap": "One morning, Biscuit was gone. Clara said he must have run away.",
+   "say": "One morning, Biscuit was gone. Clara said he must have run away."
+  },
+  {
+   "shot": "dog04",
+   "chapter": "dog",
+   "cap": "And Clara never ate. Mum left her dinner every night, and every morning it was still on the plate.",
+   "say": "And Clara never ate. Mum left her dinner every night, and every morning it was still on the plate."
+  },
+  {
+   "shot": "hum01",
+   "chapter": "hum",
+   "cap": "Then one night, at ten past ten, I heard humming in the hallway.",
+   "say": "Then one night, at ten past ten, I heard humming in the hallway."
+  },
+  {
+   "shot": "hum02",
+   "chapter": "hum",
+   "cap": "It was coming from Sam's room.",
+   "say": "It was coming from Sam's room."
+  },
+  {
+   "shot": "hum03",
+   "chapter": "hum",
+   "cap": "I broke the rule. I opened my door, just a crack.",
+   "say": "I broke the rule. I opened my door, just a crack."
+  },
+  {
+   "shot": "hum04",
+   "chapter": "hum",
+   "cap": "Clara was bent over Sam's bed. Sam was fast asleep.",
+   "say": "Clara was bent over Sam's bed. Sam was fast asleep."
+  },
+  {
+   "shot": "hum05",
+   "chapter": "hum",
+   "cap": "And on his neck were two tiny red dots.",
+   "say": "And on his neck were two tiny red dots."
+  },
+  {
+   "shot": "hum06",
+   "chapter": "hum",
+   "cap": "Slowly, she turned her head toward my door. She smiled. And she put one finger to her lips.",
+   "say": "Slowly, she turned her head toward my door. She smiled. And she put one finger to her lips."
+  },
+  {
+   "shot": "photo01",
+   "chapter": "photo",
+   "cap": "The next day, I went up to the attic to find proof.",
+   "say": "The next day, I went up to the attic to find proof."
+  },
+  {
+   "shot": "photo02",
+   "chapter": "photo",
+   "cap": "I found Mum's old photo albums, from when she was a little girl.",
+   "say": "I found Mum's old photo albums, from when she was a little girl."
+  },
+  {
+   "shot": "photo03",
+   "chapter": "photo",
+   "cap": "On one page, there was a birthday party. Thirty years ago.",
+   "say": "On one page, there was a birthday party. Thirty years ago."
+  },
+  {
+   "shot": "photo04",
+   "chapter": "photo",
+   "cap": "And standing behind my mum, with both hands on her shoulders, was Clara.",
+   "say": "And standing behind my mum, with both hands on her shoulders, was Clara."
+  },
+  {
+   "shot": "photo05",
+   "chapter": "photo",
+   "cap": "Same face. Same dress. Same smile. She had not aged a single day.",
+   "say": "Same face. Same dress. Same smile. She had not aged a single day."
+  },
+  {
+   "shot": "mum01",
+   "chapter": "mum",
+   "cap": "I ran downstairs and showed Mum the photo.",
+   "say": "I ran downstairs and showed Mum the photo."
+  },
+  {
+   "shot": "mum02",
+   "chapter": "mum",
+   "cap": "I waited for her to scream. She didn't.",
+   "say": "I waited for her to scream. She didn't."
+  },
+  {
+   "shot": "mum03",
+   "chapter": "mum",
+   "cap": "She went very quiet. Then she closed the album and said, put that back.",
+   "say": "She went very quiet. Then she closed the album and said, put that back."
+  },
+  {
+   "shot": "mum04",
+   "chapter": "mum",
+   "cap": "Mum, she's not human. I know, sweetheart. I've always known.",
+   "say": "Mum, she's not human. I know, sweetheart. I've always known."
+  },
+  {
+   "shot": "mum05",
+   "chapter": "mum",
+   "cap": "When I was little, Clara looked after me too. Me, and my brother.",
+   "say": "When I was little, Clara looked after me too. Me, and my brother."
+  },
+  {
+   "shot": "mum06",
+   "chapter": "mum",
+   "cap": "I had never heard of Mum having a brother.",
+   "say": "I had never heard of Mum having a brother."
+  },
+  {
+   "shot": "mum07",
+   "chapter": "mum",
+   "cap": "We made a deal with her, a long time ago. One child from every family. And she leaves the rest of us alone.",
+   "say": "We made a deal with her, a long time ago. One child from every family. And she leaves the rest of us alone."
+  },
+  {
+   "shot": "night01",
+   "chapter": "night",
+   "cap": "That night, Mum and Dad went out. Clara came at sunset, like always.",
+   "say": "That night, Mum and Dad went out. Clara came at sunset, like always."
+  },
+  {
+   "shot": "night02",
+   "chapter": "night",
+   "cap": "I pushed my bed against the door. I held Sam's hand, and I didn't let go.",
+   "say": "I pushed my bed against the door. I held Sam's hand, and I didn't let go."
+  },
+  {
+   "shot": "night03",
+   "chapter": "night",
+   "cap": "At ten past ten, the humming started.",
+   "say": "At ten past ten, the humming started."
+  },
+  {
+   "shot": "night04",
+   "chapter": "night",
+   "cap": "But it wasn't in the hallway this time. It was inside my room.",
+   "say": "But it wasn't in the hallway this time. It was inside my room."
+  },
+  {
+   "shot": "night05",
+   "chapter": "night",
+   "cap": "Clara was standing in the corner. She had been there all along.",
+   "say": "Clara was standing in the corner. She had been there all along."
+  },
+  {
+   "shot": "end01",
+   "chapter": "end",
+   "cap": "Don't be scared, she whispered. I'm not here for Sam.",
+   "say": "Don't be scared, she whispered. I'm not here for Sam."
+  },
+  {
+   "shot": "end02",
+   "chapter": "end",
+   "cap": "Your mum made the deal. But she never said which child.",
+   "say": "Your mum made the deal. But she never said which child."
+  },
+  {
+   "shot": "end03",
+   "chapter": "end",
+   "cap": "In the morning, Mum came in to wake us. Sam was fast asleep. My bed was empty.",
+   "say": "In the morning, Mum came in to wake us. Sam was fast asleep. My bed was empty."
+  },
+  {
+   "shot": "end04",
+   "chapter": "end",
+   "cap": "And now there's a new photo on our fridge. Clara, smiling. With both hands on my shoulders.",
+   "say": "And now there's a new photo on our fridge. Clara, smiling. With both hands on my shoulders."
+  }
+ ]
+}

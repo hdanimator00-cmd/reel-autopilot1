@@ -1,0 +1,11 @@
+// mx-011-skip-leg-day Musclyth (What Happens If… #3), kit mbright.js MX.reel template. Narrator only.
+MX.reel({ pal: 'gold', shots: {
+  hook: [{ set: 'gym', who: [['big', 'flex', 'wink']], cam: 'legs', move: 'crane', text: [['hook', 'SKIP LEG DAY FOR A YEAR.\n*LIGHT BULB* ON TOOTHPICKS.']] }, { set: 'gym', who: [['big', 'flex', 'smug']], cam: 'wide', text: [['hook', 'SKIP LEG DAY FOR A YEAR.\n*LIGHT BULB* ON TOOTHPICKS.'], ['slam', '💡', { y: 800, size: 140 }]] }],
+  promise: { set: 'gym', who: [['coach', 'point', 'smirk'], ['big', 'shock', 'shock', 0.9, -0.4]], cam: 'wide', text: [['bounce', 'WAIT FOR THE NUMBER 👀', { c: 'gold' }]] },
+  chest: [{ set: 'gym', who: [['big', 'bench', 'angry', 0, 0, 0, 'barbell']], cam: 'mid', text: [['card', 'MON: CHEST', { c: 'red' }]] }, { set: 'gym', who: [['big', 'curl', 'smug', 0, 0, 0.3, 'dumbbell']], cam: 'mid', text: [['card', 'TUE: ARMS', { c: 'blue' }], ['card', 'LEGS? NEXT WEEK. FOREVER.', { c: 'dark', at: 0.5 }]] }],
+  half: [{ set: 'stage', pal: 'gold', donut: 0.55, text: [['card', 'YOUR MUSCLE', { c: 'dark' }], ['slam', '~55% IS LEGS', { y: 1000, size: 70, c: '#ffd23f' }]] }],
+  lose: [{ set: 'stage', pal: 'alarm', bars: [['STRENGTH', 0.5, 'red'], ['POWER', 0.5, 'orange'], ['SPEED', 0.3, 'gold']], text: [['card', 'WHAT YOU SKIP', { c: 'red' }]] }, { set: 'park', who: [['big', 'panicrun', 'shock', 0, -0.4, 0.4]], cam: 'wide', text: [['card', 'SPEED: GONE 🐢', { c: 'dark' }]] }],
+  bulb: [{ set: 'park', who: [['big', 'idle', 'unimpressed', 0, -0.4]], cam: 'low', text: [['counter', 'MONTHS', [0, 12]]] }, { set: 'park', who: [['big', 'faint', 'dead', 0, -0.4]], cam: 'wide', fx: 'smoke', text: [['slam', 'GONE WITH THE WIND 🌬️', { size: 60 }]] }],
+  tip: [{ set: 'gym', who: [['hero', 'squat', 'angry', 0, 0, 0.2, 'barbell']], cam: 'low', text: [['card', '2 LEG DAYS A WEEK ✓', { c: 'green' }]] }, { set: 'park', who: [['granny', 'celebrate', 'starry', 0, -0.4]], cam: 'mid', text: [['card', 'KNEES AT 70: THANK YOU 👵', { c: 'violet' }]] }],
+  comment: { set: 'gym', who: [['big', 'facepalm', 'eyeroll']], cam: 'wide', text: [['big', 'LAST LEG DAY?', { y: 230 }], ['card', 'COMMENT HONESTLY 👇', { c: 'dark', y: 1000 }]] },
+  loop: { set: 'gym', who: [['big', 'flex', 'evil']], cam: 'legs', move: 'pull', text: [['card', 'LIGHT BULB ON TOOTHPICKS…', { c: 'dark' }]] } } });

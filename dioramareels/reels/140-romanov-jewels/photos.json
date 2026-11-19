@@ -1,0 +1,24 @@
+{
+ "grade": "bw",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Nicholas II and his family, about 1913-14",
+   "kind": "photo",
+   "commons": "File:Family Nicholas II of Russia ca. 1914.jpg"
+  },
+  {
+   "id": "P02",
+   "what": "The Ipatiev House, Yekaterinburg, 1930",
+   "kind": "photo",
+   "commons": "File:Ipatiev House in 1930.jpg"
+  },
+  {
+   "id": "P03",
+   "what": "The basement room of the Ipatiev House, 1918",
+   "kind": "photo",
+   "commons": "File:Ipatiev House - Cellar room.jpg"
+  }
+ ],
+ "recreations": []
+}

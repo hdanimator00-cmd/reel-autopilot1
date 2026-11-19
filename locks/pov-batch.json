@@ -1,0 +1,17 @@
+{
+ "job": "pov-batch",
+ "status": "done",
+ "owner": "vm-e56ea9",
+ "started": "2026-11-13T21:19:14Z",
+ "updated": "2026-11-13T21:19:34Z",
+ "note": "skipped: queue 82 unposted (~20 days); owner said scheduled runs OFF",
+ "history": [
+  {
+   "owner": "vm-1d86de",
+   "started": "2026-11-10T21:17:49Z",
+   "updated": "2026-11-10T21:26:17Z",
+   "status": "in_progress",
+   "note": "059-064 pushed"
+  }
+ ]
+}

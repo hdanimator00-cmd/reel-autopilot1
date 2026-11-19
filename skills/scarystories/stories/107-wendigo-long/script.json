@@ -1,0 +1,183 @@
+{
+ "kind": "fiction",
+ "title": "The Wendigo",
+ "tail": 4.5,
+ "format": "16:9",
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "r01",
+   "chapter": "rule",
+   "cap": "Up north, where my family has a cabin, there is one rule.",
+   "say": "Up north, where my family has a cabin, there is one rule."
+  },
+  {
+   "shot": "r02",
+   "chapter": "rule",
+   "cap": "If the woods call your name, don't answer.",
+   "say": "If the woods call your name, don't answer."
+  },
+  {
+   "shot": "r03",
+   "chapter": "rule",
+   "cap": "Grandpa said the thing in the trees was a man once. A man who got so hungry one winter, he ate the people he loved.",
+   "say": "Grandpa said the thing in the trees was a man once. A man who got so hungry one winter, he ate the people he loved."
+  },
+  {
+   "shot": "r04",
+   "chapter": "rule",
+   "cap": "And it's been hungry ever since.",
+   "say": "And it's been hungry ever since."
+  },
+  {
+   "shot": "y01",
+   "chapter": "ray",
+   "cap": "Last winter, my uncle Ray went hunting alone. He said the old stories were for kids.",
+   "say": "Last winter, my uncle Ray went hunting alone. He said the old stories were for kids."
+  },
+  {
+   "shot": "y02",
+   "chapter": "ray",
+   "cap": "That night, the snow came down so thick we couldn't see the trees.",
+   "say": "That night, the snow came down so thick we couldn't see the trees."
+  },
+  {
+   "shot": "y03",
+   "chapter": "ray",
+   "cap": "Then, from the dark, a voice. Help me. I'm hurt. It's Ray.",
+   "say": "Then, from the dark, a voice. Help me. I'm hurt. It's Ray."
+  },
+  {
+   "shot": "y04",
+   "chapter": "ray",
+   "cap": "Dad grabbed his coat. Mum grabbed his arm.",
+   "say": "Dad grabbed his coat. Mum grabbed his arm."
+  },
+  {
+   "shot": "y05",
+   "chapter": "ray",
+   "cap": "Then Dad's phone rang. It was Uncle Ray.",
+   "say": "Then Dad's phone rang. It was Uncle Ray."
+  },
+  {
+   "shot": "y06",
+   "chapter": "ray",
+   "cap": "I'm at the hospital in town. I broke my leg this morning. Who's out there?",
+   "say": "I'm at the hospital in town. I broke my leg this morning. Who's out there?"
+  },
+  {
+   "shot": "y07",
+   "chapter": "ray",
+   "cap": "And from the trees, something laughed. In Ray's voice.",
+   "say": "And from the trees, something laughed. In Ray's voice."
+  },
+  {
+   "shot": "c01",
+   "chapter": "call",
+   "cap": "It called again, closer. This time, it used Mum's voice.",
+   "say": "It called again, closer. This time, it used Mum's voice."
+  },
+  {
+   "shot": "c02",
+   "chapter": "call",
+   "cap": "Then mine. It knew all our names. It had been listening for a long time.",
+   "say": "Then mine. It knew all our names. It had been listening for a long time."
+  },
+  {
+   "shot": "c03",
+   "chapter": "call",
+   "cap": "Dad took the rifle and went out. Lock the door, he said. Don't open it. For anyone.",
+   "say": "Dad took the rifle and went out. Lock the door, he said. Don't open it. For anyone."
+  },
+  {
+   "shot": "c04",
+   "chapter": "call",
+   "cap": "We watched his torch move between the trees. Then it went out.",
+   "say": "We watched his torch move between the trees. Then it went out."
+  },
+  {
+   "shot": "d01",
+   "chapter": "door",
+   "cap": "An hour later, there was a knock.",
+   "say": "An hour later, there was a knock."
+  },
+  {
+   "shot": "d02",
+   "chapter": "door",
+   "cap": "Open up. It's Dad. I'm freezing. Please.",
+   "say": "Open up. It's Dad. I'm freezing. Please."
+  },
+  {
+   "shot": "d03",
+   "chapter": "door",
+   "cap": "It sounded exactly like him. Mum's hand was on the bolt.",
+   "say": "It sounded exactly like him. Mum's hand was on the bolt."
+  },
+  {
+   "shot": "d04",
+   "chapter": "door",
+   "cap": "Then I looked out of the window.",
+   "say": "Then I looked out of the window."
+  },
+  {
+   "shot": "d05",
+   "chapter": "door",
+   "cap": "Dad was standing in the trees. Pale. Shaking. Shaking his head.",
+   "say": "Dad was standing in the trees. Pale. Shaking. Shaking his head."
+  },
+  {
+   "shot": "d06",
+   "chapter": "door",
+   "cap": "Mum let go of the bolt.",
+   "say": "Mum let go of the bolt."
+  },
+  {
+   "shot": "d07",
+   "chapter": "door",
+   "cap": "The knocking stopped. And something on the porch began to laugh, in Dad's voice. Then in mine.",
+   "say": "The knocking stopped. And something on the porch began to laugh, in Dad's voice. Then in mine."
+  },
+  {
+   "shot": "a01",
+   "chapter": "dawn",
+   "cap": "At dawn, the porch was empty. Just footprints in the snow. Far too long to be human.",
+   "say": "At dawn, the porch was empty. Just footprints in the snow. Far too long to be human."
+  },
+  {
+   "shot": "a02",
+   "chapter": "dawn",
+   "cap": "Dad came home at noon. He said he'd been lost all night. He swore he never stood in the trees.",
+   "say": "Dad came home at noon. He said he'd been lost all night. He swore he never stood in the trees."
+  },
+  {
+   "shot": "a03",
+   "chapter": "dawn",
+   "cap": "So who was shaking their head?",
+   "say": "So who was shaking their head?"
+  },
+  {
+   "shot": "e01",
+   "chapter": "end",
+   "cap": "We left the cabin that day, and we never went back.",
+   "say": "We left the cabin that day, and we never went back."
+  },
+  {
+   "shot": "e02",
+   "chapter": "end",
+   "cap": "But last night, in the city, my phone rang. No number.",
+   "say": "But last night, in the city, my phone rang. No number."
+  },
+  {
+   "shot": "e03",
+   "chapter": "end",
+   "cap": "A voice whispered my name. In Grandpa's voice.",
+   "say": "A voice whispered my name. In Grandpa's voice."
+  },
+  {
+   "shot": "e04",
+   "chapter": "end",
+   "cap": "Grandpa died ten years ago. Up north. In the snow.",
+   "say": "Grandpa died ten years ago. Up north. In the snow."
+  }
+ ]
+}

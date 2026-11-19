@@ -1,0 +1,213 @@
+{
+ "title": "The Black Invitation",
+ "tag": "FICTION",
+ "look": "slate",
+ "voice": "Carl (Cartesia ed82c17b-4704-4d34-be43-5d19065acdf1)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "text": "The card has no name, and one rule. Come alone.",
+     "spoken": "The card has no name, and one rule. Come alone.",
+     "hero": "card: {'title': 'NO NAME', 'lines': ['One rule']}",
+     "typed": "COME ALONE",
+     "show": [
+      {
+       "card": {
+        "title": "NO NAME",
+        "lines": [
+         "One rule"
+        ]
+       }
+      },
+      {
+       "stamp": "COME ALONE",
+       "word": "alone"
+      }
+     ],
+     "id": 1
+    },
+    {
+     "text": "You went.",
+     "spoken": "You went.",
+     "hero": "big: YOU WENT",
+     "typed": "YOU WENT",
+     "show": [
+      {
+       "big": "YOU WENT",
+       "word": "went",
+       "color": "red"
+      }
+     ],
+     "same": true,
+     "gap_after": 0.6,
+     "id": 2
+    }
+   ]
+  },
+  {
+   "take": "T02_the_house",
+   "lines": [
+    {
+     "text": "A car picked you up. The driver never spoke.",
+     "spoken": "A car picked you up. The driver never spoke.",
+     "hero": "big: THE DRIVER\nNEVER SPOKE",
+     "typed": "THE DRIVER NEVER SPOKE",
+     "show": [
+      {
+       "big": "THE DRIVER\nNEVER SPOKE",
+       "word": "driver",
+       "color": "white"
+      }
+     ],
+     "id": 3
+    },
+    {
+     "text": "At the gate, they took your phone, your watch, and your name.",
+     "spoken": "At the gate, they took your phone, your watch, and your name.",
+     "hero": "card: {'title': 'AT THE GATE', 'lines': ['Your phone', 'Your watch', 'And your n",
+     "typed": "",
+     "show": [
+      {
+       "card": {
+        "title": "AT THE GATE",
+        "lines": [
+         "Your phone",
+         "Your watch",
+         "And your name"
+        ]
+       },
+       "word": "gate"
+      }
+     ],
+     "id": 4
+    },
+    {
+     "text": "Inside sat eight of the richest people you had ever seen.",
+     "spoken": "Inside sat eight of the richest people you had ever seen.",
+     "hero": "count: 8",
+     "typed": "",
+     "show": [
+      {
+       "count": 8,
+       "word": "eight",
+       "caption": "OF THE RICHEST PEOPLE",
+       "size": 900
+      }
+     ],
+     "id": 5
+    },
+    {
+     "text": "In the middle of the table was a thick black folder, with your photo on it.",
+     "spoken": "In the middle of the table was a thick black folder, with your photo on it.",
+     "hero": "stamp: YOUR PHOTO",
+     "typed": "YOUR PHOTO",
+     "show": [
+      {
+       "stamp": "YOUR PHOTO",
+       "word": "photo"
+      }
+     ],
+     "same": true,
+     "id": 6
+    }
+   ]
+  },
+  {
+   "take": "T03_the_file",
+   "lines": [
+    {
+     "text": "The folder. Your first job. Your rent. The night you almost quit.",
+     "spoken": "The folder. Your first job. Your rent. The night you almost quit.",
+     "hero": "card: {'title': 'THE FOLDER', 'lines': ['Your first job', 'Your rent', 'The nigh",
+     "typed": "",
+     "show": [
+      {
+       "card": {
+        "title": "THE FOLDER",
+        "lines": [
+         "Your first job",
+         "Your rent",
+         "The night you almost quit"
+        ]
+       },
+       "word": "job"
+      }
+     ],
+     "id": 7
+    },
+    {
+     "text": "Next to every page: a bet. Someone had won money on every choice you made.",
+     "spoken": "Next to every page: a bet. Someone had won money on every choice you made.",
+     "hero": "big: A BET",
+     "typed": "A BET · EVERY CHOICE YOU MADE",
+     "show": [
+      {
+       "big": "A BET",
+       "word": "bet",
+       "color": "yellow"
+      },
+      {
+       "stamp": "EVERY CHOICE YOU MADE",
+       "word": "choice"
+      }
+     ],
+     "id": 8
+    },
+    {
+     "text": "The host smiled. You have made us a great deal of money.",
+     "spoken": "The host smiled. You have made us a great deal of money.",
+     "hero": "stamp: A GREAT DEAL OF MONEY",
+     "typed": "A GREAT DEAL OF MONEY",
+     "show": [
+      {
+       "stamp": "A GREAT DEAL OF MONEY",
+       "word": "money"
+      }
+     ],
+     "same": true,
+     "id": 9
+    }
+   ]
+  },
+  {
+   "take": "T04_close",
+   "lines": [
+    {
+     "text": "Tonight there is one last bet, he said. On what you do when you leave this room.",
+     "spoken": "Tonight there is one last bet, he said. On what you do when you leave this room.",
+     "hero": "big: ONE LAST BET",
+     "typed": "ONE LAST BET",
+     "show": [
+      {
+       "big": "ONE LAST BET",
+       "word": "last",
+       "color": "red"
+      }
+     ],
+     "id": 10
+    },
+    {
+     "text": "The odds are already on the table. So, what do you do?",
+     "spoken": "The odds are already on the table. So, what do you do?",
+     "hero": "big: WHAT DO YOU DO?",
+     "typed": "WHAT DO YOU DO?",
+     "show": [
+      {
+       "big": "WHAT DO YOU DO?",
+       "word": "do",
+       "nth": 1,
+       "color": "yellow"
+      }
+     ],
+     "id": 11
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Fiction: every person, place and event is invented."
+ ],
+ "build": 3
+}

@@ -1,0 +1,37 @@
+{
+ "music": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "gain": -7,
+  "tail": 3
+ },
+ "sfx": [
+  {
+   "beat": "h1",
+   "word": "किताब",
+   "prompt": "a heavy old book opening in a dark hall",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "b1",
+   "word": "कुत्ते",
+   "prompt": "a deep echoing dog bark in a vast hall",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "b3",
+   "word": "रोटी",
+   "prompt": "a gentle warm flute",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "end",
+   "word": "कुत्ता",
+   "prompt": "an emotional swelling shehnai and a soft bell",
+   "dur": 2.2,
+   "gain": -8
+  }
+ ]
+}

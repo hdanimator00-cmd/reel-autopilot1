@@ -1,0 +1,31 @@
+{
+ "title": "हम उन्हें नारंगी देखते हैं, पर चालीसा कहती है सोने जैसा रंग! ✨ | पूरी चालीसा, भाग 6/43",
+ "caption": "📿 पूरी हनुमान चालीसा, अर्थ सहित। ये भाग 6/43 है। फ़ॉलो कीजिए ताकि कोई भाग न छूटे 🙏\n\nउसे भेजिए जो रोज़ हनुमान चालीसा पढ़ता है 🚩\n\nकंचन बरन बिराज सुबेसा।\nकानन कुंडल कुंचित केसा॥",
+ "hashtags": [
+  "hanumanchalisa",
+  "hanuman",
+  "jaishreeram",
+  "bajrangbali",
+  "hanumanji",
+  "chalisa",
+  "bhakti",
+  "sanatandharma",
+  "hindi",
+  "reels"
+ ],
+ "first_comment": "जय हनुमान 🚩 लिखिए",
+ "cover_t": 1.2,
+ "series": "पूरी हनुमान चालीसा · अर्थ सहित",
+ "part": 6,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js"
+ ],
+ "sources": [
+  "Hanuman Chalisa by Goswami Tulsidas, chaupai 4 (public domain text)",
+  "Meaning as in Gita Press, Gorakhpur: Shri Hanuman Chalisa with Hindi meaning (कंचन बरन = सोने जैसा रंग)",
+  "Sindoor on Hanuman ji: popular tradition, told as a story"
+ ],
+ "standalone": true
+}

@@ -1,0 +1,22 @@
+{
+ "_note": "Hanuman Chalisa channel (owner 17 Nov 2026): one part at a time, strictly in order. ONE post a day (owner: max one), 18:00 IST since 17 Nov (owner: earlier for winter, around sunset and evening aarti; was 19:00), Instagram + YouTube. Posted by .github/workflows/post-chalisa.yml with the IG_CHALISA_* and YT_CHALISA_* secrets.",
+ "start_at": "2026-11-17T12:00Z",
+ "times_ist": ["19:00"],
+ "youtube_times_ist": ["19:00"],
+ "queue": [
+  "401-chalisa-doha-1",
+  "402-chalisa-doha-2",
+  "403-chaupai-1",
+  "404-chaupai-2",
+  "405-chaupai-3",
+  "406-chaupai-4",
+  "407-chaupai-5",
+  "408-chaupai-6",
+  "409-chaupai-7",
+  "410-chaupai-8",
+  "411-chaupai-9",
+  "412-chaupai-10",
+  "413-chaupai-11",
+  "414-chaupai-12"
+ ]
+}

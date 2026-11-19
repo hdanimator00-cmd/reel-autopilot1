@@ -1,0 +1,11 @@
+// mx-013-energy-drink Musclyth (Your Body on Drugs #3), kit mbright.js MX.reel template. Narrator only.
+MX.reel({ pal: 'lime', shots: {
+  hook: [{ set: 'gym', who: [['skinny', 'drink', 'happy', 0, 0, 0.2, 'energy']], cam: 'mid', move: 'push', text: [['hook', 'YOUR ENERGY DRINK\nIS A *LOAN*.']] }, { set: 'lair', who: [['banker', 'point', 'smug', 0.3, -0.6]], cam: 'mid', text: [['hook', 'YOUR ENERGY DRINK\nIS A *LOAN*.'], ['card', 'PAID BY: YOUR HEART ❤️', { c: 'red', y: 1000 }]] }],
+  promise: { set: 'gym', who: [['skinny', 'shock', 'shock']], cam: 'mid', text: [['bounce', 'THE INTEREST RATE 👀', { c: 'gold' }]] },
+  can: [{ set: 'gym', who: [['skinny', 'celebrate', 'starry', 0, 0, 0, 'energy']], cam: 'mid', fx: 'sparks', text: [['counter', 'CANS', [0, 1]], ['card', 'SUPERHERO 🦸', { c: 'green', at: 0.4 }]] }, { set: 'party', who: [['skinny', 'dance', 'shock', 0, 0.1, 0, 'energy']], cam: 'wide', fx: 'confetti', text: [['counter', 'CANS', [1, 2]], ['card', 'HEARS COLOURS 🌈', { c: 'violet', at: 0.4 }]] }],
+  inside: { set: 'stage', pal: 'lime', props: ['energy', 'coffee', 'pills'], text: [['card', 'CAFFEINE ☕', { c: 'gold' }], ['card', 'SUGAR MOUNTAIN 🍬', { c: 'pink', at: 0.3 }], ['card', 'MYSTERY EXTRAS ❓', { c: 'dark', at: 0.6 }]] },
+  study: [{ set: 'stage', pal: 'alarm', gauge: [0.4, 0.85], text: [['card', 'BLOOD PRESSURE ↑', { c: 'red' }]] }, { set: 'stage', pal: 'alarm', heartChar: 'panic', shake: 0.015, text: [['slam', 'HEART RHYTHM CHANGED', { size: 60 }]] }],
+  crash: [{ set: 'gym', who: [['skinny', 'tired', 'tired']], cam: 'mid', text: [['battery', 'ENERGY', [1, 0.1]], ['card', 'THE CRASH 📉', { c: 'red' }]] }, { set: 'gym', who: [['skinny', 'shiver', 'nervous', 0, 0, 0, 'energy']], cam: 'face', text: [['card', 'CRAVING CAN #3', { c: 'dark' }]] }],
+  tip: { set: 'kitchen', who: [['hero', 'eat', 'happy', 0, -1.6, 0, 'banana']], cam: 'mid', text: [['card', 'SLEEP · WATER · FOOD', { c: 'green' }], ['card', '0% INTEREST ✓', { c: 'dark', at: 0.5 }]] },
+  comment: { set: 'gym', who: [['skinny', 'point', 'smirk']], cam: 'wide', text: [['big', 'HOW MANY A WEEK?', { y: 230 }], ['card', 'COMMENT THE NUMBER 👇', { c: 'dark', y: 1000 }]] },
+  loop: { set: 'gym', who: [['skinny', 'drink', 'happy', 0, 0, 0.2, 'energy']], cam: 'mid', move: 'pull', text: [['card', 'A LOAN…', { c: 'dark' }]] } } });

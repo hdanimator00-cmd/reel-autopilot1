@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Does cardio kill your gains?",
+   "say": "Does cardio kill your gains?"
+  },
+  {
+   "shot": "hook",
+   "cap": "Muscle Building, Part 14",
+   "say": "Muscle building, part fourteen."
+  },
+  {
+   "shot": "fear",
+   "cap": "People worry that cardio eats your muscle. It's called the interference effect.",
+   "say": "People worry that cardio eats your muscle. It's called the interference effect."
+  },
+  {
+   "shot": "review",
+   "cap": "But a big review in 2022 found cardio did not reduce muscle growth from lifting.",
+   "say": "But a big review in twenty twenty-two found cardio did not reduce muscle growth from lifting."
+  },
+  {
+   "shot": "power",
+   "cap": "It did slightly reduce explosive power, like jumping, especially when the cardio was running.",
+   "say": "It did slightly reduce explosive power, like jumping, especially when the cardio was running."
+  },
+  {
+   "shot": "much",
+   "cap": "Too much cardio can still hurt, if it leaves you tired, or eating too little.",
+   "say": "Too much cardio can still hurt, if it leaves you tired, or eating too little."
+  },
+  {
+   "shot": "plan",
+   "cap": "So: lift first, keep cardio moderate, do it on another day or hours apart, and eat enough.",
+   "say": "So: lift first, keep cardio moderate, do it on another day or hours apart, and eat enough."
+  },
+  {
+   "shot": "bonus",
+   "cap": "Bonus: your heart gets stronger, and you recover better between sets.",
+   "say": "Bonus: your heart gets stronger, and you recover better between sets."
+  },
+  {
+   "shot": "next",
+   "cap": "Next: does the mind-muscle connection really work?",
+   "say": "Next: does the mind-muscle connection really work?"
+  }
+ ]
+}

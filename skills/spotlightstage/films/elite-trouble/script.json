@@ -1,0 +1,33 @@
+{
+ "title": "The $12 Million Dog",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "A billionaire left twelve million dollars... to her dog."
+    },
+    {
+     "id": 2,
+     "spoken": "Leona Helmsley's will gave two of her grandchildren nothing at all."
+    },
+    {
+     "id": 3,
+     "spoken": "So the family went to court."
+    },
+    {
+     "id": 4,
+     "spoken": "And a judge cut the dog's fortune from twelve million... to two."
+    },
+    {
+     "id": 5,
+     "spoken": "The other ten million went to her charity. Trouble the dog still kept two million."
+    },
+    {
+     "id": 6,
+     "spoken": "Send this to someone who'd leave it all to their pet."
+    }
+   ]
+  }
+ ]
+}

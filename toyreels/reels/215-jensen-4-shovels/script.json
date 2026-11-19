@@ -1,0 +1,54 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "In a gold rush, the people who get rich sell the shovels. Jensen sold them to everyone.",
+   "say": "In a gold rush, the people who get rich sell the shovels. Jensen sold them to everyone."
+  },
+  {
+   "shot": "promise",
+   "cap": "The final part of the Jensen Huang story. And the ending is not finished yet.",
+   "say": "The final part of the Jensen Huang story. And the ending is not finished yet."
+  },
+  {
+   "shot": "gold",
+   "cap": "In late 2022, ChatGPT launched. Overnight, every company wanted its own AI.",
+   "say": "In late 2022, ChatGPT launched. Overnight, every company wanted its own AI."
+  },
+  {
+   "shot": "shovels",
+   "cap": "And to build AI, you need chips. Mountains of them. Nvidia had the best ones, and almost no competition.",
+   "say": "And to build AI, you need chips. Mountains of them. Nvidia had the best ones, and almost no competition."
+  },
+  {
+   "shot": "queue",
+   "cap": "The biggest companies in the world lined up and waited months to buy them.",
+   "say": "The biggest companies in the world lined up and waited months to buy them."
+  },
+  {
+   "shot": "value",
+   "cap": "In 2024, Nvidia briefly became the most valuable company on Earth. In 2025, the first ever worth 5 trillion dollars.",
+   "say": "In 2024, Nvidia briefly became the most valuable company on Earth. In 2025, the first ever worth five trillion dollars."
+  },
+  {
+   "shot": "jacket",
+   "cap": "And the boy from the reform school became the man in the black leather jacket on every stage.",
+   "say": "And the boy from the reform school became the man in the black leather jacket on every stage."
+  },
+  {
+   "shot": "now",
+   "cap": "But this month, the stock dropped about a fifth. Big results land on November 17th. The story is still being written.",
+   "say": "But this month, the stock dropped about a fifth. Big results land on November seventeenth. The story is still being written."
+  },
+  {
+   "shot": "comment",
+   "cap": "From washing dishes at Denny's, to this. Would you have bet on him in 1996? Comment yes or no.",
+   "say": "From washing dishes at Denny's, to this. Would you have bet on him in 1996? Comment yes or no."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because in a gold rush, sell the shovels.",
+   "say": "Because in a gold rush, sell the shovels."
+  }
+ ]
+}

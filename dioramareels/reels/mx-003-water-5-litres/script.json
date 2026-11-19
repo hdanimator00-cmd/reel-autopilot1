@@ -1,0 +1,54 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Drink 5 litres of water at once and your brain swells. You can drown in a glass.",
+   "say": "Drink five litres of water at once and your brain swells. You can drown in a glass."
+  },
+  {
+   "shot": "promise",
+   "cap": "The scary part? It happens to healthy people.",
+   "say": "The scary part? It happens to healthy people."
+  },
+  {
+   "shot": "chug",
+   "cap": "He wants to be the most hydrated man alive. Bottle one. Bottle two. Bottle five.",
+   "say": "He wants to be the most hydrated man alive. Bottle one. Bottle two. Bottle five."
+  },
+  {
+   "shot": "kidney",
+   "cap": "Your kidneys can only clear about 1 litre an hour. The rest has nowhere to go.",
+   "say": "Your kidneys can only clear about a litre an hour. The rest has nowhere to go."
+  },
+  {
+   "shot": "salt",
+   "cap": "The extra water dilutes the salt in your blood. Doctors call it hyponatremia.",
+   "say": "The extra water dilutes the salt in your blood. Doctors call it hyponatremia."
+  },
+  {
+   "shot": "brain",
+   "cap": "Water rushes into your cells. Your brain swells inside a skull that does not stretch.",
+   "say": "Water rushes into your cells. Your brain swells inside a skull that does not stretch."
+  },
+  {
+   "shot": "signs",
+   "cap": "Headache. Confusion. Vomiting. In bad cases, seizures.",
+   "say": "Headache. Confusion. Vomiting. In bad cases, seizures."
+  },
+  {
+   "shot": "tip",
+   "cap": "So drink when you are thirsty. Not to win a contest.",
+   "say": "So drink when you are thirsty. Not to win a contest."
+  },
+  {
+   "shot": "comment",
+   "cap": "Did you know water could do this? Comment yes or no.",
+   "say": "Did you know water could do this? Comment yes or no."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because 5 litres at once can drown you in a glass.",
+   "say": "Because five litres at once can drown you in a glass."
+  }
+ ]
+}

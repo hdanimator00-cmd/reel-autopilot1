@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "For years, Nvidia spent billions on something almost nobody used.",
+   "say": "For years, Nvidia spent billions on something almost nobody used."
+  },
+  {
+   "shot": "promise",
+   "cap": "Part 3 of the Jensen Huang story. This is the bet that changed the world.",
+   "say": "Part three of the Jensen Huang story. This is the bet that changed the world."
+  },
+  {
+   "shot": "games",
+   "cap": "By the 2000s, Nvidia chips ran the world's video games. Life was good.",
+   "say": "By the two thousands, Nvidia chips ran the world's video games. Life was good."
+  },
+  {
+   "shot": "cuda",
+   "cap": "Then Jensen bet big on CUDA. Software that let a graphics chip do any kind of maths, not just pictures.",
+   "say": "Then Jensen bet big on CUDA. Software that let a graphics chip do any kind of maths, not just pictures."
+  },
+  {
+   "shot": "hate",
+   "cap": "Investors hated it. It cost a fortune, and for years it barely made money.",
+   "say": "Investors hated it. It cost a fortune, and for years it barely made money."
+  },
+  {
+   "shot": "alexnet",
+   "cap": "Then in 2012, three researchers trained an AI that could recognise photos. On two Nvidia gaming cards.",
+   "say": "Then in 2012, three researchers trained an AI that could recognise photos. On two Nvidia gaming cards."
+  },
+  {
+   "shot": "wake",
+   "cap": "It crushed the competition. And suddenly, every AI lab on Earth wanted Nvidia chips.",
+   "say": "It crushed the competition. And suddenly, every AI lab on Earth wanted Nvidia chips."
+  },
+  {
+   "shot": "deliver",
+   "cap": "In 2016, Jensen personally delivered the first of his new AI supercomputers to a small lab called OpenAI.",
+   "say": "In 2016, Jensen personally delivered the first of his new AI supercomputers to a small lab called OpenAI."
+  },
+  {
+   "shot": "cliff",
+   "cap": "6 years later, that lab released ChatGPT. Part 4 tomorrow.",
+   "say": "Six years later, that lab released ChatGPT. Part four tomorrow."
+  }
+ ]
+}

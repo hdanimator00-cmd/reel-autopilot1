@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Collagen for muscle? Your gains just died laughing.",
+   "say": "Collagen for muscle? Your gains just died laughing."
+  },
+  {
+   "shot": "promise",
+   "cap": "There is one thing it might actually help. Stay for it.",
+   "say": "There is one thing it might actually help. Stay for it."
+  },
+  {
+   "shot": "hype",
+   "cap": "It is in his coffee, his gummies, his shampoo. He is 90% collagen now.",
+   "say": "It is in his coffee, his gummies, his shampoo. He is ninety percent collagen now."
+  },
+  {
+   "shot": "weak",
+   "cap": "But collagen is a weak protein for muscle. It is low in leucine, the switch that starts muscle building.",
+   "say": "But collagen is a weak protein for muscle. It is low in leucine, the switch that starts muscle building."
+  },
+  {
+   "shot": "missing",
+   "cap": "It is even missing one essential amino acid completely.",
+   "say": "It is even missing one essential amino acid completely."
+  },
+  {
+   "shot": "study",
+   "cap": "In one study, whey protein built muscle protein. Collagen barely did.",
+   "say": "In one study, whey protein built muscle protein. Collagen barely did."
+  },
+  {
+   "shot": "tendon",
+   "cap": "Where it might help? Tendons and joints. A different job. Not bigger arms.",
+   "say": "Where it might help? Tendons and joints. A different job. Not bigger arms."
+  },
+  {
+   "shot": "comment",
+   "cap": "What do you take collagen for? Comment below.",
+   "say": "What do you take collagen for? Comment below."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because collagen for muscle? Your gains just died laughing.",
+   "say": "Because collagen for muscle? Your gains just died laughing."
+  }
+ ]
+}

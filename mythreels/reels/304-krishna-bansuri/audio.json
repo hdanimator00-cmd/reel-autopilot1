@@ -1,0 +1,37 @@
+{
+ "music": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "gain": -7,
+  "tail": 3
+ },
+ "sfx": [
+  {
+   "beat": "h1",
+   "word": "बाँसुरी",
+   "prompt": "a soft solo bansuri melody",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "b1",
+   "word": "गायें",
+   "prompt": "cow bells and a village evening",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "b3",
+   "word": "लोरी",
+   "prompt": "a gentle lullaby hum on flute",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "end",
+   "word": "गाना",
+   "prompt": "a nostalgic emotional flute swell",
+   "dur": 2.2,
+   "gain": -8
+  }
+ ]
+}

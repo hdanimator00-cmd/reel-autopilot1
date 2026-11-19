@@ -1,0 +1,54 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "That painkiller after leg day might be quietly mugging your gains.",
+   "say": "That painkiller after leg day might be quietly mugging your gains."
+  },
+  {
+   "shot": "promise",
+   "cap": "Stay for the dose that matters.",
+   "say": "Stay for the dose that matters."
+  },
+  {
+   "shot": "sore",
+   "cap": "Day after leg day. Stairs are his enemy. He grabs the pills.",
+   "say": "Day after leg day. Stairs are his enemy. He grabs the pills."
+  },
+  {
+   "shot": "swell",
+   "cap": "But that soreness and swelling is partly your body sending builders to the muscle.",
+   "say": "But that soreness and swelling is partly your body sending builders to the muscle."
+  },
+  {
+   "shot": "block",
+   "cap": "Anti-inflammatory painkillers can turn those builders away.",
+   "say": "Anti-inflammatory painkillers can turn those builders away."
+  },
+  {
+   "shot": "study",
+   "cap": "In one study, young adults on high daily ibuprofen for 8 weeks of training grew less muscle.",
+   "say": "In one study, young adults on high daily ibuprofen for eight weeks of training grew less muscle."
+  },
+  {
+   "shot": "dose",
+   "cap": "Occasional normal doses? Probably fine. Every day, high dose, just for soreness? You are paying for it.",
+   "say": "Occasional normal doses? Probably fine. Every day, high dose, just for soreness? You are paying for it."
+  },
+  {
+   "shot": "tip",
+   "cap": "Soreness passes. Walk it off, sleep, eat protein. And ask a doctor about real pain.",
+   "say": "Soreness passes. Walk it off, sleep, eat protein. And ask a doctor about real pain."
+  },
+  {
+   "shot": "comment",
+   "cap": "Do you take painkillers for soreness? Comment yes or no.",
+   "say": "Do you take painkillers for soreness? Comment yes or no."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because that painkiller after leg day might be mugging your gains.",
+   "say": "Because that painkiller after leg day might be mugging your gains."
+  }
+ ]
+}

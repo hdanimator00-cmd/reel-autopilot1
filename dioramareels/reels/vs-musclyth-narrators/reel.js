@@ -1,0 +1,11 @@
+// vs-musclyth-narrators: Musclyth narrator samples round 2 for the owner (never posted). Each line is one voice; the card names it.
+STORY((k) => { const { T } = k; const B = MB(k); const S = B.sets;
+  const hero = B.char({ kind: 'hero' }); S.stage.add(hero); hero.position.set(0, 0, 0.2);
+  const org = { l: B.organ('liver'), h: B.organ('heart'), b: B.organ('brain') }; Object.values(org).forEach((o) => { o.position.set(0, 1.0, -0.3); o.scale.setScalar(0.62); o.visible = false; S.stage.add(o); });
+  const NAME = { m1: 'MALE 1', m2: 'MALE 2', m3: 'MALE 3', m4: 'MALE 4', f1: 'FEMALE 1', f2: 'FEMALE 2', f3: 'FEMALE 3', f4: 'FEMALE 4' };
+  let ov = null; const shots = {};
+  Object.keys(NAME).forEach((n) => { shots[n] = (t, kk) => { k.only(S.stage); const o = 'n'; hero.visible = o === 'n'; Object.entries(org).forEach(([key, m]) => { m.visible = key === o; m.rotation.y = Math.sin(t) * 0.4; m.scale.setScalar(0.62 * (1 + Math.abs(Math.sin(t * 9)) * 0.04)); });
+    if (o === 'n') hero.pose('talk', t);
+    ov = (ctx) => { B.post(ctx, 0.28, t); k.card(ctx, o === 'n' ? 'NARRATOR' : 'TALKING ORGAN', { y: 180, bg: '#0c0a1c', size: 34 }); k.card(ctx, NAME[n], { y: 270, bg: '#c8101e', size: 40 }); };
+    return Object.assign(k.cam(o === 'n' ? [0.3, 1.0, 2.6] : [0, 1.2, 2.9], o === 'n' ? [0, 0.75, 0] : [0, 0.95, -0.3], 42, { blur: 4, focus: [0.2, 0.86] }), { tight: true, sky: B.sky.stage }); }; });
+  return Object.assign({ shots, over: (ctx) => { if (ov) ov(ctx); ov = null; } }, B.look); }, { assets: [] });

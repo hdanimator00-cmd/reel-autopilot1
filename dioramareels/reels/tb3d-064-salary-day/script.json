@@ -1,0 +1,48 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Ding. Salary credited.",
+   "say": "Ding. Salary credited.",
+   "who": "phone",
+   "bubble": "💰 SALARY CREDITED"
+  },
+  {
+   "shot": "hook",
+   "cap": "I am rich. I am finally rich.",
+   "say": "I am rich. I am finally rich.",
+   "who": "you",
+   "bubble": "I AM RICH. 🤑",
+   "think": true
+  },
+  {
+   "shot": "gone",
+   "cap": "Rent debited. EMI debited. Credit card debited.",
+   "say": "Rent debited. EMI debited. Credit card debited.",
+   "who": "phone",
+   "bubble": "RENT ✗ EMI ✗ CARD ✗"
+  },
+  {
+   "shot": "gone",
+   "cap": "Wait. Wait. Wait.",
+   "say": "Wait. Wait. Wait.",
+   "who": "you",
+   "bubble": "WAIT. WAIT. WAIT. 😰"
+  },
+  {
+   "shot": "twist",
+   "cap": "Balance: forty two rupees.",
+   "say": "Balance: forty two rupees.",
+   "who": "phone",
+   "bubble": "BALANCE: ₹42"
+  },
+  {
+   "shot": "twist",
+   "cap": "Four minutes. I was rich for four minutes.",
+   "say": "Four minutes. I was rich for four minutes.",
+   "who": "you",
+   "bubble": "RICH FOR 4 MINUTES. 💀",
+   "think": true
+  }
+ ]
+}

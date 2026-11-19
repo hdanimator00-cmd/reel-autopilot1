@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "On steroids your body stops making testosterone. Your testicles take it personally. They shrink.",
+   "say": "On steroids your body stops making testosterone. Your testicles take it personally. They shrink."
+  },
+  {
+   "shot": "promise",
+   "cap": "The worst part is how long it takes to come back.",
+   "say": "The worst part is how long it takes to come back."
+  },
+  {
+   "shot": "factory",
+   "cap": "Your brain runs a testosterone factory. It sends orders down every day.",
+   "say": "Your brain runs a testosterone factory. It sends orders down every day."
+  },
+  {
+   "shot": "flood",
+   "cap": "Steroids flood the body. The brain thinks, we have plenty, and stops ordering.",
+   "say": "Steroids flood the body. The brain thinks, we have plenty, and stops ordering."
+  },
+  {
+   "shot": "shrink",
+   "cap": "No orders, no work. The factory shuts down. And it shrinks.",
+   "say": "No orders, no work. The factory shuts down. And it shrinks."
+  },
+  {
+   "shot": "sperm",
+   "cap": "Sperm counts can drop close to zero.",
+   "say": "Sperm counts can drop close to zero."
+  },
+  {
+   "shot": "return",
+   "cap": "After stopping, coming back can take months. Sometimes longer. Sometimes it needs a doctor.",
+   "say": "After stopping, coming back can take months. Sometimes longer. Sometimes it needs a doctor."
+  },
+  {
+   "shot": "comment",
+   "cap": "Did you know this? Comment yes or no.",
+   "say": "Did you know this? Comment yes or no."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because on steroids, your testicles take it personally.",
+   "say": "Because on steroids, your testicles take it personally."
+  }
+ ]
+}

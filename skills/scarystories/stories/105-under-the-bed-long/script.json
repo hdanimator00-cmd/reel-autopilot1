@@ -1,0 +1,207 @@
+{
+ "kind": "fiction",
+ "title": "Under the Bed",
+ "tail": 4.5,
+ "format": "16:9",
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "p01",
+   "chapter": "phone",
+   "cap": "It started the week I got my first phone.",
+   "say": "It started the week I got my first phone."
+  },
+  {
+   "shot": "p02",
+   "chapter": "phone",
+   "cap": "It was a hand-me-down from my cousin Leo. His family moved away suddenly, last summer.",
+   "say": "It was a hand-me-down from my cousin Leo. His family moved away suddenly, last summer."
+  },
+  {
+   "shot": "p03",
+   "chapter": "phone",
+   "cap": "The first night, I put it face down by my bed, and went to sleep.",
+   "say": "The first night, I put it face down by my bed, and went to sleep."
+  },
+  {
+   "shot": "o01",
+   "chapter": "one",
+   "cap": "At three a.m., it buzzed. One new photo.",
+   "say": "At three a.m., it buzzed. One new photo."
+  },
+  {
+   "shot": "o02",
+   "chapter": "one",
+   "cap": "It was me. Asleep. Taken two minutes ago.",
+   "say": "It was me. Asleep. Taken two minutes ago."
+  },
+  {
+   "shot": "o03",
+   "chapter": "one",
+   "cap": "From the corner of my room.",
+   "say": "From the corner of my room."
+  },
+  {
+   "shot": "o04",
+   "chapter": "one",
+   "cap": "The corner was empty. I checked. I told myself it was a glitch.",
+   "say": "The corner was empty. I checked. I told myself it was a glitch."
+  },
+  {
+   "shot": "a01",
+   "chapter": "day",
+   "cap": "In the morning, I showed Dad. He scrolled through the gallery.",
+   "say": "In the morning, I showed Dad. He scrolled through the gallery."
+  },
+  {
+   "shot": "a02",
+   "chapter": "day",
+   "cap": "Nothing. No photo. Just my lock screen, and an old picture of Leo, smiling.",
+   "say": "Nothing. No photo. Just my lock screen, and an old picture of Leo, smiling."
+  },
+  {
+   "shot": "a03",
+   "chapter": "day",
+   "cap": "Dad said I must have dreamed it.",
+   "say": "Dad said I must have dreamed it."
+  },
+  {
+   "shot": "w01",
+   "chapter": "two",
+   "cap": "The next night, I slept with the phone under my pillow. Three a.m. Buzz.",
+   "say": "The next night, I slept with the phone under my pillow. Three a.m. Buzz."
+  },
+  {
+   "shot": "w02",
+   "chapter": "two",
+   "cap": "Another photo. Me, asleep. This time from the doorway. Closer.",
+   "say": "Another photo. Me, asleep. This time from the doorway. Closer."
+  },
+  {
+   "shot": "w03",
+   "chapter": "two",
+   "cap": "And at the edge of the picture, something long and thin and pale. Like fingers.",
+   "say": "And at the edge of the picture, something long and thin and pale. Like fingers."
+  },
+  {
+   "shot": "l01",
+   "chapter": "leo",
+   "cap": "I texted the only person I could think of. Leo.",
+   "say": "I texted the only person I could think of. Leo."
+  },
+  {
+   "shot": "l02",
+   "chapter": "leo",
+   "cap": "Did you ever get weird photos on this phone?",
+   "say": "Did you ever get weird photos on this phone?"
+  },
+  {
+   "shot": "l03",
+   "chapter": "leo",
+   "cap": "He answered straight away, even though it was three in the morning.",
+   "say": "He answered straight away, even though it was three in the morning."
+  },
+  {
+   "shot": "l04",
+   "chapter": "leo",
+   "cap": "Don't let it know you're awake. And never, ever look under the bed.",
+   "say": "Don't let it know you're awake. And never, ever look under the bed."
+  },
+  {
+   "shot": "l05",
+   "chapter": "leo",
+   "cap": "Then one more message. That's how it got my brother.",
+   "say": "Then one more message. That's how it got my brother."
+  },
+  {
+   "shot": "l06",
+   "chapter": "leo",
+   "cap": "I didn't know Leo had a brother.",
+   "say": "I didn't know Leo had a brother."
+  },
+  {
+   "shot": "t01",
+   "chapter": "three",
+   "cap": "Night three. I didn't sleep. I lay perfectly still, eyes shut, phone on my chest.",
+   "say": "Night three. I didn't sleep. I lay perfectly still, eyes shut, phone on my chest."
+  },
+  {
+   "shot": "t02",
+   "chapter": "three",
+   "cap": "Three a.m. It buzzed.",
+   "say": "Three a.m. It buzzed."
+  },
+  {
+   "shot": "t03",
+   "chapter": "three",
+   "cap": "I didn't move. I could hear breathing. Slow and wet. It wasn't mine.",
+   "say": "I didn't move. I could hear breathing. Slow and wet. It wasn't mine."
+  },
+  {
+   "shot": "t04",
+   "chapter": "three",
+   "cap": "Something brushed the edge of my blanket.",
+   "say": "Something brushed the edge of my blanket."
+  },
+  {
+   "shot": "t05",
+   "chapter": "three",
+   "cap": "Another buzz. I opened one eye, just a crack, and looked at the screen.",
+   "say": "Another buzz. I opened one eye, just a crack, and looked at the screen."
+  },
+  {
+   "shot": "t06",
+   "chapter": "three",
+   "cap": "It was me again. This time, my eyes were open.",
+   "say": "It was me again. This time, my eyes were open."
+  },
+  {
+   "shot": "t07",
+   "chapter": "three",
+   "cap": "And it was taken from under my bed.",
+   "say": "And it was taken from under my bed."
+  },
+  {
+   "shot": "e01",
+   "chapter": "end",
+   "cap": "I didn't look. I stared at the ceiling until the sun came up.",
+   "say": "I didn't look. I stared at the ceiling until the sun came up."
+  },
+  {
+   "shot": "e02",
+   "chapter": "end",
+   "cap": "At seven, one last text from Leo. It follows the phone, not the person. Get rid of it, like I did.",
+   "say": "At seven, one last text from Leo. It follows the phone, not the person. Get rid of it, like I did."
+  },
+  {
+   "shot": "e03",
+   "chapter": "end",
+   "cap": "So I did. I left it in a box outside my house, with a sign that said, free.",
+   "say": "So I did. I left it in a box outside my house, with a sign that said, free."
+  },
+  {
+   "shot": "e04",
+   "chapter": "end",
+   "cap": "Someone took it this morning.",
+   "say": "Someone took it this morning."
+  },
+  {
+   "shot": "e05",
+   "chapter": "end",
+   "cap": "Tonight, at three a.m., my old number sent me a photo.",
+   "say": "Tonight, at three a.m., my old number sent me a photo."
+  },
+  {
+   "shot": "e06",
+   "chapter": "end",
+   "cap": "A stranger, fast asleep. Taken from under their bed.",
+   "say": "A stranger, fast asleep. Taken from under their bed."
+  },
+  {
+   "shot": "e07",
+   "chapter": "end",
+   "cap": "So if you just found a free phone, don't wait for three a.m.",
+   "say": "So if you just found a free phone, don't wait for three a.m."
+  }
+ ]
+}

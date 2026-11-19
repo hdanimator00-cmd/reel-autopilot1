@@ -1,0 +1,12 @@
+// mx-009-coffee-ten Musclyth (Your Body on Drugs #2), kit mbright.js MX.reel template. Narrator only.
+MX.reel({ pal: 'sunset', shots: {
+  hook: [{ set: 'office', who: [['hero', 'drink', 'disgust', 0.95, -0.4, -1.4, 'coffee']], cam: 'mid', move: 'push', text: [['hook', "COFFEE #10 ISN'T ENERGY.\nIT'S YOUR *HEART* QUITTING."]] }, { set: 'stage', pal: 'alarm', heartChar: 'panic', text: [['hook', "COFFEE #10 ISN'T ENERGY.\nIT'S YOUR *HEART* QUITTING."]] }],
+  promise: { set: 'office', who: [['hero', 'shrug', 'sideeye', 0, -1.4]], cam: 'wide', text: [['bounce', 'CUP #6 IS WHERE IT TURNS ☕', { c: 'red' }]] },
+  morning: [{ set: 'kitchen', who: [['hero', 'drink', 'happy', 0, -1.6, 0, 'coffee']], cam: 'mid', text: [['counter', 'CUPS', [0, 1]], ['card', 'GENIUS 🧠', { c: 'green', at: 0.4 }]] }, { set: 'office', who: [['hero', 'point', 'smug', 0, -2.4, 0, 'coffee']], cam: 'wide', text: [['counter', 'CUPS', [1, 2]], ['card', 'CEO 💼', { c: 'gold', at: 0.4 }]] }],
+  limit: { set: 'stage', pal: 'lime', bars: [['1', 0.25, 'green'], ['2', 0.5, 'green'], ['3', 0.75, 'green'], ['4', 1.0, 'gold']], text: [['card', '~4 CUPS: FINE FOR MOST ✓', { c: 'green' }]] },
+  six: [{ set: 'office', who: [['hero', 'shiver', 'nervous', 0, -1.4, 0, 'coffee']], cam: 'close', fx: 'sweat', text: [['counter', 'CUPS', [4, 6]], ['card', 'JITTERS 😬', { c: 'red', at: 0.4 }]] }, { set: 'stage', pal: 'alarm', gauge: [0.4, 0.75], text: [['card', 'RACING HEART', { c: 'red' }]] }],
+  ten: [{ set: 'stage', pal: 'alarm', heartChar: 'run', tread: true, text: [['counter', 'CUPS', [6, 10]]] }, { set: 'stage', pal: 'alarm', heartChar: 'panic', shake: 0.02, text: [['slam', 'RESIGNATION LETTER 📝', { size: 64 }]] }],
+  sleep: [{ set: 'bedroom', who: [['hero', 'sit', 'tired', 0.4, -1.6]], cam: 'mid', text: [['card', 'COFFEE 6 H BEFORE BED', { c: 'dark' }]] }, { set: 'stage', pal: 'violet', bars: [['NO COFFEE', 1.0, 'violet'], ['COFFEE', 0.85, 'red']], text: [['card', '~1 HOUR OF SLEEP GONE', { c: 'red' }]] }],
+  tip: { set: 'kitchen', who: [['hero', 'thumbs', 'sideeye', 0, -1.6, 0, 'coffee']], cam: 'mid', text: [['card', 'EARLY + UNDER 4 ✓', { c: 'green' }], ['tick', '', { at: 0.5 }]] },
+  comment: { set: 'office', who: [['hero', 'point', 'smirk', 0, -1.4]], cam: 'wide', text: [['big', 'HOW MANY CUPS?', { y: 230 }], ['card', 'COMMENT THE NUMBER 👇', { c: 'dark', y: 1000 }]] },
+  loop: { set: 'office', who: [['hero', 'drink', 'disgust', 0.95, -0.4, -1.4, 'coffee']], cam: 'mid', move: 'pull', text: [['card', 'COFFEE #10…', { c: 'dark' }]] } } });

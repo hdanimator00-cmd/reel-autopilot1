@@ -1,0 +1,10 @@
+// mx-006-steroid-hostage Musclyth (Steroids: The Truth #2), kit mbright.js MX.reel template. Narrator only.
+MX.reel({ pal: 'violet', shots: {
+  hook: [{ set: 'gym', who: [['big', 'flex', 'smug']], cam: 'mid', move: 'push', text: [['hook', 'STEROIDS HOLD YOUR\nMUSCLES *HOSTAGE*.']] }, { set: 'stage', pal: 'alarm', heartChar: 'panic', text: [['hook', 'STEROIDS HOLD YOUR\nMUSCLES *HOSTAGE*.'], ['slam', 'RANSOM: YOUR HEART', { y: 1000, size: 60 }]] }],
+  promise: { set: 'gym', who: [['big', 'walk', 'shock'], ['bodyguard', 'idle', 'angry', 0.9, -0.4]], cam: 'wide', text: [['bounce', 'WATCH HIM TRY TO LEAVE 👀', { c: 'red' }]] },
+  fast: [{ set: 'stage', pal: 'lime', bars: [['TRAINING', 0.45, 'cyan'], ['STEROIDS', 0.8, 'green'], ['BOTH', 1.0, 'gold']], text: [['card', 'MUSCLE GAINED IN 10 WEEKS', { c: 'dark' }]] }, { set: 'bedroom', who: [['big', 'sit', 'smug', 0.4, -1.6]], cam: 'mid', text: [['card', 'EVEN WITHOUT TRAINING 😳', { c: 'violet' }]] }],
+  deal: [{ set: 'lair', who: [['banker', 'point', 'smug', 0.4, -0.8], ['big', 'thumbs', 'sideeye', -0.5, -0.6]], cam: 'wide', text: [['card', 'GREAT DEAL 🤝', { c: 'green' }]] }, { set: 'lair', who: [['banker', 'idle', 'unimpressed', 0.4, -0.8]], cam: 'close', text: [['card', 'HOSTAGE DEALS ALWAYS START LIKE THIS', { c: 'dark' }]] }],
+  ransom: [{ set: 'stage', pal: 'gold', rings: true, text: [['card', 'THICKER HEART WALLS', { c: 'red' }]] }, { set: 'stage', pal: 'violet', gauge: [0.8, 0.15], text: [['card', 'OWN HORMONES: SHUT DOWN', { c: 'red' }]] }, { set: 'stage', pal: 'alarm', organ: 'liver', text: [['card', 'LIVER: OVERTIME 😩', { c: 'red' }]] }],
+  leave: [{ set: 'gym', who: [['skinny', 'tired', 'tired']], cam: 'mid', text: [['card', 'THE MUSCLE LEAVES 👋', { c: 'dark' }]] }, { set: 'stage', pal: 'alarm', heartChar: 'old', text: [['slam', 'THE DAMAGE STAYS', { size: 80 }]] }],
+  comment: { set: 'gym', who: [['hero', 'headshake', 'confused'], ['big', 'flex', 'evil', 0.9, -0.4]], cam: 'wide', text: [['yesno', 'PAY THE RANSOM?']] },
+  loop: { set: 'gym', who: [['big', 'flex', 'wink']], cam: 'mid', move: 'pull', text: [['card', 'HELD HOSTAGE…', { c: 'dark' }]] } } });

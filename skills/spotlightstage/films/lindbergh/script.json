@@ -1,0 +1,29 @@
+{
+ "title": "Lindbergh 1927",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "His plane had no front window. He flew it across the Atlantic anyway."
+    },
+    {
+     "id": 2,
+     "spoken": "New York, May 1927. Charles Lindbergh took off alone, so heavy with fuel he barely cleared the wires."
+    },
+    {
+     "id": 3,
+     "spoken": "No radio. No sleep. Thirty-three hours over the ocean, looking out the side."
+    },
+    {
+     "id": 4,
+     "spoken": "Then the coast of Ireland, right where he aimed."
+    },
+    {
+     "id": 5,
+     "spoken": "And in Paris, a hundred thousand people were waiting."
+    }
+   ]
+  }
+ ]
+}

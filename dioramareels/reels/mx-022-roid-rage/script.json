@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Roid rage. Real, or just a jerk with a gym membership?",
+   "say": "Roid rage. Real, or just a jerk with a gym membership?"
+  },
+  {
+   "shot": "promise",
+   "cap": "The answer is both. Here is why.",
+   "say": "The answer is both. Here is why."
+  },
+  {
+   "shot": "test",
+   "cap": "Scientists gave healthy men very high doses of testosterone, and others a fake shot. Nobody knew which.",
+   "say": "Scientists gave healthy men very high doses of testosterone, and others a fake shot. Nobody knew which."
+  },
+  {
+   "shot": "most",
+   "cap": "Most of the men on testosterone barely changed.",
+   "say": "Most of the men on testosterone barely changed."
+  },
+  {
+   "shot": "few",
+   "cap": "But a few became markedly aggressive, or wildly manic.",
+   "say": "But a few became markedly aggressive, or wildly manic."
+  },
+  {
+   "shot": "roulette",
+   "cap": "So it is roulette. You do not know which man you are until it is too late.",
+   "say": "So it is roulette. You do not know which man you are until it is too late."
+  },
+  {
+   "shot": "jerk",
+   "cap": "And if you were a jerk before? Steroids do not fix that.",
+   "say": "And if you were a jerk before? Steroids do not fix that."
+  },
+  {
+   "shot": "comment",
+   "cap": "Real, or an excuse? Comment which.",
+   "say": "Real, or an excuse? Comment which."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because roid rage. Real, or just a jerk with a gym membership?",
+   "say": "Because roid rage. Real, or just a jerk with a gym membership?"
+  }
+ ]
+}

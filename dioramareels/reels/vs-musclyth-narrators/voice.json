@@ -1,0 +1,18 @@
+{
+ "provider": "cartesia",
+ "one_take": false,
+ "model_id": "sonic-3.6-2026-08-27",
+ "voice_id": "59697755-8cfb-4ccf-9da4-f2201d06b067",
+ "line_gap": 0.4,
+ "shot_gap": 0.7,
+ "cast": {
+  "m1": "find:energetic young|masculine",
+  "m2": "find:sarcastic|masculine",
+  "m3": "find:high pitched|masculine",
+  "m4": "find:playful excited|masculine",
+  "f1": "find:energetic young|feminine",
+  "f2": "find:sarcastic|feminine",
+  "f3": "find:high pitched|feminine",
+  "f4": "find:playful excited|feminine"
+ }
+}

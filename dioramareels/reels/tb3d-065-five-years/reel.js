@@ -1,0 +1,4 @@
+// tb3d-065-five-years Thought Bubble 3D (k.tb template): 'Where do you see yourself in 5 years?' 💼
+STORY((k) => k.tb({ hook: "'WHERE DO YOU SEE\nYOURSELF IN *5 YEARS*?'", tag: 'SEND TO SOMEONE WITH AN INTERVIEW 👇', punch: { sky: '#ffd27a' }, cast: { hr: { body: 'f', look: 'c' }, cand: { body: 'm', look: 'a' } },
+  sets: { off: { type: 'office', at: { hr: [0, -0.9, 0], cand: [1.3, 0.4, -0.9] }, props: [['desk', 0, 0, -0.35, 0], ['clipboard', 0.2, 0.82, -0.3, -1.4]] } },
+  shots: { hook: { set: 'off', noBubble: true, cam: 'two' }, shock: { set: 'off', boom: ['😳', 0.2] }, twist: { set: 'off', card: '🏃‍♀️ SHE IS LEAVING', cardBg: '#d8504a' } } }), { assets: [...(window.TB_ASSETS || []), 'mini/male-a', 'mini/male-b', 'mini/male-c', 'mini/male-d', 'mini/male-e', 'mini/male-f', 'mini/female-a', 'mini/female-b', 'mini/female-c', 'mini/female-d', 'mini/female-e', 'mini/female-f', 'humans/ual1'] });

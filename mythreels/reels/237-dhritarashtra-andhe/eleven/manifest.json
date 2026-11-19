@@ -1,0 +1,33 @@
+{
+ "music-a87263e8dee4.mp3": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "music_length_ms": 44820,
+  "model_id": "music_v1",
+  "force_instrumental": true
+ },
+ "sfx-53d92a343dda.mp3": {
+  "text": "a sad funeral drum and a low drone",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-46ff26da6667.mp3": {
+  "text": "a deep ominous rumble",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-782ce892d805.mp3": {
+  "text": "a sudden sharp gasp and a dark hit",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-efbaee87d826.mp3": {
+  "text": "a heavy fateful gong",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-affbfc0ea191.mp3": {
+  "text": "a soft temple bell and a gentle rising chime",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "music-37714cd339c3.mp3": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "music_length_ms": 31820,
+  "model_id": "music_v1",
+  "force_instrumental": true
+ },
+ "sfx-0c9ba49c1e0e.mp3": {
+  "text": "ocean waves and a stone splashing",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-7089e16b1069.mp3": {
+  "text": "a divine shimmer and a temple bell",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-0d5ac74b1293.mp3": {
+  "text": "something rising from deep water with a glow",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-ea64abb00e24.mp3": {
+  "text": "an uplifting devotional swell with shehnai",
+  "duration_seconds": 2.2,
+  "prompt_influence": 0.5
+ }
+}

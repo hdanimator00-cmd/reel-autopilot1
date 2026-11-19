@@ -1,0 +1,11 @@
+// mx-010-steroid-gifts Musclyth (Steroids: The Truth #3), kit mbright.js MX.reel template. Narrator only.
+MX.reel({ pal: 'magenta', shots: {
+  hook: [{ set: 'gym', who: [['big', 'flex', 'smug']], cam: 'mid', move: 'push', text: [['hook', 'STEROIDS COME WITH\nFREE *GIFTS* 🎁']] }, { set: 'gym', who: [['big', 'shock', 'shock']], cam: 'close', text: [['hook', 'STEROIDS COME WITH\nFREE *GIFTS* 🎁']] }],
+  promise: { set: 'gym', who: [['skinny', 'slowclap', 'unimpressed'], ['big', 'facepalm', 'eyeroll', 0.9, -0.4]], cam: 'wide', text: [['bounce', 'GIFT #3: NOBODY BRAGS 👀', { c: 'pink' }]] },
+  order: [{ set: 'apartment', who: [['big', 'celebrate', 'starry', 0, -1.6]], cam: 'mid', text: [['card', 'ORDER: BIGGER ARMS 📦', { c: 'green' }]] }, { set: 'stage', pal: 'gold', props: ['vial', 'pills', 'vial'], text: [['card', '+ FREE EXTRAS 🎁', { c: 'red' }]] }],
+  acne: [{ set: 'stage', pal: 'alarm', gauge: [0.2, 0.9], text: [['card', 'GIFT #1: SKIN OIL ↑', { c: 'red' }]] }, { set: 'gym', who: [['big', 'facepalm', 'cry']], cam: 'mid', text: [['slam', 'BACK ACNE', { size: 90 }]] }],
+  hair: [{ set: 'gym', who: [['big', 'headshake', 'confused']], cam: 'face', text: [['card', 'GIFT #2: BALD SPOT', { c: 'violet' }]] }, { set: 'stage', pal: 'violet', bars: [['NORMAL', 0.4, 'cyan'], ['STEROIDS', 1.0, 'violet']], text: [['card', 'HAIR LOSS SPEED (IF IT RUNS IN FAMILY)', { c: 'dark', size: 26 }]] }],
+  gyno: [{ set: 'stage', pal: 'magenta', donut: 0.3, text: [['card', 'GIFT #3: TESTOSTERONE → ESTROGEN', { c: 'pink' }]] }, { set: 'gym', who: [['big', 'shiver', 'nervous']], cam: 'mid', shake: 0.02, text: [['slam', 'MAN BOOBS', { size: 96, c: '#ff6ab8' }]] }],
+  stuck: { set: 'office', who: [['doctor', 'headshake', 'eyeroll', 0, -1.6], ['big', 'facepalm', 'eyeroll', 0.8, -1.2]], cam: 'wide', text: [['card', 'OFTEN STAYS AFTER YOU STOP', { c: 'red' }]] },
+  comment: { set: 'gym', who: [['hero', 'shrug', 'sideeye']], cam: 'wide', text: [['big', 'WHICH GIFT?', { y: 230 }], ['bounce', '1 · 2 · 3', { c: 'pink', y: 360 }], ['card', 'COMMENT 👇', { c: 'dark', y: 1000 }]] },
+  loop: { set: 'gym', who: [['big', 'flex', 'evil']], cam: 'mid', move: 'pull', text: [['card', 'FREE GIFTS…', { c: 'dark' }]] } } });

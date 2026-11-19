@@ -1,0 +1,48 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Where do you see yourself in five years?",
+   "say": "Where do you see yourself in five years?",
+   "who": "hr",
+   "bubble": "WHERE IN 5 YEARS? 🤔"
+  },
+  {
+   "shot": "hook",
+   "cap": "In your chair.",
+   "say": "In your chair.",
+   "who": "cand",
+   "bubble": "IN YOUR CHAIR. 😎"
+  },
+  {
+   "shot": "shock",
+   "cap": "Excuse me?",
+   "say": "Excuse me?",
+   "who": "hr",
+   "bubble": "EXCUSE ME?! 😳"
+  },
+  {
+   "shot": "shock",
+   "cap": "Too much? Too much. Abort.",
+   "say": "Too much? Too much. Abort.",
+   "who": "cand",
+   "bubble": "TOO MUCH. ABORT. 😰",
+   "think": true
+  },
+  {
+   "shot": "twist",
+   "cap": "Honestly? Take it. I'm leaving this company in two months.",
+   "say": "Honestly? Take it. I'm leaving this company in two months.",
+   "who": "hr",
+   "bubble": "TAKE IT. I'M LEAVING IN 2 MONTHS. 🏃‍♀️"
+  },
+  {
+   "shot": "twist",
+   "cap": "Wait. Why is she leaving?",
+   "say": "Wait. Why is she leaving?",
+   "who": "cand",
+   "bubble": "WAIT. WHY IS SHE LEAVING? 👀",
+   "think": true
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "title": "Mansa Musa",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "This king was so rich, he broke a city's economy just by being kind. And it explains why your money buys a little less every year."
+    },
+    {
+     "id": 2,
+     "spoken": "1324. Mansa Musa, king of Mali, sets out for Mecca, with a caravan carrying tons of gold."
+    },
+    {
+     "id": 3,
+     "spoken": "In Cairo, he gives it away. To almost everyone he meets."
+    },
+    {
+     "id": 4,
+     "spoken": "Then something strange happens. There's so much gold in the city, it becomes worth less. For years."
+    },
+    {
+     "id": 5,
+     "spoken": "Twelve years later, a visitor to Cairo wrote that gold still hadn't recovered its price."
+    },
+    {
+     "id": 6,
+     "spoken": "When there's too much of anything, each piece is worth less. Too much money, and prices rise. What would you do with his gold? Because this king was so rich..."
+    }
+   ]
+  }
+ ]
+}

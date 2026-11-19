@@ -1,0 +1,31 @@
+{
+ "title": "हनुमान जी कभी छोटे बने, कभी विशाल. क्यों? 🔥 | पूरी चालीसा, भाग 11/43",
+ "caption": "📿 पूरी हनुमान चालीसा, अर्थ सहित। ये भाग 11/43 है। फ़ॉलो कीजिए ताकि कोई भाग न छूटे 🙏\n\nउसे भेजिए जो रोज़ हनुमान चालीसा पढ़ता है 🚩\n\nसूक्ष्म रूप धरि सियहिं दिखावा।\nबिकट रूप धरि लंक जरावा॥",
+ "hashtags": [
+  "hanumanchalisa",
+  "hanuman",
+  "jaishreeram",
+  "bajrangbali",
+  "hanumanji",
+  "chalisa",
+  "bhakti",
+  "sanatandharma",
+  "hindi",
+  "reels"
+ ],
+ "first_comment": "जय हनुमान 🔥 लिखिए",
+ "cover_t": 1.2,
+ "series": "पूरी हनुमान चालीसा · अर्थ सहित",
+ "part": 11,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js"
+ ],
+ "sources": [
+  "Hanuman Chalisa by Goswami Tulsidas, chaupai 9 (public domain text)",
+  "Meaning as in Gita Press, Gorakhpur: Shri Hanuman Chalisa with Hindi meaning",
+  "Valmiki Ramayana, Sundara Kanda: Hanuman meets Sita in the Ashoka grove and sets Lanka on fire"
+ ],
+ "standalone": true
+}

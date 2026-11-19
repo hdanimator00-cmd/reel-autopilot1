@@ -1,0 +1,36 @@
+[
+ {
+  "batch": "2026-10-29",
+  "ids": [
+   "e002-thursday",
+   "e003-mum-moves-in",
+   "e004-sam-cooks",
+   "e005-the-birthday",
+   "e006-the-dress"
+  ],
+  "status": "done",
+  "updated": "2026-10-29T21:00:00Z"
+ },
+ {
+  "batch": "2026-10-30",
+  "ids": [
+   "e007-the-dad",
+   "e008-the-wedding-planner",
+   "e009-the-stag-night",
+   "e010-the-vows",
+   "e011-the-wedding",
+   "e012-the-honeymoon",
+   "e013-the-first-fight",
+   "e014-the-baby-news",
+   "e015-baby-names",
+   "e016-sam-babyproofs",
+   "e017-the-gender-reveal",
+   "e018-the-birth",
+   "e019-baby-brenda",
+   "e020-the-first-nappy",
+   "e021-grandma-moves-out"
+  ],
+  "status": "done",
+  "updated": "2026-10-30T08:02:44Z"
+ }
+]

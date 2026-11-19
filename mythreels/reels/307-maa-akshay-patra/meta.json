@@ -1,0 +1,33 @@
+{
+ "title": "द्रौपदी का अक्षय पात्र खोया नहीं। वो आपके घर में है 🍲 | अनसुनी कथा",
+ "caption": "अपनी माँ को भेजिए, और लिखिए \"आप ही वो पात्र हो\" ❤️🍲",
+ "hashtags": [
+  "hindumythology",
+  "sanatandharma",
+  "theory",
+  "mythology",
+  "animation",
+  "hindi",
+  "reels",
+  "kahani",
+  "bhakti",
+  "facts",
+  "maa",
+  "mother",
+  "draupadi"
+ ],
+ "first_comment": "माँ के हाथ का कौन सा खाना सबसे पसंद है? 👇",
+ "cover_t": 1.2,
+ "series": "अनसुनी कथा",
+ "part": 7,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js"
+ ],
+ "sources": [
+  "Mahabharata, Vana Parva (Surya gives Yudhishthira a vessel that feeds all until Draupadi has eaten)",
+  "The rest is our own invented theory, labelled as such"
+ ],
+ "standalone": true
+}

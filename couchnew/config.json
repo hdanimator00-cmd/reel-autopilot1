@@ -1,0 +1,94 @@
+{
+  "voice": {
+    "voice_id": "s3TPKV1kjDlVtZbl4Ksh",
+    "model_id": "eleven_v4",
+    "voice_settings": null
+  },
+  "cast": {
+    "narrator": "s3TPKV1kjDlVtZbl4Ksh",
+    "sam": "IvUJKFyjVb5hItY9dJAT",
+    "maya": "cgSgspJ2msm6clMCkdW9",
+    "mum": "Xb7hH8MSUJpSbSDYk0k2",
+    "dad": "JBFqnCBsd6RMkjVDRZzb",
+    "friend": "iP95p4xoKVk53GoZ742B",
+    "doc": "onwK4e9ZLuTAKqWW03F9",
+    "roxy": "7kTHQRfmpeNlB1V4xfvV",
+    "max": "XTdzBt8oIEvodkwhxeA0"
+  },
+  "_cast_names": {
+    "narrator": "Adam (the one voice for every channel)",
+    "sam": "Stevie - The Living Cartoon (owner's My Voices)",
+    "maya": "Jessica - Playful, Bright, Warm",
+    "mum": "Alice - Clear, Engaging Educator",
+    "dad": "George (Maya's dad)",
+    "friend": "Chris (Sam's friend)",
+    "doc": "Daniel (the doctor)",
+    "roxy": "Owner's female voice for Roxy (31 Oct 2026)",
+    "max": "Owner's male voice for Max (31 Oct 2026)"
+  },
+  "cast_settings": {
+    "narrator": {
+      "stability": 0.45,
+      "similarity_boost": 0.8,
+      "style": 0.25,
+      "use_speaker_boost": true,
+      "speed": 1.05
+    },
+    "sam": {
+      "stability": 0.25,
+      "similarity_boost": 0.75,
+      "style": 0.7,
+      "use_speaker_boost": true,
+      "speed": 1.1
+    },
+    "maya": {
+      "stability": 0.3,
+      "similarity_boost": 0.8,
+      "style": 0.6,
+      "use_speaker_boost": true,
+      "speed": 1.08
+    },
+    "mum": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.55,
+      "use_speaker_boost": true,
+      "speed": 1.0
+    },
+    "dad": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.55,
+      "use_speaker_boost": true,
+      "speed": 1.0
+    },
+    "friend": {
+      "stability": 0.25,
+      "similarity_boost": 0.75,
+      "style": 0.7,
+      "use_speaker_boost": true,
+      "speed": 1.1
+    },
+    "doc": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.55,
+      "use_speaker_boost": true,
+      "speed": 1.0
+    },
+    "roxy": {
+      "stability": 0.3,
+      "similarity_boost": 0.8,
+      "style": 0.6,
+      "use_speaker_boost": true,
+      "speed": 1.08
+    },
+    "max": {
+      "stability": 0.25,
+      "similarity_boost": 0.75,
+      "style": 0.7,
+      "use_speaker_boost": true,
+      "speed": 1.1
+    }
+  }
+}

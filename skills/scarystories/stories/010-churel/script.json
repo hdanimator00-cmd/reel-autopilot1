@@ -1,0 +1,53 @@
+{
+ "kind": "folklore",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "In Indian villages, they warn you about the Churel.",
+   "say": "In Indian villages, they warn you about the Churel.",
+   "gap": 0.4
+  },
+  {
+   "shot": "road",
+   "cap": "She waits on dark roads. A beautiful woman, all alone.",
+   "say": "She waits on dark roads. A beautiful woman, all alone.",
+   "gap": 0.4
+  },
+  {
+   "shot": "ask",
+   "cap": "She asks you to walk her home.",
+   "say": "She asks you to walk her home.",
+   "gap": 0.4
+  },
+  {
+   "shot": "feet",
+   "cap": "Before you say yes, look at her feet.",
+   "say": "Before you say yes, look at her feet.",
+   "gap": 0.5
+  },
+  {
+   "shot": "back",
+   "cap": "The Churel's feet point backwards.",
+   "say": "The Churel's feet point backwards.",
+   "gap": 0.8
+  },
+  {
+   "shot": "end",
+   "cap": "Last night, I walked a woman home. I only looked down when we reached the graveyard.",
+   "say": "Last night, I walked a woman home. I only looked down when we reached the graveyard.",
+   "gap": 0.8
+  },
+  {
+   "shot": "mine",
+   "cap": "My feet were pointing backwards too.",
+   "say": "My feet were pointing backwards too.",
+   "gap": 0
+  }
+ ],
+ "title": "Churel",
+ "tail": 3.2,
+ "hook": [
+  "CHECK HER *FEET*",
+  "THEY POINT *BACKWARDS*"
+ ]
+}

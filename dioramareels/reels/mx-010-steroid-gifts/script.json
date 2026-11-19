@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Steroids come with free gifts. Back acne, a bald spot, and a brand new pair of breasts.",
+   "say": "Steroids come with free gifts. Back acne, a bald spot, and a brand new pair of breasts."
+  },
+  {
+   "shot": "promise",
+   "cap": "The third gift is the one nobody brags about.",
+   "say": "The third gift is the one nobody brags about."
+  },
+  {
+   "shot": "order",
+   "cap": "He ordered bigger arms. The delivery came with extras.",
+   "say": "He ordered bigger arms. The delivery came with extras."
+  },
+  {
+   "shot": "acne",
+   "cap": "Gift one. Extra hormones make your skin pump out oil. Hello, back acne.",
+   "say": "Gift one. Extra hormones make your skin pump out oil. Hello, back acne."
+  },
+  {
+   "shot": "hair",
+   "cap": "Gift two. If baldness runs in your family, steroids can speed it up.",
+   "say": "Gift two. If baldness runs in your family, steroids can speed it up."
+  },
+  {
+   "shot": "gyno",
+   "cap": "Gift three. Some of the hormone turns into estrogen. Breast tissue grows. On a man.",
+   "say": "Gift three. Some of the hormone turns into estrogen. Breast tissue grows. On a man."
+  },
+  {
+   "shot": "stuck",
+   "cap": "And that last gift often does not go away when you stop.",
+   "say": "And that last gift often does not go away when you stop."
+  },
+  {
+   "shot": "comment",
+   "cap": "Which gift scares you most? Comment one, two or three.",
+   "say": "Which gift scares you most? Comment one, two or three."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because steroids come with free gifts.",
+   "say": "Because steroids come with free gifts."
+  }
+ ]
+}

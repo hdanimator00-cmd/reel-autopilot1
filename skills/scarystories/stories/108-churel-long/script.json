@@ -1,0 +1,159 @@
+{
+ "kind": "fiction",
+ "title": "The Churel",
+ "tail": 4.5,
+ "format": "16:9",
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "r01",
+   "chapter": "road",
+   "cap": "In my grandmother's village in India, there's a road nobody walks after dark.",
+   "say": "In my grandmother's village in India, there's a road nobody walks after dark."
+  },
+  {
+   "shot": "r02",
+   "chapter": "road",
+   "cap": "It runs past an old banyan tree, and ends at the graveyard.",
+   "say": "It runs past an old banyan tree, and ends at the graveyard."
+  },
+  {
+   "shot": "r03",
+   "chapter": "road",
+   "cap": "Grandmother said a Churel waits there. The ghost of a woman who died, wronged, on that road.",
+   "say": "Grandmother said a Churel waits there. The ghost of a woman who died, wronged, on that road."
+  },
+  {
+   "shot": "r04",
+   "chapter": "road",
+   "cap": "She looks beautiful. She asks you to walk her home. But there's one thing she can't hide.",
+   "say": "She looks beautiful. She asks you to walk her home. But there's one thing she can't hide."
+  },
+  {
+   "shot": "r05",
+   "chapter": "road",
+   "cap": "Her feet point backwards. So before you say yes to anyone on that road, look at their feet.",
+   "say": "Her feet point backwards. So before you say yes to anyone on that road, look at their feet."
+  },
+  {
+   "shot": "a01",
+   "chapter": "arjun",
+   "cap": "Last summer, my cousin Arjun laughed at the story. He walked that road at midnight, for a dare, and filmed it.",
+   "say": "Last summer, my cousin Arjun laughed at the story. He walked that road at midnight, for a dare, and filmed it."
+  },
+  {
+   "shot": "a02",
+   "chapter": "arjun",
+   "cap": "He never came back. They found his phone under the banyan tree.",
+   "say": "He never came back. They found his phone under the banyan tree."
+  },
+  {
+   "shot": "a03",
+   "chapter": "arjun",
+   "cap": "The last frame of the video was his own feet. Walking. Pointing the wrong way.",
+   "say": "The last frame of the video was his own feet. Walking. Pointing the wrong way."
+  },
+  {
+   "shot": "n01",
+   "chapter": "night",
+   "cap": "This year, I went back for his memorial. On the last night, the bus dropped me at the wrong stop. At the start of that road.",
+   "say": "This year, I went back for his memorial. On the last night, the bus dropped me at the wrong stop. At the start of that road."
+  },
+  {
+   "shot": "n02",
+   "chapter": "night",
+   "cap": "It was the only way home. The lamps flickered. The banyan's roots hung down like hair.",
+   "say": "It was the only way home. The lamps flickered. The banyan's roots hung down like hair."
+  },
+  {
+   "shot": "n03",
+   "chapter": "night",
+   "cap": "And under the tree, a woman was waiting. Alone. In a red sari.",
+   "say": "And under the tree, a woman was waiting. Alone. In a red sari."
+  },
+  {
+   "shot": "k01",
+   "chapter": "ask",
+   "cap": "She smiled. Will you walk me home? It's not far.",
+   "say": "She smiled. Will you walk me home? It's not far."
+  },
+  {
+   "shot": "k02",
+   "chapter": "ask",
+   "cap": "I remembered the rule, and looked down at her feet. But her sari was long. It covered them completely.",
+   "say": "I remembered the rule, and looked down at her feet. But her sari was long. It covered them completely."
+  },
+  {
+   "shot": "k03",
+   "chapter": "ask",
+   "cap": "I said no, and walked faster. Behind me, her anklets jingled. Close. Then closer.",
+   "say": "I said no, and walked faster. Behind me, her anklets jingled. Close. Then closer."
+  },
+  {
+   "shot": "t01",
+   "chapter": "turn",
+   "cap": "Then a voice called my name. Arjun's voice.",
+   "say": "Then a voice called my name. Arjun's voice."
+  },
+  {
+   "shot": "t02",
+   "chapter": "turn",
+   "cap": "He was standing in the middle of the road. Pale. Smiling. Holding out his hand. Walk with me, cousin.",
+   "say": "He was standing in the middle of the road. Pale. Smiling. Holding out his hand. Walk with me, cousin."
+  },
+  {
+   "shot": "t03",
+   "chapter": "turn",
+   "cap": "I almost took it. Then the wind lifted the hem of his trousers.",
+   "say": "I almost took it. Then the wind lifted the hem of his trousers."
+  },
+  {
+   "shot": "t04",
+   "chapter": "turn",
+   "cap": "His feet were pointing backwards.",
+   "say": "His feet were pointing backwards."
+  },
+  {
+   "shot": "u01",
+   "chapter": "run",
+   "cap": "I ran. Behind me, footsteps and anklets, faster and faster.",
+   "say": "I ran. Behind me, footsteps and anklets, faster and faster."
+  },
+  {
+   "shot": "u02",
+   "chapter": "run",
+   "cap": "I reached Grandmother's house just as the sky turned grey. She was waiting at the door.",
+   "say": "I reached Grandmother's house just as the sky turned grey. She was waiting at the door."
+  },
+  {
+   "shot": "h01",
+   "chapter": "home",
+   "cap": "She hugged me. She sat me by the fire and made me tea, humming the song she always hummed.",
+   "say": "She hugged me. She sat me by the fire and made me tea, humming the song she always hummed."
+  },
+  {
+   "shot": "h02",
+   "chapter": "home",
+   "cap": "Then the first light of morning came through the door, and fell across her feet.",
+   "say": "Then the first light of morning came through the door, and fell across her feet."
+  },
+  {
+   "shot": "h03",
+   "chapter": "home",
+   "cap": "They were pointing backwards.",
+   "say": "They were pointing backwards."
+  },
+  {
+   "shot": "h04",
+   "chapter": "home",
+   "cap": "She smiled. The Churel doesn't wait on the road, beta. She waits wherever you're going.",
+   "say": "She smiled. The Churel doesn't wait on the road, beta. She waits wherever you're going."
+  },
+  {
+   "shot": "h05",
+   "chapter": "home",
+   "cap": "Behind me, the anklets jingled. And the door clicked shut.",
+   "say": "Behind me, the anklets jingled. And the door clicked shut."
+  }
+ ]
+}

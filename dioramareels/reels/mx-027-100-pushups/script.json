@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "100 push-ups a day for a year. Chest of a god. Shoulders of a 90 year old.",
+   "say": "One hundred push-ups a day for a year. Chest of a god. Shoulders of a ninety year old."
+  },
+  {
+   "shot": "promise",
+   "cap": "Stay for the one move that fixes it.",
+   "say": "Stay for the one move that fixes it."
+  },
+  {
+   "shot": "start",
+   "cap": "Day 1. 50 and he is dying. Day 30. 100, easy.",
+   "say": "Day one. Fifty and he is dying. Day thirty. One hundred, easy."
+  },
+  {
+   "shot": "chest",
+   "cap": "His chest grows. His arms grow. He walks into rooms chest first.",
+   "say": "His chest grows. His arms grow. He walks into rooms chest first."
+  },
+  {
+   "shot": "imbalance",
+   "cap": "But push-ups train the front of your body. Never the back.",
+   "say": "But push-ups train the front of your body. Never the back."
+  },
+  {
+   "shot": "posture",
+   "cap": "Over months, a strong front and weak back can pull your shoulders forward. Hello, hunchback.",
+   "say": "Over months, a strong front and weak back can pull your shoulders forward. Hello, hunchback."
+  },
+  {
+   "shot": "fix",
+   "cap": "The fix? For every push, add a pull. Rows. And give muscles rest days.",
+   "say": "The fix? For every push, add a pull. Rows. And give muscles rest days."
+  },
+  {
+   "shot": "comment",
+   "cap": "Ever done a push-up challenge? Comment how far you got.",
+   "say": "Ever done a push-up challenge? Comment how far you got."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because 100 push-ups a day for a year.",
+   "say": "Because one hundred push-ups a day for a year."
+  }
+ ]
+}

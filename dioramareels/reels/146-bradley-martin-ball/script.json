@@ -1,0 +1,225 @@
+{
+ "title": "The Ball That Ended Them",
+ "tag": "TRUE STORY",
+ "look": "slate",
+ "voice": "Carl (Cartesia ed82c17b-4704-4d34-be43-5d19065acdf1)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "text": "A New York couple threw the most expensive party in the city, while the city was starving.",
+     "spoken": "A New York couple threw the most expensive party in the city, while the city was starving.",
+     "hero": "photo: P01",
+     "typed": "THE CITY WAS STARVING",
+     "show": [
+      {
+       "photo": "P01",
+       "label": "THE MOST EXPENSIVE PARTY",
+       "label_word": "party"
+      },
+      {
+       "stamp": "THE CITY WAS STARVING",
+       "word": "starving",
+       "size": 240
+      }
+     ],
+     "id": 1
+    },
+    {
+     "text": "The anger drove them out of the country.",
+     "spoken": "The anger drove them out of the country.",
+     "hero": "big: OUT OF THE COUNTRY",
+     "typed": "OUT OF THE COUNTRY",
+     "show": [
+      {
+       "big": "OUT OF THE COUNTRY",
+       "word": "country",
+       "color": "red"
+      }
+     ],
+     "same": true,
+     "gap_after": 0.6,
+     "id": 2
+    }
+   ]
+  },
+  {
+   "take": "T02_the_idea",
+   "lines": [
+    {
+     "text": "Winter, 1897. America was in a depression. Millions were out of work.",
+     "spoken": "Winter, eighteen ninety-seven. America was in a depression. Millions were out of work.",
+     "hero": "year: WINTER, 1897",
+     "typed": "WINTER, 1897 · MILLIONS WERE OUT OF WORK",
+     "show": [
+      {
+       "year": "WINTER, 1897",
+       "word": "Winter"
+      },
+      {
+       "big": "MILLIONS WERE\nOUT OF WORK",
+       "word": "Millions",
+       "color": "white"
+      }
+     ],
+     "id": 3
+    },
+    {
+     "text": "Cornelia Bradley-Martin had an idea. A costume ball, to help the economy.",
+     "spoken": "Cornelia Bradley-Martin had an idea. A costume ball, to help the economy.",
+     "hero": "big: A COSTUME BALL",
+     "typed": "A COSTUME BALL · TO HELP THE ECONOMY",
+     "show": [
+      {
+       "big": "A COSTUME BALL",
+       "word": "costume",
+       "color": "yellow"
+      },
+      {
+       "stamp": "TO HELP THE ECONOMY",
+       "word": "help"
+      }
+     ],
+     "id": 4
+    },
+    {
+     "text": "Theme: the court of the kings of France. 800 guests.",
+     "spoken": "Theme: the court of the kings of France. Eight hundred guests.",
+     "hero": "card: {'title': 'THE COURT OF THE KINGS OF FRANCE', 'lines': ['800 guests']}",
+     "typed": "",
+     "show": [
+      {
+       "card": {
+        "title": "THE COURT OF THE KINGS OF FRANCE",
+        "lines": [
+         "800 guests"
+        ]
+       },
+       "word": "court"
+      }
+     ],
+     "id": 5
+    }
+   ]
+  },
+  {
+   "take": "T03_the_night",
+   "lines": [
+    {
+     "text": "February 10. Guests came as kings, queens and Marie Antoinette.",
+     "spoken": "February tenth. Guests came as kings, queens and Marie Antoinette.",
+     "hero": "year: FEBRUARY 10",
+     "typed": "FEBRUARY 10",
+     "show": [
+      {
+       "year": "FEBRUARY 10",
+       "word": "February"
+      },
+      {
+       "photo": "P02",
+       "word": "Guests",
+       "label": "KINGS, QUEENS AND MARIE ANTOINETTE",
+       "label_word": "Antoinette"
+      }
+     ],
+     "id": 6
+    },
+    {
+     "text": "Police guarded the hotel. Windows were boarded up against the crowd outside.",
+     "spoken": "Police guarded the hotel. Windows were boarded up against the crowd outside.",
+     "hero": "stamp: POLICE GUARDED THE HOTEL",
+     "typed": "POLICE GUARDED THE HOTEL",
+     "show": [
+      {
+       "stamp": "POLICE GUARDED THE HOTEL",
+       "word": "Police"
+      }
+     ],
+     "same": true,
+     "id": 7
+    },
+    {
+     "text": "Newspapers reported the night cost about $369,000.",
+     "spoken": "Newspapers reported the night cost about three hundred and sixty-nine thousand dollars.",
+     "hero": "count: 369000",
+     "typed": "",
+     "show": [
+      {
+       "count": 369000,
+       "prefix": "$",
+       "word": "three",
+       "caption": "THE NIGHT COST",
+       "color": "yellow",
+       "size": 700
+      }
+     ],
+     "id": 8
+    }
+   ]
+  },
+  {
+   "take": "T04_close",
+   "lines": [
+    {
+     "text": "The backlash was brutal. Preachers condemned them. The city raised their taxes.",
+     "spoken": "The backlash was brutal. Preachers condemned them. The city raised their taxes.",
+     "hero": "big: THE BACKLASH\nWAS BRUTAL",
+     "typed": "THE BACKLASH WAS BRUTAL · RAISED THEIR TAXES",
+     "show": [
+      {
+       "big": "THE BACKLASH\nWAS BRUTAL",
+       "word": "backlash",
+       "color": "red"
+      },
+      {
+       "stamp": "RAISED THEIR TAXES",
+       "word": "taxes"
+      }
+     ],
+     "id": 9
+    },
+    {
+     "text": "Within two years, they left America for good, and moved to Britain.",
+     "spoken": "Within two years, they left America for good, and moved to Britain.",
+     "hero": "stamp: LEFT AMERICA FOR GOOD",
+     "typed": "LEFT AMERICA FOR GOOD",
+     "show": [
+      {
+       "stamp": "LEFT AMERICA FOR GOOD",
+       "word": "left"
+      }
+     ],
+     "id": 10
+    },
+    {
+     "text": "One party. One night. And the city never forgot.",
+     "spoken": "One party. One night. And the city never forgot.",
+     "hero": "big: ONE PARTY.\nONE NIGHT.",
+     "typed": "ONE PARTY. ONE NIGHT. · NEVER FORGOT",
+     "show": [
+      {
+       "big": "ONE PARTY.\nONE NIGHT.",
+       "word": "party",
+       "color": "yellow"
+      },
+      {
+       "big": "NEVER FORGOT",
+       "word": "forgot",
+       "color": "white"
+      }
+     ],
+     "id": 11
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "The ball was held at the Waldorf Hotel on 10 Feb 1897, with guests dressed as the French court; about 700-800 guests (NYT; Smithsonian).",
+  "Mrs Bradley-Martin said the ball would give work to local trades during the depression that followed the Panic of 1893 (Smithsonian).",
+  "Police guarded the hotel and ground-floor windows were boarded (NYT; Smithsonian).",
+  "Commonly cited cost about $369,200 (Smithsonian).",
+  "Clergy condemned it; New York raised the couple's tax assessment; they moved to Britain (Smithsonian; F. T. Martin)."
+ ],
+ "build": 4
+}

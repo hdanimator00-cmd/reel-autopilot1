@@ -1,0 +1,33 @@
+{
+ "music-6b8aaf17609f.mp3": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "music_length_ms": 43700,
+  "model_id": "music_v1",
+  "force_instrumental": true
+ },
+ "sfx-e89c8f844f17.mp3": {
+  "text": "an angry shout and a drum hit",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-0255204cc743.mp3": {
+  "text": "a sword being drawn with a sharp metallic ring",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-10df32f2fc5b.mp3": {
+  "text": "a calm divine shimmer and a soft flute",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-cb60f456b3a6.mp3": {
+  "text": "a gentle emotional shehnai",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-affbfc0ea191.mp3": {
+  "text": "a soft temple bell and a gentle rising chime",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ }
+}

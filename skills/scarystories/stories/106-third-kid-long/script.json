@@ -1,0 +1,207 @@
+{
+ "kind": "fiction",
+ "title": "Third Kid",
+ "tail": 4.5,
+ "format": "16:9",
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "j01",
+   "chapter": "job",
+   "cap": "My first babysitting job paid fifty pounds for one night. The house was at the end of a dead-end road.",
+   "say": "My first babysitting job paid fifty pounds for one night. The house was at the end of a dead-end road."
+  },
+  {
+   "shot": "j02",
+   "chapter": "job",
+   "cap": "The parents were in a hurry. They left me a note on the fridge, and two names. Ellie, and Max.",
+   "say": "The parents were in a hurry. They left me a note on the fridge, and two names. Ellie, and Max."
+  },
+  {
+   "shot": "j03",
+   "chapter": "job",
+   "cap": "Bed by eight. No sweets. And if the kids want to play hide and seek after midnight, say no.",
+   "say": "Bed by eight. No sweets. And if the kids want to play hide and seek after midnight, say no."
+  },
+  {
+   "shot": "j04",
+   "chapter": "job",
+   "cap": "I laughed. What kind of rule is that?",
+   "say": "I laughed. What kind of rule is that?"
+  },
+  {
+   "shot": "v01",
+   "chapter": "eve",
+   "cap": "Ellie and Max were sweet. We had pizza. We watched cartoons.",
+   "say": "Ellie and Max were sweet. We had pizza. We watched cartoons."
+  },
+  {
+   "shot": "v02",
+   "chapter": "eve",
+   "cap": "But every time I counted heads, I counted three.",
+   "say": "But every time I counted heads, I counted three."
+  },
+  {
+   "shot": "v03",
+   "chapter": "eve",
+   "cap": "Ellie. Max. And a small shape at the end of the hall, that was gone when I looked again.",
+   "say": "Ellie. Max. And a small shape at the end of the hall, that was gone when I looked again."
+  },
+  {
+   "shot": "v04",
+   "chapter": "eve",
+   "cap": "Old houses have strange shadows, I told myself.",
+   "say": "Old houses have strange shadows, I told myself."
+  },
+  {
+   "shot": "v05",
+   "chapter": "eve",
+   "cap": "At eight, I tucked them in. Two beds. Two kids.",
+   "say": "At eight, I tucked them in. Two beds. Two kids."
+  },
+  {
+   "shot": "v06",
+   "chapter": "eve",
+   "cap": "Max whispered, can she sleep in here too? She gets cold.",
+   "say": "Max whispered, can she sleep in here too? She gets cold."
+  },
+  {
+   "shot": "v07",
+   "chapter": "eve",
+   "cap": "Who, Max? He just pointed at the ceiling. At the attic.",
+   "say": "Who, Max? He just pointed at the ceiling. At the attic."
+  },
+  {
+   "shot": "m01",
+   "chapter": "mid",
+   "cap": "At midnight, I heard little feet on the stairs.",
+   "say": "At midnight, I heard little feet on the stairs."
+  },
+  {
+   "shot": "m02",
+   "chapter": "mid",
+   "cap": "Ellie and Max were standing in the doorway in their pyjamas. Can we play hide and seek?",
+   "say": "Ellie and Max were standing in the doorway in their pyjamas. Can we play hide and seek?"
+  },
+  {
+   "shot": "m03",
+   "chapter": "mid",
+   "cap": "I said no. Rules are rules. Back to bed.",
+   "say": "I said no. Rules are rules. Back to bed."
+  },
+  {
+   "shot": "m04",
+   "chapter": "mid",
+   "cap": "They looked at each other and giggled. Too late, they said. We're already hiding.",
+   "say": "They looked at each other and giggled. Too late, they said. We're already hiding."
+  },
+  {
+   "shot": "m05",
+   "chapter": "mid",
+   "cap": "Then they ran upstairs.",
+   "say": "Then they ran upstairs."
+  },
+  {
+   "shot": "g01",
+   "chapter": "gig",
+   "cap": "I went up after them. Their beds were empty.",
+   "say": "I went up after them. Their beds were empty."
+  },
+  {
+   "shot": "g02",
+   "chapter": "gig",
+   "cap": "Then I heard a giggle from the wardrobe.",
+   "say": "Then I heard a giggle from the wardrobe."
+  },
+  {
+   "shot": "g03",
+   "chapter": "gig",
+   "cap": "A second giggle, from under the bed.",
+   "say": "A second giggle, from under the bed."
+  },
+  {
+   "shot": "g04",
+   "chapter": "gig",
+   "cap": "And a third giggle from the attic. Where the hatch was bolted, from the outside.",
+   "say": "And a third giggle from the attic. Where the hatch was bolted, from the outside."
+  },
+  {
+   "shot": "n01",
+   "chapter": "note",
+   "cap": "I ran back down to the kitchen and read the note again.",
+   "say": "I ran back down to the kitchen and read the note again."
+  },
+  {
+   "shot": "n02",
+   "chapter": "note",
+   "cap": "At the very bottom, in tiny writing, there was one more line.",
+   "say": "At the very bottom, in tiny writing, there was one more line."
+  },
+  {
+   "shot": "n03",
+   "chapter": "note",
+   "cap": "P.S. We only have two kids.",
+   "say": "P.S. We only have two kids."
+  },
+  {
+   "shot": "n04",
+   "chapter": "note",
+   "cap": "And under that, in red crayon, in a child's handwriting. Ready or not.",
+   "say": "And under that, in red crayon, in a child's handwriting. Ready or not."
+  },
+  {
+   "shot": "f01",
+   "chapter": "found",
+   "cap": "I pulled Ellie and Max out of their hiding places and held them close.",
+   "say": "I pulled Ellie and Max out of their hiding places and held them close."
+  },
+  {
+   "shot": "f02",
+   "chapter": "found",
+   "cap": "Upstairs, the attic hatch creaked open.",
+   "say": "Upstairs, the attic hatch creaked open."
+  },
+  {
+   "shot": "f03",
+   "chapter": "found",
+   "cap": "Something small climbed down the ladder. One rung at a time.",
+   "say": "Something small climbed down the ladder. One rung at a time."
+  },
+  {
+   "shot": "f04",
+   "chapter": "found",
+   "cap": "Then the lights went out.",
+   "say": "Then the lights went out."
+  },
+  {
+   "shot": "f05",
+   "chapter": "found",
+   "cap": "A small, cold hand took mine in the dark. Found you, it whispered.",
+   "say": "A small, cold hand took mine in the dark. Found you, it whispered."
+  },
+  {
+   "shot": "a01",
+   "chapter": "after",
+   "cap": "When the parents came home, the kids were asleep on the sofa. Safe.",
+   "say": "When the parents came home, the kids were asleep on the sofa. Safe."
+  },
+  {
+   "shot": "a02",
+   "chapter": "after",
+   "cap": "They paid me, and didn't ask what happened. They just looked at each other.",
+   "say": "They paid me, and didn't ask what happened. They just looked at each other."
+  },
+  {
+   "shot": "a03",
+   "chapter": "after",
+   "cap": "Then the mum said quietly, she liked you. She never lets go of the ones she likes.",
+   "say": "Then the mum said quietly, she liked you. She never lets go of the ones she likes."
+  },
+  {
+   "shot": "a04",
+   "chapter": "after",
+   "cap": "My left hand has been cold ever since. And sometimes, at midnight, it squeezes back.",
+   "say": "My left hand has been cold ever since. And sometimes, at midnight, it squeezes back."
+  }
+ ]
+}

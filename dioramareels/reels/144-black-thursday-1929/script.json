@@ -1,0 +1,228 @@
+{
+ "title": "Black Thursday",
+ "tag": "TRUE STORY",
+ "look": "slate",
+ "voice": "Carl (Cartesia ed82c17b-4704-4d34-be43-5d19065acdf1)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "text": "The richest bankers in New York met in secret to stop the crash.",
+     "spoken": "The richest bankers in New York met in secret to stop the crash.",
+     "hero": "big: MET IN SECRET",
+     "typed": "MET IN SECRET · TO STOP THE CRASH",
+     "show": [
+      {
+       "big": "MET IN SECRET"
+      },
+      {
+       "stamp": "TO STOP THE CRASH",
+       "word": "stop"
+      }
+     ],
+     "id": 1
+    },
+    {
+     "text": "It worked, for one day.",
+     "spoken": "It worked, for one day.",
+     "hero": "stamp: FOR ONE DAY",
+     "typed": "FOR ONE DAY",
+     "show": [
+      {
+       "stamp": "FOR ONE DAY",
+       "word": "day"
+      }
+     ],
+     "same": true,
+     "gap_after": 0.6,
+     "id": 2
+    }
+   ]
+  },
+  {
+   "take": "T02_the_panic",
+   "lines": [
+    {
+     "text": "October 24, 1929. The stock market opened, and fell like a stone.",
+     "spoken": "October twenty-fourth, nineteen twenty-nine. The stock market opened, and fell like a stone.",
+     "hero": "year: OCTOBER 24, 1929",
+     "typed": "OCTOBER 24, 1929",
+     "show": [
+      {
+       "year": "OCTOBER 24, 1929",
+       "word": "October"
+      },
+      {
+       "photo": "P01",
+       "word": "market",
+       "label": "THE STOCK MARKET",
+       "label_word": "fell"
+      }
+     ],
+     "id": 3
+    },
+    {
+     "text": "Crowds packed Wall Street. Rumors spread that ruined men were jumping from windows.",
+     "spoken": "Crowds packed Wall Street. Rumors spread that ruined men were jumping from windows.",
+     "hero": "stamp: RUMORS SPREAD",
+     "typed": "RUMORS SPREAD",
+     "show": [
+      {
+       "stamp": "RUMORS SPREAD",
+       "word": "Rumors"
+      }
+     ],
+     "same": true,
+     "id": 4
+    },
+    {
+     "text": "At noon, five bankers met across the street at J.P. Morgan and Company.",
+     "spoken": "At noon, five bankers met across the street at J. P. Morgan and Company.",
+     "hero": "card: {'title': 'AT NOON', 'lines': ['Five bankers met', 'J.P. Morgan and Compan",
+     "typed": "",
+     "show": [
+      {
+       "card": {
+        "title": "AT NOON",
+        "lines": [
+         "Five bankers met",
+         "J.P. Morgan and Company"
+        ]
+       },
+       "word": "noon"
+      }
+     ],
+     "id": 5
+    },
+    {
+     "text": "They pooled their money to hold up the market.",
+     "spoken": "They pooled their money to hold up the market.",
+     "hero": "big: HOLD UP\nTHE MARKET",
+     "typed": "HOLD UP THE MARKET",
+     "show": [
+      {
+       "big": "HOLD UP\nTHE MARKET",
+       "word": "hold",
+       "color": "yellow"
+      }
+     ],
+     "id": 6
+    }
+   ]
+  },
+  {
+   "take": "T03_the_bid",
+   "lines": [
+    {
+     "text": "At 1:30, Richard Whitney walked onto the trading floor.",
+     "spoken": "At one thirty, Richard Whitney walked onto the trading floor.",
+     "hero": "big: RICHARD WHITNEY",
+     "typed": "RICHARD WHITNEY",
+     "show": [
+      {
+       "big": "RICHARD WHITNEY",
+       "word": "Richard",
+       "color": "white"
+      }
+     ],
+     "id": 7
+    },
+    {
+     "text": "He bid $205 a share for 10,000 shares of U.S. Steel. Above the market price.",
+     "spoken": "He bid two hundred and five dollars a share for ten thousand shares of U.S. Steel. Above the market price.",
+     "hero": "count: 205",
+     "typed": "ABOVE THE MARKET PRICE",
+     "show": [
+      {
+       "count": 205,
+       "prefix": "$",
+       "word": "hundred",
+       "caption": "A SHARE",
+       "color": "yellow",
+       "size": 900
+      },
+      {
+       "stamp": "ABOVE THE MARKET PRICE",
+       "word": "Above"
+      }
+     ],
+     "id": 8
+    },
+    {
+     "text": "The panic stopped. Prices bounced back.",
+     "spoken": "The panic stopped. Prices bounced back.",
+     "hero": "big: PRICES BOUNCED BACK",
+     "typed": "PRICES BOUNCED BACK",
+     "show": [
+      {
+       "big": "PRICES BOUNCED BACK",
+       "word": "bounced",
+       "color": "green"
+      }
+     ],
+     "id": 9
+    },
+    {
+     "text": "Then came Monday. Then Tuesday, the worst day in market history up to then.",
+     "spoken": "Then came Monday. Then Tuesday, the worst day in market history up to then.",
+     "hero": "big: THEN TUESDAY",
+     "typed": "THEN TUESDAY · THE WORST DAY",
+     "show": [
+      {
+       "big": "THEN TUESDAY",
+       "word": "Tuesday",
+       "color": "white"
+      },
+      {
+       "stamp": "THE WORST DAY",
+       "word": "worst"
+      }
+     ],
+     "id": 10
+    }
+   ]
+  },
+  {
+   "take": "T04_close",
+   "lines": [
+    {
+     "text": "The Great Depression followed.",
+     "spoken": "The Great Depression followed.",
+     "hero": "big: THE GREAT\nDEPRESSION",
+     "typed": "THE GREAT DEPRESSION",
+     "show": [
+      {
+       "big": "THE GREAT\nDEPRESSION",
+       "word": "Depression",
+       "color": "red"
+      }
+     ],
+     "id": 11
+    },
+    {
+     "text": "And Richard Whitney, the man who saved the market for a day, went to prison for stealing.",
+     "spoken": "And Richard Whitney, the man who saved the market for a day, went to prison for stealing.",
+     "hero": "stamp: PRISON FOR STEALING",
+     "typed": "PRISON FOR STEALING",
+     "show": [
+      {
+       "stamp": "PRISON FOR STEALING",
+       "word": "stealing"
+      }
+     ],
+     "id": 12
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Black Thursday 24 Oct 1929: heavy selling at the open; crowds gathered on Wall Street (Galbraith).",
+  "Around noon bankers met at J.P. Morgan & Co., 23 Wall Street (Lamont, Mitchell, Wiggin, Prosser, Potter) and formed a buying pool (Galbraith).",
+  "About 1:30 pm Richard Whitney bid $205 for 10,000 shares of U.S. Steel, above the market; prices recovered that day (Galbraith).",
+  "Rumours of suicides spread (Galbraith says most were false): said as 'rumors'.",
+  "Black Monday 28 Oct and Black Tuesday 29 Oct followed (Federal Reserve History).",
+  "Whitney was convicted of embezzlement in 1938 and sent to Sing Sing (Britannica)."
+ ],
+ "build": 4
+}

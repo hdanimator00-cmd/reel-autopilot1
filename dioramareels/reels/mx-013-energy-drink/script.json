@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Your energy drink is a loan. Your heart pays it back, with interest.",
+   "say": "Your energy drink is a loan. Your heart pays it back, with interest."
+  },
+  {
+   "shot": "promise",
+   "cap": "The interest rate is in the last part.",
+   "say": "The interest rate is in the last part."
+  },
+  {
+   "shot": "can",
+   "cap": "Can 1. He feels like a superhero. Can 2. He can hear colours.",
+   "say": "Can one. He feels like a superhero. Can two. He can hear colours."
+  },
+  {
+   "shot": "inside",
+   "cap": "Inside: lots of caffeine, a mountain of sugar, and a few mystery extras.",
+   "say": "Inside: lots of caffeine, a mountain of sugar, and a few mystery extras."
+  },
+  {
+   "shot": "study",
+   "cap": "In one study, about a litre of energy drink raised blood pressure and changed the heart's rhythm more than the same caffeine alone.",
+   "say": "In one study, about a litre of energy drink raised blood pressure and changed the heart's rhythm more than the same caffeine alone."
+  },
+  {
+   "shot": "crash",
+   "cap": "Then the loan comes due. The crash. Shaky, tired, and craving can 3.",
+   "say": "Then the loan comes due. The crash. Shaky, tired, and craving can three."
+  },
+  {
+   "shot": "tip",
+   "cap": "Need energy? Sleep, water, and real food. 0% interest.",
+   "say": "Need energy? Sleep, water, and real food. Zero percent interest."
+  },
+  {
+   "shot": "comment",
+   "cap": "How many energy drinks a week? Comment the number.",
+   "say": "How many energy drinks a week? Comment the number."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because your energy drink is a loan.",
+   "say": "Because your energy drink is a loan."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Your vape tastes like mango. Your blood vessels taste the nicotine.",
+   "say": "Your vape tastes like mango. Your blood vessels taste the nicotine."
+  },
+  {
+   "shot": "promise",
+   "cap": "Stay for the part with no nicotine at all.",
+   "say": "Stay for the part with no nicotine at all."
+  },
+  {
+   "shot": "puff",
+   "cap": "One puff. Mango ice. A cloud the size of a bus.",
+   "say": "One puff. Mango ice. A cloud the size of a bus."
+  },
+  {
+   "shot": "nicotine",
+   "cap": "Nicotine hits your blood in seconds. Heart rate up. Blood pressure up.",
+   "say": "Nicotine hits your blood in seconds. Heart rate up. Blood pressure up."
+  },
+  {
+   "shot": "squeeze",
+   "cap": "It squeezes your blood vessels. Less blood to your muscles when you train.",
+   "say": "It squeezes your blood vessels. Less blood to your muscles when you train."
+  },
+  {
+   "shot": "study",
+   "cap": "And in one study, a single vape with no nicotine still made blood vessels open less for a while.",
+   "say": "And in one study, a single vape with no nicotine still made blood vessels open less for a while."
+  },
+  {
+   "shot": "gym",
+   "cap": "Then he wonders why stairs feel like a mountain.",
+   "say": "Then he wonders why stairs feel like a mountain."
+  },
+  {
+   "shot": "comment",
+   "cap": "Vape, quit, or never? Comment which.",
+   "say": "Vape, quit, or never? Comment which."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because your vape tastes like mango. Your blood vessels taste the nicotine.",
+   "say": "Because your vape tastes like mango. Your blood vessels taste the nicotine."
+  }
+ ]
+}

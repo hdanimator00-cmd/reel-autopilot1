@@ -1,0 +1,48 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Twenty four. Not one degree less.",
+   "say": "Twenty four. Not one degree less.",
+   "who": "dad",
+   "bubble": "24°. NOT ONE DEGREE LESS. ☝️"
+  },
+  {
+   "shot": "night",
+   "cap": "He's asleep. Eighteen. Go.",
+   "say": "He's asleep. Eighteen. Go.",
+   "who": "kid",
+   "bubble": "HE'S ASLEEP. 18. GO. 🥶",
+   "think": true
+  },
+  {
+   "shot": "night",
+   "cap": "I heard the beep.",
+   "say": "I heard the beep.",
+   "who": "dad",
+   "bubble": "I HEARD THE BEEP. 👂"
+  },
+  {
+   "shot": "bill",
+   "cap": "Do you know what the electricity bill is? Do you?",
+   "say": "Do you know what the electricity bill is? Do you?",
+   "who": "dad",
+   "bubble": "DO YOU KNOW THE BILL?! 💸"
+  },
+  {
+   "shot": "twist",
+   "cap": "Next morning, I found him.",
+   "say": "Next morning, I found him.",
+   "who": "kid",
+   "bubble": "NEXT MORNING… 👀",
+   "think": true
+  },
+  {
+   "shot": "twist",
+   "cap": "In my room. At sixteen degrees. Under three blankets.",
+   "say": "In my room. At sixteen degrees. Under three blankets.",
+   "who": "dad",
+   "bubble": "16°. 3 BLANKETS. 😴🥶"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "title": "राम सेतु के पत्थर आज भी तैरते हैं, एक शर्त पर 🌊 | अनसुनी कथा",
+ "caption": "उस इंसान को भेजिए जो चुपचाप सबकी मदद करता है 🌊🙏",
+ "hashtags": [
+  "hindumythology",
+  "sanatandharma",
+  "theory",
+  "mythology",
+  "animation",
+  "hindi",
+  "reels",
+  "kahani",
+  "bhakti",
+  "facts",
+  "ram",
+  "ramsetu"
+ ],
+ "first_comment": "जय श्री राम 🙏 लिखिए",
+ "cover_t": 1.2,
+ "series": "अनसुनी कथा",
+ "part": 5,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js"
+ ],
+ "sources": [
+  "Ramayana tradition: stones marked with Rama's name floated to build the bridge to Lanka",
+  "The rest is our own invented theory, labelled as such"
+ ],
+ "standalone": true
+}

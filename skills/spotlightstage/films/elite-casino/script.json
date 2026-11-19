@@ -1,0 +1,33 @@
+{
+ "title": "Casinos Have No Clocks",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "Casinos are built like traps, and the first thing they take from you isn't your money. It's your sense of time. Three tricks, and the last one is in your pocket."
+    },
+    {
+     "id": 2,
+     "spoken": "Trick one. No clocks, no windows. With no daylight, you forget how long you've played."
+    },
+    {
+     "id": 3,
+     "spoken": "Trick two. Chips, not cash. Plastic doesn't feel like money."
+    },
+    {
+     "id": 4,
+     "spoken": "Trick three. The paths wind, so the way out is never in a straight line."
+    },
+    {
+     "id": 5,
+     "spoken": "Bonus trick, the smell. In one study, slot machines in a lightly scented area took in forty-five percent more money."
+    },
+    {
+     "id": 6,
+     "spoken": "And the one in your pocket? Your credit card. Same trick: you can't see the money leave. If you can't see the cost, you'll overspend. Ever lost track like this? Because casinos are built like traps..."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "grade": "bw",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Crowd outside the New York Stock Exchange, October 1929",
+   "kind": "photo",
+   "commons": "File:Crowd outside nyse.jpg",
+   "crop": [
+    0.0,
+    0.1,
+    1.0,
+    0.75
+   ]
+  }
+ ],
+ "recreations": []
+}

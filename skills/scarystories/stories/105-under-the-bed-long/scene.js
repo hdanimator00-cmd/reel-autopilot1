@@ -1,0 +1,71 @@
+// 105 "Under the Bed" — long-form (owner 19 Nov 2026), cold blue. 33 shots, 7 chapters:
+// phone (a hand-me-down from cousin Leo) · one (3 a.m.: a photo of me asleep, from the corner) · day (Dad sees nothing; Leo on the lock screen) ·
+// two (from the doorway, closer; pale fingers at the edge) · leo ("never look under the bed... that's how it got my brother") ·
+// three (breathing; my eyes open in the photo; taken from under the bed) · end (it follows the phone: a free box, a stranger, "don't wait for 3 a.m.").
+Object.assign(C, { sky0: '#bfe0ff', sky1: '#3a6ac8', sky2: '#0e1a44', sky3: '#02040c', rim: '#8ac8ff', ink: '#020308', ink2: '#0a1028' });
+window.SCENE = (t) => {
+  const c = clock(t), { shot, u } = c, WALL = '#101c3a', FLOOR = '#080e20', BL = '#8ac8ff', PALE = '#d8e4f0';
+  const push = (cx, cy, a = 1, b = 1.12) => zoomAt(cx, cy, lerp(a, b, ez(u)));
+  const me = (x, y, s, o = {}) => wolfman(x, y, s, { t, headS: 1.15, eyes: 0, ...o });
+  const dad = (x, y, s, o = {}) => wolfman(x, y, s, { t, eyes: 0, ...o });
+  const lit = (x, y, r, a = 0.25, col = '140,200,255') => { const lg = g.createRadialGradient(x, y, 0, x, y, r); lg.addColorStop(0, `rgba(${col},${a})`); lg.addColorStop(1, `rgba(${col},0)`); g.fillStyle = lg; g.fillRect(x - r, y - r, r * 2, r * 2); };
+  const room3am = (o = {}) => { room(t, WALL, 330, 150, 500, 400, () => { sky(t, { x: 420, y: 240, r: 50 }); hills(380, C.ink2, 10, 2); }, { curtain: '#0c1630' }); path('M0 640 L540 640 L540 800 L0 800 Z', FLOOR, { shadow: false });
+    g.fillStyle = 'rgba(0,0,10,0.35)'; g.fillRect(0, 0, W, BAND); if (o.bed !== false) bed(o.bx || 60, 620, o.bw || 300, '#14224a', { sheet: '#2a3e6a' }); };
+  const sleeper = (x, y, eyes = 0) => { g.fillStyle = C.ink; g.beginPath(); g.arc(x, y, 20, 0, TAU); g.fill(); if (eyes) { g.save(); g.fillStyle = PALE; g.shadowColor = BL; g.shadowBlur = 8; [[-7, -2], [7, -2]].forEach(([dx, dy]) => { g.beginPath(); g.ellipse(x + dx, y + dy, 3.4 * eyes, 2.4 * eyes, 0, 0, TAU); g.fill(); }); g.fillStyle = '#000'; [[-7, -2], [7, -2]].forEach(([dx, dy]) => { g.beginPath(); g.arc(x + dx, y + dy, 1.2 * eyes, 0, TAU); g.fill(); }); g.restore(); } };
+  const fingers = (x, y, s, a = 1) => { g.save(); g.globalAlpha = a; g.strokeStyle = PALE; g.lineCap = 'round'; for (let i = 0; i < 4; i++) { g.lineWidth = 3.2 * s; g.beginPath(); g.moveTo(x, y + i * 7 * s); g.quadraticCurveTo(x + 30 * s, y - 8 * s + i * 6 * s + Math.sin(t * 2 + i) * 2, x + (52 + i * 4 - (i === 3 ? 14 : 0)) * s, y + 4 * s + i * 7 * s); g.stroke(); } g.restore(); };
+  // photo shots drawn inside a phone screen (w x h)
+  const shotIn = (kind) => (w, h) => { g.fillStyle = '#060a18'; g.fillRect(0, 0, w, h); g.save();
+    if (kind === 'corner') { g.fillStyle = '#16244a'; g.beginPath(); g.moveTo(10, h * 0.55); g.lineTo(w - 10, h * 0.45); g.lineTo(w - 10, h * 0.7); g.lineTo(10, h * 0.8); g.fill(); g.fillStyle = '#2a3e6a'; g.fillRect(14, h * 0.6, w - 30, 30); sleeper(40, h * 0.6, 0); }
+    if (kind === 'door') { g.fillStyle = '#16244a'; g.fillRect(10, h * 0.5, w - 20, h * 0.3); g.fillStyle = '#2a3e6a'; g.fillRect(14, h * 0.52, w - 28, 40); g.save(); g.translate(w * 0.4, h * 0.5); g.scale(1.6, 1.6); sleeper(0, 0, 0); g.restore(); fingers(-6, h * 0.82, 0.8, kind === 'door' ? 1 : 0); }
+    if (kind === 'eyes') { g.fillStyle = '#16244a'; g.fillRect(0, 0, w, h); g.save(); g.translate(w / 2, h * 0.45); g.scale(3, 3); sleeper(0, 0, 1); g.restore(); }
+    if (kind === 'under') { g.fillStyle = '#02030a'; g.fillRect(0, 0, w, h); g.fillStyle = '#1a2a50'; for (let i = 0; i < 6; i++) g.fillRect(0, 30 + i * 22, w, 8); g.fillStyle = '#3a5a8a'; g.fillRect(0, h * 0.72, w, h); g.save(); g.translate(w * 0.62, h * 0.8); g.scale(1.7, 1.7); sleeper(0, 0, 1); g.restore(); }
+    if (kind === 'leo') { g.fillStyle = '#3a5a8a'; g.fillRect(0, 0, w, h); g.save(); g.translate(w / 2, h * 1.05); wolfman(0, 0, 0.9, { t, headS: 1.2, front: 1, eyes: 0 }); g.restore(); g.fillStyle = '#fff'; g.font = '700 26px Arial'; g.textAlign = 'center'; g.fillText('03:00', w / 2, 60); }
+    if (kind === 'stranger') { g.fillStyle = '#02030a'; g.fillRect(0, 0, w, h); g.fillStyle = '#1a2a50'; for (let i = 0; i < 6; i++) g.fillRect(0, 30 + i * 22, w, 8); g.fillStyle = '#4a3a2a'; g.fillRect(0, h * 0.72, w, h); g.save(); g.translate(w * 0.5, h * 0.8); g.scale(1.7, 1.7); g.fillStyle = C.ink; g.beginPath(); g.arc(0, 0, 20, 0, TAU); g.fill(); g.restore(); }
+    g.restore(); g.fillStyle = 'rgba(255,255,255,0.9)'; g.font = '9px Arial'; g.fillText(kind === 'leo' ? '' : '3:0' + (kind === 'stranger' ? '1' : '0') + ' AM', 10, 16); };
+  const chat = (msgs) => (w, h) => { g.fillStyle = '#0a1226'; g.fillRect(0, 0, w, h); g.fillStyle = '#fff'; g.font = '700 11px Arial'; g.fillText('Leo', 12, 17); let y = 34; msgs.forEach(([txt, mine, a]) => { if (a <= 0) return; g.save(); g.globalAlpha = a; y += bubble(mine ? 30 : 10, y, 112, txt, mine ? '#2a5a9a' : '#2a2e44', '#fff', 10) + 6; g.restore(); }); };
+  const buzz = (k = 1) => Math.sin(t * 60) * 1.6 * k;
+  const ph = (screen, x = 270, y = 420, s = 1.45, o = {}) => phone(x, y, s, screen, o);
+
+  const S = {
+    p01: () => { push(270, 420, 1.0, 1.1); g.fillStyle = WALL; g.fillRect(0, 0, W, BAND); lit(270, 420, 360, 0.25); ph((w, h) => { g.fillStyle = '#16244a'; g.fillRect(0, 0, w, h); g.fillStyle = '#fff'; g.font = '700 18px Arial'; g.textAlign = 'center'; g.fillText('Hello', w / 2, h / 2); }); },
+    p02: () => { push(270, 420, 1.0, 1.12); g.fillStyle = WALL; g.fillRect(0, 0, W, BAND); lit(270, 420, 360, 0.2); ph(shotIn('leo')); },
+    p03: () => { push(270, 560, 1.1, 1.2); room3am({ bx: 120 }); sleeper(170, 596); g.fillStyle = '#16244a'; g.fillRect(40, 600, 60, 40); g.fillStyle = C.ink; g.fillRect(52, 594, 36, 6); },
+    o01: () => { const tB = c.wt('o01', 'buzzed'); push(270, 560, 1.2, 1.35); room3am({ bx: 120 }); sleeper(170, 596); g.fillStyle = '#16244a'; g.fillRect(40, 600, 60, 40); g.save(); g.translate(t > tB ? buzz(seg(t, tB, tB + 0.1) * (1 - seg(t, tB + 1.2, tB + 1.4))) : 0, 0); g.fillStyle = t > tB ? BL : C.ink; if (t > tB) { g.shadowColor = BL; g.shadowBlur = 20; } g.fillRect(52, 594, 36, 6); g.restore(); },
+    o02: () => { push(270, 420, 1.05, 1.2); g.fillStyle = '#04060e'; g.fillRect(0, 0, W, BAND); lit(270, 420, 300, 0.25); ph(shotIn('corner')); },
+    o03: () => { zoomAt(270, 420, lerp(1.5, 1.8, ez(u))); g.fillStyle = '#04060e'; g.fillRect(0, 0, W, BAND); ph(shotIn('corner')); },
+    o04: () => { zoomAt(lerp(270, 470, ez(u)), 360, lerp(1.0, 1.6, ez(u))); room3am({ bx: 60 }); sleeper(110, 596); g.fillStyle = 'rgba(0,0,0,0.5)'; g.fillRect(440, 120, 100, 520); },
+    a01: () => { push(270, 560, 1.2, 1.3); g.fillStyle = '#2a3a5a'; g.fillRect(0, 0, W, BAND); lit(400, 200, 400, 0.3, '220,235,255'); path('M0 640 L540 640 L540 800 L0 800 Z', '#14203a', { shadow: false }); dad(320, 790, 1.3, { face: -1, reach: 0.6 }); me(160, 800, 1.0, { face: 1 }); g.fillStyle = BL; g.fillRect(262, 610, 10, 16); },
+    a02: () => { push(270, 420, 1.05, 1.15); g.fillStyle = '#2a3a5a'; g.fillRect(0, 0, W, BAND); ph(shotIn('leo')); },
+    a03: () => { push(270, 560, 1.2, 1.35); g.fillStyle = '#2a3a5a'; g.fillRect(0, 0, W, BAND); lit(400, 200, 400, 0.3, '220,235,255'); path('M0 640 L540 640 L540 800 L0 800 Z', '#14203a', { shadow: false }); dad(320, 790, 1.3, { face: -1, front: 0.4 }); me(160, 800, 1.0, { face: 1, slump: 0.4 }); },
+    w01: () => { const tB = c.wt('w01', 'buzz'); push(270, 560, 1.3, 1.45); room3am({ bx: 120 }); sleeper(170, 596); g.save(); g.fillStyle = t > tB ? BL : 'rgba(0,0,0,0)'; g.shadowColor = BL; g.shadowBlur = 30; g.globalAlpha = t > tB ? 0.6 : 0; g.fillRect(150, 604, 60, 6); g.restore(); },
+    w02: () => { push(270, 420, 1.05, 1.25); g.fillStyle = '#04060e'; g.fillRect(0, 0, W, BAND); lit(270, 420, 300, 0.25); ph(shotIn('door')); },
+    w03: () => { zoomAt(220, 560, lerp(1.6, 2.2, ez(u))); g.fillStyle = '#04060e'; g.fillRect(0, 0, W, BAND); ph(shotIn('door')); },
+    l01: () => { push(270, 420, 1.05, 1.15); g.fillStyle = '#04060e'; g.fillRect(0, 0, W, BAND); lit(270, 420, 300, 0.25); ph(chat([])); },
+    l02: () => { push(270, 420, 1.1, 1.15); g.fillStyle = '#04060e'; g.fillRect(0, 0, W, BAND); lit(270, 420, 300, 0.25); ph(chat([['Did you ever get weird photos on this phone?', 1, seg(u, 0.1, 0.3)]])); },
+    l03: () => { push(270, 420, 1.15, 1.2); g.fillStyle = '#04060e'; g.fillRect(0, 0, W, BAND); lit(270, 420, 300, 0.25); ph(chat([['Did you ever get weird photos on this phone?', 1, 1], ['...', 0, seg(u, 0.5, 0.7)]])); },
+    l04: () => { push(270, 420, 1.2, 1.3); g.fillStyle = '#04060e'; g.fillRect(0, 0, W, BAND); lit(270, 420, 300, 0.25); ph(chat([['Did you ever get weird photos on this phone?', 1, 1], ["Don't let it know you're awake.", 0, seg(t, c.start, c.start + 0.3)], ['And NEVER look under the bed.', 0, seg(u, 0.45, 0.6)]])); },
+    l05: () => { push(270, 420, 1.3, 1.4); g.fillStyle = '#04060e'; g.fillRect(0, 0, W, BAND); lit(270, 420, 300, 0.25); ph(chat([["Don't let it know you're awake.", 0, 1], ['And NEVER look under the bed.', 0, 1], ["That's how it got my brother.", 0, seg(t, c.start, c.start + 0.3)]])); },
+    l06: () => { zoomAt(270, 330, lerp(1.2, 1.35, ez(u))); g.fillStyle = '#060a18'; g.fillRect(0, 0, W, BAND); lit(270, 500, 260, 0.3); me(270, 980, 2.4, { front: 1 }); },
+    t01: () => { push(270, 560, 1.3, 1.5); room3am({ bx: 120 }); sleeper(170, 596); g.fillStyle = C.ink; g.fillRect(220, 610, 30, 8); },
+    t02: () => { const tB = c.wt('t02', 'buzzed'); zoomAt(235, 610, 2.6); room3am({ bx: 120 }); sleeper(170, 596); g.save(); g.translate(t > tB ? buzz(1 - seg(t, tB + 0.8, tB + 1.0)) : 0, 0); g.fillStyle = t > tB ? BL : C.ink; if (t > tB) { g.shadowColor = BL; g.shadowBlur = 24; } g.fillRect(220, 610, 30, 8); g.restore(); },
+    t03: () => { push(270, 600, 1.4, 1.6); room3am({ bx: 120 }); sleeper(170, 596); g.save(); g.globalAlpha = 0.2 + 0.15 * Math.sin(t * 2); g.fillStyle = PALE; g.beginPath(); g.ellipse(270, 700, 120 + 20 * Math.sin(t * 2), 12, 0, 0, TAU); g.fill(); g.restore(); },
+    t04: () => { zoomAt(410, 680, lerp(2.2, 2.6, ez(u))); room3am({ bx: 120 }); sleeper(170, 596); fingers(400, 690, 1.0, seg(u, 0.2, 0.6)); },
+    t05: () => { const tB = c.wt('t05', 'another'); push(270, 420, 1.1, 1.3); g.fillStyle = '#04060e'; g.fillRect(0, 0, W, BAND); g.save(); g.globalAlpha = seg(t, tB + 0.6, tB + 1.4); lit(270, 420, 300, 0.25); ph((w, h) => { g.fillStyle = '#16244a'; g.fillRect(0, 0, w, h); }); g.restore(); },
+    t06: () => { zoomAt(270, 400, lerp(1.2, 1.6, ez(u))); g.fillStyle = '#04060e'; g.fillRect(0, 0, W, BAND); lit(270, 420, 300, 0.25); ph(shotIn('eyes')); },
+    t07: () => { const tU = c.wt('t07', 'under'); zoomAt(270, 420, lerp(1.4, 1.9, ez(u))); g.fillStyle = '#04060e'; g.fillRect(0, 0, W, BAND); ph(shotIn('under')); const p = seg(t, tU, tU + 0.2) * (1 - seg(t, tU + 0.6, tU + 1.4)); g.fillStyle = `rgba(140,200,255,${0.2 * p})`; g.fillRect(0, 0, W, BAND); },
+    e01: () => { zoomAt(270, 330, lerp(1.3, 1.45, ez(u))); g.fillStyle = '#060a18'; g.fillRect(0, 0, W, BAND); g.save(); g.fillStyle = `rgba(255,200,150,${0.3 * seg(u, 0.4, 1)})`; g.fillRect(0, 0, W, BAND); g.restore(); me(270, 980, 2.4, { front: 1, shake: 0.4 }); },
+    e02: () => { push(270, 420, 1.15, 1.3); g.fillStyle = '#2a3a5a'; g.fillRect(0, 0, W, BAND); ph(chat([['It follows the phone, not the person.', 0, seg(t, c.start, c.start + 0.3)], ['Get rid of it. Like I did.', 0, seg(u, 0.5, 0.65)]])); },
+    e03: () => { push(270, 560, 1.2, 1.35); sky(t, { x: 120, y: 160, r: 60 }, { c0: '#e8f2ff', c1: '#9ac0f0', c2: '#4a6aa0', c3: '#1a2a4a' }); hills(560, '#2a3a5a', 14, 3); house(250, 660, 220, 160, { windows: [[0.15, 0.3, 0.22, 0.28, false], [0.6, 0.3, 0.22, 0.28, false]], rim: C.rim }); ground(660, '#14203a');
+      path('M80 660 L80 600 L200 600 L200 660 Z', '#8a6a4a', { rim: C.rim, rimA: 0.2 }); g.fillStyle = '#efe6d6'; g.fillRect(100, 560, 80, 30); g.fillStyle = '#1a1a2a'; g.font = '700 18px Georgia'; g.textAlign = 'center'; g.fillText('FREE', 140, 582); g.fillStyle = '#0a0a14'; g.save(); g.translate(140, 596); g.rotate(-0.3); g.fillRect(-10, -18, 20, 36); g.restore(); },
+    e04: () => { push(270, 560, 1.2, 1.3); sky(t, { x: 120, y: 160, r: 60 }, { c0: '#e8f2ff', c1: '#9ac0f0', c2: '#4a6aa0', c3: '#1a2a4a' }); hills(560, '#2a3a5a', 14, 3); ground(660, '#14203a'); path('M80 660 L80 600 L200 600 L200 660 Z', '#8a6a4a', { rim: C.rim, rimA: 0.2 }); g.fillStyle = '#efe6d6'; g.fillRect(100, 560, 80, 30); g.fillStyle = '#1a1a2a'; g.font = '700 18px Georgia'; g.textAlign = 'center'; g.fillText('FREE', 140, 582);
+      me(lerp(260, 620, ez(u)), 700, 1.0, { face: 1, walk: 2, reach: 0.3 }); },
+    e05: () => { const tB = c.wt('e05', 'sent'); push(270, 560, 1.2, 1.35); room3am({ bx: 120 }); g.fillStyle = C.ink; g.beginPath(); g.arc(170, 596, 20, 0, TAU); g.fill(); g.save(); g.fillStyle = t > tB ? BL : C.ink; if (t > tB) { g.shadowColor = BL; g.shadowBlur = 24; } g.fillRect(56, 594, 30, 8); g.restore(); },
+    e06: () => { zoomAt(270, 420, lerp(1.2, 1.6, ez(u))); g.fillStyle = '#04060e'; g.fillRect(0, 0, W, BAND); lit(270, 420, 300, 0.25); ph(shotIn('stranger')); },
+    e07: () => { zoomAt(270, 420, lerp(1.0, 1.15, ez(u))); g.fillStyle = '#04060e'; g.fillRect(0, 0, W, BAND); lit(270, 420, 300, 0.3); ph((w, h) => { g.fillStyle = '#16244a'; g.fillRect(0, 0, w, h); g.fillStyle = '#fff'; g.font = '700 30px Arial'; g.textAlign = 'center'; g.fillText('02:59', w / 2, h * 0.4); g.font = '10px Arial'; g.fillText('1 new photo', w / 2, h * 0.5); }); },
+  };
+  g.save(); (S[shot] || (() => {}))(); g.restore();
+  // after the last line: the view from under a bed — and two pale eyes looking back out at you
+  jumpScare(t, TL.lines[TL.lines.length - 1].t1 + 0.45, () => { g.fillStyle = '#02030a'; g.fillRect(0, 0, W, BAND); g.fillStyle = '#1a2a50'; for (let i = 0; i < 8; i++) g.fillRect(-600, 60 + i * 50, 1800, 14); fingers(120, 560, 2.4, 1); fingers(330, 600, 2.4, 1);
+    g.save(); g.fillStyle = PALE; g.shadowColor = BL; g.shadowBlur = 30; [[220, 440], [320, 440]].forEach(([x, y]) => { g.beginPath(); g.ellipse(x, y, 26, 18, 0, 0, TAU); g.fill(); }); g.fillStyle = '#000'; [[220, 440], [320, 440]].forEach(([x, y]) => { g.beginPath(); g.arc(x, y, 8, 0, TAU); g.fill(); }); g.restore(); });
+  dips(t, c);
+};

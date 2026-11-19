@@ -1,0 +1,33 @@
+{
+ "title": "Morgan Locks the Door",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "In 1907, America was hours away from financial collapse. One man saved it with a locked door, and you won't believe what he made them sign."
+    },
+    {
+     "id": 2,
+     "spoken": "Banks were failing. Crowds queued in the street to pull their money out."
+    },
+    {
+     "id": 3,
+     "spoken": "So J.P. Morgan called the city's top bankers to his library. Late at night."
+    },
+    {
+     "id": 4,
+     "spoken": "Then he locked the door, and put the key in his pocket. Nobody could leave."
+    },
+    {
+     "id": 5,
+     "spoken": "And it wasn't only bankers. John D. Rockefeller, the richest man in America, put in ten million dollars of his own."
+    },
+    {
+     "id": 6,
+     "spoken": "By dawn, they'd agreed to put up twenty-five million dollars to save the weaker banks. In a crisis, whoever holds the cash makes the rules. Would you have signed? Because in 1907, America was hours away..."
+    }
+   ]
+  }
+ ]
+}

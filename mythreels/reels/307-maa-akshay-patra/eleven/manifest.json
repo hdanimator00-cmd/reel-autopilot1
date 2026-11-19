@@ -1,0 +1,28 @@
+{
+ "music-91eb122d991e.mp3": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "music_length_ms": 33340,
+  "model_id": "music_v1",
+  "force_instrumental": true
+ },
+ "sfx-7f1d2eee96c5.mp3": {
+  "text": "a warm bubbling pot and a soft bell",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-17ac03844d19.mp3": {
+  "text": "a bright divine sunrise swell",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-c921b2616448.mp3": {
+  "text": "kitchen sounds and a gentle flute",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-9c61a5cf41a5.mp3": {
+  "text": "a tender emotional shehnai",
+  "duration_seconds": 2.2,
+  "prompt_influence": 0.5
+ }
+}

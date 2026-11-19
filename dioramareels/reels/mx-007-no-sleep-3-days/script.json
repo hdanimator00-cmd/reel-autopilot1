@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Day 1 without sleep: tired. Day 2: stupid. Day 3: you're hallucinating.",
+   "say": "Day one without sleep: tired. Day two: stupid. Day three: you're hallucinating."
+  },
+  {
+   "shot": "promise",
+   "cap": "Day 3 is where it gets weird.",
+   "say": "Day three is where it gets weird."
+  },
+  {
+   "shot": "day1",
+   "cap": "Day 1. After about a day awake, your reactions are as slow as someone over the drink-drive limit.",
+   "say": "Day one. After about a day awake, your reactions are as slow as someone over the drink-drive limit."
+  },
+  {
+   "shot": "day2",
+   "cap": "Day 2. Your brain starts falling asleep for seconds at a time. You do not even notice.",
+   "say": "Day two. Your brain starts falling asleep for seconds at a time. You do not even notice."
+  },
+  {
+   "shot": "day3",
+   "cap": "Day 3. Shapes move. Walls breathe. You hear someone call your name. Nobody did.",
+   "say": "Day three. Shapes move. Walls breathe. You hear someone call your name. Nobody did."
+  },
+  {
+   "shot": "gains",
+   "cap": "And your muscles? No sleep means less repair, and more of the stress hormone that breaks muscle down.",
+   "say": "And your muscles? No sleep means less repair, and more of the stress hormone that breaks muscle down."
+  },
+  {
+   "shot": "tip",
+   "cap": "7 to 9 hours. The cheapest supplement in the world.",
+   "say": "Seven to nine hours. The cheapest supplement in the world."
+  },
+  {
+   "shot": "comment",
+   "cap": "Longest you have stayed awake? Comment the number.",
+   "say": "Longest you have stayed awake? Comment the number."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because day 3 is when you start hallucinating.",
+   "say": "Because day three is when you start hallucinating."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Am I audible? Aman? Answer the question.",
+   "say": "Am I audible? Aman? Answer the question.",
+   "who": "teacher",
+   "bubble": "AM I AUDIBLE? AMAN? 👀"
+  },
+  {
+   "shot": "hook",
+   "cap": "Sir... my... network... is...",
+   "say": "Sir... my... network... is...",
+   "who": "aman",
+   "bubble": "SIR… MY… NET… WORK… 📶",
+   "emotion": "nervous"
+  },
+  {
+   "shot": "fake",
+   "cap": "He's been 'buffering' for three weeks.",
+   "say": "He's been 'buffering' for three weeks.",
+   "who": "riya",
+   "bubble": "BUFFERING FOR 3 WEEKS. 🙄",
+   "think": true
+  },
+  {
+   "shot": "test",
+   "cap": "Okay. Surprise test tomorrow for anyone with a bad network.",
+   "say": "Okay. Surprise test tomorrow for anyone with a bad network.",
+   "who": "teacher",
+   "bubble": "SURPRISE TEST FOR BAD NETWORK. 📝"
+  },
+  {
+   "shot": "twist",
+   "cap": "Sir, my network is perfect now! Hello? Sir?",
+   "say": "Sir, my network is perfect now! Hello? Sir?",
+   "who": "aman",
+   "bubble": "SIR, NETWORK IS PERFECT! HELLO?! 📶"
+  },
+  {
+   "shot": "twist",
+   "cap": "The teacher was a recording. For three weeks.",
+   "say": "The teacher was a recording. For three weeks.",
+   "who": "riya",
+   "bubble": "THE TEACHER WAS A RECORDING. 3 WEEKS. 💀",
+   "think": true
+  }
+ ]
+}

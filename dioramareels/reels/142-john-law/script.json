@@ -1,0 +1,256 @@
+{
+ "title": "The Gambler Who Ran France",
+ "tag": "TRUE STORY",
+ "look": "slate",
+ "voice": "Carl (Cartesia ed82c17b-4704-4d34-be43-5d19065acdf1)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "text": "A gambler wanted for murder ended up running France's money.",
+     "spoken": "A gambler wanted for murder ended up running France's money.",
+     "hero": "photo: P01",
+     "typed": "WANTED FOR MURDER",
+     "show": [
+      {
+       "photo": "P01",
+       "label": "A GAMBLER",
+       "label_word": "gambler"
+      },
+      {
+       "stamp": "WANTED FOR MURDER",
+       "word": "murder"
+      }
+     ],
+     "id": 1
+    },
+    {
+     "text": "Then he printed too much of it.",
+     "spoken": "Then he printed too much of it.",
+     "hero": "big: TOO MUCH",
+     "typed": "TOO MUCH",
+     "show": [
+      {
+       "big": "TOO MUCH",
+       "word": "much",
+       "color": "red"
+      }
+     ],
+     "same": true,
+     "gap_after": 0.6,
+     "id": 2
+    }
+   ]
+  },
+  {
+   "take": "T02_the_rise",
+   "lines": [
+    {
+     "text": "London, 1694. John Law, a Scottish gambler, killed a man in a duel.",
+     "spoken": "London, sixteen ninety-four. John Law, a Scottish gambler, killed a man in a duel.",
+     "hero": "year: LONDON, 1694",
+     "typed": "LONDON, 1694 · JOHN LAW · KILLED A MAN IN A DUEL",
+     "show": [
+      {
+       "year": "LONDON, 1694",
+       "word": "London"
+      },
+      {
+       "big": "JOHN LAW",
+       "word": "John",
+       "color": "white"
+      },
+      {
+       "stamp": "KILLED A MAN IN A DUEL",
+       "word": "duel"
+      }
+     ],
+     "id": 3
+    },
+    {
+     "text": "He was sentenced to death, escaped, and fled to Europe.",
+     "spoken": "He was sentenced to death, escaped, and fled to Europe.",
+     "hero": "big: SENTENCED TO DEATH",
+     "typed": "SENTENCED TO DEATH · ESCAPED",
+     "show": [
+      {
+       "big": "SENTENCED TO DEATH",
+       "word": "sentenced",
+       "color": "red"
+      },
+      {
+       "stamp": "ESCAPED",
+       "word": "escaped"
+      }
+     ],
+     "id": 4
+    },
+    {
+     "text": "Twenty years later, France was broke after the wars of Louis the fourteenth.",
+     "spoken": "Twenty years later, France was broke after the wars of Louis the fourteenth.",
+     "hero": "big: FRANCE WAS BROKE",
+     "typed": "FRANCE WAS BROKE",
+     "show": [
+      {
+       "big": "FRANCE WAS BROKE",
+       "word": "broke",
+       "color": "white"
+      }
+     ],
+     "id": 5
+    },
+    {
+     "text": "Law had an idea: paper money, backed by a bank.",
+     "spoken": "Law had an idea: paper money, backed by a bank.",
+     "hero": "card: {'title': 'PAPER MONEY', 'lines': ['Backed by a bank']}",
+     "typed": "",
+     "show": [
+      {
+       "card": {
+        "title": "PAPER MONEY",
+        "lines": [
+         "Backed by a bank"
+        ]
+       },
+       "word": "paper"
+      }
+     ],
+     "id": 6
+    }
+   ]
+  },
+  {
+   "take": "T03_the_bubble",
+   "lines": [
+    {
+     "text": "His Mississippi Company promised gold from Louisiana. Everyone wanted shares.",
+     "spoken": "His Mississippi Company promised gold from Louisiana. Everyone wanted shares.",
+     "hero": "photo: P02",
+     "typed": "",
+     "show": [
+      {
+       "photo": "P02",
+       "word": "shares",
+       "label": "EVERYONE WANTED SHARES",
+       "label_word": "shares"
+      }
+     ],
+     "id": 7
+    },
+    {
+     "text": "A share sold for 500 livres. By late 1719, it reached 10,000.",
+     "spoken": "A share sold for five hundred livres. By late seventeen nineteen, it reached ten thousand.",
+     "hero": "count: 500",
+     "typed": "",
+     "show": [
+      {
+       "count": 500,
+       "suffix": " LIVRES",
+       "word": "five",
+       "size": 640
+      },
+      {
+       "count": 10000,
+       "word": "ten",
+       "color": "yellow",
+       "size": 640
+      }
+     ],
+     "id": 8
+    },
+    {
+     "text": "Paris needed a new word for the people it made rich. Millionaire.",
+     "spoken": "Paris needed a new word for the people it made rich. Millionaire.",
+     "hero": "big: MILLIONAIRE",
+     "typed": "MILLIONAIRE",
+     "show": [
+      {
+       "big": "MILLIONAIRE",
+       "word": "Millionaire",
+       "color": "yellow",
+       "size": 640
+      }
+     ],
+     "id": 9
+    },
+    {
+     "text": "In 1720, the gambler became France's finance minister.",
+     "spoken": "In seventeen twenty, the gambler became France's finance minister.",
+     "hero": "year: 1720",
+     "typed": "1720 · FINANCE MINISTER",
+     "show": [
+      {
+       "year": "1720",
+       "word": "seventeen"
+      },
+      {
+       "stamp": "FINANCE MINISTER",
+       "word": "minister"
+      }
+     ],
+     "id": 10
+    },
+    {
+     "text": "To keep prices up, he printed more and more paper money.",
+     "spoken": "To keep prices up, he printed more and more paper money.",
+     "hero": "stamp: MORE AND MORE",
+     "typed": "MORE AND MORE",
+     "show": [
+      {
+       "stamp": "MORE AND MORE",
+       "word": "more"
+      }
+     ],
+     "same": true,
+     "id": 11
+    }
+   ]
+  },
+  {
+   "take": "T04_close",
+   "lines": [
+    {
+     "text": "By the end of the year, it collapsed. Law fled France in disguise.",
+     "spoken": "By the end of the year, it collapsed. Law fled France in disguise.",
+     "hero": "big: IT COLLAPSED",
+     "typed": "IT COLLAPSED · IN DISGUISE",
+     "show": [
+      {
+       "big": "IT COLLAPSED",
+       "word": "collapsed",
+       "color": "red"
+      },
+      {
+       "stamp": "IN DISGUISE",
+       "word": "disguise"
+      }
+     ],
+     "id": 12
+    },
+    {
+     "text": "He died poor in Venice, still gambling.",
+     "spoken": "He died poor in Venice, still gambling.",
+     "hero": "big: DIED POOR\nIN VENICE",
+     "typed": "DIED POOR IN VENICE",
+     "show": [
+      {
+       "big": "DIED POOR\nIN VENICE",
+       "word": "poor",
+       "color": "white"
+      }
+     ],
+     "id": 13
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Law killed Edward Wilson in a duel in London in 1694, was sentenced to death and escaped to the Continent (Britannica; Gleeson).",
+  "Louis XIV died in 1715 leaving France in debt; Law founded the Banque Generale (1716) issuing paper notes (Britannica).",
+  "Mississippi Company shares rose from 500 livres to about 10,000 by late 1719; trading in the Rue Quincampoix (Murphy).",
+  "The word 'millionaire' came into use in this period (Gleeson; commonly cited).",
+  "Law became Controller General of Finances in January 1720; the system collapsed in 1720; he left France in December 1720 and died in Venice in 1729 (Britannica)."
+ ],
+ "build": 3
+}

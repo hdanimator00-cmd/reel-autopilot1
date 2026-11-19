@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Ice bath after every workout. You feel like a Viking. Your gains freeze to death.",
+   "say": "Ice bath after every workout. You feel like a Viking. Your gains freeze to death."
+  },
+  {
+   "shot": "promise",
+   "cap": "The study at the end changed my mind.",
+   "say": "The study at the end changed my mind."
+  },
+  {
+   "shot": "viking",
+   "cap": "He screams, he shivers, he posts it. Peak masculinity.",
+   "say": "He screams, he shivers, he posts it. Peak masculinity."
+  },
+  {
+   "shot": "repair",
+   "cap": "But after lifting, your muscles want blood flow and a little inflammation to rebuild.",
+   "say": "But after lifting, your muscles want blood flow and a little inflammation to rebuild."
+  },
+  {
+   "shot": "cold",
+   "cap": "Cold slams the brakes on that. Fewer builders show up.",
+   "say": "Cold slams the brakes on that. Fewer builders show up."
+  },
+  {
+   "shot": "study",
+   "cap": "In a 12 week study, men who took cold baths after lifting gained less muscle and strength than men who just cooled down.",
+   "say": "In a twelve week study, men who took cold baths after lifting gained less muscle and strength than men who just cooled down."
+  },
+  {
+   "shot": "tip",
+   "cap": "Love the cold? Do it on rest days, or long before training. Not straight after.",
+   "say": "Love the cold? Do it on rest days, or long before training. Not straight after."
+  },
+  {
+   "shot": "comment",
+   "cap": "Do you ice bath? Comment yes or no.",
+   "say": "Do you ice bath? Comment yes or no."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because ice bath after every workout, and your gains freeze to death.",
+   "say": "Because ice bath after every workout, and your gains freeze to death."
+  }
+ ]
+}

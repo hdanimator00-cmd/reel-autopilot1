@@ -1,0 +1,226 @@
+{
+ "title": "Twelve Heirs, One Dinner",
+ "tag": "FICTION",
+ "look": "slate",
+ "voice": "Carl (Cartesia ed82c17b-4704-4d34-be43-5d19065acdf1)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "text": "12 heirs. One dinner. By dessert, there's one.",
+     "spoken": "Twelve heirs. One dinner. By dessert, there's one.",
+     "hero": "count: 12",
+     "typed": "ONE DINNER",
+     "show": [
+      {
+       "count": 12,
+       "caption": "HEIRS",
+       "size": 1000
+      },
+      {
+       "stamp": "ONE DINNER",
+       "word": "dinner"
+      }
+     ],
+     "id": 1
+    },
+    {
+     "text": "Nobody gets hurt. It's worse than that.",
+     "spoken": "Nobody gets hurt. It's worse than that.",
+     "hero": "big: IT'S WORSE\nTHAN THAT",
+     "typed": "IT'S WORSE THAN THAT",
+     "show": [
+      {
+       "big": "IT'S WORSE\nTHAN THAT",
+       "word": "worse",
+       "color": "red"
+      }
+     ],
+     "same": true,
+     "gap_after": 0.6,
+     "id": 2
+    }
+   ]
+  },
+  {
+   "take": "T02_the_rules",
+   "lines": [
+    {
+     "text": "Old Cassius Vale was dying, and he had 12 grandchildren.",
+     "spoken": "Old Cassius Vale was dying, and he had twelve grandchildren.",
+     "hero": "card: {'title': 'OLD CASSIUS VALE', 'lines': ['Was dying', '12 grandchildren']}",
+     "typed": "",
+     "show": [
+      {
+       "card": {
+        "title": "OLD CASSIUS VALE",
+        "lines": [
+         "Was dying",
+         "12 grandchildren"
+        ]
+       },
+       "word": "Cassius"
+      }
+     ],
+     "id": 3
+    },
+    {
+     "text": "The rule: every course, one secret. Its owner leaves the table, and the will.",
+     "spoken": "The rule: every course, one secret. Its owner leaves the table, and the will.",
+     "hero": "card: {'title': 'THE RULE', 'lines': ['Every course, one secret', 'Leaves the ta",
+     "typed": "",
+     "show": [
+      {
+       "card": {
+        "title": "THE RULE",
+        "lines": [
+         "Every course, one secret",
+         "Leaves the table, and the will"
+        ]
+       },
+       "word": "rule"
+      }
+     ],
+     "id": 4
+    }
+   ]
+  },
+  {
+   "take": "T03_the_courses",
+   "lines": [
+    {
+     "text": "Soup. A gambling debt. Two empty chairs.",
+     "spoken": "Soup. A gambling debt. Two empty chairs.",
+     "hero": "big: SOUP",
+     "typed": "SOUP · TWO EMPTY CHAIRS",
+     "show": [
+      {
+       "big": "SOUP",
+       "word": "Soup",
+       "color": "white"
+      },
+      {
+       "stamp": "TWO EMPTY CHAIRS",
+       "word": "chairs"
+      }
+     ],
+     "id": 5
+    },
+    {
+     "text": "Fish. A fake degree. A secret marriage. Three more gone.",
+     "spoken": "Fish. A fake degree. A secret marriage. Three more gone.",
+     "hero": "big: FISH",
+     "typed": "FISH · THREE MORE GONE",
+     "show": [
+      {
+       "big": "FISH",
+       "word": "Fish",
+       "color": "white"
+      },
+      {
+       "stamp": "THREE MORE GONE",
+       "word": "gone"
+      }
+     ],
+     "same": true,
+     "id": 6
+    },
+    {
+     "text": "Steak. Stolen money. A second family. A bribe.",
+     "spoken": "Steak. Stolen money. A second family. A bribe.",
+     "hero": "big: STEAK",
+     "typed": "STEAK · A SECOND FAMILY",
+     "show": [
+      {
+       "big": "STEAK",
+       "word": "Steak",
+       "color": "white"
+      },
+      {
+       "stamp": "A SECOND FAMILY",
+       "word": "second"
+      }
+     ],
+     "same": true,
+     "id": 7
+    },
+    {
+     "text": "By dessert, every chair was empty.",
+     "spoken": "By dessert, every chair was empty.",
+     "hero": "big: EVERY CHAIR\nWAS EMPTY",
+     "typed": "EVERY CHAIR WAS EMPTY",
+     "show": [
+      {
+       "big": "EVERY CHAIR\nWAS EMPTY",
+       "word": "empty",
+       "color": "red"
+      }
+     ],
+     "id": 8
+    }
+   ]
+  },
+  {
+   "take": "T04_close",
+   "lines": [
+    {
+     "text": "Then the waiter sat down.",
+     "spoken": "Then the waiter sat down.",
+     "hero": "stamp: THE WAITER SAT DOWN",
+     "typed": "THE WAITER SAT DOWN",
+     "show": [
+      {
+       "stamp": "THE WAITER SAT DOWN",
+       "word": "waiter"
+      }
+     ],
+     "same": true,
+     "id": 9
+    },
+    {
+     "text": "He had worked in that house for 20 years. He was Cassius Vale's son.",
+     "spoken": "He had worked in that house for twenty years. He was Cassius Vale's son.",
+     "hero": "count: 20",
+     "typed": "CASSIUS VALE'S SON",
+     "show": [
+      {
+       "count": 20,
+       "word": "twenty",
+       "caption": "YEARS",
+       "size": 800
+      },
+      {
+       "big": "CASSIUS VALE'S SON",
+       "word": "son",
+       "color": "yellow"
+      }
+     ],
+     "id": 10
+    },
+    {
+     "text": "The only one with no secrets, because nobody ever asked him anything.",
+     "spoken": "The only one with no secrets, because nobody ever asked him anything.",
+     "hero": "big: NO SECRETS",
+     "typed": "NO SECRETS · NOBODY EVER ASKED",
+     "show": [
+      {
+       "big": "NO SECRETS",
+       "word": "secrets",
+       "color": "white"
+      },
+      {
+       "stamp": "NOBODY EVER ASKED",
+       "word": "asked"
+      }
+     ],
+     "id": 11
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Fiction: every person, place and event is invented. No violence."
+ ],
+ "build": 3
+}

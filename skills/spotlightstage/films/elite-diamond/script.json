@@ -1,0 +1,33 @@
+{
+ "title": "The Diamond Heist",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "Thieves emptied the safest vault in Antwerp. They were caught because of a sandwich."
+    },
+    {
+     "id": 2,
+     "spoken": "2003. The Antwerp Diamond Centre. Ten layers of security: heat sensors, radar, a lock with a hundred million combinations."
+    },
+    {
+     "id": 3,
+     "spoken": "They beat every one. Hairspray over the heat sensor. A key copied from a hidden camera."
+    },
+    {
+     "id": 4,
+     "spoken": "About a hundred million dollars in diamonds, gone in one weekend."
+    },
+    {
+     "id": 5,
+     "spoken": "But on the way home, they dumped their rubbish in a forest. Inside: a half-eaten salami sandwich. The DNA led police right to them."
+    },
+    {
+     "id": 6,
+     "spoken": "Send this to someone who never cleans up."
+    }
+   ]
+  }
+ ]
+}

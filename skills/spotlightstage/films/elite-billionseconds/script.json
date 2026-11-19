@@ -1,0 +1,37 @@
+{
+ "title": "A Billion Seconds",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "This question breaks most people's brains. A million seconds is about eleven days. So how long is a billion seconds? Guess now, before I tell you."
+    },
+    {
+     "id": 2,
+     "spoken": "Most people guess a few weeks. Maybe a year."
+    },
+    {
+     "id": 3,
+     "spoken": "Here's a clue. If a dollar fell into your hand every second, you'd be a millionaire in under two weeks."
+    },
+    {
+     "id": 4,
+     "spoken": "To be a billionaire, you'd keep catching dollars, day and night..."
+    },
+    {
+     "id": 5,
+     "spoken": "For thirty-one years. A billion isn't a big million. It's a thousand millions."
+    },
+    {
+     "id": 6,
+     "spoken": "And a trillion seconds? Thirty-one thousand years. Before farming. Before cities. Before writing."
+    },
+    {
+     "id": 7,
+     "spoken": "Your brain can't feel these numbers, and people with money know it. What was your guess? Because a million seconds is about eleven days..."
+    }
+   ]
+  }
+ ]
+}

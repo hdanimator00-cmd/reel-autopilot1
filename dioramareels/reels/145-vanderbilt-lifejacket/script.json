@@ -1,0 +1,236 @@
+{
+ "title": "Vanderbilt's Lifejacket",
+ "tag": "TRUE STORY",
+ "look": "slate",
+ "voice": "Carl (Cartesia ed82c17b-4704-4d34-be43-5d19065acdf1)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "text": "One of the richest men alive gave his lifejacket to a stranger on a sinking ship.",
+     "spoken": "One of the richest men alive gave his lifejacket to a stranger on a sinking ship.",
+     "hero": "photo: P01",
+     "typed": "GAVE HIS LIFEJACKET",
+     "show": [
+      {
+       "photo": "P01",
+       "label": "ONE OF THE RICHEST MEN ALIVE",
+       "label_word": "richest"
+      },
+      {
+       "stamp": "GAVE HIS LIFEJACKET",
+       "word": "gave"
+      }
+     ],
+     "id": 1
+    },
+    {
+     "text": "He could not swim.",
+     "spoken": "He could not swim.",
+     "hero": "big: HE COULD NOT SWIM",
+     "typed": "HE COULD NOT SWIM",
+     "show": [
+      {
+       "big": "HE COULD NOT SWIM",
+       "word": "swim",
+       "color": "red"
+      }
+     ],
+     "same": true,
+     "gap_after": 0.6,
+     "id": 2
+    }
+   ]
+  },
+  {
+   "take": "T02_warning",
+   "lines": [
+    {
+     "text": "May 1915. Europe was at war. The liner Lusitania was about to sail from New York.",
+     "spoken": "May nineteen fifteen. Europe was at war. The liner Lusitania was about to sail from New York.",
+     "hero": "year: MAY 1915",
+     "typed": "MAY 1915",
+     "show": [
+      {
+       "year": "MAY 1915",
+       "word": "May"
+      },
+      {
+       "photo": "P02",
+       "word": "Lusitania",
+       "label": "THE LINER LUSITANIA",
+       "label_word": "sail"
+      }
+     ],
+     "id": 3
+    },
+    {
+     "text": "That morning, the German embassy printed a warning in the newspapers.",
+     "spoken": "That morning, the German embassy printed a warning in the newspapers.",
+     "hero": "doc: {'header': [['NOTICE!', 150, 'cond'], ['IMPERIAL GERMAN EMBASSY, WASHINGTON",
+     "typed": "A WARNING",
+     "show": [
+      {
+       "doc": {
+        "header": [
+         [
+          "NOTICE!",
+          150,
+          "cond"
+         ],
+         [
+          "IMPERIAL GERMAN EMBASSY, WASHINGTON, D.C.",
+          64,
+          "mono"
+         ]
+        ],
+        "rows": 10,
+        "sentence_row": 3,
+        "sentence": "Vessels flying the flag of Great Britain, or of any of her allies, are liable to destruction in those waters.",
+        "mark": "liable to destruction",
+        "mark_word": "warning"
+       },
+       "word": "German"
+      },
+      {
+       "stamp": "A WARNING",
+       "word": "warning"
+      }
+     ],
+     "id": 4
+    },
+    {
+     "text": "Alfred Vanderbilt, heir to the railroad fortune, sailed anyway.",
+     "spoken": "Alfred Vanderbilt, heir to the railroad fortune, sailed anyway.",
+     "hero": "big: ALFRED VANDERBILT",
+     "typed": "ALFRED VANDERBILT · SAILED ANYWAY",
+     "show": [
+      {
+       "big": "ALFRED VANDERBILT",
+       "word": "Alfred",
+       "color": "white"
+      },
+      {
+       "stamp": "SAILED ANYWAY",
+       "word": "anyway"
+      }
+     ],
+     "id": 5
+    }
+   ]
+  },
+  {
+   "take": "T03_the_sinking",
+   "lines": [
+    {
+     "text": "May 7. Off the coast of Ireland, a German submarine fired one torpedo.",
+     "spoken": "May seventh. Off the coast of Ireland, a German submarine fired one torpedo.",
+     "hero": "year: MAY 7",
+     "typed": "MAY 7 · ONE TORPEDO",
+     "show": [
+      {
+       "year": "MAY 7",
+       "word": "May"
+      },
+      {
+       "stamp": "ONE TORPEDO",
+       "word": "torpedo"
+      }
+     ],
+     "id": 6
+    },
+    {
+     "text": "The ship sank in 18 minutes.",
+     "spoken": "The ship sank in eighteen minutes.",
+     "hero": "count: 18",
+     "typed": "",
+     "show": [
+      {
+       "count": 18,
+       "word": "eighteen",
+       "caption": "MINUTES",
+       "color": "red",
+       "size": 900
+      }
+     ],
+     "id": 7
+    },
+    {
+     "text": "Survivors said Vanderbilt and his valet tied lifejackets onto children.",
+     "spoken": "Survivors said Vanderbilt and his valet tied lifejackets onto children.",
+     "hero": "big: LIFEJACKETS\nONTO CHILDREN",
+     "typed": "LIFEJACKETS ONTO CHILDREN",
+     "show": [
+      {
+       "big": "LIFEJACKETS\nONTO CHILDREN",
+       "word": "children",
+       "color": "white"
+      }
+     ],
+     "id": 8
+    },
+    {
+     "text": "Then he gave his own lifejacket to a young mother.",
+     "spoken": "Then he gave his own lifejacket to a young mother.",
+     "hero": "stamp: TO A YOUNG MOTHER",
+     "typed": "TO A YOUNG MOTHER",
+     "show": [
+      {
+       "stamp": "TO A YOUNG MOTHER",
+       "word": "mother"
+      }
+     ],
+     "same": true,
+     "id": 9
+    }
+   ]
+  },
+  {
+   "take": "T04_close",
+   "lines": [
+    {
+     "text": "Nearly 1,200 people died. His body was never found.",
+     "spoken": "Nearly twelve hundred people died. His body was never found.",
+     "hero": "count: 1198",
+     "typed": "NEVER FOUND",
+     "show": [
+      {
+       "count": 1198,
+       "word": "twelve",
+       "caption": "PEOPLE DIED",
+       "color": "red"
+      },
+      {
+       "stamp": "NEVER FOUND",
+       "word": "found"
+      }
+     ],
+     "id": 10
+    },
+    {
+     "text": "He had every reason to save himself. He did not.",
+     "spoken": "He had every reason to save himself. He did not.",
+     "hero": "big: HE DID NOT",
+     "typed": "HE DID NOT",
+     "show": [
+      {
+       "big": "HE DID NOT",
+       "word": "not",
+       "color": "yellow"
+      }
+     ],
+     "id": 11
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Lusitania sailed from New York on 1 May 1915; the German Embassy's warning ran in newspapers that morning (Larson).",
+  "Warning text includes 'vessels flying the flag of Great Britain, or of any of her allies, are liable to destruction in those waters'.",
+  "Torpedoed by U-20 off the Old Head of Kinsale on 7 May 1915; sank in about 18 minutes; 1,198 died (Larson; Lusitania Resource).",
+  "Survivors reported Vanderbilt and his valet Ronald Denyer fitting lifejackets on children; he gave his own to a woman (survivor Oliver Bernard and others; Lusitania Resource). Said as 'Survivors said'.",
+  "Reported that he could not swim (Lusitania Resource); body never recovered."
+ ],
+ "build": 3
+}

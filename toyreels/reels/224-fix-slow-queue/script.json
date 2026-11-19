@@ -1,0 +1,89 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "WHY IS THE *OTHER QUEUE",
+   "say": "Why is the other queue"
+  },
+  {
+   "shot": "hook",
+   "cap": "ALWAYS *FASTER?",
+   "say": "always faster?"
+  },
+  {
+   "shot": "fix",
+   "cap": "LET'S *FIX THAT.",
+   "say": "Let's fix that."
+  },
+  {
+   "shot": "b1",
+   "cap": "SO *SWITCH QUEUES.",
+   "say": "So switch queues."
+  },
+  {
+   "shot": "b1",
+   "cap": "NOW *THAT ONE STOPS.",
+   "say": "Now that one stops."
+  },
+  {
+   "shot": "b2",
+   "cap": "SO BRING A FRIEND|FOR THE *OTHER ONE.",
+   "say": "So bring a friend for the other one."
+  },
+  {
+   "shot": "b2",
+   "cap": "THEY GET SERVED|AND *GO HOME.",
+   "say": "They get served and go home."
+  },
+  {
+   "shot": "b3",
+   "cap": "SO *CAMP IN LINE|OVERNIGHT.",
+   "say": "So camp in line overnight."
+  },
+  {
+   "shot": "b3",
+   "cap": "THEY OPEN A COUNTER|*BEHIND YOU.",
+   "say": "They open a new counter behind you."
+  },
+  {
+   "shot": "b4",
+   "cap": "SO WEAR A *DISGUISE|AND CUT IN.",
+   "say": "So wear a disguise and cut in."
+  },
+  {
+   "shot": "b4",
+   "cap": "THE GUARD KNOWS|YOUR *SHOES.",
+   "say": "The guard knows your shoes."
+  },
+  {
+   "shot": "b5",
+   "cap": "SO ORDER *ONLINE.",
+   "say": "So order online."
+  },
+  {
+   "shot": "b5",
+   "cap": "DELIVERY IN *9 DAYS.",
+   "say": "Delivery in nine days."
+  },
+  {
+   "shot": "b6",
+   "cap": "SO OPEN YOUR|*OWN SHOP.",
+   "say": "So open your own shop."
+  },
+  {
+   "shot": "b6",
+   "cap": "NOW YOU *ARE|THE QUEUE.",
+   "say": "Now you are the queue."
+  },
+  {
+   "shot": "twist",
+   "cap": "FINALLY. *NO QUEUE!",
+   "say": "Finally. No queue!"
+  },
+  {
+   "shot": "close",
+   "cap": "*NOBODY COMES.",
+   "say": "Because nobody comes to your shop."
+  }
+ ]
+}

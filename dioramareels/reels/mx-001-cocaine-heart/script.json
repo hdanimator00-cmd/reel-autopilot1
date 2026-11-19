@@ -1,0 +1,59 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Cocaine floors your heart's accelerator... and cuts its fuel line at the same time.",
+   "say": "Cocaine floors your heart's accelerator... and cuts its fuel line at the same time."
+  },
+  {
+   "shot": "last",
+   "cap": "The last part? Nobody tells you.",
+   "say": "The last part? Nobody tells you."
+  },
+  {
+   "shot": "party",
+   "cap": "One line at a party. Minutes later, his heart rate and blood pressure shoot up. His heart starts writing a will.",
+   "say": "One line at a party. Minutes later, his heart rate and blood pressure shoot up. His heart starts writing a will."
+  },
+  {
+   "shot": "sofa",
+   "cap": "Why are we sprinting? He's on a beanbag! Is this how I die? On a beanbag?",
+   "say": "Why are we sprinting? He's on a beanbag! Is this how I die? On a beanbag?"
+  },
+  {
+   "shot": "squeeze",
+   "cap": "Meanwhile, it squeezes the arteries that feed the heart. More work. Less blood.",
+   "say": "Meanwhile, it squeezes the arteries that feed the heart. More work. Less blood."
+  },
+  {
+   "shot": "straw",
+   "cap": "I'm running a marathon through a drinking straw. Tell my mom I loved her.",
+   "say": "I'm running a marathon through a drinking straw. Tell my mom I loved her."
+  },
+  {
+   "shot": "risk",
+   "cap": "In the first hour, his heart attack risk jumps about 24 times. That's not a party. That's a waiting room.",
+   "say": "In the first hour, his heart attack risk jumps about twenty-four times. That's not a party. That's a waiting room."
+  },
+  {
+   "shot": "walls",
+   "cap": "And nobody tells you this: regular users get stiffer arteries and thicker heart walls. Even the ones with abs.",
+   "say": "And nobody tells you this: regular users get stiffer arteries and thicker heart walls. Even the ones with abs."
+  },
+  {
+   "shot": "grandpa",
+   "cap": "I'm 25 with the walls of a 90-year-old.",
+   "say": "I'm twenty-five with the walls of a ninety-year-old."
+  },
+  {
+   "shot": "comment",
+   "cap": "Still a party drug? Comment yes or no.",
+   "say": "Still a party drug? Comment yes or no."
+  },
+  {
+   "shot": "loop",
+   "cap": "So next time someone says \"it's just one line\"...",
+   "say": "So next time someone says it's just one line..."
+  }
+ ]
+}

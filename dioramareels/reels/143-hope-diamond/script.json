@@ -1,0 +1,226 @@
+{
+ "title": "The Hope Diamond",
+ "tag": "TRUE STORY",
+ "look": "slate",
+ "voice": "Carl (Cartesia ed82c17b-4704-4d34-be43-5d19065acdf1)",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "text": "The legend says every owner of this diamond was cursed.",
+     "spoken": "The legend says every owner of this diamond was cursed.",
+     "hero": "photo: P01",
+     "typed": "CURSED",
+     "show": [
+      {
+       "photo": "P01",
+       "label": "THIS DIAMOND",
+       "label_word": "diamond"
+      },
+      {
+       "stamp": "CURSED",
+       "word": "cursed"
+      }
+     ],
+     "id": 1
+    },
+    {
+     "text": "Its last private owner put it in the mail.",
+     "spoken": "Its last private owner put it in the mail.",
+     "hero": "big: IN THE MAIL",
+     "typed": "IN THE MAIL",
+     "show": [
+      {
+       "big": "IN THE MAIL",
+       "word": "mail",
+       "color": "yellow"
+      }
+     ],
+     "same": true,
+     "gap_after": 0.6,
+     "id": 2
+    }
+   ]
+  },
+  {
+   "take": "T02_the_stone",
+   "lines": [
+    {
+     "text": "45 and a half carats. Deep blue.",
+     "spoken": "Forty-five and a half carats. Deep blue.",
+     "hero": "count: 45",
+     "typed": "DEEP BLUE",
+     "show": [
+      {
+       "count": 45,
+       "word": "Forty",
+       "caption": "AND A HALF CARATS",
+       "size": 900
+      },
+      {
+       "big": "DEEP BLUE",
+       "word": "blue",
+       "color": "white"
+      }
+     ],
+     "id": 3
+    },
+    {
+     "text": "It was cut from a stone bought in India and sold to King Louis the fourteenth.",
+     "spoken": "It was cut from a stone bought in India and sold to King Louis the fourteenth.",
+     "hero": "big: KING LOUIS\nTHE FOURTEENTH",
+     "typed": "KING LOUIS THE FOURTEENTH",
+     "show": [
+      {
+       "big": "KING LOUIS\nTHE FOURTEENTH",
+       "word": "Louis",
+       "color": "white"
+      }
+     ],
+     "id": 4
+    },
+    {
+     "text": "In 1792, during the French Revolution, the crown jewels were stolen.",
+     "spoken": "In seventeen ninety-two, during the French Revolution, the crown jewels were stolen.",
+     "hero": "stamp: THE CROWN JEWELS WERE STOLEN",
+     "typed": "THE CROWN JEWELS WERE STOLEN",
+     "show": [
+      {
+       "stamp": "THE CROWN JEWELS WERE STOLEN",
+       "word": "stolen",
+       "size": 220
+      }
+     ],
+     "same": true,
+     "id": 5
+    },
+    {
+     "text": "Years later, a blue diamond turned up in London, and was bought by the Hope banking family.",
+     "spoken": "Years later, a blue diamond turned up in London, and was bought by the Hope banking family.",
+     "hero": "big: THE HOPE\nBANKING FAMILY",
+     "typed": "THE HOPE BANKING FAMILY",
+     "show": [
+      {
+       "big": "THE HOPE\nBANKING FAMILY",
+       "word": "Hope",
+       "color": "yellow"
+      }
+     ],
+     "id": 6
+    }
+   ]
+  },
+  {
+   "take": "T03_the_curse",
+   "lines": [
+    {
+     "text": "In 1911, Cartier sold it to an American heiress, Evalyn Walsh McLean, with a story about a curse.",
+     "spoken": "In nineteen eleven, Cartier sold it to an American heiress, Evalyn Walsh McLean, with a story about a curse.",
+     "hero": "photo: P02",
+     "typed": "A STORY ABOUT A CURSE",
+     "show": [
+      {
+       "photo": "P02",
+       "word": "Evalyn",
+       "label": "EVALYN WALSH MCLEAN",
+       "label_word": "McLean"
+      },
+      {
+       "stamp": "A STORY ABOUT A CURSE",
+       "word": "curse",
+       "size": 240
+      }
+     ],
+     "id": 7
+    },
+    {
+     "text": "Then her nine-year-old son was killed by a car.",
+     "spoken": "Then her nine-year-old son was killed by a car.",
+     "hero": "stamp: HER NINE YEAR OLD SON",
+     "typed": "HER NINE YEAR OLD SON",
+     "show": [
+      {
+       "stamp": "HER NINE YEAR OLD SON",
+       "word": "son",
+       "size": 220
+      }
+     ],
+     "same": true,
+     "id": 8
+    },
+    {
+     "text": "Her husband left her, and died in a psychiatric hospital. Her daughter died of an overdose.",
+     "spoken": "Her husband left her, and died in a psychiatric hospital. Her daughter died of an overdose.",
+     "hero": "big: HER HUSBAND",
+     "typed": "HER HUSBAND · HER DAUGHTER",
+     "show": [
+      {
+       "big": "HER HUSBAND",
+       "word": "husband",
+       "color": "white"
+      },
+      {
+       "big": "HER DAUGHTER",
+       "word": "daughter",
+       "color": "red"
+      }
+     ],
+     "id": 9
+    }
+   ]
+  },
+  {
+   "take": "T04_close",
+   "lines": [
+    {
+     "text": "In 1958, the jeweler Harry Winston gave it to the Smithsonian. He sent it by registered mail.",
+     "spoken": "In nineteen fifty-eight, the jeweler Harry Winston gave it to the Smithsonian. He sent it by registered mail.",
+     "hero": "year: 1958",
+     "typed": "1958 · THE SMITHSONIAN · REGISTERED MAIL",
+     "show": [
+      {
+       "year": "1958",
+       "word": "nineteen"
+      },
+      {
+       "big": "THE SMITHSONIAN",
+       "word": "Smithsonian",
+       "color": "white"
+      },
+      {
+       "stamp": "REGISTERED MAIL",
+       "word": "registered"
+      }
+     ],
+     "id": 10
+    },
+    {
+     "text": "The mailman who delivered it later had a run of bad luck. The legend lives on.",
+     "spoken": "The mailman who delivered it later had a run of bad luck. The legend lives on.",
+     "hero": "big: THE LEGEND\nLIVES ON",
+     "typed": "THE LEGEND LIVES ON",
+     "show": [
+      {
+       "big": "THE LEGEND\nLIVES ON",
+       "word": "legend",
+       "color": "yellow"
+      }
+     ],
+     "same": true,
+     "id": 11
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "45.52 carats (Smithsonian).",
+  "Descended from the Tavernier blue bought in India and sold to Louis XIV in 1668; recut as the French Blue; stolen in the 1792 theft of the crown jewels (Smithsonian; Kurin).",
+  "A large blue diamond appeared in London in 1812; later owned by Henry Philip Hope (Smithsonian).",
+  "Pierre Cartier sold it to Evalyn Walsh McLean in 1911, using curse stories (Kurin).",
+  "Her son Vinson died in 1919 aged 9, hit by a car; husband Edward McLean left her and died in a psychiatric hospital (1941); daughter died of an overdose (1946) (Kurin).",
+  "Harry Winston donated it in 1958, mailed by registered first-class mail; postage and insurance $145.29 (Smithsonian).",
+  "Mail carrier James Todd later had accidents and his house burned (Kurin): told as part of the legend."
+ ],
+ "build": 3
+}

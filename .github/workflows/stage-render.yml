@@ -1,0 +1,118 @@
+name: Spotlight Stage render
+# skills/spotlightstage/films/<name>/{script.json, voice.json, film.json}: voice with Cartesia (word timestamps), time the
+# style to the real voice, render 1 s chunks in parallel (three.js, software WebGL), join, mix, captions, Release lowpoly-<name>.
+# Runs when a film.json changes on a claude/* branch. Never posts anything.
+on:
+  push:
+    branches: ['claude/**']
+    paths: ['skills/spotlightstage/films/*/film.json']
+  workflow_dispatch:   # owner 19 Nov 2026: a run button (pushes from the session stopped starting runs). Pick the claude/* branch and the film.
+    inputs:
+      film:
+        description: 'Film folder under skills/spotlightstage/films (for example elite-penny)'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    outputs:
+      film: ${{ steps.f.outputs.film }}
+      chunks: ${{ steps.c.outputs.chunks }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q requests
+      - id: f
+        run: echo "film=${{ inputs.film || '' }}$( [ -n '${{ inputs.film }}' ] || git diff --name-only HEAD~1 HEAD -- 'skills/spotlightstage/films/*/film.json' | head -1 | xargs -r dirname | xargs -r basename)" >> "$GITHUB_OUTPUT"
+      - name: Voice (reuse the release if the script is unchanged), timing, page
+        env:
+          CARTESIA_API_KEY: ${{ secrets.CARTESIA_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=${{ steps.f.outputs.film }}; cd skills/spotlightstage; d=films/$n; mkdir -p $d/audio
+          if gh release download "stage-$n-voice" -p "takes-$n.tar.gz" -D /tmp/v --clobber 2>/dev/null && ! git diff --quiet HEAD~1 HEAD -- $d/script.json; then rm -f /tmp/v/takes-$n.tar.gz; fi
+          if [ -f /tmp/v/takes-$n.tar.gz ]; then tar -xzf /tmp/v/takes-$n.tar.gz -C $d/audio; else
+            v=$(python3 -c "import json;print(json.load(open('$d/voice.json'))['voice_id'])"); s=$(python3 -c "import json;print(json.load(open('$d/voice.json')).get('speed',1))")
+            python ../../cinematic/voice_takes.py $d --voice "$v" --speed "$s"
+            tar -czf /tmp/takes-$n.tar.gz -C $d/audio takes
+            gh release delete "stage-$n-voice" --yes --cleanup-tag >/dev/null 2>&1 || true
+            gh release create "stage-$n-voice" /tmp/takes-$n.tar.gz --target main --title "stage $n voice" --notes "Voice takes for $n"
+          fi
+          python3 ../../animshorts/tools/film.py $d
+          python3 tools/cue.py $d 0.4 1.8 /tmp/chunks.txt
+          st=$(python3 -c "import json;print(json.load(open('$d/film.json'))['style'])")
+          python3 render/build.py $st $d/build/page.html --local --cue=$d/build/cue.json
+      - id: c
+        run: cat /tmp/chunks.txt >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: build
+          path: skills/spotlightstage/films/${{ steps.f.outputs.film }}/build/
+
+  render:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        c: ${{ fromJson(needs.prep.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: skills/spotlightstage
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: build
+          path: skills/spotlightstage/out
+      - name: Render chunk
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          cd skills/spotlightstage/render && npm ci --no-audit --no-fund
+          Q=$(python3 -c "import json;q=json.load(open('../films/${{ needs.prep.outputs.film }}/film.json')).get('quality',[720,1280,12]);print(*q)")   # film.json "quality": [w, h, samples]; default 720x1280, 12
+          CHROME=$(which google-chrome || which chromium) node render.mjs video ../out/page.html ../out/c${{ matrix.c.k }}.mp4 $Q ${{ matrix.c.a }} ${{ matrix.c.b }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.c.k }}
+          path: skills/spotlightstage/out/c${{ matrix.c.k }}.mp4
+
+  join:
+    needs: [prep, render]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 libgl1 && pip install -q skia-python numpy pillow
+      - uses: actions/download-artifact@v4
+        with:
+          path: art
+      - name: Join, sound mix, captions, Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=${{ needs.prep.outputs.film }}; B=$PWD/art/build
+          ls -d art/chunk-* | sort | while read c; do echo "file '$PWD/$c/$(ls $c)'"; done > list.txt
+          ffmpeg -v error -y -f concat -safe 0 -i list.txt -vf "scale=1080:1920:flags=lanczos" -c:v libx264 -crf 18 -pix_fmt yuv420p video.mp4
+          (cd skills/spotlightstage/render && npm ci --no-audit --no-fund && CHROME=$(which google-chrome || which chromium) node render.mjs audio $B/page.html $B/sfx.wav)
+          ffmpeg -v error -y -i $B/voice.m4a -i $B/sfx.wav -filter_complex "[0:a]adelay=400|400[v];[1:a]volume=0.55[s];[v][s]amix=inputs=2:duration=longest:normalize=0,loudnorm=I=-15:TP=-1.5[m]" -map "[m]" -ar 48000 -c:a aac -b:a 192k mix.m4a
+          P=skills/spotlightstage/films/$n/cap; mkdir -p $P/audio $P/fonts; cp cinematic/fonts/*.ttf $P/fonts/
+          cp $B/timing_cap.json $P/audio/timing.json; cp mix.m4a $P/audio/voice.m4a
+          python3 cinematic/engine/burn_captions.py --project $P --video ../../../../../video.mp4 --audio audio/voice.m4a --style highlighter --out ../../../../../$n.mp4
+          ffmpeg -v error -y -ss 1 -i $n.mp4 -frames:v 1 cover-$n.jpg
+          gh release delete "stage-$n" --yes --cleanup-tag >/dev/null 2>&1 || true
+          gh release create "stage-$n" $n.mp4 cover-$n.jpg --target main --title "stage $n" --notes "Spotlight Stage film $n. Not posted."

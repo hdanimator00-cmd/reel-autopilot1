@@ -1,0 +1,53 @@
+{
+ "kind": "fiction",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Every full moon, my neighbour borrows my chain.",
+   "say": "Every full moon, my neighbour borrows my chain.",
+   "gap": 0.4
+  },
+  {
+   "shot": "dog",
+   "cap": "He says it's for his dog. He doesn't have a dog.",
+   "say": "He says it's for his dog. He doesn't have a dog.",
+   "gap": 0.6
+  },
+  {
+   "shot": "night",
+   "cap": "Last night was a full moon. He didn't come.",
+   "say": "Last night was a full moon. He didn't come.",
+   "gap": 0.5
+  },
+  {
+   "shot": "snap",
+   "cap": "At midnight, I heard a chain snap next door.",
+   "say": "At midnight, I heard a chain snap next door.",
+   "gap": 0.6
+  },
+  {
+   "shot": "roof",
+   "cap": "Then something heavy landed on my roof.",
+   "say": "Then something heavy landed on my roof.",
+   "gap": 0.6
+  },
+  {
+   "shot": "sky",
+   "cap": "It's scratching at my skylight now...",
+   "say": "It's scratching at my skylight now...",
+   "gap": 0.5
+  },
+  {
+   "shot": "end",
+   "cap": "And it's asking to borrow my chain.",
+   "say": "And it's asking to borrow my chain.",
+   "gap": 0
+  }
+ ],
+ "title": "The chain",
+ "tail": 3.2,
+ "hook": [
+  "HE BORROWS MY *CHAIN*",
+  "EVERY FULL *MOON*"
+ ]
+}

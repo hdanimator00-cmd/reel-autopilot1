@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Starting steroids, superhero. Stopping, no testosterone, no gains, no reason to leave the sofa.",
+   "say": "Starting steroids, superhero. Stopping, no testosterone, no gains, no reason to leave the sofa."
+  },
+  {
+   "shot": "promise",
+   "cap": "And the trap at the end is the real villain.",
+   "say": "And the trap at the end is the real villain."
+  },
+  {
+   "shot": "start",
+   "cap": "Week 1. He is stronger, faster, unstoppable. The movie looks amazing.",
+   "say": "Week one. He is stronger, faster, unstoppable. The movie looks amazing."
+  },
+  {
+   "shot": "stop",
+   "cap": "Then he stops. His own testosterone factory was shut down. It does not restart overnight.",
+   "say": "Then he stops. His own testosterone factory was shut down. It does not restart overnight."
+  },
+  {
+   "shot": "crash",
+   "cap": "Tired. Flat mood. No drive. The gains melt off week by week.",
+   "say": "Tired. Flat mood. No drive. The gains melt off week by week."
+  },
+  {
+   "shot": "months",
+   "cap": "For some men, this low lasts many months.",
+   "say": "For some men, this low lasts many months."
+  },
+  {
+   "shot": "trap",
+   "cap": "And the trap? Some go back on steroids just to feel normal again.",
+   "say": "And the trap? Some go back on steroids just to feel normal again."
+  },
+  {
+   "shot": "comment",
+   "cap": "Harder: starting or stopping? Comment which.",
+   "say": "Harder: starting or stopping? Comment which."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because starting steroids, superhero. Stopping, the sequel nobody wanted.",
+   "say": "Because starting steroids, superhero. Stopping, the sequel nobody wanted."
+  }
+ ]
+}

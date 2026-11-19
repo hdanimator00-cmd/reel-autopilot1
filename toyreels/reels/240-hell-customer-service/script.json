@@ -1,0 +1,56 @@
+[
+ {
+  "chapter": "Hell Has A Customer Service Line",
+  "beats": [
+   {
+    "id": "hook",
+    "phrases": [
+     "Hell has a customer service line.",
+     "You are caller number four billion."
+    ]
+   },
+   {
+    "id": "music",
+    "phrases": [
+     "The hold music is your own ringtone.",
+     "On loud. Forever."
+    ]
+   },
+   {
+    "id": "press",
+    "phrases": [
+     "Press one to complain.",
+     "Press two to complain louder."
+    ]
+   },
+   {
+    "id": "agent",
+    "phrases": [
+     "Finally, someone picks up.",
+     "It is the person you ghosted."
+    ]
+   },
+   {
+    "id": "refund",
+    "phrases": [
+     "You ask for a refund.",
+     "They give you store credit. For more hell."
+    ]
+   },
+   {
+    "id": "twist",
+    "phrases": [
+     "Then, a quick survey.",
+     "Rate your call from one to ten.",
+     "Every answer adds a year."
+    ]
+   },
+   {
+    "id": "cta",
+    "phrases": [
+     "Send this to someone who is always on hold."
+    ]
+   }
+  ]
+ }
+]

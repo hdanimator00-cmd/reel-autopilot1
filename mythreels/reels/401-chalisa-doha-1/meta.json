@@ -1,0 +1,31 @@
+{
+ "title": "हनुमान चालीसा की पहली लाइन में हनुमान जी का नाम ही नहीं है! 🙏 | पूरी चालीसा, भाग 1/43",
+ "caption": "📿 हम पूरी हनुमान चालीसा, एक एक दोहा और चौपाई, अर्थ के साथ समझाएँगे। ये भाग 1/43 है। फ़ॉलो कीजिए ताकि कोई भाग न छूटे 🙏\n\nउसे भेजिए जो रोज़ हनुमान चालीसा पढ़ता है 🚩\n\nश्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।\nबरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥",
+ "hashtags": [
+  "hanumanchalisa",
+  "hanuman",
+  "jaishreeram",
+  "bajrangbali",
+  "hanumanji",
+  "chalisa",
+  "bhakti",
+  "sanatandharma",
+  "hindi",
+  "reels"
+ ],
+ "first_comment": "जय श्री राम 🚩 लिखिए",
+ "cover_t": 1.2,
+ "series": "पूरी हनुमान चालीसा · अर्थ सहित",
+ "part": 1,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js"
+ ],
+ "sources": [
+  "Hanuman Chalisa by Goswami Tulsidas, opening doha (public domain text)",
+  "Meaning as in Gita Press, Gorakhpur: Shri Hanuman Chalisa with Hindi meaning; the four fruits are dharma, artha, kama and moksha",
+  "Hanuman ji is first named in the second doha (पवन-कुमार)"
+ ],
+ "standalone": true
+}

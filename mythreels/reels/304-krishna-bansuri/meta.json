@@ -1,0 +1,32 @@
+{
+ "title": "कृष्ण की बाँसुरी हर किसी को अलग धुन सुनाती थी 🎶 | अनसुनी कथा",
+ "caption": "जिसकी याद किसी पुराने गाने से आ जाती है, उसे भेजिए 🎶💙",
+ "hashtags": [
+  "hindumythology",
+  "sanatandharma",
+  "theory",
+  "mythology",
+  "animation",
+  "hindi",
+  "reels",
+  "kahani",
+  "bhakti",
+  "facts",
+  "krishna",
+  "radha"
+ ],
+ "first_comment": "जय श्री कृष्ण 🙏 लिखिए",
+ "cover_t": 1.2,
+ "series": "अनसुनी कथा",
+ "part": 4,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js"
+ ],
+ "sources": [
+  "Bhagavata Purana, 10th canto (the flute draws the cows, gopis and all of Vraja)",
+  "The different tunes are our own invented theory, labelled as such"
+ ],
+ "standalone": true
+}

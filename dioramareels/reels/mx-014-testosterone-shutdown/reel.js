@@ -1,0 +1,11 @@
+// mx-014-testosterone-shutdown Musclyth (Steroids: The Truth #4), kit mbright.js MX.reel template. Narrator only.
+MX.reel({ pal: 'ocean', shots: {
+  hook: [{ set: 'gym', who: [['big', 'flex', 'smug']], cam: 'mid', move: 'push', text: [['hook', 'STEROIDS: YOUR TESTICLES\nTAKE IT *PERSONALLY*.']] }, { set: 'gym', who: [['big', 'shiver', 'nervous']], cam: 'close', shake: 0.02, text: [['hook', 'STEROIDS: YOUR TESTICLES\nTAKE IT *PERSONALLY*.'], ['slam', 'THEY SHRINK 🥜', { y: 1000, size: 70 }]] }],
+  promise: { set: 'gym', who: [['skinny', 'shock', 'shock'], ['big', 'facepalm', 'eyeroll', 0.9, -0.4]], cam: 'wide', text: [['bounce', 'HOW LONG TO COME BACK? 👀', { c: 'blue' }]] },
+  factory: [{ set: 'stage', pal: 'ocean', organ: 'brain', text: [['card', 'BRAIN: THE BOSS 🧠', { c: 'blue' }]] }, { set: 'office', who: [['ceo', 'slowclap', 'unimpressed', 0, -2.4]], cam: 'wide', text: [['card', 'DAILY ORDER: MAKE TESTOSTERONE', { c: 'dark' }]] }],
+  flood: [{ set: 'stage', pal: 'alarm', props: ['vial', 'vial', 'vial'], text: [['card', 'STEROIDS FLOOD IN 🌊', { c: 'red' }]] }, { set: 'office', who: [['ceo', 'headshake', 'smug', 0, -2.4]], cam: 'mid', text: [['card', '"WE HAVE PLENTY." 🙅', { c: 'dark' }]] }],
+  shrink: [{ set: 'stage', pal: 'violet', gauge: [0.9, 0.05], text: [['card', 'OWN TESTOSTERONE ↓', { c: 'red' }]] }, { set: 'stage', pal: 'violet', bars: [['BEFORE', 1.0, 'cyan'], ['AFTER', 0.55, 'red']], text: [['slam', 'FACTORY SHRINKS', { size: 70 }]] }],
+  sperm: { set: 'stage', pal: 'alarm', bars: [['NORMAL', 1.0, 'green'], ['ON STEROIDS', 0.05, 'red']], text: [['card', 'SPERM COUNT', { c: 'dark' }], ['slam', '≈ 0', { size: 120, at: 0.4 }]] },
+  return: [{ set: 'apartment', who: [['big', 'sit', 'tired', 0.4, -2.2]], cam: 'mid', text: [['counter', 'MONTHS WAITING', [0, 12]]] }, { set: 'office', who: [['doctor', 'talk', 'talk', 0, -1.6], ['big', 'idle', 'tired', 0.8, -1.2]], cam: 'wide', text: [['card', 'SOMETIMES NEEDS A DOCTOR 🩺', { c: 'blue' }]] }],
+  comment: { set: 'gym', who: [['hero', 'shrug', 'sideeye']], cam: 'wide', text: [['yesno', 'DID YOU KNOW?']] },
+  loop: { set: 'gym', who: [['big', 'flex', 'evil']], cam: 'mid', move: 'pull', text: [['card', 'THEY TAKE IT PERSONALLY…', { c: 'dark' }]] } } });

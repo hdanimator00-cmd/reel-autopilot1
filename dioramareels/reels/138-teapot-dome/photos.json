@@ -1,0 +1,42 @@
+{
+ "grade": "bw",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Albert B. Fall",
+   "kind": "photo",
+   "commons": "File:Albert B. Fall.jpg",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.7
+   ]
+  },
+  {
+   "id": "P02",
+   "what": "Harry F. Sinclair, 22 January 1923",
+   "kind": "photo",
+   "commons": "File:Harry F. Sinclair, 1-22-23 LCCN2016847165 (cropped).jpg",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.8
+   ]
+  },
+  {
+   "id": "P03",
+   "what": "Teapot Rock, Wyoming (USGS, 1869)",
+   "kind": "photo",
+   "commons": "File:Teapot Rock, Green River Sweetwater County, Wyoming 1869 (Stereoscopic view) (30580322155).jpg",
+   "crop": [
+    0.02,
+    0.05,
+    0.5,
+    0.95
+   ]
+  }
+ ],
+ "recreations": []
+}

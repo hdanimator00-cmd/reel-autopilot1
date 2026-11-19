@@ -1,0 +1,18 @@
+{
+ "grade": "bw",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Clarence King, 1879",
+   "kind": "photo",
+   "commons": "File:Clarence King USGS 1879.jpg",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.72
+   ]
+  }
+ ],
+ "recreations": []
+}

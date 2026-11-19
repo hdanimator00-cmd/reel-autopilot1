@@ -1,0 +1,44 @@
+{
+ "music": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "gain": -7,
+  "tail": 3
+ },
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "पासे",
+   "prompt": "wooden dice rolling and clattering on a board",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "b2",
+   "word": "कैद",
+   "prompt": "a heavy prison door slamming and chains",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "b4",
+   "word": "हड्डियों",
+   "prompt": "an eerie low drone and a sinister hit",
+   "dur": 2.0,
+   "gain": -8
+  },
+  {
+   "beat": "b5",
+   "word": "चाल",
+   "prompt": "a sly dark musical sting",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "cta",
+   "word": "मानते",
+   "prompt": "a soft temple bell and a gentle rising chime",
+   "dur": 1.6,
+   "gain": -8
+  }
+ ]
+}

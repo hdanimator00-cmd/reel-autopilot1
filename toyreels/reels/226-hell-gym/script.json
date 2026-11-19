@@ -1,0 +1,56 @@
+[
+ {
+  "chapter": "Hell Opened A Gym. Every Day Is Leg Day",
+  "beats": [
+   {
+    "id": "hook",
+    "phrases": [
+     "Hell opened a gym.",
+     "Membership: forever."
+    ]
+   },
+   {
+    "id": "signup",
+    "phrases": [
+     "The sinners were thrilled.",
+     "Free membership. No contract."
+    ]
+   },
+   {
+    "id": "legs",
+    "phrases": [
+     "Then they saw the timetable.",
+     "Monday: legs. Tuesday: legs.",
+     "Every day: legs."
+    ]
+   },
+   {
+    "id": "tread",
+    "phrases": [
+     "The treadmill only goes uphill.",
+     "Both ways."
+    ]
+   },
+   {
+    "id": "mirror",
+    "phrases": [
+     "And the mirrors show you",
+     "the version that skipped the gym."
+    ]
+   },
+   {
+    "id": "twist",
+    "phrases": [
+     "By day three,",
+     "everyone was begging to go back to the fire."
+    ]
+   },
+   {
+    "id": "cta",
+    "phrases": [
+     "Hell gym, or hell fire? Choose."
+    ]
+   }
+  ]
+ }
+]

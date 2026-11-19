@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Your arms got bigger. So did your heart. Only one of them can kill you.",
+   "say": "Your arms got bigger. So did your heart. Only one of them can kill you."
+  },
+  {
+   "shot": "promise",
+   "cap": "Stay for the last part. It is the part gyms never post.",
+   "say": "Stay for the last part. It is the part gyms never post."
+  },
+  {
+   "shot": "arms",
+   "cap": "Steroids tell your muscles to grow faster than training ever could.",
+   "say": "Steroids tell your muscles to grow faster than training ever could."
+  },
+  {
+   "shot": "heart",
+   "cap": "But your heart is a muscle too. It listens.",
+   "say": "But your heart is a muscle too. It listens."
+  },
+  {
+   "shot": "walls",
+   "cap": "Its walls get thick and stiff. A big heart, but a weak pump.",
+   "say": "Its walls get thick and stiff. A big heart, but a weak pump."
+  },
+  {
+   "shot": "study",
+   "cap": "In one study, long-term users pumped less blood with every beat, and had more plaque in their arteries.",
+   "say": "In one study, long-term users pumped less blood with every beat, and had more plaque in their arteries."
+  },
+  {
+   "shot": "mirror",
+   "cap": "So the mirror says hero. The scan says retirement home.",
+   "say": "So the mirror says hero. The scan says retirement home."
+  },
+  {
+   "shot": "comment",
+   "cap": "Bigger arms for a weaker heart. Worth it? Comment yes or no.",
+   "say": "Bigger arms for a weaker heart. Worth it? Comment yes or no."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because your arms got bigger. So did your heart.",
+   "say": "Because your arms got bigger. So did your heart."
+  }
+ ]
+}

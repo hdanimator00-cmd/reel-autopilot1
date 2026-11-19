@@ -1,0 +1,33 @@
+{
+ "title": "Getty's Ransom",
+ "takes": [
+  {
+   "lines": [
+    {
+     "id": 1,
+     "spoken": "The richest man in the world said no to his own grandson's ransom."
+    },
+    {
+     "id": 2,
+     "spoken": "Rome, 1973. Kidnappers take sixteen-year-old John Paul Getty the Third. They want seventeen million dollars."
+    },
+    {
+     "id": 3,
+     "spoken": "His grandfather refuses. If I pay one penny now, he says, I'll have fourteen kidnapped grandchildren."
+    },
+    {
+     "id": 4,
+     "spoken": "Months later, a newspaper gets an envelope. Inside is the boy's ear."
+    },
+    {
+     "id": 5,
+     "spoken": "Getty finally pays about two million. The most that was tax-deductible. The rest, he lends to his son. At four percent interest."
+    },
+    {
+     "id": 6,
+     "spoken": "Send this to the stingiest person you know."
+    }
+   ]
+  }
+ ]
+}

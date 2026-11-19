@@ -1,0 +1,47 @@
+{
+ "kind": "fiction",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "At three a.m., my phone lit up. One new photo.",
+   "say": "At three a.m., my phone lit up. One new photo.",
+   "gap": 0.4
+  },
+  {
+   "shot": "photo",
+   "cap": "It was me. Asleep. Taken two minutes ago.",
+   "say": "It was me. Asleep. Taken two minutes ago.",
+   "gap": 0.5
+  },
+  {
+   "shot": "corner",
+   "cap": "From the corner of my room.",
+   "say": "From the corner of my room.",
+   "gap": 0.6
+  },
+  {
+   "shot": "breath",
+   "cap": "I didn't move. I could hear breathing. It wasn't mine.",
+   "say": "I didn't move. I could hear breathing. It wasn't mine.",
+   "gap": 0.7
+  },
+  {
+   "shot": "second",
+   "cap": "Another photo arrived. Me again. This time, my eyes were open.",
+   "say": "Another photo arrived. Me again. This time, my eyes were open.",
+   "gap": 0.7
+  },
+  {
+   "shot": "end",
+   "cap": "It was taken from under my bed.",
+   "say": "It was taken from under my bed.",
+   "gap": 0
+  }
+ ],
+ "title": "Under the bed",
+ "tail": 3.0,
+ "hook": [
+  "A PHOTO OF ME",
+  "FROM *UNDER* MY *BED*"
+ ]
+}

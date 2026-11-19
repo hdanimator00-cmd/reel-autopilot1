@@ -1,0 +1,109 @@
+[
+ {
+  "batch": "2026-10-29",
+  "ids": [
+   "002-cat-thoughts",
+   "003-dog-loves-cat",
+   "004-pets-home-alone",
+   "005-vet-visit",
+   "006-shelter-dog",
+   "007-search-history",
+   "008-lie-counter",
+   "009-baby-thoughts",
+   "010-car-thoughts"
+  ],
+  "status": "done",
+  "updated": "2026-10-29T21:00:00Z"
+ },
+ {
+  "batch": "2026-10-30",
+  "ids": [
+   "011-parrot-thoughts",
+   "012-goldfish-memory",
+   "013-fridge-judges-you",
+   "014-pigeon-thoughts",
+   "015-phone-thoughts",
+   "016-grandpa-thoughts",
+   "017-cow-thoughts",
+   "018-boss-thoughts",
+   "019-houseplant-thoughts",
+   "020-mum-thoughts",
+   "021-hamster-thoughts"
+  ],
+  "status": "done",
+  "updated": "2026-10-30T08:02:44Z"
+ },
+ {
+  "batch": "2026-11-01",
+  "ids": [
+   "022-toddler-thoughts",
+   "023-seagull-thoughts",
+   "024-wifi-router-thoughts",
+   "025-dad-thoughts",
+   "026-cop-thoughts",
+   "027-ex-thoughts",
+   "028-alarm-clock-thoughts",
+   "029-puppy-first-night",
+   "030-delivery-guy-thoughts"
+  ],
+  "status": "done",
+  "updated": "2026-11-01T22:00:00Z"
+ },
+ {
+  "batch": "2026-11-04",
+  "ids": [
+   "031-old-cat-thoughts",
+   "032-waiter-thoughts",
+   "033-duck-thoughts",
+   "034-crow-thoughts",
+   "035-sister-thoughts",
+   "036-mirror-thoughts",
+   "037-washing-machine-thoughts",
+   "038-kitten-thoughts",
+   "039-wedding-uncle-thoughts",
+   "040-taxi-driver-thoughts",
+   "041-sofa-thoughts",
+   "042-big-brother-thoughts",
+   "043-owl-thoughts",
+   "044-first-date-thoughts",
+   "045-old-dog-thoughts",
+   "046-tv-remote-thoughts"
+  ],
+  "status": "done",
+  "updated": "2026-11-04T07:53:35Z",
+  "note": "owner: 10 days for every account"
+ },
+ {
+  "batch": "2026-11-07",
+  "ids": [
+   "047-stray-dog-thoughts",
+   "048-rooster-thoughts",
+   "049-dentist-thoughts",
+   "050-microwave-thoughts",
+   "051-black-cat-thoughts",
+   "052-grandma-cooking-thoughts",
+   "053-elevator-thoughts",
+   "054-penguin-thoughts",
+   "055-best-friend-thoughts"
+  ],
+  "status": "done",
+  "updated": "2026-11-07T21:54:27Z"
+ },
+ {
+  "batch": "2026-11-10",
+  "ids": [
+   "056-hen-thoughts",
+   "057-teddy-bear-thoughts",
+   "058-rabbit-thoughts",
+   "059-newborn-thoughts",
+   "060-teacher-thoughts",
+   "061-toothbrush-thoughts",
+   "062-barber-thoughts",
+   "063-front-door-thoughts",
+   "064-neighbours-dog-thoughts"
+  ],
+  "status": "blocked",
+  "updated": "2026-11-10T00:00:00Z",
+  "note": "056-061 rendered and queued; 062-064 NOT voiced: ElevenLabs quota 0 credits (11 Nov)"
+ }
+]

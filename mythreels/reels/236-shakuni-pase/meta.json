@@ -1,0 +1,30 @@
+{
+ "title": "शकुनि के पासे उसकी बात क्यों मानते थे? 🎲 | ऐसा क्यों हुआ?",
+ "caption": "शकुनि जो अंक बोलता, पासे वही गिराते। एक लोककथा इसका डरावना कारण बताती है। 🎲\nआप कौन सी बात मानते हैं? 👇",
+ "hashtags": [
+  "mahabharat",
+  "krishna",
+  "arjun",
+  "pandav",
+  "kaurav",
+  "hindumythology",
+  "sanatandharma",
+  "animation",
+  "hindi",
+  "reels"
+ ],
+ "first_comment": "जय श्री कृष्ण 🙏 लिखें",
+ "cover_t": 1.2,
+ "series": "ऐसा क्यों हुआ?",
+ "part": 8,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js"
+ ],
+ "sources": [
+  "Mahabharata, Sabha Parva (the dice game; Shakuni plays for Duryodhana and wins)",
+  "Folk tradition (not in Vyasa's Mahabharata), told as लोककथा: Shakuni's family imprisoned, the youngest kept alive, dice made from his father's bones"
+ ],
+ "standalone": true
+}

@@ -1,0 +1,31 @@
+{
+ "title": "एक जड़ी बूटी के लिए, पूरा पहाड़ उठा लाए हनुमान जी! ⛰️ | पूरी चालीसा, भाग 13/43",
+ "caption": "📿 पूरी हनुमान चालीसा, अर्थ सहित। ये भाग 13/43 है। फ़ॉलो कीजिए ताकि कोई भाग न छूटे 🙏\n\nउसे भेजिए जो रोज़ हनुमान चालीसा पढ़ता है 🚩\n\nलाय सजीवन लखन जियाये।\nश्रीरघुबीर हरषि उर लाये॥",
+ "hashtags": [
+  "hanumanchalisa",
+  "hanuman",
+  "jaishreeram",
+  "bajrangbali",
+  "hanumanji",
+  "chalisa",
+  "bhakti",
+  "sanatandharma",
+  "hindi",
+  "reels"
+ ],
+ "first_comment": "जय हनुमान 🙏 लिखिए",
+ "cover_t": 1.2,
+ "series": "पूरी हनुमान चालीसा · अर्थ सहित",
+ "part": 13,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js"
+ ],
+ "sources": [
+  "Hanuman Chalisa by Goswami Tulsidas, chaupai 11 (public domain text)",
+  "Meaning as in Gita Press, Gorakhpur: Shri Hanuman Chalisa with Hindi meaning",
+  "Valmiki Ramayana, Yuddha Kanda: Hanuman brings the herb mountain to revive Lakshmana"
+ ],
+ "standalone": true
+}

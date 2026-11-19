@@ -1,0 +1,17 @@
+{
+ "job": "toy-batch",
+ "status": "done",
+ "owner": "vm-88b73e",
+ "started": "2026-11-08T20:03:51Z",
+ "updated": "2026-11-08T20:56:33Z",
+ "note": "all 21 rendered",
+ "history": [
+  {
+   "owner": "vm-dcbd4e",
+   "started": "2026-10-31T17:12:10Z",
+   "updated": "2026-10-31T18:12:16Z",
+   "status": "in_progress",
+   "note": "57-71 pushed, render slow"
+  }
+ ]
+}

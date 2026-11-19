@@ -1,0 +1,44 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Steroids don't build your muscles. They hold them hostage. And the ransom is your heart.",
+   "say": "Steroids don't build your muscles. They hold them hostage. And the ransom is your heart."
+  },
+  {
+   "shot": "promise",
+   "cap": "Watch what happens when he tries to leave.",
+   "say": "Watch what happens when he tries to leave."
+  },
+  {
+   "shot": "fast",
+   "cap": "In a famous study, men on high-dose testosterone gained more muscle than men training without it. Even the ones who did not train.",
+   "say": "In a famous study, men on high-dose testosterone gained more muscle than men training without it. Even the ones who did not train."
+  },
+  {
+   "shot": "deal",
+   "cap": "Sounds like a great deal. That is how hostage deals always start.",
+   "say": "Sounds like a great deal. That is how hostage deals always start."
+  },
+  {
+   "shot": "ransom",
+   "cap": "The price comes later. Thicker heart walls. Hormones that shut down. A liver working overtime.",
+   "say": "The price comes later. Thicker heart walls. Hormones that shut down. A liver working overtime."
+  },
+  {
+   "shot": "leave",
+   "cap": "And when he stops, the muscle leaves. The damage stays.",
+   "say": "And when he stops, the muscle leaves. The damage stays."
+  },
+  {
+   "shot": "comment",
+   "cap": "Would you pay that ransom? Comment yes or no.",
+   "say": "Would you pay that ransom? Comment yes or no."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because steroids don't build your muscles. They hold them hostage.",
+   "say": "Because steroids don't build your muscles. They hold them hostage."
+  }
+ ]
+}

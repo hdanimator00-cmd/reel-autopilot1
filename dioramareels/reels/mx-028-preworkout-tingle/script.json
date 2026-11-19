@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Pre-workout makes your face crawl like ants. That's not power. It's a side effect you paid for.",
+   "say": "Pre-workout makes your face crawl like ants. That's not power. It's a side effect you paid for."
+  },
+  {
+   "shot": "promise",
+   "cap": "Stay for what is actually doing the work.",
+   "say": "Stay for what is actually doing the work."
+  },
+  {
+   "shot": "scoop",
+   "cap": "One scoop. Dry. 20 minutes later his face is full of invisible ants.",
+   "say": "One scoop. Dry. Twenty minutes later his face is full of invisible ants."
+  },
+  {
+   "shot": "ants",
+   "cap": "That tingle is beta-alanine. It pokes the nerves in your skin. Harmless. Gone in about an hour.",
+   "say": "That tingle is beta-alanine. It pokes the nerves in your skin. Harmless. Gone in about an hour."
+  },
+  {
+   "shot": "notpower",
+   "cap": "But the tingle is not the benefit. You could feel nothing and get the same effect.",
+   "say": "But the tingle is not the benefit. You could feel nothing and get the same effect."
+  },
+  {
+   "shot": "caffeine",
+   "cap": "The kick you feel? Mostly caffeine. Often as much as 2 or 3 coffees.",
+   "say": "The kick you feel? Mostly caffeine. Often as much as two or three coffees."
+  },
+  {
+   "shot": "tip",
+   "cap": "Read the label. Keep caffeine sensible. And never dry scoop. That is how you inhale powder.",
+   "say": "Read the label. Keep caffeine sensible. And never dry scoop. That is how you inhale powder."
+  },
+  {
+   "shot": "comment",
+   "cap": "The tingle. Love it or hate it? Comment which.",
+   "say": "The tingle. Love it or hate it? Comment which."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because pre-workout makes your face crawl like ants.",
+   "say": "Because pre-workout makes your face crawl like ants."
+  }
+ ]
+}

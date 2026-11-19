@@ -1,0 +1,33 @@
+{
+ "music-d351eab07249.mp3": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "music_length_ms": 47220,
+  "model_id": "music_v1",
+  "force_instrumental": true
+ },
+ "sfx-c8509a3dedd4.mp3": {
+  "text": "heavy chains clanking and a war cry",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-2d6b1194eb45.mp3": {
+  "text": "thunder crack and an angry roar",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-78d9d2d441a4.mp3": {
+  "text": "a royal court falls silent, soft drum",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ },
+ "sfx-0c53565cb920.mp3": {
+  "text": "a huge fire roaring and wooden beams crackling",
+  "duration_seconds": 2.0,
+  "prompt_influence": 0.5
+ },
+ "sfx-affbfc0ea191.mp3": {
+  "text": "a soft temple bell and a gentle rising chime",
+  "duration_seconds": 1.6,
+  "prompt_influence": 0.5
+ }
+}

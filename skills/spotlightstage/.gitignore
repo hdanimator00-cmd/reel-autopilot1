@@ -1,0 +1,7 @@
+render/node_modules/
+out/
+render/node_modules
+films/*/audio/
+films/*/build/
+films/*/cap/
+out/

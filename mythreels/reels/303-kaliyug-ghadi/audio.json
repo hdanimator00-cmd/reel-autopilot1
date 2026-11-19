@@ -1,0 +1,37 @@
+{
+ "music": {
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "gain": -7,
+  "tail": 3
+ },
+ "sfx": [
+  {
+   "beat": "h1",
+   "word": "घड़ी",
+   "prompt": "a deep ticking clock with reverb",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "b3",
+   "word": "झूठ",
+   "prompt": "a fast clock tick and whoosh",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "b4",
+   "word": "लाखों",
+   "prompt": "a clock ticking faster and faster",
+   "dur": 1.6,
+   "gain": -8
+  },
+  {
+   "beat": "end",
+   "word": "रुक",
+   "prompt": "a clock stopping, then a calm temple bell",
+   "dur": 2.2,
+   "gain": -8
+  }
+ ]
+}
