@@ -15,8 +15,8 @@ import run  # noqa: E402
 
 MEDIA = os.path.join(ROOT, 'media')
 INDEX = os.path.join(ROOT, 'media_index.json')
-PROJECT = 'scienome/reel-autopilot'
-API = 'https://gitlab.com/api/v4/projects/' + urllib.parse.quote(PROJECT, safe='')
+PROJECT = 'scienome/reel-autopilot'  # private: code and posted logs
+API = 'https://gitlab.com/api/v4/projects/89173078'  # scienome/reel-media (public): only the queued videos, deleted once posted
 PREFIXES = ('mythreel-', 'toyreel-', 'diorama-', 'stage-', 'povreel-', 'pulse-', 'couchnew-')
 
 

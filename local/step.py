@@ -8,8 +8,9 @@ What is swapped (only inside this process):
   * https://api.github.com/repos/<repo>/releases/tags/<tag>   -> the local folder's date
   * `gh release download <tag> ...`                            -> copy from media/<tag>
   * `git ...`                                                  -> skipped (logs are kept on this PC)
-  * Instagram "create reel" with a local video                 -> Instagram resumable upload: the file is sent
-    straight to rupload.facebook.com, so no public video URL is needed.
+  * Instagram "create reel" with a local video                 -> its public link in the GitLab project
+    scienome/reel-media (Instagram Login tokens only accept a public video_url; resumable upload is refused)
+  * a video not on this machine (GitLab CI)                    -> downloaded from that public project when needed
 With LOCAL_DRY=1 every write to Instagram or YouTube is refused at the network layer (sign-in checks still work).
 """
 import datetime as dt, fnmatch, io, json, os, re, runpy, shutil, subprocess, sys
@@ -41,6 +42,7 @@ def _resp(url, code, body=b'', ctype='application/octet-stream', final=None):
 
 
 INDEX = os.path.join(ROOT, 'media_index.json')  # {tag: {file: size}} of what is in the GitLab package registry
+MEDIA_API = 'https://gitlab.com/api/v4/projects/89173078'  # scienome/reel-media (public): Instagram downloads the videos from here
 
 
 def _index():
@@ -55,14 +57,20 @@ def remote_has(path):
     return len(rel) == 2 and rel[1] in _index().get(rel[0], {})
 
 
+def public_url(path):
+    """The public link of media/<tag>/<file> in the public GitLab project scienome/reel-media (push_media.py puts it there)."""
+    tag, name = os.path.relpath(path, MEDIA).replace('\\', '/').split('/')
+    return f'{MEDIA_API}/packages/generic/media/{tag}/{name}'
+
+
 def ensure(path):
-    """In GitLab CI: download media/<tag>/<file> from the project's package registry the first time it is needed."""
-    if os.path.isfile(path) or not os.environ.get('CI_JOB_TOKEN') or not remote_has(path):
+    """Download media/<tag>/<file> from the public media project the first time it is needed (GitLab CI has no media folder)."""
+    if os.path.isfile(path) or not remote_has(path):
         return os.path.isfile(path)
     tag, name = os.path.relpath(path, MEDIA).replace('\\', '/').split('/')
-    url = f"{os.environ['CI_API_V4_URL']}/projects/{os.environ['CI_PROJECT_ID']}/packages/generic/media/{tag}/{name}"
+    url = public_url(path)
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    with _orig(requests.Session(), 'GET', url, headers={'JOB-TOKEN': os.environ['CI_JOB_TOKEN']}, stream=True, timeout=600) as r:
+    with _orig(requests.Session(), 'GET', url, stream=True, timeout=600) as r:
         if r.status_code != 200:
             print(f'::warning::could not fetch {tag}/{name} from GitLab ({r.status_code})')
             return False
@@ -90,26 +98,19 @@ def _file_resp(method, url, path, allow_redirects, stream):
     return r
 
 
-def _ig_resumable(self, base, ver, url, kw):
-    """Create the reel container with upload_type=resumable, then send the local file to Meta's upload host."""
+def _ig_public(self, url, kw):
+    """Instagram (Instagram Login tokens) only takes a public video_url: give it the video's link in the public
+    GitLab media project, resolved past GitLab's redirect to the direct file link (as the old code did for GitHub)."""
     data = dict(kw.get('json') or {})
-    path = data.pop('video_url')[len(LOCAL):]
-    if not ensure(path):
-        raise RuntimeError(f'video not found: {path}')
-    data['upload_type'] = 'resumable'
-    r = _orig(self, 'POST', url, headers=kw.get('headers'), json=data, timeout=kw.get('timeout', 120))
-    j = r.json() if r.ok else {}
-    if not r.ok or 'id' not in j:
-        return r
-    auth = (kw.get('headers') or {}).get('Authorization', '').replace('Bearer ', '')
-    up = j.get('uri') or f'https://rupload.facebook.com/ig-api-upload/{ver}/{j["id"]}'
-    size = os.path.getsize(path)
-    print(f'Instagram: uploading {os.path.basename(path)} ({size / 1048576:.1f} MB) from this PC', flush=True)
-    with open(path, 'rb') as f:
-        u = _orig(self, 'POST', up, headers={'Authorization': 'OAuth ' + auth, 'offset': '0', 'file_size': str(size)}, data=f, timeout=1800)
-    if not u.ok:
-        raise RuntimeError(f'Instagram upload failed {u.status_code}: {u.text[:400]}')
-    return r
+    path = data['video_url'][len(LOCAL):]
+    if not remote_has(path):
+        raise RuntimeError(f'{os.path.relpath(path, MEDIA)} is not on GitLab yet: run python local/push_media.py on the PC')
+    r = _orig(self, 'GET', public_url(path), stream=True, timeout=60, allow_redirects=True)
+    r.close()
+    if r.status_code != 200:
+        raise RuntimeError(f'public video link failed ({r.status_code}) for {os.path.relpath(path, MEDIA)}')
+    data['video_url'] = r.url
+    return _orig(self, 'POST', url, headers=kw.get('headers'), json=data, timeout=kw.get('timeout', 120))
 
 
 def request(self, method, url, *a, **kw):
@@ -133,7 +134,7 @@ def request(self, method, url, *a, **kw):
         raise RuntimeError(f'dry run: refused {method} {url.split("?")[0]}')
     m = IG_CREATE.match(url)
     if m and method == 'POST' and str((kw.get('json') or {}).get('video_url', '')).startswith(LOCAL):
-        return _ig_resumable(self, m.group(1), m.group(2), url, kw)
+        return _ig_public(self, url, kw)
     return _orig(self, method, url, *a, **kw)
 
 
