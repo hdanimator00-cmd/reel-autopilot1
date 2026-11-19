@@ -1142,5 +1142,19 @@
    "media_id": "17918434848550137",
    "posted_at": "2026-11-19T01:00:13+00:00"
   }
+ },
+ "303-kaliyug-ghadi": {
+  "slot": "2026-11-19T13:30Z",
+  "youtube": {
+   "skipped": "posted by hand by the owner",
+   "posted_by_hand": true,
+   "posted_at": "2026-11-19T17:05:49+00:00",
+   "note": "owner posted it by hand on 19 Nov 2026"
+  },
+  "instagram": {
+   "posted_by_hand": true,
+   "posted_at": "2026-11-19T17:05:49+00:00",
+   "note": "owner posted it by hand on 19 Nov 2026"
+  }
  }
 }

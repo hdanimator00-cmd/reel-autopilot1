@@ -167,5 +167,10 @@
  "_skip-2026-11-17-2030": {
   "slot": "2026-11-17T15:00Z",
   "note": "skipped on purpose: an old run (started before the time change) posted 132 at 01:00 IST on 17 Nov, so 17 Nov keeps 2 posts (01:00 + 23:00)"
+ },
+ "elite-hetty": {
+  "media_id": "17972881439960873",
+  "posted_at": "2026-11-19T17:07:33+00:00",
+  "slot": "2026-11-19T13:30Z"
  }
 }

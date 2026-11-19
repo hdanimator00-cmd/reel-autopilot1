@@ -57,61 +57,71 @@
   "id": "VRYhZEBSoRQ",
   "url": "https://youtu.be/VRYhZEBSoRQ",
   "publish_utc": "2026-10-31T15:00:00.000Z",
-  "uploaded_at": "2026-10-31T14:22:18+00:00"
+  "uploaded_at": "2026-10-31T14:22:18+00:00",
+  "lang": "hi"
  },
  "riddle-amavasya": {
   "id": "8o3-sIfd3YY",
   "url": "https://youtu.be/8o3-sIfd3YY",
   "publish_utc": "2026-11-01T00:30:00.000Z",
-  "uploaded_at": "2026-10-31T22:17:23+00:00"
+  "uploaded_at": "2026-10-31T22:17:23+00:00",
+  "lang": "hi"
  },
  "riddle-bridge": {
   "id": "Fa-ZfeOksqg",
   "url": "https://youtu.be/Fa-ZfeOksqg",
   "publish_utc": "2026-11-01T06:30:00.000Z",
-  "uploaded_at": "2026-11-01T04:34:07+00:00"
+  "uploaded_at": "2026-11-01T04:34:07+00:00",
+  "lang": "hi"
  },
  "riddle-race": {
   "id": "DDvfcsoX178",
   "url": "https://youtu.be/DDvfcsoX178",
   "publish_utc": "2026-11-01T15:00:00.000Z",
-  "uploaded_at": "2026-11-01T12:22:37+00:00"
+  "uploaded_at": "2026-11-01T12:22:37+00:00",
+  "lang": "hi"
  },
  "riddle-doors": {
   "id": "a6ASmjgO2JU",
   "url": "https://youtu.be/a6ASmjgO2JU",
   "publish_utc": "2026-11-02T00:30:00.000Z",
-  "uploaded_at": "2026-11-01T22:18:21+00:00"
+  "uploaded_at": "2026-11-01T22:18:21+00:00",
+  "lang": "hi"
  },
  "riddle-jugs": {
   "id": "0oLY06qMzJo",
   "url": "https://youtu.be/0oLY06qMzJo",
   "publish_utc": "2026-11-02T06:30:00.000Z",
-  "uploaded_at": "2026-11-02T04:43:56+00:00"
+  "uploaded_at": "2026-11-02T04:43:56+00:00",
+  "lang": "hi"
  },
  "riddle-socks": {
   "id": "M8pM9lw0xYc",
   "url": "https://youtu.be/M8pM9lw0xYc",
   "publish_utc": "2026-11-02T15:00:00.000Z",
-  "uploaded_at": "2026-11-02T12:41:41+00:00"
+  "uploaded_at": "2026-11-02T12:41:41+00:00",
+  "lang": "hi"
  },
  "riddle-jungle-court": {
   "id": "VzB2mBYjgzQ",
   "url": "https://youtu.be/VzB2mBYjgzQ",
   "publish_utc": "2026-11-03T00:30:00.000Z",
-  "uploaded_at": "2026-11-02T22:29:24+00:00"
+  "uploaded_at": "2026-11-02T22:29:24+00:00",
+  "lang": "hi"
  },
  "riddle-ropes": {
   "id": "cPgU7KkWqGg",
   "url": "https://youtu.be/cPgU7KkWqGg",
   "publish_utc": "2026-11-03T06:30:00.000Z",
-  "uploaded_at": "2026-11-03T04:36:56+00:00"
+  "uploaded_at": "2026-11-03T04:36:56+00:00",
+  "lang": "hi"
  },
  "riddle-lotus": {
   "id": "Jds9TL-v3mw",
   "url": "https://youtu.be/Jds9TL-v3mw",
   "publish_utc": "2026-11-03T15:00:00.000Z",
-  "uploaded_at": "2026-11-03T12:42:00+00:00"
+  "uploaded_at": "2026-11-03T12:42:00+00:00",
+  "lang": "hi"
  },
  "riddle-time": {
   "id": "dyiK9NdSIn4",
@@ -397,6 +407,13 @@
   "url": "https://youtu.be/xY6xfYUUfqA",
   "publish_utc": "2026-11-18T17:30:00.000Z",
   "uploaded_at": "2026-11-18T16:35:29+00:00",
+  "lang": "hi"
+ },
+ "riddle-paper-leak": {
+  "id": "SSuqKliTe50",
+  "url": "https://youtu.be/SSuqKliTe50",
+  "publish_utc": "now",
+  "uploaded_at": "2026-11-19T17:05:43+00:00",
   "lang": "hi"
  }
 }

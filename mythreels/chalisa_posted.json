@@ -26,5 +26,19 @@
    "media_id": "18001985201827100",
    "posted_at": "2026-11-18T12:30:09+00:00"
   }
+ },
+ "403-chaupai-1": {
+  "slot": "2026-11-19T13:30Z",
+  "youtube": {
+   "skipped": "posted by hand by the owner",
+   "posted_by_hand": true,
+   "posted_at": "2026-11-19T17:05:49+00:00",
+   "note": "owner posted it by hand on 19 Nov 2026"
+  },
+  "instagram": {
+   "posted_by_hand": true,
+   "posted_at": "2026-11-19T17:05:49+00:00",
+   "note": "owner posted it by hand on 19 Nov 2026"
+  }
  }
 }
