@@ -1,11 +1,11 @@
 # Posting runs here; rendering runs on the PC (local/push_media.py uploads the finished reels).
-# Pipeline schedules (Build > Pipeline schedules, timezone Asia/Kolkata):
-#   "post"     cron 45 18 * * *   variable TASK=post     -> every channel publishes at 19:00 IST
-#   "refresh"  cron 30 9 * * 1    variable TASK=refresh  -> renews the Instagram tokens every Monday
-# Run pipeline by hand with TASK=dry-run to see what would post.
+# Pipeline schedules (Build > Pipeline schedules, timezone Asia/Kolkata). The job is picked by the schedule's DESCRIPTION:
+#   description "post"     cron 45 18 * * *   -> every channel publishes at 19:00 IST
+#   description "refresh"  cron 30 9 * * 1    -> renews the Instagram tokens every Monday
+# A pipeline started by hand (Run pipeline button or API) is always a dry run: it shows what would post, posts nothing.
 workflow:
   rules:
-    - if: $CI_PIPELINE_SOURCE == "schedule" || $CI_PIPELINE_SOURCE == "web"
+    - if: $CI_PIPELINE_SOURCE == "schedule" || $CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api"
 
 default:
   image: python:3.12
@@ -16,7 +16,7 @@ variables:
 
 post:
   rules:
-    - if: $TASK == "post"
+    - if: $CI_PIPELINE_SOURCE == "schedule" && $CI_PIPELINE_SCHEDULE_DESCRIPTION == "post"
   resource_group: posting          # never two posting runs at once
   timeout: 50m
   script:
@@ -24,16 +24,16 @@ post:
     - git checkout -B "$CI_COMMIT_BRANCH"
     - python -X utf8 local/ci.py post
 
-dry-run:
-  rules:
-    - if: $TASK == "dry-run"
-  script:
-    - pip install -q requests
-    - python -X utf8 local/ci.py dry-run
-
 refresh:
   rules:
-    - if: $TASK == "refresh"
+    - if: $CI_PIPELINE_SOURCE == "schedule" && $CI_PIPELINE_SCHEDULE_DESCRIPTION == "refresh"
   script:
     - pip install -q requests
     - python -X utf8 local/ci.py refresh
+
+dry-run:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api"
+  script:
+    - pip install -q requests
+    - python -X utf8 local/ci.py dry-run
