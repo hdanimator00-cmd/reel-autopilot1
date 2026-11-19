@@ -1,12 +1,12 @@
 {
-  "voice": {
-    "voice_id": "PmelHiOxd6s1PUEdOmwF",
-    "model_id": "eleven_v4",
-    "voice_settings": null,
-    "_voice_name": "Buster, owner's pick for the 3D 'Let's fix that' toy reels (9 Nov 2026); earlier reels keep their saved takes"
-  },
-  "size": [
-    720,
-    1280
-  ]
+ "voice": {
+  "provider": "cartesia",
+  "voice_id": "e85a2d3b-727a-48c5-95dd-ed89ef5e9f3c",
+  "model_id": "sonic-3.6-2026-08-27",
+  "_voice_name": "same Cartesia voice as the reels voice.json (19 Nov 2026); was ElevenLabs Buster PmelHiOxd6s1PUEdOmwF"
+ },
+ "size": [
+  720,
+  1280
+ ]
 }

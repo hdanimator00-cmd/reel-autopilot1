@@ -40,3 +40,4 @@ node_modules/
 # local renders (videos go to media/ and GitLab packages, never into git)
 out/
 */out/
+voice_samples/

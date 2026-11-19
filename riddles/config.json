@@ -1,3 +1,8 @@
 {
- "voice": {"voice_id": "lOJWQNMBIzoU3N0EnOya", "model_id": "eleven_v4"}
+ "voice": {
+  "provider": "cartesia",
+  "voice_id": "cb9c954d-bcaa-43ed-82bf-aeb5e88a3cb5",
+  "language": "hi",
+  "_voice_name": "Kabir (Cartesia), owner pick 19 Nov 2026; was ElevenLabs lOJWQNMBIzoU3N0EnOya"
+ }
 }

@@ -2,7 +2,8 @@
 """Make one riddle reel from its folder: voice line by line, time the shots to the voice, render with music.
 
 Usage: python3 tools/riddle_make.py riddles/reels/<id> --sheet OUT.jpg     check frames, no voice needed, no credits
-       python3 tools/riddle_make.py riddles/reels/<id> --render OUT.mp4    voice (needs ELEVENLABS_API_KEY unless cached) + MP4
+       python3 tools/riddle_make.py riddles/reels/<id> --render OUT.mp4    voice (CARTESIA_API_KEY when riddles/config.json says
+                                                                           "provider": "cartesia", else ELEVENLABS_API_KEY; cached takes are free) + MP4
 
 The folder holds lines.json, story.js and meta.json (riddles/PLAYBOOK.md). Takes are kept in <folder>/voice, so a re-render
 never pays twice. Needs playwright with chromium, and ffmpeg.
@@ -23,9 +24,19 @@ def make_voice(reel, lines):
     missing = [l for l in lines if not os.path.exists(os.path.join(reel, 'voice', l['id'] + '.mp3'))]
     if not missing:
         return
+    cfg = json.load(open(os.path.join(ROOT, 'riddles', 'config.json'), encoding='utf-8'))['voice']
+    if cfg.get('provider') == 'cartesia':  # owner, 19 Nov 2026: every channel voices with Cartesia
+        import cartesia_tts
+        os.makedirs(os.path.join(reel, 'voice'), exist_ok=True)
+        for l in missing:
+            with tempfile.TemporaryDirectory() as d:
+                wav = cartesia_tts.tts(l['text'], os.path.join(d, 'take.wav'), voice=cfg['voice_id'], speed=cfg.get('speed', 1),
+                                       language=cfg.get('language', 'hi'))
+                subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', wav, '-codec:a', 'libmp3lame', '-b:a', '128k',
+                                os.path.join(reel, 'voice', l['id'] + '.mp3')], check=True)
+        return
     import voice_audition as va
     key = os.environ.get('ELEVENLABS_API_KEY') or sys.exit('ELEVENLABS_API_KEY is not set')
-    cfg = json.load(open(os.path.join(ROOT, 'riddles', 'config.json'), encoding='utf-8'))['voice']
     owner = None
     try:
         for v in va.get('shared-voices', key, search=cfg['voice_id'], page_size=5).get('voices', []):
