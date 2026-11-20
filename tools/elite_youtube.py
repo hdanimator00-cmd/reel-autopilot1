@@ -47,7 +47,8 @@ def next_slot(times, now, taken=()):
         for s in times:
             h, m = map(int, s.split(':'))
             t = dt.datetime.combine(day, dt.time(h, m)) - IST
-            if now < t <= now + dt.timedelta(hours=5) and t.strftime('%Y-%m-%dT%H:%MZ') not in taken and (best is None or t < best):
+            # a slot up to 20 minutes old still counts (GitLab starts runs on the hour, right at or just after the slot): it goes public now
+            if now - dt.timedelta(minutes=20) < t <= now + dt.timedelta(hours=5) and t.strftime('%Y-%m-%dT%H:%MZ') not in taken and (best is None or t < best):
                 best = t
     return best
 
