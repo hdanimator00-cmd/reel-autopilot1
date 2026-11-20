@@ -1,7 +1,4 @@
 {
- "diorama-mx-015-two-weeks-sofa": {
-  "mx-015-two-weeks-sofa.mp4": 11581109
- },
  "diorama-mx-016-test-boosters": {
   "mx-016-test-boosters.mp4": 13089586
  },
@@ -28,9 +25,6 @@
  },
  "diorama-mx-027-100-pushups": {
   "mx-027-100-pushups.mp4": 11429694
- },
- "diorama-tb3d-067-gym-day-one": {
-  "tb3d-067-gym-day-one.mp4": 2524521
  },
  "mythreel-057-vishnu-garuda": {
   "057-vishnu-garuda.mp4": 51660795,
@@ -72,11 +66,6 @@
   "caption.txt": 469,
   "cover.jpg": 136716
  },
- "mythreel-204-sanjeevani-vidya": {
-  "204-sanjeevani-vidya.mp4": 39140953,
-  "caption.txt": 491,
-  "cover.jpg": 152950
- },
  "mythreel-205-kach-devayani": {
   "205-kach-devayani.mp4": 50239042,
   "caption.txt": 517,
@@ -111,11 +100,6 @@
   "228-jara-teer.mp4": 49722432,
   "caption.txt": 508,
   "cover.jpg": 178520
- },
- "mythreel-404-chaupai-2": {
-  "404-chaupai-2.mp4": 27901590,
-  "caption.txt": 725,
-  "cover.jpg": 114174
  },
  "mythreel-405-chaupai-3": {
   "405-chaupai-3.mp4": 29190173,
@@ -159,9 +143,6 @@
  "riddle-galti-stumps": {
   "riddle-galti-stumps.mp4": 3936131
  },
- "riddle-gas-leak": {
-  "riddle-gas-leak.mp4": 3352068
- },
  "riddle-joota-chupai": {
   "riddle-joota-chupai.mp4": 3734854
  },
@@ -181,6 +162,26 @@
   "cover-elite-alaska.jpg": 68292,
   "elite-alaska.mp4": 25055883
  },
+ "stage-elite-billionseconds": {
+  "cover.jpg": 68122,
+  "elite-billionseconds.mp4": 42507250
+ },
+ "stage-elite-buffett": {
+  "cover.jpg": 73179,
+  "elite-buffett.mp4": 40639056
+ },
+ "stage-elite-buyborrowdie": {
+  "cover.jpg": 70504,
+  "elite-buyborrowdie.mp4": 40731243
+ },
+ "stage-elite-casino": {
+  "cover.jpg": 70001,
+  "elite-casino.mp4": 42207450
+ },
+ "stage-elite-decoy": {
+  "cover.jpg": 69879,
+  "elite-decoy.mp4": 42181018
+ },
  "stage-elite-diamond": {
   "cover-elite-diamond.jpg": 60343,
   "elite-diamond.mp4": 32779075
@@ -197,13 +198,33 @@
   "cover-elite-madoff.jpg": 66168,
   "elite-madoff.mp4": 30082714
  },
- "stage-elite-penny": {
-  "cover.jpg": 64579,
-  "elite-penny.mp4": 38088034
+ "stage-elite-mansamusa": {
+  "cover.jpg": 69852,
+  "elite-mansamusa.mp4": 43994337
+ },
+ "stage-elite-morgan1907": {
+  "cover.jpg": 65986,
+  "elite-morgan1907.mp4": 43420171
+ },
+ "stage-elite-newton": {
+  "cover.jpg": 69882,
+  "elite-newton.mp4": 39899422
+ },
+ "stage-elite-ninetynine": {
+  "cover.jpg": 69473,
+  "elite-ninetynine.mp4": 40772175
+ },
+ "stage-elite-onedollar": {
+  "cover.jpg": 64576,
+  "elite-onedollar.mp4": 37509734
  },
  "stage-elite-salvator": {
   "cover-elite-salvator.jpg": 76160,
   "elite-salvator.mp4": 34093177
+ },
+ "stage-elite-trillion": {
+  "cover.jpg": 67407,
+  "elite-trillion.mp4": 35276362
  },
  "stage-elite-trouble": {
   "cover-elite-trouble.jpg": 83883,
@@ -213,11 +234,6 @@
   "149-bobbie-walked-home.mp4": 5811104,
   "caption.txt": 246,
   "cover.jpg": 38693
- },
- "toyreel-232-forest-man": {
-  "232-forest-man.mp4": 6548349,
-  "caption.txt": 335,
-  "cover.jpg": 101043
  },
  "toyreel-233-ate-aeroplane": {
   "233-ate-aeroplane.mp4": 4337935,
