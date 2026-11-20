@@ -1,7 +1,4 @@
 {
- "diorama-mx-012-creatine": {
-  "mx-012-creatine.mp4": 10515342
- },
  "diorama-mx-015-two-weeks-sofa": {
   "mx-015-two-weeks-sofa.mp4": 11581109
  },
@@ -31,9 +28,6 @@
  },
  "diorama-mx-027-100-pushups": {
   "mx-027-100-pushups.mp4": 11429694
- },
- "diorama-tb3d-066-guests-food": {
-  "tb3d-066-guests-food.mp4": 2477303
  },
  "diorama-tb3d-067-gym-day-one": {
   "tb3d-067-gym-day-one.mp4": 2524521
@@ -118,11 +112,6 @@
   "caption.txt": 508,
   "cover.jpg": 178520
  },
- "mythreel-403-chaupai-1": {
-  "403-chaupai-1.mp4": 32251848,
-  "caption.txt": 743,
-  "cover.jpg": 108046
- },
  "mythreel-404-chaupai-2": {
   "404-chaupai-2.mp4": 27901590,
   "caption.txt": 725,
@@ -185,9 +174,6 @@
  "riddle-offer-sasta": {
   "riddle-offer-sasta.mp4": 2914879
  },
- "riddle-paper-leak": {
-  "riddle-paper-leak.mp4": 4120023
- },
  "riddle-rasgulla-chor": {
   "riddle-rasgulla-chor.mp4": 4045713
  },
@@ -207,13 +193,13 @@
   "cover-elite-gardner.jpg": 63745,
   "elite-gardner.mp4": 29185292
  },
- "stage-elite-hetty": {
-  "cover-elite-hetty.jpg": 70537,
-  "elite-hetty.mp4": 24073892
- },
  "stage-elite-madoff": {
   "cover-elite-madoff.jpg": 66168,
   "elite-madoff.mp4": 30082714
+ },
+ "stage-elite-penny": {
+  "cover.jpg": 64579,
+  "elite-penny.mp4": 38088034
  },
  "stage-elite-salvator": {
   "cover-elite-salvator.jpg": 76160,
@@ -222,11 +208,6 @@
  "stage-elite-trouble": {
   "cover-elite-trouble.jpg": 83883,
   "elite-trouble.mp4": 22256024
- },
- "toyreel-144-hachiko-waited": {
-  "144-hachiko-waited.mp4": 6494314,
-  "caption.txt": 224,
-  "cover.jpg": 40045
  },
  "toyreel-149-bobbie-walked-home": {
   "149-bobbie-walked-home.mp4": 5811104,

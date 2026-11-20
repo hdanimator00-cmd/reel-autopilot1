@@ -17,9 +17,43 @@ def sh(*a, check=True):
     return subprocess.run(list(a), cwd=ROOT, check=check, capture_output=True, text=True)
 
 
+LOGS = {'riddles': ['posted.json'], 'elite': ['dioramareels/instagram_posted.json', 'dioramareels/youtube_posted.json'],
+        'thoughtbubble': ['ig_posted.json'], 'myth': ['mythreels/posted.json'], 'chalisa': ['mythreels/chalisa_posted.json'],
+        'pulse': ['pulsereels/posted.json'], 'toy': ['toyreels/posted.json']}
+
+
+def posted_today(name):
+    """True when the channel's posted log already has a post dated today in IST (posted early or by hand): one reel a day."""
+    import datetime as dt, json
+    today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)).date().isoformat()
+    def walk(x):
+        if isinstance(x, dict):
+            for k, v in x.items():
+                if k in ('posted_at', 'slot') and isinstance(v, str) and v[:4].isdigit():
+                    t = dt.datetime.fromisoformat(v.replace('Z', '+00:00'))
+                    t = t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)
+                    if (t + dt.timedelta(hours=5, minutes=30)).date().isoformat() == today and t <= dt.datetime.now(dt.timezone.utc):
+                        return True
+                elif walk(v):
+                    return True
+        elif isinstance(x, list):
+            return any(walk(v) for v in x)
+        return False
+    for f in LOGS.get(name, []):
+        try:
+            if walk(json.load(open(os.path.join(ROOT, f), encoding='utf-8'))):
+                return True
+        except (OSError, ValueError):
+            pass
+    return False
+
+
 def post(dry=False):
     out, threads = {}, []
     for name in run.CHANNELS:
+        if not dry and posted_today(name):
+            print(f'{name}: already posted today (IST), skipped')
+            continue
         path = os.path.join(ROOT, f'.ci-{name}.log')
         out[name] = path
 

@@ -41,3 +41,6 @@ node_modules/
 out/
 */out/
 voice_samples/
+
+# separate render checkout of the GitHub branch (films, voices, builds): never in this repo
+reel-autopilot/
