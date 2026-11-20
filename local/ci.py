@@ -22,38 +22,94 @@ LOGS = {'riddles': ['posted.json'], 'elite': ['dioramareels/instagram_posted.jso
         'pulse': ['pulsereels/posted.json'], 'toy': ['toyreels/posted.json']}
 
 
-def posted_today(name):
-    """True when the channel's posted log already has a post dated today in IST (posted early or by hand): one reel a day."""
+# where each channel keeps its IST post times (owner, 20 Nov 2026: 2 posts a day on every channel)
+TIMES = {'riddles': ('config.json', ['instagram', 'post_times_ist']), 'elite': ('dioramareels/schedule.json', ['times_ist']),
+         'thoughtbubble': ('povreels/schedule.json', ['times']), 'myth': ('mythreels/schedule.json', ['times_ist']),
+         'chalisa': ('mythreels/chalisa_schedule.json', ['times_ist']), 'pulse': ('pulsereels/schedule.json', ['times_ist']),
+         'toy': ('toyreels/posting.json', ['times_ist'])}
+MAX_PER_DAY = 2
+
+
+def _ist():
+    import datetime as dt
+    return dt.timezone(dt.timedelta(hours=5, minutes=30))
+
+
+def channel_times(name):
+    import json
+    f, path = TIMES[name]
+    v = json.load(open(os.path.join(ROOT, f), encoding='utf-8'))
+    for k in path:
+        v = v[k]
+    return list(v)
+
+
+def due_now(name, before=30, after=20):
+    """A slot of this channel is between `after` minutes ago and `before` minutes from now (IST)."""
+    import datetime as dt
+    now = dt.datetime.now(_ist())
+    for hhmm in channel_times(name):
+        h, m = map(int, hhmm.split(':'))
+        for day in (-1, 0, 1):
+            s = (now + dt.timedelta(days=day)).replace(hour=h, minute=m, second=0, microsecond=0)
+            if now - dt.timedelta(minutes=after) <= s <= now + dt.timedelta(minutes=before):
+                return hhmm
+    return None
+
+
+def post_times(name):
+    """Every past post time (aware datetimes) found in the channel's posted logs."""
     import datetime as dt, json
-    today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)).date().isoformat()
+    found = []
     def walk(x):
         if isinstance(x, dict):
             for k, v in x.items():
-                if k in ('posted_at', 'slot') and isinstance(v, str) and v[:4].isdigit():
+                if k == 'posted_at' and isinstance(v, str) and v[:4].isdigit():
                     t = dt.datetime.fromisoformat(v.replace('Z', '+00:00'))
-                    t = t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)
-                    if (t + dt.timedelta(hours=5, minutes=30)).date().isoformat() == today and t <= dt.datetime.now(dt.timezone.utc):
-                        return True
-                elif walk(v):
-                    return True
+                    found.append(t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc))
+                else:
+                    walk(v)
         elif isinstance(x, list):
-            return any(walk(v) for v in x)
-        return False
+            for v in x:
+                walk(v)
     for f in LOGS.get(name, []):
         try:
-            if walk(json.load(open(os.path.join(ROOT, f), encoding='utf-8'))):
-                return True
+            walk(json.load(open(os.path.join(ROOT, f), encoding='utf-8')))
         except (OSError, ValueError):
             pass
-    return False
+    return found
+
+
+def skip_reason(name):
+    """Why this channel must not post in this run (None = go): posted in the last 3 h, or already 2 today (IST)."""
+    import datetime as dt
+    now = dt.datetime.now(dt.timezone.utc)
+    ts = [t for t in post_times(name) if t <= now]
+    if any(now - t < dt.timedelta(hours=3) for t in ts):
+        return 'posted in the last 3 hours'
+    today = now.astimezone(_ist()).date()
+    posts = []  # one post = its Instagram and YouTube times together: times within 30 minutes count once
+    for t in sorted(t for t in ts if t.astimezone(_ist()).date() == today):
+        if not posts or t - posts[-1] > dt.timedelta(minutes=30):
+            posts.append(t)
+    if len(posts) >= MAX_PER_DAY:
+        return f'already {MAX_PER_DAY} posts today'
+    return None
 
 
 def post(dry=False):
     out, threads = {}, []
     for name in run.CHANNELS:
-        if not dry and posted_today(name):
-            print(f'{name}: already posted today (IST), skipped')
-            continue
+        if not dry:
+            slot = due_now(name)
+            if not slot:
+                print(f'{name}: no slot now (times {", ".join(channel_times(name))} IST)')
+                continue
+            why = skip_reason(name)
+            if why:
+                print(f'{name}: {slot} slot skipped, {why}')
+                continue
+            print(f'{name}: posting the {slot} IST slot')
         path = os.path.join(ROOT, f'.ci-{name}.log')
         out[name] = path
 

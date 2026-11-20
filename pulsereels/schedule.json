@@ -1,7 +1,7 @@
 {
  "_note": "Musclyth restart (owner, 15 Nov 2026): new 3D kit reels mx-* (dioramareels/reels/, Releases diorama-mx-*), 4 a day at 01:10, 06:10, 17:10, 20:40 IST (20 min before evening peaks: UK/Europe/Nigeria, US/Brazil, Philippines/Indonesia, India/Pakistan). One reel per series per day. Plan: pulsereels/RESTART_PLAN.md. If you change the times, change the cron lines in .github/workflows/post-pulse.yml too.",
  "start_at": "2026-11-14T23:26Z",
- "times_ist": ["19:00"],
+ "times_ist": ["17:00", "23:00"],
  "queue": [
   "mx-001-cocaine-heart",
   "mx-002-steroid-heart",

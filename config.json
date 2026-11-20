@@ -7,7 +7,7 @@
   },
   "instagram": {
     "api_version": "v26.0",
-    "post_times_ist": ["19:00"],
+    "post_times_ist": ["12:30", "20:30"],
     "default_hashtags": ["riddle", "paheli", "hindi", "brainteaser", "puzzle", "dimaag", "reels"]
   }
 }
