@@ -197,61 +197,71 @@
   "id": "MhnOstpx2io",
   "url": "https://youtu.be/MhnOstpx2io",
   "publish_utc": "2026-11-07T07:00:00.000Z",
-  "uploaded_at": "2026-11-07T03:35:05+00:00"
+  "uploaded_at": "2026-11-07T03:35:05+00:00",
+  "lang": "hi"
  },
  "riddle-goliyan": {
   "id": "_1pJn3-E9jo",
   "url": "https://youtu.be/_1pJn3-E9jo",
   "publish_utc": "2026-11-07T15:00:00.000Z",
-  "uploaded_at": "2026-11-07T11:23:53+00:00"
+  "uploaded_at": "2026-11-07T11:23:53+00:00",
+  "lang": "hi"
  },
  "riddle-roti": {
   "id": "uc5yuQPuzzI",
   "url": "https://youtu.be/uc5yuQPuzzI",
   "publish_utc": "2026-11-08T01:00:00.000Z",
-  "uploaded_at": "2026-11-07T21:25:17+00:00"
+  "uploaded_at": "2026-11-07T21:25:17+00:00",
+  "lang": "hi"
  },
  "riddle-laddoo-chor": {
   "id": "xzGubNh_UdA",
   "url": "https://youtu.be/xzGubNh_UdA",
   "publish_utc": "2026-11-08T07:00:00.000Z",
-  "uploaded_at": "2026-11-08T03:39:34+00:00"
+  "uploaded_at": "2026-11-08T03:39:34+00:00",
+  "lang": "hi"
  },
  "riddle-namaste": {
   "id": "P8e2gfenXEo",
   "url": "https://youtu.be/P8e2gfenXEo",
   "publish_utc": "2026-11-08T15:00:00.000Z",
-  "uploaded_at": "2026-11-08T12:33:04+00:00"
+  "uploaded_at": "2026-11-08T12:33:04+00:00",
+  "lang": "hi"
  },
  "riddle-nadi-paar": {
   "id": "GKifci0Zn5w",
   "url": "https://youtu.be/GKifci0Zn5w",
   "publish_utc": "2026-11-09T01:00:00.000Z",
-  "uploaded_at": "2026-11-08T21:28:08+00:00"
+  "uploaded_at": "2026-11-08T21:28:08+00:00",
+  "lang": "hi"
  },
  "riddle-tota-udaan": {
   "id": "aKUYR2SE3as",
   "url": "https://youtu.be/aKUYR2SE3as",
   "publish_utc": "2026-11-09T07:00:00.000Z",
-  "uploaded_at": "2026-11-09T03:43:56+00:00"
+  "uploaded_at": "2026-11-09T03:43:56+00:00",
+  "lang": "hi"
  },
  "riddle-bakriyan": {
   "id": "IxLOS_O0v-g",
   "url": "https://youtu.be/IxLOS_O0v-g",
   "publish_utc": "2026-11-09T15:00:00.000Z",
-  "uploaded_at": "2026-11-09T11:45:46+00:00"
+  "uploaded_at": "2026-11-09T11:45:46+00:00",
+  "lang": "hi"
  },
  "riddle-chhata-chor": {
   "id": "BgXilDsjH1s",
   "url": "https://youtu.be/BgXilDsjH1s",
   "publish_utc": "2026-11-10T01:00:00.000Z",
-  "uploaded_at": "2026-11-09T21:42:05+00:00"
+  "uploaded_at": "2026-11-09T21:42:05+00:00",
+  "lang": "hi"
  },
  "riddle-sher-umar": {
   "id": "h6tu0DRt80o",
   "url": "https://youtu.be/h6tu0DRt80o",
   "publish_utc": "2026-11-10T07:00:00.000Z",
-  "uploaded_at": "2026-11-10T03:38:16+00:00"
+  "uploaded_at": "2026-11-10T03:38:16+00:00",
+  "lang": "hi"
  },
  "riddle-teen-haathi": {
   "id": "qwfRIBKE8dE",
@@ -431,6 +441,13 @@
   "url": "https://youtu.be/hgRduaO3qIE",
   "publish_utc": "now",
   "uploaded_at": "2026-11-20T07:45:39+00:00",
+  "lang": "hi"
+ },
+ "riddle-galti-31-june": {
+  "id": "3pPcw7Mw_oc",
+  "url": "https://youtu.be/3pPcw7Mw_oc",
+  "publish_utc": "now",
+  "uploaded_at": "2026-11-20T15:10:16+00:00",
   "lang": "hi"
  }
 }
