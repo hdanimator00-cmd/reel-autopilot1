@@ -2,9 +2,6 @@
  "diorama-mx-016-test-boosters": {
   "mx-016-test-boosters.mp4": 13089586
  },
- "diorama-mx-017-ibuprofen-gains": {
-  "mx-017-ibuprofen-gains.mp4": 13146052
- },
  "diorama-mx-020-protein-powder": {
   "mx-020-protein-powder.mp4": 12067384
  },
@@ -26,10 +23,69 @@
  "diorama-mx-027-100-pushups": {
   "mx-027-100-pushups.mp4": 11429694
  },
- "mythreel-057-vishnu-garuda": {
-  "057-vishnu-garuda.mp4": 51660795,
-  "caption.txt": 601,
-  "cover.jpg": 194047
+ "diorama-tb2d-001-mum-500": {
+  "tb2d-001-mum-500.jpg": 166030,
+  "tb2d-001-mum-500.mp4": 16930008
+ },
+ "diorama-tb2d-002-sneak-home": {
+  "tb2d-002-sneak-home.jpg": 165453,
+  "tb2d-002-sneak-home.mp4": 10852188
+ },
+ "diorama-tb2d-003-sixty-one": {
+  "tb2d-003-sixty-one.jpg": 163267,
+  "tb2d-003-sixty-one.mp4": 14757723
+ },
+ "diorama-tb2d-004-wedding-aunty": {
+  "tb2d-004-wedding-aunty.jpg": 169036,
+  "tb2d-004-wedding-aunty.mp4": 14507997
+ },
+ "diorama-tb2d-005-friday-off": {
+  "tb2d-005-friday-off.jpg": 166298,
+  "tb2d-005-friday-off.mp4": 12045575
+ },
+ "diorama-tb2d-006-auto-meter": {
+  "tb2d-006-auto-meter.jpg": 169478,
+  "tb2d-006-auto-meter.mp4": 13483903
+ },
+ "diorama-tb2d-007-last-samosa": {
+  "tb2d-007-last-samosa.jpg": 162321,
+  "tb2d-007-last-samosa.mp4": 11915425
+ },
+ "diorama-tb2d-008-barber-trim": {
+  "tb2d-008-barber-trim.jpg": 166651,
+  "tb2d-008-barber-trim.mp4": 10490720
+ },
+ "diorama-tb2d-009-return-shirt": {
+  "tb2d-009-return-shirt.jpg": 167099,
+  "tb2d-009-return-shirt.mp4": 13684441
+ },
+ "diorama-tb2d-010-ptm": {
+  "tb2d-010-ptm.jpg": 177590,
+  "tb2d-010-ptm.mp4": 13245473
+ },
+ "diorama-tb2d-011-crush-movie": {
+  "tb2d-011-crush-movie.jpg": 161373,
+  "tb2d-011-crush-movie.mp4": 8192599
+ },
+ "diorama-tb2d-012-dishes-debate": {
+  "tb2d-012-dishes-debate.jpg": 162291,
+  "tb2d-012-dishes-debate.mp4": 11499968
+ },
+ "diorama-tb2d-013-tupperware": {
+  "tb2d-013-tupperware.jpg": 165251,
+  "tb2d-013-tupperware.mp4": 13256522
+ },
+ "diorama-tb2d-014-sabzi": {
+  "tb2d-014-sabzi.jpg": 163434,
+  "tb2d-014-sabzi.mp4": 10210409
+ },
+ "diorama-tb2d-015-cricket-ball": {
+  "tb2d-015-cricket-ball.jpg": 166940,
+  "tb2d-015-cricket-ball.mp4": 9443209
+ },
+ "diorama-tb2d-016-jacket-escape": {
+  "tb2d-016-jacket-escape.jpg": 168412,
+  "tb2d-016-jacket-escape.mp4": 10953749
  },
  "mythreel-058-shiv-damru": {
   "058-shiv-damru.mp4": 38713328,
@@ -81,11 +137,6 @@
   "caption.txt": 456,
   "cover.jpg": 203536
  },
- "mythreel-224-jambavan-yuddh": {
-  "224-jambavan-yuddh.mp4": 51301705,
-  "caption.txt": 545,
-  "cover.jpg": 163241
- },
  "mythreel-225-sandipani-dakshina": {
   "225-sandipani-dakshina.mp4": 36936191,
   "caption.txt": 587,
@@ -100,16 +151,6 @@
   "228-jara-teer.mp4": 49722432,
   "caption.txt": 508,
   "cover.jpg": 178520
- },
- "mythreel-405-chaupai-3": {
-  "405-chaupai-3.mp4": 29190173,
-  "caption.txt": 685,
-  "cover.jpg": 116914
- },
- "mythreel-406-chaupai-4": {
-  "406-chaupai-4.mp4": 26097060,
-  "caption.txt": 763,
-  "cover.jpg": 120565
  },
  "mythreel-407-chaupai-5": {
   "407-chaupai-5.mp4": 26800361,
@@ -130,12 +171,6 @@
   "410-chaupai-8.mp4": 27926182,
   "caption.txt": 711,
   "cover.jpg": 119640
- },
- "riddle-emi-phone": {
-  "riddle-emi-phone.mp4": 3156410
- },
- "riddle-galti-31-june": {
-  "riddle-galti-31-june.mp4": 2830866
  },
  "riddle-galti-signal": {
   "riddle-galti-signal.mp4": 2915482
@@ -169,10 +204,6 @@
  "stage-elite-buffett": {
   "cover.jpg": 73179,
   "elite-buffett.mp4": 40639056
- },
- "stage-elite-buyborrowdie": {
-  "cover.jpg": 70504,
-  "elite-buyborrowdie.mp4": 40731243
  },
  "stage-elite-casino": {
   "cover.jpg": 70001,
@@ -214,10 +245,6 @@
   "cover.jpg": 69473,
   "elite-ninetynine.mp4": 40772175
  },
- "stage-elite-onedollar": {
-  "cover.jpg": 64576,
-  "elite-onedollar.mp4": 37509734
- },
  "stage-elite-salvator": {
   "cover-elite-salvator.jpg": 76160,
   "elite-salvator.mp4": 34093177
@@ -229,16 +256,6 @@
  "stage-elite-trouble": {
   "cover-elite-trouble.jpg": 83883,
   "elite-trouble.mp4": 22256024
- },
- "toyreel-149-bobbie-walked-home": {
-  "149-bobbie-walked-home.mp4": 5811104,
-  "caption.txt": 246,
-  "cover.jpg": 38693
- },
- "toyreel-233-ate-aeroplane": {
-  "233-ate-aeroplane.mp4": 4337935,
-  "caption.txt": 265,
-  "cover.jpg": 95446
  },
  "toyreel-234-emu-war": {
   "234-emu-war.mp4": 8056295,
