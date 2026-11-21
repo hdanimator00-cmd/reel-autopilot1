@@ -1,0 +1,143 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Boss fight! Tell Dad you got sixty-one percent. Survive.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🤷 \"Marks don't matter\"",
+    "😰 \"The paper was tough\"",
+    "📄 Just show the report"
+   ],
+   "pick": 0,
+   "hold": 1.4,
+   "prompt": "PICK ONE · COMMENT YOURS 👇"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Dad, marks don't really matter.",
+   "bubble": "Dad… marks don't really matter. 🤷",
+   "mood": "confident",
+   "arms": [
+    "shrug",
+    "shrug"
+   ]
+  },
+  {
+   "kind": "npc",
+   "who": "dad",
+   "say": "Then your phone doesn't matter either.",
+   "bubble": "Then your phone doesn't matter either. 📵",
+   "attack": "PHONE CONFISCATION 📵",
+   "mood": "angry",
+   "arms": [
+    "point",
+    "down"
+   ],
+   "meter": 0.75
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "-1 PHONE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🤷 \"Marks don't matter\"",
+    "😰 \"The paper was tough\"",
+    "📄 Just show the report"
+   ],
+   "pick": 1,
+   "hold": 1.2
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "The paper was really tough.",
+   "bubble": "The paper was really tough. 😰",
+   "mood": "nervous"
+  },
+  {
+   "kind": "npc",
+   "who": "dad",
+   "say": "Tough for everyone? Or just for you?",
+   "bubble": "Tough for everyone… or just for YOU? 🧐",
+   "attack": "THE FOLLOW-UP 🧐",
+   "mood": "suspicious",
+   "meter": 0.95
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "THERE IS NO GOOD ANSWER",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🤷 \"Marks don't matter\"",
+    "😰 \"The paper was tough\"",
+    "📄 Just show the report",
+    "📊 First say Sharma ji's son got 54"
+   ],
+   "pick": 3,
+   "hold": 1.9,
+   "secret": 3,
+   "prompt": "LAST LIFE ❤️"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Sharma ji's son got fifty-four.",
+   "bubble": "Sharma ji's son got 54. 📊",
+   "mood": "smug",
+   "set": {
+    "dad": {
+     "mood": "shock"
+    }
+   }
+  },
+  {
+   "kind": "npc",
+   "who": "dad",
+   "say": "Fifty-four? My son got sixty-one! Order pizza!",
+   "bubble": "54?! HA! My son got 61! 🍕 Order pizza!",
+   "mood": "joy",
+   "arms": [
+    "up",
+    "up"
+   ],
+   "meter": 0.0
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level complete! Sharma ji's son defeated.",
+   "badge": "SHARMA JI'S SON DEFEATED",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO SOMEONE WHO HAS A SHARMA JI'S SON 👇",
+   "hold": 2.0
+  }
+ ]
+}

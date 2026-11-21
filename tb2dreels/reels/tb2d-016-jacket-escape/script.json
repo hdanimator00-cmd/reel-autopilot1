@@ -1,0 +1,175 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Escape room! Leave the house without a jacket.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "Take a jacket!",
+   "bubble": "Take a jacket! 🧥",
+   "attack": "THE JACKET 🧥",
+   "arms": [
+    "offer",
+    "down"
+   ],
+   "meter": 0.7
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🌡️ \"It's 25 degrees!\"",
+    "🪟 Escape through the window",
+    "🏃 Run for the door"
+   ],
+   "pick": 0,
+   "hold": 1.2,
+   "prompt": "EXIT 1 · COMMENT YOURS 👇"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Mum, it's twenty-five degrees!",
+   "bubble": "Mum, it's 25 DEGREES! 🌡️",
+   "arms": [
+    "shrug",
+    "shrug"
+   ]
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "It will get cold at night.",
+   "bubble": "It will get cold at NIGHT. 🌙",
+   "attack": "WEATHER FORECAST 🌙",
+   "meter": 0.9,
+   "count": 2
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "SHE HAS A WEATHER APP",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🌡️ \"It's 25 degrees!\"",
+    "🪟 Escape through the window",
+    "🏃 Run for the door"
+   ],
+   "pick": 1,
+   "hold": 1.0,
+   "prompt": "EXIT 2"
+  },
+  {
+   "kind": "act",
+   "text": "🪟 *climbs out of the window*",
+   "hold": 1.0,
+   "set": {
+    "you": {
+     "x": 110,
+     "arms": [
+      "up",
+      "up"
+     ],
+     "mood": "nervous"
+    }
+   },
+   "count": 1
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "Jacket.",
+   "bubble": "Jacket. 🧥",
+   "attack": "ALREADY OUTSIDE",
+   "set": {
+    "mum": {
+     "x": 300
+    }
+   },
+   "mood": "smug",
+   "meter": 1.0
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "SHE WAS ALREADY THERE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🌡️ \"It's 25 degrees!\"",
+    "🪟 Escape through the window",
+    "🏃 Run for the door",
+    "🧥 Wear it. Remove it at the corner."
+   ],
+   "pick": 3,
+   "hold": 1.8,
+   "secret": 3,
+   "prompt": "LAST EXIT"
+  },
+  {
+   "kind": "act",
+   "text": "🧥 *wears it… for 4 seconds*",
+   "hold": 1.3,
+   "count": 0,
+   "meter": 0.1,
+   "set": {
+    "you": {
+     "prop": "jacket",
+     "arms": [
+      "down",
+      "hold"
+     ],
+     "mood": "smug"
+    },
+    "mum": {
+     "mood": "happy",
+     "arms": [
+      "down",
+      "down"
+     ],
+     "prop": null
+    }
+   }
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Escaped!",
+   "badge": "JACKET WORN: 4 SECONDS",
+   "emotion": "excited",
+   "hold_after": 0.35,
+   "title": "ESCAPED!"
+  },
+  {
+   "kind": "banner",
+   "text": "📞 MUM IS CALLING…",
+   "hold": 1.2,
+   "sub": "\"IS THE JACKET ON?\"",
+   "y": 720,
+   "color": "blue"
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO SOMEONE WHOSE MUM ALWAYS SAYS 'TAKE A JACKET' 👇",
+   "hold": 2.0
+  }
+ ]
+}

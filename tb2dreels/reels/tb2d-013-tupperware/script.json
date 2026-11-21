@@ -1,0 +1,164 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Heist mode! Get Mum's Tupperware back from the neighbour.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "plan",
+   "title": "OPERATION TUPPERWARE 📋",
+   "steps": [
+    "Ring the bell 🔔",
+    "Ask politely 🙏",
+    "Grab the box 🥡",
+    "Escape before halwa 🏃"
+   ],
+   "hold": 2.1
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🔔 Ring and ask politely",
+    "🕵️ Sneak in",
+    "📞 Call her"
+   ],
+   "pick": 0,
+   "hold": 1.1,
+   "prompt": "STEP 1 · COMMENT YOURS 👇"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Aunty, Mum wants her box back.",
+   "bubble": "Aunty, Mum wants her box back. 🥡"
+  },
+  {
+   "kind": "npc",
+   "who": "neighbour",
+   "say": "Which box? I have many boxes.",
+   "bubble": "Which box? I have MANY boxes. 🙂",
+   "attack": "PLAYING DUMB",
+   "mood": "smug",
+   "meter": 0.6
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "SHE HAS 47 OF MUM'S BOXES",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🔔 Ring and ask politely",
+    "🕵️ Sneak in",
+    "📞 Call her"
+   ],
+   "pick": 1,
+   "hold": 1.0
+  },
+  {
+   "kind": "act",
+   "text": "🕵️ *tiptoes past her door*",
+   "hold": 1.0,
+   "set": {
+    "you": {
+     "x": 330,
+     "arms": [
+      "sneak",
+      "sneak"
+     ],
+     "mood": "nervous"
+    }
+   }
+  },
+  {
+   "kind": "npc",
+   "who": "neighbour",
+   "say": "Beta! Come in! Have some halwa!",
+   "bubble": "Beta! Come in! Have some halwa! 🍮",
+   "attack": "HOSPITALITY TRAP 🍮",
+   "mood": "joy",
+   "meter": 0.9
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "TRAPPED FOR 2 HOURS 🍮",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🔔 Ring and ask politely",
+    "🕵️ Sneak in",
+    "📞 Call her",
+    "🍮 Bring her a box of halwa first"
+   ],
+   "pick": 3,
+   "hold": 1.8,
+   "secret": 3,
+   "prompt": "LAST LIFE ❤️"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Aunty, Mum sent you halwa.",
+   "bubble": "Aunty, Mum sent you halwa! 🍮",
+   "mood": "happy",
+   "arms": [
+    "down",
+    "offer"
+   ],
+   "prop": "tupper"
+  },
+  {
+   "kind": "npc",
+   "who": "neighbour",
+   "say": "So sweet! Here, take your box back.",
+   "bubble": "So sweet! 😍 Here, take your box back!",
+   "mood": "joy",
+   "arms": [
+    "offer",
+    "down"
+   ],
+   "prop": "tupper",
+   "meter": 0.0
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Mission complete!",
+   "badge": "BOX RETRIEVED 🥡",
+   "emotion": "excited",
+   "hold_after": 0.35,
+   "title": "MISSION COMPLETE!"
+  },
+  {
+   "kind": "banner",
+   "text": "NEW QUEST UNLOCKED",
+   "sub": "SHE FILLED IT WITH LADDOOS. RETURN IT FULL. 🔁",
+   "who": "host",
+   "say": "New quest unlocked. Return it full.",
+   "hold_after": 0.15,
+   "y": 720
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO THE MUM WHO NEVER GETS HER BOXES BACK 👇",
+   "hold": 2.0
+  }
+ ]
+}

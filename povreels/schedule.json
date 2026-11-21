@@ -1,6 +1,9 @@
 {
  "_note": " 13 Nov 2026: 64 Thought Bubble reels (56 + 8 new Death reels), 4 a day; old POV reels follow.",
- "times": ["06:30", "20:30"],
+ "times": [
+  "06:30",
+  "20:30"
+ ],
  "_times_note": "IST. 4 Thought Bubble reels a day from 13 Nov 2026 (owner); ig_mech_post.py uses these slots for Instagram and YouTube.",
  "queue": [
   "tb3d-002-do-whatever",
@@ -69,6 +72,22 @@
   "tb3d-065-five-years",
   "tb3d-066-guests-food",
   "tb3d-067-gym-day-one",
+  "tb2d-001-mum-500",
+  "tb2d-002-sneak-home",
+  "tb2d-003-sixty-one",
+  "tb2d-004-wedding-aunty",
+  "tb2d-005-friday-off",
+  "tb2d-006-auto-meter",
+  "tb2d-007-last-samosa",
+  "tb2d-008-barber-trim",
+  "tb2d-009-return-shirt",
+  "tb2d-010-ptm",
+  "tb2d-011-crush-movie",
+  "tb2d-012-dishes-debate",
+  "tb2d-013-tupperware",
+  "tb2d-014-sabzi",
+  "tb2d-015-cricket-ball",
+  "tb2d-016-jacket-escape",
   "tb3d-068-online-class"
  ],
  "note_2300": "15 Nov 2026 (owner): one post on every channel goes live at 23:00 IST daily.",
@@ -154,5 +173,6 @@
   ]
  },
  "note_new_style": "16 Nov 2026 (owner): new style from tb3d-061: dialogue only (no narrator), punch grade (k.tb spec.punch), share line on screen. 2 a day: 07:00 + 23:00.",
- "note_19_nov": "19 Nov 2026 (3-day check the owner asked for): views per reel fell from ~1,240 (8-16 Nov) to ~200-540 (17-19 Nov); the 07:00 slot did worst (~190-220). Cut to one post a day at 23:00."
+ "note_19_nov": "19 Nov 2026 (3-day check the owner asked for): views per reel fell from ~1,240 (8-16 Nov) to ~200-540 (17-19 Nov); the 07:00 slot did worst (~190-220). Cut to one post a day at 23:00.",
+ "note_21_nov": "21 Nov 2026 (owner): new 2D doodle series \"Life is a game\" (tb2dreels/, levels 7-22, a different game mode each), 2 a day at the times above. tb3d-068 was never rendered and stays last."
 }

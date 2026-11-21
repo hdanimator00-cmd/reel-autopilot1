@@ -97,6 +97,8 @@ def item(kind, rid):
     if kind == 'pov':
         if rid.startswith('tb3d-'):  # new 3D toy Thought Bubble reels (13 Nov 2026): made in dioramareels/, Release diorama-<id>
             return ('povreel-' + rid, os.path.join(ROOT, 'dioramareels', 'reels'), 'diorama-')
+        if rid.startswith('tb2d-'):  # 2D doodle "Life is a game" reels (21 Nov 2026): made in tb2dreels/ on the PC, media diorama-<id>
+            return ('povreel-' + rid, os.path.join(ROOT, 'tb2dreels', 'reels'), 'diorama-')
         return ('povreel-' + rid, POV, 'povreel-')
     return (rid, REELS, TAG) if kind == 'dave' else ('mechreel-' + rid, MECH, 'mechreel-')
 
@@ -125,7 +127,7 @@ def caption(rid, folder=REELS):
     lines = meta['caption'].strip().split('\n')
     body = '\n'.join(l if '[LINK]' not in l else '▶ Full video on our YouTube channel: Gears & Glitches' for l in lines)
     tags = ' '.join('#' + t.lstrip('#') for t in meta.get('hashtags', [])[:5])  # Instagram allows 5 hashtags
-    return f'{body}\n\nFollow for a new one every day 🔔\n\n{tags}', body.split('\n')[0]
+    return f'{body}\n\n{tags}', body.split('\n')[0]  # no fixed "follow" line (owner, 21 Nov 2026: no template feel)
 
 
 def split(logkey):

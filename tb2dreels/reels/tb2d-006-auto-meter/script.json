@@ -1,0 +1,161 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Bargain mode! Get the auto fare under one fifty.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "npc",
+   "who": "driver",
+   "say": "Three hundred. Fixed.",
+   "bubble": "₹300. Fixed. 😐",
+   "attack": "OPENING BID"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "📟 \"Go by the meter, please\"",
+    "📱 Show him the Uber price",
+    "🚶 Walk away"
+   ],
+   "pick": 0,
+   "hold": 1.2,
+   "prompt": "YOUR MOVE · COMMENT YOURS 👇"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Bhaiya, go by the meter, please.",
+   "bubble": "Bhaiya, go by the meter please. 📟"
+  },
+  {
+   "kind": "npc",
+   "who": "driver",
+   "say": "Meter is sleeping.",
+   "bubble": "Meter is sleeping. 😴",
+   "attack": "EXCUSE 😴"
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "THE METER IS ALWAYS SLEEPING",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "📟 \"Go by the meter, please\"",
+    "📱 Show him the Uber price",
+    "🚶 Walk away"
+   ],
+   "pick": 1,
+   "hold": 1.0
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Uber is showing one-forty.",
+   "bubble": "Uber is showing ₹140. 📱",
+   "arms": [
+    "down",
+    "hold"
+   ],
+   "prop": "phone"
+  },
+  {
+   "kind": "npc",
+   "who": "driver",
+   "say": "Then take Uber.",
+   "bubble": "Then take Uber. 🙂",
+   "attack": "CALLED YOUR BLUFF"
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "HE KNEW UBER HAD NO CARS",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "📟 \"Go by the meter, please\"",
+    "📱 Show him the Uber price",
+    "🚶 Walk away",
+    "😎 \"I'm local, I know the route\""
+   ],
+   "pick": 3,
+   "hold": 1.7,
+   "secret": 3,
+   "prompt": "LAST LIFE ❤️"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "I'm local. I know the route.",
+   "bubble": "I'm local. I know the route. 😎",
+   "mood": "confident",
+   "arms": [
+    "cross",
+    "cross"
+   ]
+  },
+  {
+   "kind": "npc",
+   "who": "driver",
+   "say": "Okay okay. One-twenty.",
+   "bubble": "Okay okay… ₹120. 🤝",
+   "mood": "happy",
+   "arms": [
+    "offer",
+    "down"
+   ],
+   "meter": 120
+  },
+  {
+   "kind": "banner",
+   "text": "DEAL!",
+   "hold": 0.9,
+   "sub": "₹300 ➜ ₹120 🤝",
+   "color": "green"
+  },
+  {
+   "kind": "banner",
+   "text": "PLOT TWIST",
+   "sub": "HE TOOK THE LONGEST ROUTE IN THE CITY 🗺️",
+   "who": "host",
+   "say": "Plot twist. He took the longest route in the city.",
+   "hold_after": 0.15,
+   "y": 700
+  },
+  {
+   "kind": "lose",
+   "who": "host",
+   "say": "Game over.",
+   "badge": "WON THE BATTLE, LOST THE WAR",
+   "hold_after": 0.6,
+   "why": "3 HOURS FOR A 10-MINUTE RIDE",
+   "set": {
+    "driver": {
+     "mood": "smug"
+    }
+   }
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO THE FRIEND WHO ALWAYS BARGAINS 👇",
+   "hold": 2.0
+  }
+ ]
+}

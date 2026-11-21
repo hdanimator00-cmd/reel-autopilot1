@@ -1,0 +1,166 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "RPG mode! Return a shirt without the bill.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🥺 Puppy eyes",
+    "🛍️ The shop bag",
+    "🧾 The bill (lost)",
+    "❓ ???"
+   ],
+   "pick": 0,
+   "hold": 1.4,
+   "style": "items",
+   "dead": [
+    "🧾 The bill (lost)"
+   ]
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Please, Uncle. It doesn't fit.",
+   "bubble": "Please Uncle… it doesn't fit. 🥺",
+   "mood": "sad",
+   "arms": [
+    "clasp",
+    "clasp"
+   ],
+   "prop": null
+  },
+  {
+   "kind": "npc",
+   "who": "shop",
+   "say": "No bill, no refund.",
+   "bubble": "No bill, no refund. 🙅",
+   "attack": "THE RULES 📜",
+   "meter": 0.1
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "PUPPY EYES: NOT EFFECTIVE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🥺 Puppy eyes",
+    "🛍️ The shop bag",
+    "🧾 The bill (lost)",
+    "❓ ???"
+   ],
+   "pick": 1,
+   "hold": 1.2,
+   "style": "items",
+   "dead": [
+    "🧾 The bill (lost)"
+   ]
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Look, it's your shop's bag.",
+   "bubble": "Look! It's YOUR shop's bag. 🛍️",
+   "arms": [
+    "down",
+    "offer"
+   ]
+  },
+  {
+   "kind": "npc",
+   "who": "shop",
+   "say": "This bag is from the shop next door.",
+   "bubble": "This bag is from the shop NEXT DOOR. 🙂",
+   "attack": "FACT CHECK 🔍",
+   "meter": 0.05
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "WRONG BAG",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🥺 Puppy eyes",
+    "🛍️ The shop bag",
+    "🧾 The bill (lost)",
+    "👩 Mum"
+   ],
+   "pick": 3,
+   "hold": 1.7,
+   "style": "items",
+   "secret": 3,
+   "dead": [
+    "🧾 The bill (lost)"
+   ],
+   "prompt": "LAST LIFE ❤️ · USE AN ITEM"
+  },
+  {
+   "kind": "banner",
+   "text": "USE ITEM: MUM 👩",
+   "hold": 1.1,
+   "color": "blue",
+   "set": {
+    "mum": {
+     "hide": false,
+     "x": 380
+    }
+   }
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "Bhaiya. Refund.",
+   "bubble": "Bhaiya. Refund. 😐"
+  },
+  {
+   "kind": "npc",
+   "who": "shop",
+   "say": "Full refund, Aunty ji! Sorry!",
+   "bubble": "Full refund, Aunty ji! 🙏 Sorry!",
+   "mood": "shock",
+   "arms": [
+    "clasp",
+    "clasp"
+   ],
+   "meter": 1.0
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level complete!",
+   "badge": "SUMMONED THE FINAL BOSS 👩",
+   "emotion": "excited",
+   "hold_after": 0.35,
+   "set": {
+    "mum": {
+     "mood": "smug",
+     "fx": null
+    }
+   }
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO SOMEONE WHOSE MUM IS UNDEFEATED 👇",
+   "hold": 2.0
+  }
+ ]
+}

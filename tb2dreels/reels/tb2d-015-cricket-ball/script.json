@@ -1,0 +1,105 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Boss fight! Get your cricket ball back from Uncle.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🙏 \"Sorry Uncle, ball please\"",
+    "🧗 Climb the wall",
+    "🏃 Ring and run"
+   ],
+   "pick": 0,
+   "hold": 1.2,
+   "prompt": "PICK ONE · COMMENT YOURS 👇"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Sorry Uncle! Ball, please?",
+   "bubble": "Sorry Uncle! Ball, please? 🙏",
+   "arms": [
+    "clasp",
+    "clasp"
+   ]
+  },
+  {
+   "kind": "npc",
+   "who": "uncle",
+   "say": "This is the forty-seventh ball this year.",
+   "bubble": "This is the 47th ball this year. 😤",
+   "attack": "THE COLLECTION 🏏",
+   "arms": [
+    "down",
+    "wag"
+   ],
+   "meter": 0.85
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "UNCLE KEEPS COUNT",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🙏 \"Sorry Uncle, ball please\"",
+    "🧗 Climb the wall",
+    "🏃 Ring and run",
+    "🚗 Offer to wash his car"
+   ],
+   "pick": 3,
+   "hold": 1.7,
+   "secret": 3,
+   "prompt": "LAST LIFE ❤️"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Uncle, I'll wash your car.",
+   "bubble": "Uncle… I'll wash your car. 🚗",
+   "mood": "happy"
+  },
+  {
+   "kind": "npc",
+   "who": "uncle",
+   "say": "And my scooter. And walk my dog. For one month.",
+   "bubble": "And my scooter. And walk my dog. For ONE MONTH. 🐕",
+   "attack": "COUNTER-OFFER 📜",
+   "mood": "smug",
+   "meter": 0.5
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "✅ Accept the deal",
+    "🧗 Climb the wall anyway"
+   ],
+   "pick": -1,
+   "hold": 1.8,
+   "prompt": "WHAT SHOULD I DO? COMMENT A OR B 👇"
+  },
+  {
+   "kind": "cliff",
+   "who": "host",
+   "say": "What should I do? Comment A or B. Part two tomorrow.",
+   "text": "COMMENT A OR B 👇",
+   "hold_after": 0.5
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO YOUR CRICKET GANG 👇",
+   "hold": 1.6
+  }
+ ]
+}

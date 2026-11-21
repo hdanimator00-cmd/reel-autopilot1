@@ -1,0 +1,134 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Speedrun! Get Friday off from the boss. World record: twelve seconds.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "👵 \"My grandma is sick\"",
+    "🤒 \"I have a fever\"",
+    "🙏 Just ask"
+   ],
+   "pick": 0,
+   "hold": 1.2,
+   "prompt": "GO GO GO!"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Sir, my grandmother is sick.",
+   "bubble": "Sir, my grandmother is sick. 👵",
+   "mood": "sad"
+  },
+  {
+   "kind": "npc",
+   "who": "boss",
+   "say": "That's your fourth grandmother this year.",
+   "bubble": "That's your 4th grandmother this year. 👵👵👵👵",
+   "attack": "HR RECORDS 📁",
+   "mood": "suspicious",
+   "meter": 0.7
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "GRANDMA COUNT: 4",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "👵 \"My grandma is sick\"",
+    "🤒 \"I have a fever\"",
+    "🙏 Just ask"
+   ],
+   "pick": 1,
+   "hold": 1.0
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "I have a fever, sir.",
+   "bubble": "I have a fever, sir. 🤒",
+   "mood": "nervous"
+  },
+  {
+   "kind": "npc",
+   "who": "boss",
+   "say": "Every Friday?",
+   "bubble": "Every Friday? 🤨",
+   "attack": "CALENDAR CHECK 📅",
+   "meter": 0.95
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "FEVER ONLY ON FRIDAYS",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "👵 \"My grandma is sick\"",
+    "🤒 \"I have a fever\"",
+    "🙏 Just ask",
+    "🏏 Mention his team won last night"
+   ],
+   "pick": 3,
+   "hold": 1.7,
+   "secret": 3,
+   "prompt": "LAST LIFE ❤️"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Sir, did you see that last over?",
+   "bubble": "Sir… did you see that LAST OVER? 🏏",
+   "mood": "confident",
+   "arms": [
+    "down",
+    "up"
+   ]
+  },
+  {
+   "kind": "npc",
+   "who": "boss",
+   "say": "That six! Take Friday! Take Monday too!",
+   "bubble": "THAT SIX!! 🏏 Take Friday! Take MONDAY too!",
+   "mood": "joy",
+   "arms": [
+    "up",
+    "up"
+   ],
+   "meter": 0.0
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "New world record!",
+   "badge": "3-DAY WEEKEND UNLOCKED",
+   "emotion": "excited",
+   "hold_after": 0.35,
+   "title": "NEW WORLD RECORD!"
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO YOUR WORK BESTIE 👇",
+   "hold": 2.0
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Argument battle! Whose turn is it to wash the dishes? Judge: Mum.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "npc",
+   "who": "didi",
+   "say": "I did them yesterday.",
+   "bubble": "I did them YESTERDAY. 🙄",
+   "attack": "OPENING STATEMENT",
+   "score": [
+    0,
+    10
+   ]
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "📅 \"No, I did!\"",
+    "📋 \"Show me proof\"",
+    "🤝 \"Let's split it\""
+   ],
+   "pick": 0,
+   "hold": 1.2,
+   "prompt": "YOUR ARGUMENT · COMMENT YOURS 👇"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "No, I did them yesterday!",
+   "bubble": "No, I did them yesterday! 📅"
+  },
+  {
+   "kind": "npc",
+   "who": "didi",
+   "say": "You washed one spoon.",
+   "bubble": "You washed ONE spoon. 🥄",
+   "attack": "RECEIPTS 🧾",
+   "score": [
+    0,
+    30
+   ]
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "📅 \"No, I did!\"",
+    "📋 \"Show me proof\"",
+    "🤝 \"Let's split it\""
+   ],
+   "pick": 1,
+   "hold": 1.0
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Show me proof!",
+   "bubble": "Show me PROOF! 📋"
+  },
+  {
+   "kind": "npc",
+   "who": "didi",
+   "say": "Here's the video.",
+   "bubble": "Here's the video. 📱",
+   "attack": "VIDEO EVIDENCE 📹",
+   "arms": [
+    "down",
+    "hold"
+   ],
+   "prop": "phone",
+   "score": [
+    0,
+    60
+   ]
+  },
+  {
+   "kind": "banner",
+   "text": "DIDI LEADS",
+   "hold": 0.8,
+   "sub": "60 - 0 😰"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "📅 \"No, I did!\"",
+    "📋 \"Show me proof\"",
+    "🤝 \"Let's split it\"",
+    "🍽️ Start washing. Slowly. Badly."
+   ],
+   "pick": 3,
+   "hold": 1.8,
+   "secret": 3,
+   "prompt": "FINAL ROUND"
+  },
+  {
+   "kind": "act",
+   "text": "🍽️ *washes one plate for 3 minutes. drops a spoon.*",
+   "hold": 1.4,
+   "plates": 1,
+   "set": {
+    "you": {
+     "arms": [
+      "scrub",
+      "scrub"
+     ],
+     "prop": "plate",
+     "mood": "confident"
+    }
+   }
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "Leave it! Didi will do it!",
+   "bubble": "Leave it! Didi will do it! 😤",
+   "score": [
+    100,
+    60
+   ],
+   "set": {
+    "didi": {
+     "mood": "shock",
+     "arms": [
+      "down",
+      "down"
+     ],
+     "prop": null
+    },
+    "you": {
+     "arms": [
+      "down",
+      "down"
+     ],
+     "prop": null
+    }
+   }
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Flawless victory!",
+   "badge": "STRATEGIC INCOMPETENCE 🧠",
+   "emotion": "excited",
+   "hold_after": 0.35,
+   "title": "FLAWLESS VICTORY!"
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO YOUR SIBLING. IT'S THEIR TURN. 👇",
+   "hold": 2.0
+  }
+ ]
+}

@@ -66,7 +66,7 @@ def texts(rid):
     title = meta['title'].strip()
     if len(title) + 8 <= 100:
         title += ' #shorts'
-    ig_cap = body + '\n\nFollow for a new one every day 🔔' + '\n\n' + ' '.join('#' + t for t in tags[:5])  # Instagram allows 5 hashtags
+    ig_cap = body + '\n\n' + ' '.join('#' + t for t in tags[:5])  # Instagram allows 5 hashtags; no fixed "follow" line (owner, 21 Nov 2026: no template feel)
     yt_desc = body + '\n\n' + ' '.join('#' + t for t in tags) + ' #shorts'
     return title, yt_desc, ['shorts'] + tags, ig_cap, body.split('\n')[0]
 

@@ -1,0 +1,162 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Reflex duel! One samosa. Two siblings. Grab it first.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🫵 Call dibs",
+    "🦎 \"Look, a lizard!\"",
+    "⚡ Just grab it"
+   ],
+   "pick": 0,
+   "hold": 1.2,
+   "prompt": "DRAW! · COMMENT YOURS 👇"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Dibs!",
+   "bubble": "DIBS! 🫵",
+   "arms": [
+    "down",
+    "point"
+   ]
+  },
+  {
+   "kind": "npc",
+   "who": "didi",
+   "say": "Dibs expired at nine p.m.",
+   "bubble": "Dibs expired at 9 p.m. ⌛",
+   "attack": "TERMS & CONDITIONS 📜",
+   "meter": 0.8
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "DIBS HAS AN EXPIRY DATE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🫵 Call dibs",
+    "🦎 \"Look, a lizard!\"",
+    "⚡ Just grab it"
+   ],
+   "pick": 1,
+   "hold": 1.0
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Look! A lizard!",
+   "bubble": "LOOK! A LIZARD! 🦎",
+   "arms": [
+    "down",
+    "point"
+   ],
+   "mood": "shock"
+  },
+  {
+   "kind": "npc",
+   "who": "didi",
+   "say": "I'm not looking.",
+   "bubble": "I'm not looking. 🙂",
+   "attack": "ZERO REACTION",
+   "meter": 0.95
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "SHE HAS NO FEAR",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🫵 Call dibs",
+    "🦎 \"Look, a lizard!\"",
+    "⚡ Just grab it",
+    "👩 \"Mum said it's for the guests\""
+   ],
+   "pick": 3,
+   "hold": 1.8,
+   "secret": 3,
+   "prompt": "LAST LIFE ❤️"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Mum said it's for the guests.",
+   "bubble": "Mum said it's for the guests. 😇",
+   "mood": "smug"
+  },
+  {
+   "kind": "npc",
+   "who": "didi",
+   "say": "Fine. Take it.",
+   "bubble": "…Fine. 😒",
+   "mood": "sad",
+   "arms": [
+    "cross",
+    "cross"
+   ],
+   "meter": 0.0,
+   "set": {
+    "mum": {
+     "mood": "suspicious"
+    }
+   }
+  },
+  {
+   "kind": "qte",
+   "text": "PRESS X NOW!",
+   "btn": "X",
+   "hold": 0.8
+  },
+  {
+   "kind": "act",
+   "text": "🥟 *grabs it in 0.2 seconds*",
+   "hold": 1.0,
+   "taken": true,
+   "set": {
+    "you": {
+     "prop": "samosa",
+     "arms": [
+      "down",
+      "up"
+     ],
+     "mood": "joy"
+    }
+   }
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level complete!",
+   "badge": "LAST SAMOSA LEGEND 🥟",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO YOUR SIBLING. THEY KNOW. 👇",
+   "hold": 2.0
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Boss fight! Get five hundred rupees from Mum. Only one option works.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "hold": 1.8,
+   "prompt": "PICK ONE · COMMENT YOURS 👇",
+   "opts": [
+    "😇 Compliment her",
+    "📚 \"It's for books\"",
+    "🙏 Just ask nicely"
+   ],
+   "pick": 0
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Mum, you look so young today!",
+   "bubble": "Mum, you look so young today! 😇",
+   "emotion": "happy",
+   "mood": "happy",
+   "arms": [
+    "down",
+    "clasp"
+   ]
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "What did you break?",
+   "bubble": "What did you break? 🤨",
+   "attack": "INTERROGATION 🔍",
+   "mood": "suspicious",
+   "arms": [
+    "hip",
+    "hold"
+   ],
+   "meter": 0.7
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "SHE KNEW INSTANTLY",
+   "hold_after": 0.25
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.6
+  },
+  {
+   "kind": "choose",
+   "hold": 1.3,
+   "opts": [
+    "😇 Compliment her",
+    "📚 \"It's for books\"",
+    "🙏 Just ask nicely"
+   ],
+   "pick": 1
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "It's for books. For school.",
+   "bubble": "It's for books. For school. 📚",
+   "mood": "nervous",
+   "arms": [
+    "shrug",
+    "shrug"
+   ]
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "Which book? Show me the bill. Name the author.",
+   "bubble": "Which book? Show me the bill. Name the author. 🧐",
+   "attack": "THE BILL ROUND 🧾",
+   "mood": "smug",
+   "arms": [
+    "down",
+    "wag"
+   ],
+   "meter": 0.95,
+   "emotion": "sarcastic"
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "NOBODY SURVIVES THE BILL ROUND",
+   "hold_after": 0.25
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.6
+  },
+  {
+   "kind": "choose",
+   "hold": 2.0,
+   "prompt": "LAST LIFE ❤️",
+   "opts": [
+    "😇 Compliment her",
+    "📚 \"It's for books\"",
+    "🙏 Just ask nicely",
+    "🧽 Wash the dishes. Say nothing."
+   ],
+   "pick": 3,
+   "secret": 3
+  },
+  {
+   "kind": "act",
+   "hold": 1.6,
+   "text": "🧽 *washes EVERY dish. says nothing.*",
+   "plates": 6,
+   "set": {
+    "you": {
+     "arms": [
+      "scrub",
+      "scrub"
+     ],
+     "prop": "plate",
+     "mood": "confident"
+    },
+    "mum": {
+     "mood": "shock",
+     "arms": [
+      "down",
+      "down"
+     ],
+     "prop": null
+    },
+    "bro": {
+     "mood": "shock"
+    }
+   }
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "Who raised such a good child? Me. Take a thousand.",
+   "bubble": "Who raised such a good child? Me. 🥹 Take ₹1000.",
+   "mood": "proud",
+   "arms": [
+    "offer",
+    "down"
+   ],
+   "prop": "money",
+   "meter": 0,
+   "emotion": "happy",
+   "set": {
+    "you": {
+     "arms": [
+      "down",
+      "down"
+     ],
+     "prop": null,
+     "mood": "happy"
+    }
+   }
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level complete! Mum's favourite... for one day.",
+   "badge": "MUM'S FAVOURITE (24 HRS)",
+   "emotion": "excited",
+   "hold_after": 0.4
+  },
+  {
+   "kind": "share",
+   "hold": 2.2,
+   "text": "SEND THIS TO THE SIBLING WHO NEVER WASHES A DISH 👇"
+  }
+ ]
+}

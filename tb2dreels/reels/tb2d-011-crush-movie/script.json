@@ -1,0 +1,119 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Dating sim! Ask your crush to the movies.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "😎 Act cool",
+    "📒 Compliment her",
+    "🎟️ Just ask her"
+   ],
+   "pick": 0,
+   "hold": 1.2,
+   "prompt": "PICK ONE · COMMENT YOURS 👇"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Hey. Didn't see you there.",
+   "bubble": "Hey. Didn't see you there. 😎",
+   "mood": "confident",
+   "arms": [
+    "cross",
+    "cross"
+   ]
+  },
+  {
+   "kind": "npc",
+   "who": "crush",
+   "say": "We sit next to each other. Every day.",
+   "bubble": "We sit next to each other. Every day. 🙂",
+   "mood": "bored",
+   "meter": 0.2
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "😎 Act cool",
+    "📒 Compliment her",
+    "🎟️ Just ask her"
+   ],
+   "pick": 1,
+   "hold": 1.0,
+   "prompt": "❤ 20% · TRY AGAIN"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Your notes are really neat.",
+   "bubble": "Your notes are… really neat. 📒",
+   "mood": "nervous",
+   "arms": [
+    "down",
+    "down"
+   ]
+  },
+  {
+   "kind": "npc",
+   "who": "crush",
+   "say": "Aww, thanks!",
+   "bubble": "Aww, thanks! 😊",
+   "mood": "happy",
+   "meter": 0.75
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "😎 Act cool",
+    "📒 Compliment her",
+    "🎟️ Just ask her"
+   ],
+   "pick": 2,
+   "hold": 1.2,
+   "prompt": "❤ 75% · GO FOR IT?"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Want to watch a movie on Saturday?",
+   "bubble": "Movie on Saturday? 🎟️",
+   "mood": "nervous",
+   "arms": [
+    "down",
+    "offer"
+   ],
+   "prop": "tickets"
+  },
+  {
+   "kind": "npc",
+   "who": "crush",
+   "say": "Sure! Can I bring my boyfriend?",
+   "bubble": "Sure! Can I bring my BOYFRIEND? 😊",
+   "mood": "happy",
+   "set": {
+    "bf": {
+     "hide": false,
+     "x": 690
+    }
+   }
+  },
+  {
+   "kind": "lose",
+   "who": "host",
+   "say": "Game over.",
+   "badge": "FRIEND-ZONED 💔",
+   "hold_after": 0.6,
+   "why": "YOU NEED 3 TICKETS NOW 🎟️"
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO THE FRIEND WHO'S ALWAYS 'JUST A FRIEND' 👇",
+   "hold": 2.0
+  }
+ ]
+}

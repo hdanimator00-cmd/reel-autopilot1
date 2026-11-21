@@ -1,0 +1,149 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Stealth mission! Get to your room. Dad is still awake.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🦶 Tiptoe past him",
+    "🗣️ \"I was at Rahul's\"",
+    "🏃 Run for it"
+   ],
+   "pick": 0,
+   "hold": 1.4,
+   "prompt": "PICK ONE · COMMENT YOURS 👇"
+  },
+  {
+   "kind": "banner",
+   "text": "*CREAK*",
+   "hold": 0.7,
+   "at": "you",
+   "set": {
+    "you": {
+     "x": 250
+    }
+   },
+   "meter": 0.65
+  },
+  {
+   "kind": "npc",
+   "who": "dad",
+   "say": "Good evening.",
+   "bubble": "Good evening. 🙂",
+   "attack": "SARCASM 🙂",
+   "mood": "smug",
+   "meter": 1.0
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "THE FLOOR SNITCHED",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🦶 Tiptoe past him",
+    "🗣️ \"I was at Rahul's\"",
+    "🏃 Run for it"
+   ],
+   "pick": 1,
+   "hold": 1.2
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "I was at Rahul's. Studying.",
+   "bubble": "I was at Rahul's. Studying. 📚",
+   "mood": "nervous",
+   "arms": [
+    "shrug",
+    "shrug"
+   ]
+  },
+  {
+   "kind": "npc",
+   "who": "dad",
+   "say": "Rahul called. He was looking for you.",
+   "bubble": "Rahul called. He was looking for YOU. 📞",
+   "attack": "ALIBI CHECK 📞",
+   "mood": "suspicious",
+   "meter": 1.0
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "RAHUL SOLD YOU OUT",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🦶 Tiptoe past him",
+    "🗣️ \"I was at Rahul's\"",
+    "🏃 Run for it",
+    "🍯 Walk in with his favourite jalebi"
+   ],
+   "pick": 3,
+   "hold": 1.9,
+   "secret": 3,
+   "prompt": "LAST LIFE ❤️"
+  },
+  {
+   "kind": "act",
+   "text": "🍯 *opens the box. the smell hits.*",
+   "hold": 1.3,
+   "meter": 0.4,
+   "set": {
+    "you": {
+     "x": 280,
+     "arms": [
+      "down",
+      "offer"
+     ],
+     "prop": "jalebi",
+     "mood": "confident"
+    },
+    "dad": {
+     "mood": "shock"
+    }
+   }
+  },
+  {
+   "kind": "npc",
+   "who": "dad",
+   "say": "Why so late? Are they still hot?",
+   "bubble": "Why so late? …Are they still HOT? 🤤",
+   "mood": "joy",
+   "meter": 0.0
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Mission complete! Dad has been bribed.",
+   "badge": "BRIBERY EXPERT 🍯",
+   "emotion": "excited",
+   "hold_after": 0.35,
+   "title": "MISSION COMPLETE!"
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO THE FRIEND WHO'S ALWAYS 'ALMOST HOME' 👇",
+   "hold": 2.0
+  }
+ ]
+}

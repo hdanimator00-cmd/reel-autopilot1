@@ -1,0 +1,135 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Damage control! Get just a little trim. Save your hair.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "✂️ \"Just a little trim\"",
+    "📸 Show him a photo",
+    "🤐 Say nothing"
+   ],
+   "pick": 0,
+   "hold": 1.2,
+   "prompt": "PICK ONE · COMMENT YOURS 👇"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Just a little trim, please.",
+   "bubble": "Just a LITTLE trim, please. ✂️"
+  },
+  {
+   "kind": "npc",
+   "who": "barber",
+   "say": "Say no more.",
+   "bubble": "Say no more. ✂️✂️✂️",
+   "attack": "SNIP COMBO ✂️",
+   "meter": 0.7,
+   "set": {
+    "barber": {
+     "fx": "shake"
+    }
+   }
+  },
+  {
+   "kind": "banner",
+   "text": "-30% HAIR",
+   "hold": 0.7
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "✂️ \"Just a little trim\"",
+    "📸 Show him a photo",
+    "🤐 Say nothing"
+   ],
+   "pick": 1,
+   "hold": 1.0
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Can you make it like this?",
+   "bubble": "Can you make it like THIS? 📸",
+   "arms": [
+    "down",
+    "hold"
+   ],
+   "prop": "phone"
+  },
+  {
+   "kind": "npc",
+   "who": "barber",
+   "say": "Yes. I'll make you look like him.",
+   "bubble": "Yes. I'll make you look like HIM. 😏",
+   "attack": "PHASE 2 🔌",
+   "meter": 0.4,
+   "set": {
+    "barber": {
+     "prop": "trimmer",
+     "fx": "shake"
+    }
+   }
+  },
+  {
+   "kind": "banner",
+   "text": "PHASE 2",
+   "hold": 1.0,
+   "sub": "THE TRIMMER IS OUT 😱",
+   "shake": true
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "✂️ \"Just a little trim\"",
+    "📸 Show him a photo",
+    "🤐 Say nothing",
+    "💍 \"I'm getting married tomorrow\""
+   ],
+   "pick": 3,
+   "hold": 1.7,
+   "secret": 3,
+   "prompt": "LAST CHANCE"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "I'm getting married tomorrow.",
+   "bubble": "I'm getting married TOMORROW. 💍",
+   "mood": "nervous"
+  },
+  {
+   "kind": "npc",
+   "who": "barber",
+   "say": "Oh! Then I'll be very careful.",
+   "bubble": "Oh! Then I'll be VERY careful. 🙏",
+   "mood": "shock",
+   "set": {
+    "barber": {
+     "prop": "scissors",
+     "fx": null
+    }
+   }
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level complete. Barely.",
+   "badge": "HAIR LEFT: 40%",
+   "emotion": "excited",
+   "hold_after": 0.35,
+   "title": "SURVIVED (BARELY)",
+   "stars": 1
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO THE FRIEND WHO SAYS 'JUST A LITTLE TRIM' 👇",
+   "hold": 2.0
+  }
+ ]
+}

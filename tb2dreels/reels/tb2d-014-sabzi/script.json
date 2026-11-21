@@ -1,0 +1,141 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Collection quest! Buy exactly what's on Mum's list.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "plan",
+   "title": "MUM'S LIST 📝",
+   "steps": [
+    "Tomatoes (the GOOD ones) 🍅",
+    "Onions (NOT the small ones) 🧅",
+    "Free coriander 🌿"
+   ],
+   "hold": 2.0
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🙋 \"Give me good tomatoes\"",
+    "🍅 Pick them yourself",
+    "💸 Pay first"
+   ],
+   "pick": 0,
+   "hold": 1.2,
+   "prompt": "ITEM 1 · COMMENT YOURS 👇"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Bhaiya, give me good tomatoes.",
+   "bubble": "Bhaiya, give me GOOD tomatoes. 🍅"
+  },
+  {
+   "kind": "npc",
+   "who": "sabzi",
+   "say": "All are good!",
+   "bubble": "All are good! 😊 *picks the soft ones*",
+   "attack": "SOFT TOMATO TRAP 🍅",
+   "count": 1
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🧅 \"One kilo onions\"",
+    "🌿 \"Free coriander?\"",
+    "💸 Pay and leave"
+   ],
+   "pick": 0,
+   "hold": 1.0,
+   "prompt": "ITEM 2"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "And one kilo onions.",
+   "bubble": "And one kilo onions. 🧅"
+  },
+  {
+   "kind": "npc",
+   "who": "sabzi",
+   "say": "Done!",
+   "bubble": "Done! 🧅",
+   "count": 2
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🧅 \"One kilo onions\"",
+    "🌿 \"Free coriander?\"",
+    "💸 Pay and leave",
+    "😇 \"Mum sent me\""
+   ],
+   "pick": 3,
+   "hold": 1.6,
+   "secret": 3,
+   "prompt": "ITEM 3: THE HARDEST ONE"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Mum sent me.",
+   "bubble": "Mum sent me. 😇",
+   "mood": "smug"
+  },
+  {
+   "kind": "npc",
+   "who": "sabzi",
+   "say": "Oh! Free coriander for Aunty ji!",
+   "bubble": "Oh! FREE coriander for Aunty ji! 🌿",
+   "mood": "joy",
+   "count": 3
+  },
+  {
+   "kind": "banner",
+   "text": "QUEST COMPLETE?",
+   "hold": 0.8,
+   "color": "green"
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "Why are these tomatoes so soft?",
+   "bubble": "Why are these tomatoes so SOFT? 😤",
+   "room": "kitchen",
+   "attack": "TOMATO INSPECTION 🍅",
+   "set": {
+    "mum": {
+     "hide": false
+    },
+    "sabzi": {
+     "hide": true
+    },
+    "you": {
+     "mood": "shock"
+    }
+   }
+  },
+  {
+   "kind": "lose",
+   "who": "host",
+   "say": "Game over.",
+   "badge": "TOMATO INSPECTOR FAILED 🍅",
+   "hold_after": 0.6,
+   "why": "MUM CHECKED EVERY TOMATO",
+   "set": {
+    "mum": {
+     "mood": "angry",
+     "fx": null
+    }
+   }
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO THE ONE WHO ALWAYS BUYS THE WRONG VEGETABLES 👇",
+   "hold": 2.0
+  }
+ ]
+}

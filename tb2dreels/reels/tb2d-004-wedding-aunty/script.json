@@ -1,0 +1,161 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Round one! Survive the wedding aunty.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "npc",
+   "who": "aunty",
+   "say": "Beta! When are you getting married?",
+   "bubble": "Beta! When are you getting MARRIED? 💍",
+   "attack": "THE QUESTION 💍",
+   "arms": [
+    "point",
+    "hip"
+   ],
+   "hp": {
+    "you": 0.7
+   }
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "💼 \"I'm focusing on my career\"",
+    "🍰 Hide at the dessert counter",
+    "📞 Fake a phone call"
+   ],
+   "pick": 0,
+   "hold": 1.3,
+   "prompt": "COUNTER-ATTACK!"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "I'm focusing on my career, Aunty.",
+   "bubble": "I'm focusing on my career, Aunty. 💼"
+  },
+  {
+   "kind": "npc",
+   "who": "aunty",
+   "say": "Career won't make you rotis!",
+   "bubble": "Career won't make you rotis! 🫓",
+   "attack": "COMBO x2",
+   "mood": "smug",
+   "hp": {
+    "you": 0.4
+   }
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "💼 \"I'm focusing on my career\"",
+    "🍰 Hide at the dessert counter",
+    "📞 Fake a phone call"
+   ],
+   "pick": 1,
+   "hold": 1.1
+  },
+  {
+   "kind": "act",
+   "text": "🍰 *hides behind the dessert counter*",
+   "hold": 1.0,
+   "set": {
+    "you": {
+     "x": 110,
+     "arms": [
+      "face",
+      "face"
+     ],
+     "mood": "nervous"
+    }
+   }
+  },
+  {
+   "kind": "npc",
+   "who": "aunty",
+   "say": "Found you! I was waiting here.",
+   "bubble": "Found you! I was WAITING here. 😏",
+   "attack": "AMBUSH 🍰",
+   "hp": {
+    "you": 0.1
+   },
+   "set": {
+    "aunty": {
+     "x": 360
+    }
+   }
+  },
+  {
+   "kind": "banner",
+   "text": "DANGER!",
+   "hold": 0.8,
+   "sub": "HP 10% 😰"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "💼 \"I'm focusing on my career\"",
+    "🍰 Hide at the dessert counter",
+    "📞 Fake a phone call",
+    "🔄 \"When is YOUR son getting married?\""
+   ],
+   "pick": 3,
+   "hold": 1.9,
+   "secret": 3,
+   "prompt": "FINAL MOVE"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Aunty, when is your son getting married?",
+   "bubble": "Aunty… when is YOUR son getting married? 🔄",
+   "mood": "smug",
+   "arms": [
+    "down",
+    "point"
+   ],
+   "hp": {
+    "aunty": 0.0
+   }
+  },
+  {
+   "kind": "npc",
+   "who": "aunty",
+   "say": "Oh look! Gulab jamun!",
+   "bubble": "Oh look! Gulab jamun! 🏃‍♀️",
+   "mood": "shock",
+   "set": {
+    "aunty": {
+     "x": 980,
+     "turn": 1
+    }
+   }
+  },
+  {
+   "kind": "banner",
+   "text": "K.O.!",
+   "sub": "UNO REVERSE 🔄",
+   "who": "host",
+   "say": "K.O.!",
+   "hold_after": 0.15,
+   "color": "green"
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Flawless victory!",
+   "badge": "UNO REVERSE MASTER 🔄",
+   "emotion": "excited",
+   "hold_after": 0.35,
+   "title": "FLAWLESS VICTORY!"
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO THE COUSIN WHO'S NEXT 👇",
+   "hold": 2.0
+  }
+ ]
+}

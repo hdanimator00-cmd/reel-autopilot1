@@ -1,0 +1,145 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Double boss! Survive the parent-teacher meeting.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "npc",
+   "who": "teacher",
+   "say": "His attendance is forty percent.",
+   "bubble": "His attendance is 40%. 📉",
+   "attack": "THE REGISTER 📒",
+   "meter": 0.5
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "📈 \"I'm improving!\"",
+    "🤒 \"I was sick\"",
+    "🤫 Stay quiet"
+   ],
+   "pick": 0,
+   "hold": 1.2,
+   "prompt": "PICK ONE · COMMENT YOURS 👇"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "But I'm improving!",
+   "bubble": "But I'm IMPROVING! 📈",
+   "mood": "confident"
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "Improving? In what?",
+   "bubble": "Improving? In WHAT? 😤",
+   "attack": "DOUBLE TEAM 👥",
+   "mood": "angry",
+   "meter": 0.9
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "2 BOSSES, 0 MERCY",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "📈 \"I'm improving!\"",
+    "🤒 \"I was sick\"",
+    "🤫 Stay quiet"
+   ],
+   "pick": 1,
+   "hold": 1.0
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "I was sick, ma'am.",
+   "bubble": "I was sick, ma'am. 🤒",
+   "mood": "sad"
+  },
+  {
+   "kind": "npc",
+   "who": "teacher",
+   "say": "Sick? I saw you at the mall.",
+   "bubble": "Sick? I saw you at the MALL. 🛍️",
+   "attack": "EYEWITNESS 👀",
+   "meter": 1.0
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "SHE WAS AT THE MALL TOO",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "📈 \"I'm improving!\"",
+    "🤒 \"I was sick\"",
+    "🤫 Stay quiet",
+    "🍬 \"Ma'am, Mum made laddoos for you\""
+   ],
+   "pick": 3,
+   "hold": 1.8,
+   "secret": 3,
+   "prompt": "LAST LIFE ❤️"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Ma'am, Mum made laddoos for you.",
+   "bubble": "Ma'am, Mum made laddoos for you! 🍬",
+   "mood": "happy",
+   "arms": [
+    "down",
+    "offer"
+   ],
+   "prop": "laddoo"
+  },
+  {
+   "kind": "npc",
+   "who": "teacher",
+   "say": "Oh! He's such a bright boy!",
+   "bubble": "Oh! He's such a BRIGHT boy! 🌟",
+   "mood": "joy",
+   "meter": 0.0
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "I made laddoos?",
+   "bubble": "…I made laddoos? 🤨",
+   "mood": "suspicious"
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level complete!",
+   "badge": "DOUBLE BOSS DEFEATED",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO YOUR BACKBENCH PARTNER 👇",
+   "hold": 2.0
+  }
+ ]
+}
