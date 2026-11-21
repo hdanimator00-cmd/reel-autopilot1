@@ -38,10 +38,6 @@
  "diorama-mx-030-five-hours-sleep": {
   "mx-030-five-hours-sleep.mp4": 10781976
  },
- "diorama-tb2d-001-mum-500": {
-  "tb2d-001-mum-500.jpg": 166030,
-  "tb2d-001-mum-500.mp4": 16930008
- },
  "diorama-tb2d-002-sneak-home": {
   "tb2d-002-sneak-home.jpg": 165453,
   "tb2d-002-sneak-home.mp4": 10852188
@@ -161,11 +157,6 @@
   "208-nandi-vahan.mp4": 35563548,
   "caption.txt": 506,
   "cover.jpg": 120875
- },
- "mythreel-225-sandipani-dakshina": {
-  "225-sandipani-dakshina.mp4": 36936191,
-  "caption.txt": 587,
-  "cover.jpg": 135126
  },
  "mythreel-227-rukmini-durvasa": {
   "227-rukmini-durvasa.mp4": 43760035,
@@ -298,11 +289,47 @@
  "riddle-offer-sasta": {
   "riddle-offer-sasta.mp4": 2914879
  },
- "riddle-rasgulla-chor": {
-  "riddle-rasgulla-chor.mp4": 4045713
- },
  "riddle-taaza-paint": {
   "riddle-taaza-paint.mp4": 5537698
+ },
+ "scary-001-werewolf-next-door": {
+  "001-werewolf-next-door.mp4": 9060355
+ },
+ "scary-002-vampire-invitation": {
+  "002-vampire-invitation.mp4": 10090367
+ },
+ "scary-003-witch-bargain": {
+  "003-witch-bargain.mp4": 9833887
+ },
+ "scary-004-zombie-lift": {
+  "004-zombie-lift.mp4": 9206950
+ },
+ "scary-005-photo-from-inside": {
+  "005-photo-from-inside.mp4": 6231575
+ },
+ "scary-006-own-number-call": {
+  "006-own-number-call.mp4": 9837933
+ },
+ "scary-007-night-shift-rules": {
+  "007-night-shift-rules.mp4": 13761278
+ },
+ "scary-008-babysitter-rules": {
+  "008-babysitter-rules.mp4": 10140279
+ },
+ "scary-009-wendigo": {
+  "009-wendigo.mp4": 12894118
+ },
+ "scary-010-churel": {
+  "010-churel.mp4": 9753254
+ },
+ "scary-011-dyatlov-pass": {
+  "011-dyatlov-pass.mp4": 20351127
+ },
+ "scary-012-hinterkaifeck": {
+  "012-hinterkaifeck.mp4": 15412169
+ },
+ "scary-013-quiet-street": {
+  "013-quiet-street.mp4": 7113540
  },
  "stage-elite-alaska": {
   "cover-elite-alaska.jpg": 68292,
@@ -311,10 +338,6 @@
  "stage-elite-billionseconds": {
   "cover.jpg": 68122,
   "elite-billionseconds.mp4": 42507250
- },
- "stage-elite-buffett": {
-  "cover.jpg": 73179,
-  "elite-buffett.mp4": 40639056
  },
  "stage-elite-casino": {
   "cover.jpg": 70001,
