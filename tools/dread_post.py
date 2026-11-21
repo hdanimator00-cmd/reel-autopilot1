@@ -40,8 +40,9 @@ def save(log):
 def slots_around(t, conf):
     out = []
     for d in (-1, 0, 1):
-        day = (t + dt.timedelta(hours=5, minutes=30) + dt.timedelta(days=d)).date().isoformat()
-        out += [yt.slot_utc(day, hhmm, '+05:30') for hhmm in conf['times_ist']]
+        date = (t + dt.timedelta(hours=5, minutes=30) + dt.timedelta(days=d)).date()
+        times = conf.get('days', {}).get(date.strftime('%a'), conf['times_ist'])  # per IST weekday ("Mon": ["08:30", "23:30"]), else every time
+        out += [yt.slot_utc(date.isoformat(), hhmm, '+05:30') for hhmm in times]
     start = dt.datetime.strptime(conf['start_at'], '%Y-%m-%dT%H:%MZ') if conf.get('start_at') else None
     return sorted(s for s in out if not start or s >= start)
 
