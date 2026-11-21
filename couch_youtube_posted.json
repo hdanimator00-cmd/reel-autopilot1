@@ -267,55 +267,64 @@
   "id": "qwfRIBKE8dE",
   "url": "https://youtu.be/qwfRIBKE8dE",
   "publish_utc": "2026-11-10T15:00:00.000Z",
-  "uploaded_at": "2026-11-10T11:42:23+00:00"
+  "uploaded_at": "2026-11-10T11:42:23+00:00",
+  "lang": "hi"
  },
  "riddle-bijli-gul": {
   "id": "au5ebq6bg70",
   "url": "https://youtu.be/au5ebq6bg70",
   "publish_utc": "2026-11-11T01:00:00.000Z",
-  "uploaded_at": "2026-11-10T21:31:36+00:00"
+  "uploaded_at": "2026-11-10T21:31:36+00:00",
+  "lang": "hi"
  },
  "riddle-agla-number": {
   "id": "J6R0-NG4vSs",
   "url": "https://youtu.be/J6R0-NG4vSs",
   "publish_utc": "2026-11-11T07:00:00.000Z",
-  "uploaded_at": "2026-11-11T03:42:13+00:00"
+  "uploaded_at": "2026-11-11T03:42:13+00:00",
+  "lang": "hi"
  },
  "riddle-nau-laddoo": {
   "id": "lIRkfF6jVWM",
   "url": "https://youtu.be/lIRkfF6jVWM",
   "publish_utc": "2026-11-11T15:00:00.000Z",
-  "uploaded_at": "2026-11-11T11:43:49+00:00"
+  "uploaded_at": "2026-11-11T11:43:49+00:00",
+  "lang": "hi"
  },
  "riddle-dopahar-parchhai": {
   "id": "fBFv5SmLe1w",
   "url": "https://youtu.be/fBFv5SmLe1w",
   "publish_utc": "2026-11-12T01:00:00.000Z",
-  "uploaded_at": "2026-11-11T22:43:33+00:00"
+  "uploaded_at": "2026-11-11T22:43:33+00:00",
+  "lang": "hi"
  },
  "riddle-72-ghante": {
   "id": "bPA5xooYDFE",
   "url": "https://youtu.be/bPA5xooYDFE",
   "publish_utc": "2026-11-12T07:00:00.000Z",
-  "uploaded_at": "2026-11-12T03:41:47+00:00"
+  "uploaded_at": "2026-11-12T03:41:47+00:00",
+  "lang": "hi"
  },
  "riddle-28-din": {
   "id": "Mrp6YK3KjDg",
   "url": "https://youtu.be/Mrp6YK3KjDg",
   "publish_utc": "2026-11-12T15:00:00.000Z",
-  "uploaded_at": "2026-11-12T12:16:46+00:00"
+  "uploaded_at": "2026-11-12T12:16:46+00:00",
+  "lang": "hi"
  },
  "riddle-kitne-trikon": {
   "id": "RP-uvpqRc-8",
   "url": "https://youtu.be/RP-uvpqRc-8",
   "publish_utc": "2026-11-13T01:00:00.000Z",
-  "uploaded_at": "2026-11-12T21:42:00+00:00"
+  "uploaded_at": "2026-11-12T21:42:00+00:00",
+  "lang": "hi"
  },
  "riddle-sikke-35": {
   "id": "XWmVY3A0bXI",
   "url": "https://youtu.be/XWmVY3A0bXI",
   "publish_utc": "2026-11-13T07:00:00.000Z",
-  "uploaded_at": "2026-11-13T03:41:06+00:00"
+  "uploaded_at": "2026-11-13T03:41:06+00:00",
+  "lang": "hi"
  },
  "riddle-rui-loha": {
   "id": "xob5kUtV_dg",
@@ -448,6 +457,13 @@
   "url": "https://youtu.be/3pPcw7Mw_oc",
   "publish_utc": "now",
   "uploaded_at": "2026-11-20T15:10:16+00:00",
+  "lang": "hi"
+ },
+ "riddle-emi-phone": {
+  "id": "rkmxEpjBJR4",
+  "url": "https://youtu.be/rkmxEpjBJR4",
+  "publish_utc": "now",
+  "uploaded_at": "2026-11-21T07:09:32+00:00",
   "lang": "hi"
  }
 }
