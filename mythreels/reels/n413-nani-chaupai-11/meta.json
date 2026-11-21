@@ -1,0 +1,31 @@
+{
+ "title": "पूरा पहाड़ ही उठा लाए | हनुमान चालीसा, भाग 13",
+ "caption": "लाय सजीवन लखन जियाये।\nश्रीरघुबीर हरषि उर लाये॥\n\nनानी से सुनिए इस चौपाई की कथा। भाग 13/43",
+ "hashtags": [
+  "hanumanchalisa",
+  "hanuman",
+  "jaishreeram",
+  "bajrangbali",
+  "nani",
+  "chalisa",
+  "bhakti",
+  "ramayan",
+  "hindi"
+ ],
+ "first_comment": "जय श्री राम 🚩",
+ "cover_t": 1.2,
+ "series": "पूरी हनुमान चालीसा · नानी की कहानी",
+ "part": 13,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js",
+  "kit/nani.js"
+ ],
+ "sources": [
+  "Hanuman Chalisa by Goswami Tulsidas, chaupai 11 (public domain text)",
+  "Meaning as in Gita Press, Gorakhpur: Shri Hanuman Chalisa with Hindi meaning"
+ ],
+ "standalone": true,
+ "format": "nani-chalisa"
+}

@@ -1,7 +1,10 @@
 {
  "_note": "Musclyth restart (owner, 15 Nov 2026): new 3D kit reels mx-* (dioramareels/reels/, Releases diorama-mx-*), 4 a day at 01:10, 06:10, 17:10, 20:40 IST (20 min before evening peaks: UK/Europe/Nigeria, US/Brazil, Philippines/Indonesia, India/Pakistan). One reel per series per day. Plan: pulsereels/RESTART_PLAN.md. If you change the times, change the cron lines in .github/workflows/post-pulse.yml too.",
  "start_at": "2026-11-14T23:26Z",
- "times_ist": ["17:30", "23:30"],
+ "times_ist": [
+  "17:30",
+  "23:30"
+ ],
  "queue": [
   "mx-001-cocaine-heart",
   "mx-002-steroid-heart",
@@ -26,7 +29,11 @@
   "mx-020-protein-powder",
   "mx-023-ice-bath",
   "mx-025-weed-sleep",
-  "mx-026-stopping-steroids"
+  "mx-026-stopping-steroids",
+  "mx-018-steroid-liver",
+  "mx-019-only-protein",
+  "mx-024-collagen",
+  "mx-028-preworkout-tingle"
  ],
  "old_queue": [
   "001-where-fat-goes",
@@ -120,12 +127,8 @@
  "note_2_a_day": "16 Nov 2026 (owner): 2 posts a day on English channels: 23:00 plus the best other time by median views (2-14 Nov). Was ['06:10', '17:10', '23:00'].",
  "held_16_nov": {
   "why": "16 Nov 2026 (owner): only tonight's 23:00 post goes out; everything else waits until the owner picks a new week of topics. Put these back in the queue to use them again.",
-  "ids": [
-   "mx-018-steroid-liver",
-   "mx-019-only-protein",
-   "mx-024-collagen",
-   "mx-028-preworkout-tingle"
-  ]
+  "ids": []
  },
- "week_picks_note": "16 Nov 2026: the owner picked this week by clicking a menu; only these post."
+ "week_picks_note": "16 Nov 2026: the owner picked this week by clicking a menu; only these post.",
+ "note_21_nov": "21 Nov 2026 (owner: a week for every channel): the 4 held reels rendered on the PC and put back."
 }

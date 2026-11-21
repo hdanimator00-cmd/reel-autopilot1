@@ -56,6 +56,8 @@ def speak_cartesia(text, vcfg):
         sys.exit('CARTESIA_API_KEY is not set')
     body = {'model_id': vcfg.get('cartesia_model', 'sonic-3.6-2026-08-27'), 'transcript': text, 'voice': {'mode': 'id', 'id': vcfg['voice_id']}, 'language': vcfg.get('language', 'hi'),
             'output_format': {'container': 'raw', 'encoding': 'pcm_s16le', 'sample_rate': 44100}, 'add_timestamps': True}
+    if vcfg.get('speed'):  # config.json "cast_speed": {who: 0.9} (Dadi a little slower, a child a little quicker)
+        body['generation_config'] = {'speed': vcfg['speed']}
     for attempt in range(4):
         r = requests.post('https://api.cartesia.ai/tts/sse', headers={'X-API-Key': key, 'Cartesia-Version': '2026-08-14', 'Content-Type': 'application/json'}, json=body, stream=True, timeout=180)
         if r.status_code == 200: break
@@ -89,8 +91,8 @@ def main(reel):
     ldir = os.path.join(reel, 'voice_lines'); os.makedirs(ldir, exist_ok=True)
     tmp = tempfile.mkdtemp(); parts, words, t = [], {}, 0.0
     for beat in script:
-        who = beat.get('who', 'narrator'); vcfg = dict(base, voice_id=cast.get(who, base['voice_id']), voice_settings=cfg.get('cast_settings', {}).get(who) or base.get('voice_settings'))
-        text, wl = script_text([beat]); tag = vcfg['voice_id'] + '/' + vcfg.get('model_id', '') + '/' + json.dumps(vcfg.get('voice_settings'), sort_keys=True)
+        who = beat.get('who', 'narrator'); vcfg = dict(base, voice_id=cast.get(who, base['voice_id']), voice_settings=cfg.get('cast_settings', {}).get(who) or base.get('voice_settings'), speed=cfg.get('cast_speed', {}).get(who))
+        text, wl = script_text([beat]); tag = vcfg['voice_id'] + '/' + vcfg.get('model_id', '') + '/' + json.dumps(vcfg.get('voice_settings'), sort_keys=True) + (f"/speed{vcfg['speed']}" if vcfg.get('speed') else '')
         cache = os.path.join(ldir, beat['id'] + '.json')
         res = json.load(open(cache)) if os.path.exists(cache) else None
         if not (res and res.get('text') == text and res.get('voice') == tag):
@@ -98,7 +100,8 @@ def main(reel):
             res = (speak_cartesia if is_cartesia(vcfg['voice_id']) else speak)(text, vcfg); res['text'] = text; res['voice'] = tag; json.dump(res, open(cache, 'w'))
         mp3 = os.path.join(tmp, beat['id'] + '.mp3'); open(mp3, 'wb').write(base64.b64decode(res['audio_base64']))
         wav = os.path.join(tmp, f'{len(parts):03d}.wav')
-        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', mp3, '-af', f'apad=pad_dur={GAP}', '-ar', '44100', '-ac', '1', wav], check=True)
+        pitch = cfg.get('cast_pitch', {}).get(who)  # config.json "cast_pitch": {who: 1.35} raises the voice (a boy from a young man's voice); timing is kept
+        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', mp3, '-af', (f'rubberband=pitch={pitch},' if pitch else '') + f'apad=pad_dur={GAP}', '-ar', '44100', '-ac', '1', wav], check=True)
         al = res.get('alignment') or res.get('normalized_alignment') or sys.exit(f'no alignment for {beat["id"]}')
         wt, _ = word_times(text, wl, al)
         words[beat['id']] = [[round(a + t, 3), round(b + t, 3)] for a, b in wt[beat['id']]]

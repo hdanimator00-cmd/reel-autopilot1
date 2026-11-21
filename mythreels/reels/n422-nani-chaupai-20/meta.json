@@ -1,0 +1,31 @@
+{
+ "title": "हर मुश्किल काम आसान हो जाए | हनुमान चालीसा, भाग 22",
+ "caption": "दुर्गम काज जगत के जेते।\nसुगम अनुग्रह तुम्हरे तेते॥\n\nनानी से सुनिए इस चौपाई की कथा। भाग 22/43",
+ "hashtags": [
+  "hanumanchalisa",
+  "hanuman",
+  "jaishreeram",
+  "bajrangbali",
+  "nani",
+  "chalisa",
+  "bhakti",
+  "ramayan",
+  "hindi"
+ ],
+ "first_comment": "जय श्री राम 🚩",
+ "cover_t": 1.2,
+ "series": "पूरी हनुमान चालीसा · नानी की कहानी",
+ "part": 22,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js",
+  "kit/nani.js"
+ ],
+ "sources": [
+  "Hanuman Chalisa by Goswami Tulsidas, chaupai 20 (public domain text)",
+  "Meaning as in Gita Press, Gorakhpur: Shri Hanuman Chalisa with Hindi meaning"
+ ],
+ "standalone": true,
+ "format": "nani-chalisa"
+}

@@ -97,7 +97,8 @@
   }
 
   // ---------- text ----------
-  const fnt = (size, head) => (head && TH.name === 'comic' ? '' : 'bold ') + size + 'px ' + (head ? TH.head : TH.hand);
+  const DEV = '"Yatra One","Nirmala UI","Noto Sans Devanagari",sans-serif';
+  const fnt = (size, head, f) => f === 'dev' ? size + 'px ' + DEV : (head && TH.name === 'comic' ? '' : 'bold ') + size + 'px ' + (head ? TH.head : TH.hand);
   const up = (s) => (TH.name === 'comic' ? String(s).toUpperCase() : String(s));
   function wrap(ctx, s, maxW) {
     const out = [];
@@ -108,10 +109,10 @@
     });
     return out;
   }
-  function measure(ctx, s, size, maxW, head) { ctx.save(); ctx.font = fnt(size, head); const ls = wrap(ctx, up(s), maxW); const w = Math.max(...ls.map((l) => ctx.measureText(l).width)); ctx.restore(); return { lines: ls, w, h: ls.length * size * 1.15 }; }
-  const fit = (ctx, s, size, maxW, head) => Math.min(size, Math.floor(size * maxW / Math.max(1, measure(ctx, s, size, 4000, head).w)));
+  function measure(ctx, s, size, maxW, head, f) { ctx.save(); ctx.font = fnt(size, head, f); const ls = wrap(ctx, up(s), maxW); const w = Math.max(...ls.map((l) => ctx.measureText(l).width)); ctx.restore(); return { lines: ls, w, h: ls.length * size * 1.15 }; }
+  const fit = (ctx, s, size, maxW, head, f) => Math.min(size, Math.floor(size * maxW / Math.max(1, measure(ctx, s, size, 4000, head, f).w)));
   function text(ctx, s, x, y, size, o = {}) {
-    ctx.save(); ctx.font = fnt(size, o.head); ctx.textAlign = o.align || 'center'; ctx.textBaseline = 'middle';
+    ctx.save(); ctx.font = fnt(size, o.head, o.font); ctx.textAlign = o.align || 'center'; ctx.textBaseline = 'middle';
     const ls = o.maxW ? wrap(ctx, up(s), o.maxW) : up(s).split('\n'), lh = size * 1.15, y0 = y - (ls.length - 1) * lh / 2;
     if (o.alpha != null) ctx.globalAlpha *= o.alpha;
     ls.forEach((ln, i) => {
@@ -124,7 +125,7 @@
 
   // ---------- bubbles and game shapes ----------
   function speech(ctx, s, a, tip, p, o = {}) { // anchor = {cx, top} or {cx, bottom}; p = pop-in 0..1
-    const size = o.size || 40, pad = 26, maxW = o.maxW || 560, m = measure(ctx, s, size, maxW);
+    const size = o.size || 40, pad = 26, maxW = o.maxW || 560, m = measure(ctx, s, size, maxW, false, o.font);
     const w = Math.max(m.w + pad * 2, o.minW || 0), h = m.h + pad * 1.6, cx = H.clamp(a.cx, w / 2 + 14, W - w / 2 - 14), x = cx - w / 2;
     const y = a.top != null ? a.top : a.bottom - h;
     const side = tip[1] > y + h ? 'b' : 't', at = H.clamp(tip[0], x + 44, x + w - 44);
@@ -138,7 +139,7 @@
       shape(ctx, rr(x + 18, y - 20, lw, 38, 14), { fill: o.labelFill || TH.ink, k: 61, off: 0, w: 0.6 });
       text(ctx, o.label, x + 18 + lw / 2, y - 1, 22, { head: true, color: '#fff' });
     }
-    text(ctx, s, cx, cy, size, { maxW, color: o.color });
+    text(ctx, s, cx, cy, size, { maxW, color: o.color, font: o.font });
     ctx.restore();
   }
   function cloudPts(cx, cy, rx, ry, bumps, bh) {
@@ -163,6 +164,11 @@
   function heart(cx, cy, s) { const p = []; for (let i = 0; i <= 40; i++) { const a = i / 40 * TAU; p.push([cx + 16 * Math.pow(Math.sin(a), 3) * s, cy - (13 * Math.cos(a) - 5 * Math.cos(2 * a) - 2 * Math.cos(3 * a) - Math.cos(4 * a)) * s]); } return p; }
   function burst(cx, cy, r0, r1, n, seed, ys = 0.8) { const r = H.rng(seed), p = []; for (let i = 0; i < n * 2; i++) { const a = i / (n * 2) * TAU, rad = i % 2 ? r0 * (0.85 + r() * 0.2) : r1 * (0.85 + r() * 0.3); p.push([cx + Math.cos(a) * rad, cy + Math.sin(a) * rad * ys]); } p.push(p[0]); return p; }
   function star(cx, cy, r0, r1) { const p = []; for (let i = 0; i <= 10; i++) { const a = -PI / 2 + i / 10 * TAU, r = i % 2 ? r0 : r1; p.push([cx + Math.cos(a) * r, cy + Math.sin(a) * r]); } return p; }
+  function flame(ctx, x, y, s, t, k) { // a flickering teardrop flame (diya, fire)
+    const f = 1 + 0.12 * Math.sin(t * 17 + k) + 0.06 * Math.sin(t * 29 + k * 2), lean = Math.sin(t * 7 + k) * 4 * s;
+    const p = (h, w) => [[x - w * s, y], [x - w * 0.7 * s, y - h * 0.45 * s * f], [x + lean, y - h * s * f], [x + w * 0.7 * s, y - h * 0.45 * s * f], [x + w * s, y], [x, y + w * 0.6 * s]];
+    shape(ctx, p(46, 16), { fill: '#f08a2c', k, w: 0.6, off: 0 }); shape(ctx, p(28, 9), { fill: '#ffe36b', stroke: false, k: k + 1, off: 0 });
+  }
   function note(ctx, x, y, rot, k) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); shape(ctx, rr(-36, -20, 72, 40, 5), { fill: '#b8c7a6', k, w: 0.7, off: 0.3 }); text(ctx, '₹500', 0, 1, 17, { head: true }); ctx.restore(); }
 
   // ---------- characters: full body, turned toward each other ----------
@@ -208,6 +214,9 @@
     if (name === 'ball') shape(ctx, ell(x, y - 34, 26, 26), { fill: '#e2453c', k: 122, shade: true, shadeOff: [-6, -6] });
     if (name === 'jacket') { shape(ctx, [[x - 60, y - 140], [x + 60, y - 140], [x + 70, y + 30], [x - 70, y + 30]], { fill: '#7a5c3e', k: 123 }); line(ctx, [[x, y - 140], [x, y + 30]], { w: 0.8, k: 124 }); }
     if (name === 'veggies') { shape(ctx, rr(x - 56, y - 100, 112, 110, 10), { fill: '#f3e3c3', k: 125 }); [[-24, -100, '#e2453c'], [10, -108, '#e2453c'], [30, -96, '#3fae5a']].forEach(([dx, dy, c], i) => shape(ctx, ell(x + dx, y + dy, 18, 16), { fill: c, k: 126 + i, w: 0.6, off: 0 })); }
+    if (name === 'gada') { limb(ctx, [[x, y + 50], [x + sx * 10, y - 120]], 14, '#b8862e', 140); shape(ctx, ell(x + sx * 14, y - 170, 52, 58), { fill: TH.gold, k: 141, shade: true, shadeOff: [-12, -10] }); [-1, 0, 1].forEach((j) => line(ctx, ell(x + sx * 14 + j * 18, y - 170, 8, 52, -PI / 2, PI / 2), { w: 0.6, k: 142 + j })); shape(ctx, ell(x + sx * 14, y - 232, 12, 14), { fill: TH.gold, k: 145 }); }
+    if (name === 'book') { ctx.save(); ctx.translate(x, y - 30); ctx.rotate(-sx * 0.15); shape(ctx, rr(-62, -78, 124, 112, 8), { fill: '#c0392b', k: 146 }); shape(ctx, rr(-52, -68, 104, 92, 6), { fill: '#e2453c', k: 147, w: 0.5 }); text(ctx, 'हनुमान', 0, -40, 22, { color: TH.gold, font: 'dev' }); text(ctx, 'चालीसा', 0, -8, 22, { color: TH.gold, font: 'dev' }); ctx.restore(); }
+    if (name === 'ring') { shape(ctx, ell(x, y - 34, 16, 16), { stroke: TH.gold, w: 2.2, k: 148 }); shape(ctx, ell(x, y - 50, 7, 7), { fill: '#7cc4ff', k: 149, w: 0.6, off: 0 }); }
     if (name === 'tickets') [-0.2, 0.15].forEach((a, i) => { ctx.save(); ctx.translate(x, y - 40); ctx.rotate(a); shape(ctx, rr(-50, -24, 100, 48, 6), { fill: '#f2b632', k: 130 + i }); text(ctx, '🎬', -26, 0, 24); text(ctx, 'ADMIT 1', 14, 0, 14, { head: true }); ctx.restore(); });
     if (name === 'scissors') { line(ctx, [[x - 18, y - 120], [x + 10, y - 20]], { w: 1.6, k: 100 }); line(ctx, [[x + 18, y - 120], [x - 10, y - 20]], { w: 1.6, k: 101 }); }
   }
@@ -240,11 +249,22 @@
       shape(ctx, [[-150, R + 300], [150, R + 300], [205, FEET - 22], [-205, FEET - 22]], { fill: c.skirt || top, k: 22, shade: true, shadeOff: [-26, -6] });
       line(ctx, [[-205, FEET - 40], [205, FEET - 40]], { stroke: c.trim || TH.gold, w: 1.6, k: 23 });
       [[-60, 1], [10, 2], [80, 3]].forEach(([x, i]) => line(ctx, [[x * 0.6, R + 340], [x, FEET - 50]], { w: 0.6, k: 23 + i, alpha: 0.6 }));
+    } else if (o === 'frock') {
+      [-1, 1].forEach((sx) => { limb(ctx, [[sx * 50, R + 480], [sx * 54, FEET - 40]], 52, skin, 24 + sx); shape(ctx, ell(sx * 66, FEET - 22, 50, 22), { fill: c.shoes || '#e2453c', k: 27 + sx, off: 0.3 }); });
+      shape(ctx, [[-150, R + 250], [150, R + 250], [230, R + 520], [-230, R + 520]], { fill: c.skirt || top, k: 22, shade: true, shadeOff: [-26, -6] });
+      line(ctx, [[-226, R + 500], [226, R + 500]], { stroke: c.trim || '#fff', w: 1.4, k: 23 });
+    } else if (o === 'dhoti') {
+      [-1, 1].forEach((sx) => { limb(ctx, [[sx * 70, R + 330], [sx * 84, FEET - 40]], 120, c.pants || '#e2453c', 24 + sx); shape(ctx, ell(sx * 90, FEET - 20, 54, 22), { fill: skin, k: 27 + sx, off: 0.3 }); });
     } else {
       [-1, 1].forEach((sx) => { limb(ctx, [[sx * 66, R + 330], [sx * 72, FEET - 40]], 88, c.pants || '#3b4a6b', 24 + sx); shape(ctx, ell(sx * 86, FEET - 22, 62, 26), { fill: c.shoes || '#2c3440', k: 27 + sx, off: 0.3 }); });
     }
     shape(ctx, rr(-30, R - 34, 60, 90, 12), { fill: skin, k: 5, off: 0 });
-    shape(ctx, rr(-170, R + 36, 340, o === 'saree' ? 300 : (o === 'kurta' ? 520 : 340), 80), { fill: top, k: 6, shade: true, shadeOff: [-26, -10] });
+    shape(ctx, rr(-170, R + 36, 340, o === 'saree' ? 300 : (o === 'kurta' ? 520 : o === 'frock' ? 240 : 340), 80), { fill: o === 'dhoti' ? skin : top, k: 6, shade: true, shadeOff: [-26, -10] });
+    if (o === 'dhoti') { // bare chest, a sash, a gold necklace and a red waist cloth
+      shape(ctx, rr(-176, R + 300, 352, 80, 30), { fill: c.pants || '#e2453c', k: 7 });
+      shape(ctx, [[-150, R + 60], [-110, R + 40], [160, R + 320], [120, R + 340]], { fill: top, k: 8 });
+      line(ctx, ell(0, R + 40, 70, 70, 0.15 * PI, 0.85 * PI), { stroke: TH.gold, w: 2, k: 9 });
+    }
     const trim = c.trim || TH.gold;
     if (o === 'saree') {
       shape(ctx, ell(0, R + 44, 64, 46, 0, PI), { fill: skin, k: 110, off: 0, w: 0.8 });
@@ -257,7 +277,7 @@
       if (o === 'suit') { shape(ctx, [[-60, R + 40], [0, R + 210], [60, R + 40]], { fill: c.inner || '#fff', k: 118 }); shape(ctx, [[-10, R + 60], [10, R + 60], [18, R + 200], [0, R + 226], [-18, R + 200]], { fill: c.tie || TH.red, k: 119 }); }
       shape(ctx, [[-56, R + 36], [-8, R + 70], [-38, R + 104]], { fill: c.collar || '#fff', k: 120 }); shape(ctx, [[56, R + 36], [8, R + 70], [38, R + 104]], { fill: c.collar || '#fff', k: 121 });
       if (o === 'shirt') line(ctx, [[0, R + 70], [0, R + 370]], { w: 0.8, k: 122 });
-    } else {
+    } else if (o !== 'dhoti') {
       shape(ctx, ell(0, R + 40, 52, 30, 0, PI), { fill: skin, k: 124, off: 0, w: 0.8 });
       if (c.print) text(ctx, c.print, 0, R + 210, 64);
     }
@@ -274,6 +294,11 @@
       if (h === 'curly') p.push([R * 0.9, -R * 0.2], [-R * 0.9, -R * 0.2]);
       else [[R * 0.96, -R * 0.16], [R * 0.62 + fx, -R * 0.48], [R * 0.2 + fx, -R * 0.54], [-R * 0.18 + fx, -R * 0.7], [-R * 0.62 + fx, -R * 0.52], [-R * 0.96, -R * 0.16]].forEach((q) => p.push(q));
       shape(ctx, p, { fill: hc, k: 131, shade: true, shadeOff: [-10, -8] });
+    } else if (h === 'mukut') { // a gold crown with a red stone (Hanuman ji)
+      shape(ctx, ell(0, 0, R + 7, R * 1.05 + 8, PI * 1.04, PI * 1.96).concat([[R * 0.9, -R * 0.3], [-R * 0.9, -R * 0.3]]), { fill: hc, k: 136 });
+      const cr = [[-R * 0.86, -R * 0.42], [-R * 0.8, -R * 1.2], [-R * 0.4, -R * 0.95], [0, -R * 1.55], [R * 0.4, -R * 0.95], [R * 0.8, -R * 1.2], [R * 0.86, -R * 0.42]];
+      shape(ctx, cr, { fill: TH.gold, k: 137, shade: true, shadeOff: [-8, -6] }); line(ctx, [[-R * 0.86, -R * 0.56], [R * 0.86, -R * 0.56]], { w: 1, k: 138 });
+      shape(ctx, ell(0, -R * 0.82, 14, 16), { fill: TH.red, k: 139, off: 0, w: 0.6 });
     } else if (h === 'bald') {
       [-1, 1].forEach((sx) => shape(ctx, ell(sx * (R - 8), -16, 16, 32), { fill: hc, k: 132 + sx }));
       line(ctx, ell(-28, -R * 0.66, 30, 14, PI * 1.1, PI * 1.6), { stroke: '#fff', w: 1.2, k: 135, alpha: 0.7 });
@@ -288,6 +313,7 @@
     let open = st.mouth || 0;
     if (m === 'laugh') open = Math.max(open, 0.45 + 0.35 * Math.abs(Math.sin(t * 16)));
     const lk = st.look || [turn * 0.7, 0], EX = 38, EY = -8, joy = (m === 'joy' || m === 'proud' || m === 'laugh');
+    if (c.muzzle) shape(ctx, ell(fx, 46, 64, 44), { fill: c.muzzle, k: 139, off: 0.3, w: 0.8 });
     [-1, 1].forEach((sx, i) => {
       const x = sx * EX + fx;
       if (m === 'dizzy') { const a = t * 9 * sx; line(ctx, ell(x, EY, 14, 14, a, a + TAU * 1.6, 30).map(([px, py], j) => [x + (px - x) * (0.3 + j / 50), EY + (py - EY) * (0.3 + j / 50)]), { w: 0.8, k: 140 + i }); }
@@ -336,6 +362,13 @@
     shape(ctx, ell(0, FEET - 12, 190, 30), { fill: 'rgba(0,0,0,0.12)', stroke: false, k: 1, off: 0 });
     if (c.hair === 'long') shape(ctx, rr(-R - 22, -R * 0.45, 2 * R + 44, R * 2.7, 60), { fill: c.hairColor || '#2a1e18', k: 3 });
     if (c.hair === 'bun') shape(ctx, ell(fx * 0.5 - turn * 30, -R - 10, 48, 42), { fill: c.hairColor || '#2a1e18', k: 4, shade: true });
+    if (c.pigtails) [-1, 1].forEach((sx) => { shape(ctx, ell(sx * (R + 30), 10, 30, 52), { fill: c.hairColor || '#2a1e18', k: 15 + sx }); shape(ctx, ell(sx * (R + 6), -20, 12, 12), { fill: TH.red, k: 17 + sx, off: 0, w: 0.5 }); });
+    if (c.tail) { // a long curled tail from behind the hip; fire at the tip when st.fire
+      const sx = -(turn || 1), w = Math.sin(t * 2.4) * 30;
+      const pts = [[sx * 60, R + 360], [sx * 220, R + 420], [sx * 300, R + 260], [sx * 280 + w, R + 40], [sx * 210 + w, -R * 0.4]];
+      limb(ctx, pts, 30, c.skin || '#d9772e', 19);
+      if (st.fire) flame(ctx, sx * 210 + w, -R * 0.4 - 10, 2.6, t, 20); else shape(ctx, ell(sx * 210 + w, -R * 0.4 - 6, 22, 28), { fill: c.skin || '#d9772e', k: 21, w: 0.8 });
+    }
     ctx.save(); ctx.scale(0.86, 1); body(ctx, c, st); arms(ctx, c, st, t); ctx.restore(); // slimmer bodies, so a pair fits side by side
     [-1, 1].forEach((sx) => { if (turn && sx === turn) return; shape(ctx, ell(sx * (R - 2) + (turn ? -turn * 6 : 0), 8, 18, 26), { fill: skin, k: 8 + sx, off: 0 }); });
     shape(ctx, ell(0, 0, R, R * 1.05), { fill: skin, k: 12, shade: true, shadeOff: [-16 * (turn || 1), -10] });
@@ -511,6 +544,8 @@
   //   Any line may carry: mood/arms/prop (its speaker, else the boss), set: {id: {mood, arms, prop, x, hide, fx}}, meter, hp: {id: v},
   //   count, score: [a, b], room, dark.
   const BTN = [['A', '#3fae5a'], ['B', '#e2453c'], ['X', '#4f86d9'], ['Y', '#f2b632']];
+  window.TB2DK = { setLook, th: () => TH, paper: () => PAPER, boil: (t) => { BF = TH.boil ? Math.floor(t * TH.boil) : 0; }, noise: () => NZ,
+    ell, rr, shape, line, limb, text, fit, measure, speech, cloud, cloudPts, heart, burst, star, flame, person, prop, ROOMS, floor, plant, frame, sign, win, R, FEET, W, HH };
   window.TB2D = function (spec) {
     setLook(window.LOOK || spec.look || 'doodle');
     const T = window.TIMING || { lines: [], duration: 12 }, L = T.lines.map((l, i) => Object.assign({ i }, l)), D = T.duration;

@@ -1,8 +1,14 @@
 {
  "_note": "Hanuman Chalisa channel (owner 17 Nov 2026): one part at a time, strictly in order. ONE post a day (owner: max one), 18:00 IST since 17 Nov (owner: earlier for winter, around sunset and evening aarti; was 19:00), Instagram + YouTube. Posted by .github/workflows/post-chalisa.yml with the IG_CHALISA_* and YT_CHALISA_* secrets.",
  "start_at": "2026-11-17T12:00Z",
- "times_ist": ["06:30", "18:30"],
- "youtube_times_ist": ["06:30", "18:30"],
+ "times_ist": [
+  "06:30",
+  "18:30"
+ ],
+ "youtube_times_ist": [
+  "06:30",
+  "18:30"
+ ],
  "queue": [
   "401-chalisa-doha-1",
   "402-chalisa-doha-2",
@@ -14,9 +20,20 @@
   "408-chaupai-6",
   "409-chaupai-7",
   "410-chaupai-8",
-  "411-chaupai-9",
-  "412-chaupai-10",
-  "413-chaupai-11",
-  "414-chaupai-12"
- ]
+  "n411-nani-chaupai-9",
+  "n412-nani-chaupai-10",
+  "n413-nani-chaupai-11",
+  "n414-nani-chaupai-12",
+  "n415-nani-chaupai-13",
+  "n416-nani-chaupai-14",
+  "n417-nani-chaupai-15",
+  "n418-nani-chaupai-16",
+  "n419-nani-chaupai-17",
+  "n420-nani-chaupai-18",
+  "n421-nani-chaupai-19",
+  "n422-nani-chaupai-20",
+  "n423-nani-chaupai-21",
+  "n424-nani-chaupai-22"
+ ],
+ "note_21_nov": "21 Nov 2026 (owner): \"Nani ki Chalisa\" from chaupai 9 (Nani tells her grandson the katha; Lokvara figures, own temple look, chaupai strip, 43-part progress bar). Replaces the old unrendered 411-414."
 }

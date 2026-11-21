@@ -20,14 +20,14 @@ SR, FPS = 44100, 30
 LEAD, GAP, KIND_GAP, TAIL = 0.15, 0.1, 0.18, 0.3
 
 
-def take(text, voice, model, path, emotion=None, speed=1.0):
+def take(text, voice, model, path, emotion=None, speed=1.0, language=None):
     import cartesia_tts, diorama_make as dm
     with tempfile.TemporaryDirectory() as d:
         wav = os.path.join(d, 'take.wav')
         body_model = cartesia_tts.MODEL
         cartesia_tts.MODEL = model or body_model
         try:
-            cartesia_tts.tts(text, wav, voice=voice, speed=speed, emotion=emotion)
+            cartesia_tts.tts(text, wav, voice=voice, speed=speed, emotion=emotion, language=language)  # voice.json "language": "hi" for Hindi reels
         finally:
             cartesia_tts.MODEL = body_model
         subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', wav, '-b:a', '160k', path], check=True)
@@ -68,12 +68,12 @@ def voice(rid, dry=False):
             hold = ln.get('hold_after', 0); parts.append(np.zeros(n + int(hold * SR), np.int16)); dur = n / SR + hold
         elif ln.get('say'):
             vid = cfg['cast'][ln['who']]
-            spd = ln.get('speed', cfg.get('speed', 1.0))
+            spd = ln.get('speed', cfg.get('speeds', {}).get(ln['who'], cfg.get('speed', 1.0)))  # voice.json "speeds": {who: x} (Dadi slower, the child quicker)
             name = hashlib.sha1(f"{vid}|{cfg.get('model_id')}|{ln['say']}|{ln.get('emotion', '')}|{spd}".encode()).hexdigest()[:16] + '.mp3'
             mp3 = os.path.join(takes, name); keep.add(name)
             if not os.path.exists(mp3):
                 print('voicing:', ln['who'], ln['say'], flush=True)
-                take(ln['say'], vid, cfg.get('model_id'), mp3, ln.get('emotion'), spd)
+                take(ln['say'], vid, cfg.get('model_id'), mp3, ln.get('emotion'), spd, cfg.get('language'))
             a = pcm(mp3)
             o['env'] = envelope(a); o['say'] = ln['say']
             dur = len(a) / SR
@@ -101,8 +101,17 @@ def page(rid, look, embed_voice=False):
     out = os.path.join(ROOT, 'out', rid)
     lj = os.path.join(out, f'look_{look}.js')
     open(lj, 'w').write(f'window.LOOK = "{look}";\n')
+    meta = json.load(open(os.path.join(HOME, 'reels', rid, 'meta.json'), encoding='utf-8'))
+    extra = []
+    if meta.get('fonts'):  # e.g. ["YatraOne.ttf"]: embedded as FontFace data, so Devanagari cards render the same on every PC
+        fj = os.path.join(out, 'fonts.js')
+        fams = {'YatraOne.ttf': 'Yatra One', 'NotoSansDevanagari.ttf': 'Noto Sans Devanagari'}
+        js = ''.join(f"try {{ const f = new FontFace({json.dumps(fams.get(f, f.split('.')[0]))}, 'url(data:font/ttf;base64,{base64.b64encode(open(os.path.join(ROOT, 'fonts', f), 'rb').read()).decode()})'); document.fonts.add(f); f.load(); }} catch (e) {{}}\n" for f in meta['fonts'])
+        open(fj, 'w', encoding='utf-8').write(js)
+        extra.append(fj)
+    extra += [os.path.join(KIT, f) for f in meta.get('kit_libs', [])]  # another show on the same kit, e.g. dadi.js
     libs = [os.path.join(SK, 'references', 'harness.js'), os.path.join(SK, 'references', 'sound.js'), lj, os.path.join(out, 'timing.js'),
-            os.path.join(KIT, 'tb2d.js'), os.path.join(HOME, 'reels', rid, 'reel.js')]
+            os.path.join(KIT, 'tb2d.js')] + extra + [os.path.join(HOME, 'reels', rid, 'reel.js')]
     html = os.path.join(out, f'{"play" if embed_voice else "render"}_{look}.html')
     title = json.load(open(os.path.join(HOME, 'reels', rid, 'meta.json'), encoding='utf-8')).get('title', rid)
     cmd = [sys.executable, os.path.join(SK, 'scripts', 'build_page.py'), os.path.join(SK, 'assets', 'player_body.html'), html, *libs, '--title', title]

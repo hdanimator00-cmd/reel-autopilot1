@@ -8,11 +8,19 @@
  },
  "cast": {
   "narrator": "7e8cb11d-37af-476b-ab8f-25da99b18644",
-  "karna": "6EphsklDopDQ6eRkwNHT"
+  "karna": "6EphsklDopDQ6eRkwNHT",
+  "nani": "126a0835-beea-4e77-a883-f66eabcf6dd4",
+  "nati": "c6bbc7d5-4b35-4d49-b1c6-4417019a61c1"
  },
  "_cast_names": {
   "narrator": "Anuj - Engaging Narrator (Cartesia, Hindi), owner's pick 13 Nov 2026 for all unposted reels (was Sudhir on ElevenLabs; Imran tried first)",
-  "karna": "Owner's voice for Karna telling his own story, कर्ण की गाथा (1 Nov 2026)"
+  "karna": "Owner's voice for Karna telling his own story, कर्ण की गाथा (1 Nov 2026)",
+  "nani": "Nani (Ek Chaupai Roz): Swati (Cartesia, Hindi), owner's pick 21 Nov 2026",
+  "nati": "Nani's grandson: Lavanya (Cartesia, Hindi), owner's pick 21 Nov 2026"
  },
- "cast_settings": {}
+ "cast_settings": {},
+ "cast_speed": {
+  "nani": 0.85,
+  "nati": 1.08
+ }
 }

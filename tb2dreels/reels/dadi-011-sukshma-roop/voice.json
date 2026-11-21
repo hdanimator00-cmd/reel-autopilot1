@@ -1,0 +1,10 @@
+{
+ "provider": "cartesia",
+ "model_id": "sonic-3.6-2026-08-27",
+ "language": "hi",
+ "speeds": {"dadi": 0.92, "poti": 1.08},
+ "cast": {
+  "dadi": "56e35e2d-6eb6-4226-ab8b-9776515a7094",
+  "poti": "4459a9a5-69d6-4680-b970-e13dc51845b6"
+ }
+}

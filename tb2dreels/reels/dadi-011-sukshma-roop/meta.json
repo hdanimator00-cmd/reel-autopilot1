@@ -1,0 +1,11 @@
+{
+ "title": "हनुमान जी कभी इतने छोटे, कभी इतने विशाल क्यों बने?",
+ "caption": "सूक्ष्म रूप धरि सियहिं दिखावा।\nबिकट रूप धरि लंक जरावा॥\n\nदादी से सुनिए इस चौपाई की कथा। भाग 11/43",
+ "hashtags": ["hanumanchalisa", "hanuman", "jaishreeram", "bajrangbali", "dadi", "chalisa", "bhakti", "ramayan", "hindi"],
+ "first_comment": "जय श्री राम 🚩 आपकी दादी कौन सी कहानी सुनाती थीं?",
+ "format": "dadi",
+ "kit_libs": ["dadi.js"],
+ "fonts": ["YatraOne.ttf"],
+ "cover_t": 1.0,
+ "sources": ["Hanuman Chalisa by Goswami Tulsidas, chaupai 9 (public domain text)", "Meaning as in Gita Press, Gorakhpur: Shri Hanuman Chalisa with Hindi meaning", "Valmiki Ramayana, Sundara Kanda: Hanuman meets Sita in the Ashoka grove and sets Lanka on fire"]
+}

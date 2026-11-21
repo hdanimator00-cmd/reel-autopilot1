@@ -1,7 +1,10 @@
 {
  "note": "When the toy reels go live on Instagram and YouTube together (IST), 30 minutes before each international peak (owner, 5 Nov 2026): 01:00 = 7:30 PM London (UK prime time), 06:00 = 7:30 PM New York (US prime time), 20:30 = India prime time (9 PM IST; also 3 PM UK). GitHub starts scheduled runs up to ~2 hours late, so each slot has runs 4, 3 and 2 hours before it; the first one to start uploads and then waits for the exact minute. If you change these times, change the cron lines in .github/workflows/post-toyreels.yml too. 13 Nov 2026 (owner: more than 3 a day, for India and other countries): 5 a day, adding 09:00 IST (7:30 PM US West) and 13:00 IST (India lunch; Gulf midday; Australia evening).",
  "timezone_offset": "+05:30",
- "times_ist": ["08:30", "12:30"],
+ "times_ist": [
+  "08:30",
+  "12:30"
+ ],
  "paused_note": "Resumed 11 Nov 2026 for the two-week CineStory plan (owner: \"make them and post them\"); only reels in \"order\" post.",
  "order": [
   "216-downfall-1-couldnt-fall",
@@ -42,7 +45,14 @@
   "239-one-girl-station",
   "237-both-bombs",
   "238-metro-dogs",
-  "235-posted-himself"
+  "235-posted-himself",
+  "229-six-years-off",
+  "197-red-bandana",
+  "159-wolf-or7",
+  "153-togo-and-balto",
+  "163-fox-scream",
+  "227-heaven-dating-app",
+  "156-laika"
  ],
  "order_note": "Ranked by viral potential (owner, 12 Nov 2026: 'toy reels 42 and 30 must go according to viral potential'). Strongest double-meaning / shock / curiosity hooks first, then emotional true stories, then plain facts and DIY last. Posted reels stay at the top. Only reels listed here post.",
  "downfall_note": "15 Nov 2026 (owner: \"Use darkest humour create these reel! And start posting them\"): Jensen's Downfall 1-7 go first, back to back. The 4-part success story 212-215 is not queued.",
@@ -87,22 +97,15 @@
   "ids": [
    "223-fix-butter-toast",
    "224-fix-slow-queue",
-   "227-heaven-dating-app",
-   "229-six-years-off",
    "225-fix-charger-cable",
    "151-collapse-in-crowd",
-   "197-red-bandana",
    "208-hit-it-big",
-   "163-fox-scream",
    "195-regrets-of-dying",
    "147-judge-fined-everyone",
-   "159-wolf-or7",
-   "156-laika",
    "200-bend-over-chair",
    "179-swallowed-gum",
    "160-horses-cant-vomit",
    "154-never-run-from-dog",
-   "153-togo-and-balto",
    "199-one-day-no-water",
    "157-cows-face-north",
    "141-phone-hologram",
@@ -119,5 +122,6 @@
   ]
  },
  "week_picks_note": "16 Nov 2026: the owner picked this week by clicking a menu; only these post.",
- "note_18_nov": "18 Nov 2026 (owner): 241 (struck by lightning 7 times) goes live next."
+ "note_18_nov": "18 Nov 2026 (owner): 241 (struck by lightning 7 times) goes live next.",
+ "note_21_nov": "21 Nov 2026 (owner: a week for every channel): 7 held reels put back, videos from the old Releases."
 }
