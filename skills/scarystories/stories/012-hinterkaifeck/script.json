@@ -3,38 +3,45 @@
  "lines": [
   {
    "shot": "hook",
-   "cap": "In 1922, a farmer in Germany found footprints in the snow. They led from the forest to his farm. None led back.",
-   "say": "In 1922, a farmer in Germany found footprints in the snow. They led from the forest to his farm. None led back."
+   "cap": "In nineteen twenty-two, a farmer in Germany found footprints in the snow. They led from the forest to his farm. None led back.",
+   "say": "In nineteen twenty-two, a farmer in Germany found footprints in the snow. They led from the forest to his farm. None led back.",
+   "gap": 0.5
   },
   {
    "shot": "signs",
    "cap": "At Hinterkaifeck farm, strange things were happening. Footsteps in the attic. A set of keys gone missing. A newspaper nobody had bought.",
-   "say": "At Hinterkaifeck farm, strange things were happening. Footsteps in the attic. A set of keys gone missing. A newspaper nobody had bought."
+   "say": "At Hinterkaifeck farm, strange things were happening. Footsteps in the attic. A set of keys gone missing. A newspaper nobody had bought.",
+   "gap": 0.5
   },
   {
    "shot": "maid",
    "cap": "Months earlier, the maid had quit. She said the house was haunted.",
-   "say": "Months earlier, the maid had quit. She said the house was haunted."
+   "say": "Months earlier, the maid had quit. She said the house was haunted.",
+   "gap": 0.5
   },
   {
    "shot": "night",
    "cap": "Then, one night, all six people on the farm were killed.",
-   "say": "Then, one night, all six people on the farm were killed."
+   "say": "Then, one night, all six people on the farm were killed.",
+   "gap": 0.6
   },
   {
    "shot": "after",
    "cap": "But someone stayed afterwards. For days. They fed the cattle. They ate the food. Smoke came from the chimney.",
-   "say": "But someone stayed afterwards. For days. They fed the cattle. They ate the food. Smoke came from the chimney."
+   "say": "But someone stayed afterwards. For days. They fed the cattle. They ate the food. Smoke came from the chimney.",
+   "gap": 0.5
   },
   {
    "shot": "twist",
    "cap": "The case was never solved. Whoever it was had been living in the attic. Watching. Maybe for months.",
-   "say": "The case was never solved. Whoever it was had been living in the attic. Watching. Maybe for months."
-  },
-  {
-   "shot": "outro",
-   "cap": "Follow for more real mysteries.",
-   "say": "Follow for more real mysteries."
+   "say": "The case was never solved. Whoever it was had been living in the attic. Watching. Maybe for months.",
+   "gap": 0.3
   }
- ]
+ ],
+ "onetake": "all",
+ "hook": [
+  "FOOTPRINTS *IN*",
+  "NONE LED *BACK*"
+ ],
+ "tail": 3.2
 }

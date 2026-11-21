@@ -4,37 +4,44 @@
   {
    "shot": "hook",
    "cap": "Your phone rings. The caller is your own number.",
-   "say": "Your phone rings. The caller is your own number."
+   "say": "Your phone rings. The caller is your own number.",
+   "gap": 0.4
   },
   {
    "shot": "voice",
    "cap": "You answer. It's your voice. Out of breath.",
-   "say": "You answer. It's your voice. Out of breath."
+   "say": "You answer. It's your voice. Out of breath.",
+   "gap": 0.5
   },
   {
    "shot": "warning",
    "cap": "Don't open the door, it says. Whatever you hear. Don't open it.",
-   "say": "Don't open the door, it says. Whatever you hear. Don't open it."
+   "say": "Don't open the door, it says. Whatever you hear. Don't open it.",
+   "gap": 0.6
   },
   {
    "shot": "knock",
    "cap": "Then a knock. Your mum's voice: it's me, let me in. I forgot my keys.",
-   "say": "Then a knock. Your mum's voice: it's me, let me in. I forgot my keys."
+   "say": "Then a knock. Your mum's voice: it's me, let me in. I forgot my keys.",
+   "gap": 0.5
   },
   {
    "shot": "check",
-   "cap": "You look at the family chat. Your mum sent a message an hour ago. Stuck at work, home late.",
-   "say": "You look at the family chat. Your mum sent a message an hour ago. Stuck at work, home late."
+   "cap": "You check the family chat. Your mum sent a message an hour ago. Stuck at work, home late.",
+   "say": "You check the family chat. Your mum sent a message an hour ago. Stuck at work, home late.",
+   "gap": 0.6
   },
   {
    "shot": "twist",
    "cap": "The knocking stops. Your phone rings again. Your own number. This time, it's whispering: too late. I'm in.",
-   "say": "The knocking stops. Your phone rings again. Your own number. This time, it's whispering: too late. I'm in."
-  },
-  {
-   "shot": "outro",
-   "cap": "Follow. Don't answer that call.",
-   "say": "Follow. Don't answer that call."
+   "say": "The knocking stops. Your phone rings again. Your own number. This time, it's whispering: too late. I'm in.",
+   "gap": 0.3
   }
- ]
+ ],
+ "onetake": "all",
+ "hook": [
+  "YOUR OWN *NUMBER*",
+  "IS *CALLING*"
+ ],
+ "tail": 3.2
 }

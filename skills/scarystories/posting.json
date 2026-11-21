@@ -1,0 +1,20 @@
+{
+ "note": "Moonlit Dread shorts go live on Instagram and YouTube together at these IST times (20:30 = India evening, 23:30 = 6 PM UK / 1 PM US East). Both times already have a GitLab 'post' schedule. tools/dread_post.py posts 'order' from 'start_at' on; add \"paused\": \"reason\" to stop.",
+ "times_ist": ["20:30", "23:30"],
+ "start_at": "2026-11-22T15:00Z",
+ "order": [
+  "001-werewolf-next-door",
+  "009-wendigo",
+  "006-own-number-call",
+  "011-dyatlov-pass",
+  "002-vampire-invitation",
+  "007-night-shift-rules",
+  "010-churel",
+  "012-hinterkaifeck",
+  "004-zombie-lift",
+  "005-photo-from-inside",
+  "008-babysitter-rules",
+  "003-witch-bargain",
+  "013-quiet-street"
+ ]
+}

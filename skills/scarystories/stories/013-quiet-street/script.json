@@ -43,5 +43,6 @@
  "hook": [
   "MY *WHOLE* STREET",
   "STOPPED *TALKING*"
- ]
+ ],
+ "onetake": "all"
 }

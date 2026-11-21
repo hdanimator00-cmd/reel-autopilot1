@@ -9,8 +9,8 @@ os.makedirs(fr, exist_ok=True)
 # RANGE=a:b renders only those frames (to split a long film over several processes); NOMUX=1 stops after the frames
 lo, hi = (int(x) for x in os.environ['RANGE'].split(':')) if os.environ.get('RANGE') else (0, frames)
 with sync_playwright() as p:
-    b = p.chromium.launch(executable_path='/opt/pw-browsers/chromium'); pg = b.new_page(viewport={'width': 1920, 'height': 1080} if WIDE else {'width': 1080, 'height': 1920}); errs = []; pg.on('pageerror', lambda e: errs.append(str(e)))
-    sid = os.path.basename(glob.glob(f'{R}/stories/{n}*')[0]); pg.goto(f'file://{R}/engine/reel.html?s={sid}' + ('&wide=1' if WIDE else '')); pg.wait_for_function('!!window.LOADED'); pg.evaluate('(tl)=>window.setTiming(tl)', tl)
+    b = p.chromium.launch(**({'executable_path': '/opt/pw-browsers/chromium'} if os.path.exists('/opt/pw-browsers/chromium') else {})); pg = b.new_page(viewport={'width': 1920, 'height': 1080} if WIDE else {'width': 1080, 'height': 1920}); errs = []; pg.on('pageerror', lambda e: errs.append(str(e)))
+    sid = os.path.basename(glob.glob(f'{R}/stories/{n}*')[0]); pg.goto(__import__('pathlib').Path(f'{R}/engine/reel.html').as_uri() + f'?s={sid}' + ('&wide=1' if WIDE else '')); pg.wait_for_function('!!window.LOADED'); pg.evaluate('(tl)=>window.setTiming(tl)', tl)
     for i in range(lo, min(hi, frames)):
         if os.path.exists(f'{fr}/{i:05d}.jpg') and os.environ.get('RESUME', '1') == '1': continue  # already rendered (shards, or a resumed run)
         pg.evaluate(f'window.render({i / FPS}, {i})'); pg.locator('canvas').screenshot(path=f'{fr}/{i:05d}.jpg', type='jpeg', quality=92)

@@ -53,11 +53,14 @@ CHANNELS = {
         ('tools/toy_post.py', [], {**IG('TOY'), **YT('TOY_')}, {}),
         ('tools/yt_fix_meta.py', ['toy'], YT('TOY_'), {}),
     ]},
+    'dread': {'wf': 'post-dread.yml', 'what': 'Moonlit Dread horror shorts Instagram + YouTube', 'needs': ['IG_DREAD_ACCESS_TOKEN', 'YT_DREAD_REFRESH_TOKEN'], 'steps': [
+        ('tools/dread_post.py', [], {**IG('DREAD'), **YT('DREAD_')}, {}),
+    ]},
 }
 # Weekly Instagram token renewal (the refresh-token jobs), Mondays, UTC. The new token is written back into .env.
 REFRESH = {'IG_ACCESS_TOKEN': '0 3 * * 1', 'IG_GG_ACCESS_TOKEN': '10 3 * * 1', 'IG_TOY_ACCESS_TOKEN': '40 3 * * 1',
            'IG_MYTH_ACCESS_TOKEN': '45 3 * * 1', 'IG_PULSE_ACCESS_TOKEN': '45 3 * * 1', 'IG_ELITE_ACCESS_TOKEN': '45 3 * * 1',
-           'IG_CHALISA_ACCESS_TOKEN': '50 3 * * 1'}
+           'IG_CHALISA_ACCESS_TOKEN': '50 3 * * 1', 'IG_DREAD_ACCESS_TOKEN': '55 3 * * 1'}
 
 
 # ---------------------------------------------------------------- .env

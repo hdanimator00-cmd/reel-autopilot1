@@ -43,5 +43,6 @@
  "hook": [
   "*NOBODY* PRESSES",
   "FLOOR *13*"
- ]
+ ],
+ "onetake": "all"
 }

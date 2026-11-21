@@ -19,14 +19,16 @@ def sh(*a, check=True):
 
 LOGS = {'riddles': ['posted.json'], 'elite': ['dioramareels/instagram_posted.json', 'dioramareels/youtube_posted.json'],
         'thoughtbubble': ['ig_posted.json'], 'myth': ['mythreels/posted.json'], 'chalisa': ['mythreels/chalisa_posted.json'],
-        'pulse': ['pulsereels/posted.json'], 'toy': ['toyreels/posted.json']}
+        'pulse': ['pulsereels/posted.json'], 'toy': ['toyreels/posted.json'],
+        'dread': ['skills/scarystories/posted.json']}
 
 
 # where each channel keeps its IST post times (owner, 20 Nov 2026: 2 posts a day on every channel)
 TIMES = {'riddles': ('config.json', ['instagram', 'post_times_ist']), 'elite': ('dioramareels/schedule.json', ['times_ist']),
          'thoughtbubble': ('povreels/schedule.json', ['times']), 'myth': ('mythreels/schedule.json', ['times_ist']),
          'chalisa': ('mythreels/chalisa_schedule.json', ['times_ist']), 'pulse': ('pulsereels/schedule.json', ['times_ist']),
-         'toy': ('toyreels/posting.json', ['times_ist'])}
+         'toy': ('toyreels/posting.json', ['times_ist']),
+         'dread': ('skills/scarystories/posting.json', ['times_ist'])}
 MAX_PER_DAY = 2
 
 

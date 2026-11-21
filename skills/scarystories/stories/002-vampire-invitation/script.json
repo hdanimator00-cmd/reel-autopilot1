@@ -55,5 +55,6 @@
  "hook": [
   "NEVER SAY *COME IN*",
   "AFTER *DARK*"
- ]
+ ],
+ "onetake": "all"
 }

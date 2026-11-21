@@ -3,38 +3,45 @@
  "lines": [
   {
    "shot": "hook",
-   "cap": "In 1959, nine hikers cut their tent open from the inside and ran into the snow. Most without boots.",
-   "say": "In 1959, nine hikers cut their tent open from the inside and ran into the snow. Most without boots."
+   "cap": "In nineteen fifty-nine, nine hikers cut their tent open from the inside and ran into the snow. Most without boots.",
+   "say": "In nineteen fifty-nine, nine hikers cut their tent open from the inside and ran into the snow. Most without boots.",
+   "gap": 0.5
   },
   {
    "shot": "trip",
    "cap": "They were experienced students, crossing the Ural Mountains in Russia, led by Igor Dyatlov.",
-   "say": "They were experienced students, crossing the Ural Mountains in Russia, led by Igor Dyatlov."
+   "say": "They were experienced students, crossing the Ural Mountains in Russia, led by Igor Dyatlov.",
+   "gap": 0.5
   },
   {
    "shot": "tent",
    "cap": "Rescuers found their tent half buried, slashed open from inside. Their boots were still in it.",
-   "say": "Rescuers found their tent half buried, slashed open from inside. Their boots were still in it."
+   "say": "Rescuers found their tent half buried, slashed open from inside. Their boots were still in it.",
+   "gap": 0.5
   },
   {
    "shot": "bodies",
    "cap": "The bodies were found over months, up to a mile and a half away. At minus twenty-five.",
-   "say": "The bodies were found over months, up to a mile and a half away. At minus twenty-five."
+   "say": "The bodies were found over months, up to a mile and a half away. At minus twenty-five.",
+   "gap": 0.5
   },
   {
    "shot": "injuries",
    "cap": "Some had crushed ribs and fractured skulls, but almost no outside wounds. Investigators blamed an unknown, compelling natural force.",
-   "say": "Some had crushed ribs and fractured skulls, but almost no outside wounds. Investigators blamed an unknown, compelling natural force."
+   "say": "Some had crushed ribs and fractured skulls, but almost no outside wounds. Investigators blamed an unknown, compelling natural force.",
+   "gap": 0.5
   },
   {
    "shot": "twist",
    "cap": "Decades later, scientists suggested a small avalanche. But many still ask: what made nine experienced hikers run into the dark?",
-   "say": "Decades later, scientists suggested a small avalanche. But many still ask: what made nine experienced hikers run into the dark?"
-  },
-  {
-   "shot": "outro",
-   "cap": "Follow for more real mysteries.",
-   "say": "Follow for more real mysteries."
+   "say": "Decades later, scientists suggested a small avalanche. But many still ask: what made nine experienced hikers run into the dark?",
+   "gap": 0.3
   }
- ]
+ ],
+ "onetake": "all",
+ "hook": [
+  "THEY *CUT* THE TENT",
+  "FROM THE *INSIDE*"
+ ],
+ "tail": 3.2
 }

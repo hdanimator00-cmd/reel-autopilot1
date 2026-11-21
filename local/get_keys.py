@@ -2,9 +2,9 @@
 
   python local/get_keys.py youtube TOY      sign in to Google in the browser (pick the Toy channel) and save
                                             YT_TOY_REFRESH_TOKEN. Needs YT_TOY_CLIENT_ID / YT_TOY_CLIENT_SECRET in .env.
-                                            Prefixes: COUCH ELITE MYTH CHALISA PULSE TOY, and "" (Thought Bubble: YT_CLIENT_ID...)
+                                            Prefixes: COUCH ELITE MYTH CHALISA PULSE TOY DREAD, and "" (Thought Bubble: YT_CLIENT_ID...)
   python local/get_keys.py instagram TOY    check IG_TOY_ACCESS_TOKEN and fill in IG_TOY_USER_ID
-                                            (prefixes: "" for IG_ACCESS_TOKEN, ELITE GG MYTH CHALISA PULSE TOY)
+                                            (prefixes: "" for IG_ACCESS_TOKEN, ELITE GG MYTH CHALISA PULSE TOY DREAD)
   python local/get_keys.py status           which keys are filled in (names only, never values)
   python local/get_keys.py gitlab           copy every key in .env to the GitLab project's CI/CD variables
                                             (masked + protected). Needs GITLAB_TOKEN in .env.

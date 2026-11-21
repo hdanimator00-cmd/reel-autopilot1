@@ -1,0 +1,8 @@
+# Moonlit Dread. GitHub Actions is off; only local/run.py reads these cron lines (20:30 and 23:30 IST, in UTC).
+# Posting really runs from GitLab CI (local/ci.py), at the times in skills/scarystories/posting.json.
+name: Post Moonlit Dread
+on:
+  schedule:
+    - cron: '0 15 * * *'
+    - cron: '0 18 * * *'
+jobs: {}

@@ -1,4 +1,15 @@
 {
  "kind": "fiction",
- "label": "Scary story (fiction)"
+ "label": "Scary story (fiction)",
+ "title": "A photo of me, taken from under my bed",
+ "caption": "3 a.m. My phone shows a new photo. It's me, asleep.\nThe angle is wrong. It's from under the bed.",
+ "hashtags": [
+  "underthebed",
+  "3am",
+  "scarystories",
+  "horrorstory",
+  "creepy",
+  "animatedhorror"
+ ],
+ "first_comment": "do you check under your bed?"
 }
