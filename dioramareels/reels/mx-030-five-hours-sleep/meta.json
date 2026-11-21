@@ -1,0 +1,26 @@
+{
+ "title": "Sleep 5 hours and still lift? Bad trade",
+ "caption": "One night without sleep cut muscle building by about 18% in a lab study. In a dieting study, people on 5.5 hours lost the same weight as people on 8.5, but more of it was muscle and much less was fat.\nNot medical advice.",
+ "hashtags": [
+  "#musclyth",
+  "#gym",
+  "#fitness",
+  "#bodyscience",
+  "#health",
+  "#science",
+  "#whatif",
+  "#experiment",
+  "#sleep"
+ ],
+ "first_comment": "how many hours did you sleep last night?",
+ "cover_t": 1.0,
+ "potential": 8,
+ "series": "whatif",
+ "part": 8,
+ "format": "musclyth3d",
+ "kind": "science",
+ "sources": [
+  "Lamon S et al. The effect of acute sleep deprivation on skeletal muscle protein synthesis and the hormonal environment. Physiol Rep 2021;9:e14660",
+  "Nedeltcheva AV et al. Insufficient sleep undermines dietary efforts to reduce adiposity. Ann Intern Med 2010;153:435-441"
+ ]
+}

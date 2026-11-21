@@ -1,0 +1,54 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Sleep 5 hours and still lift? Your muscles work the night shift for nothing.",
+   "say": "Sleep five hours and still lift? Your muscles work the night shift for nothing."
+  },
+  {
+   "shot": "promise",
+   "cap": "The diet study at the end is brutal.",
+   "say": "The diet study at the end is brutal."
+  },
+  {
+   "shot": "grind",
+   "cap": "He trains at 6. Sleeps at 1. Calls it the grind.",
+   "say": "He trains at six. Sleeps at one. Calls it the grind."
+  },
+  {
+   "shot": "synth",
+   "cap": "In one study, a single night without sleep cut muscle building by about 18%.",
+   "say": "In one study, a single night without sleep cut muscle building by about eighteen percent."
+  },
+  {
+   "shot": "cortisol",
+   "cap": "It also pushed up cortisol, the stress hormone that breaks muscle down.",
+   "say": "It also pushed up cortisol, the stress hormone that breaks muscle down."
+  },
+  {
+   "shot": "diet",
+   "cap": "In a dieting study, people sleeping 5.5 hours lost the same weight as people sleeping 8.5.",
+   "say": "In a dieting study, people sleeping five and a half hours lost the same weight as people sleeping eight and a half."
+  },
+  {
+   "shot": "twist",
+   "cap": "But for the short sleepers, more of it was muscle, and much less was fat.",
+   "say": "But for the short sleepers, more of it was muscle, and much less was fat."
+  },
+  {
+   "shot": "tip",
+   "cap": "So the cheapest muscle supplement? A dark room and 7 hours or more.",
+   "say": "So the cheapest muscle supplement? A dark room and seven hours or more."
+  },
+  {
+   "shot": "comment",
+   "cap": "How many hours do you really sleep? Comment below.",
+   "say": "How many hours do you really sleep? Comment below."
+  },
+  {
+   "shot": "loop",
+   "cap": "Because sleep 5 hours, and your muscles work the night shift for nothing.",
+   "say": "Because sleep five hours, and your muscles work the night shift for nothing."
+  }
+ ]
+}
