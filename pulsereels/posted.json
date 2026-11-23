@@ -790,5 +790,18 @@
    "media_id": "18187855165424476",
    "posted_at": "2026-11-22T18:10:27+00:00"
   }
+ },
+ "mx-020-protein-powder": {
+  "slot": "2026-11-23T18:00Z",
+  "youtube": {
+   "id": "PNFc2aP5DVU",
+   "url": "https://youtu.be/PNFc2aP5DVU",
+   "publish_utc": "now",
+   "title": "Protein powder is just milk with a marketing budget #shorts"
+  },
+  "instagram": {
+   "media_id": "18120100258814121",
+   "posted_at": "2026-11-23T18:09:39+00:00"
+  }
  }
 }
