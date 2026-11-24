@@ -62,5 +62,18 @@
    "media_id": "18103327103078387",
    "posted_at": "2026-11-23T15:10:27+00:00"
   }
+ },
+ "007-night-shift-rules": {
+  "slot": "2026-11-24T15:00Z",
+  "youtube": {
+   "id": "yHjHlvlAonY",
+   "url": "https://youtu.be/yHjHlvlAonY",
+   "publish_utc": "now",
+   "title": "Rules for the night shift at the petrol station #shorts"
+  },
+  "instagram": {
+   "media_id": "18649309765048512",
+   "posted_at": "2026-11-24T15:11:07+00:00"
+  }
  }
 }
