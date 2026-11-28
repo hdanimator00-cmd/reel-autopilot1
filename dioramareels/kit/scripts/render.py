@@ -49,6 +49,11 @@ SHOT = '(t)=>{const c=document.getElementById("c"),x=c.getContext("2d",{willRead
 GL = ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist", "--enable-webgl"]
 
 
+GPU = os.environ.get("REEL_GPU") == "1"  # draw on the graphics card and encode with NVENC (this PC)
+if GPU:
+    GL = ["--use-angle=d3d11", "--enable-gpu", "--enable-webgl", "--enable-gpu-rasterization", "--ignore-gpu-blocklist", "--enable-accelerated-2d-canvas", "--disable-gpu-driver-bug-workarounds"]
+
+
 async def launch(p):
     try:
         return await p.chromium.launch(channel="msedge", args=GL)
@@ -123,7 +128,7 @@ async def main():
 
             await asyncio.gather(*[worker(k) for k in range(a.workers)])
             video = os.path.join(work, "v.mp4")
-            ff("-framerate", str(a.fps), "-i", os.path.join(frames, "f%05d.png"), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", video)
+            ff("-framerate", str(a.fps), "-i", os.path.join(frames, "f%05d.png"), *(["-c:v", "h264_nvenc", "-preset", "p6", "-rc", "vbr", "-cq", "21", "-b:v", "0"] if GPU else ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20"]), "-pix_fmt", "yuv420p", video)
             mix = os.path.join(work, "mix.wav")
             if a.voice:
                 ff("-i", a.voice, "-i", fx, "-filter_complex", f"[0:a]aresample=48000,apad=whole_dur={dur},asplit=2[v1][v2];[1:a]aresample=48000,volume=1.6[fx0];[fx0][v1]sidechaincompress=threshold=0.05:ratio=2[fx];[v2][fx]amix=inputs=2:normalize=0:duration=longest,loudnorm=I=-16:TP=-1.5,aresample=48000,atrim=0:{dur}[a]", "-map", "[a]", mix)

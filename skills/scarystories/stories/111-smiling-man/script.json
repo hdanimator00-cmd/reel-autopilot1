@@ -1,0 +1,54 @@
+{
+ "kind": "fiction",
+ "title": "The man dancing at 3 a.m.",
+ "tail": 3.2,
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "He was dancing down an empty street at 3 a.m. Then he saw me.",
+   "say": "He was dancing down an empty street at 3 a.m. Then he saw me.",
+   "gap": 0.4
+  },
+  {
+   "shot": "tall",
+   "cap": "A tall, thin man. Head tipped back to the sky. A smile far too wide.",
+   "say": "A tall, thin man. Head tipped back to the sky. A smile far too wide.",
+   "gap": 0.4
+  },
+  {
+   "shot": "closer",
+   "cap": "He danced closer. Two steps forward, one step back, on the tips of his toes.",
+   "say": "He danced closer. Two steps forward, one step back, on the tips of his toes.",
+   "gap": 0.4
+  },
+  {
+   "shot": "cross",
+   "cap": "I crossed the road. Without looking down, he crossed too.",
+   "say": "I crossed the road. Without looking down, he crossed too.",
+   "gap": 0.4
+  },
+  {
+   "shot": "shout",
+   "cap": "I shouted, what do you want? He stopped. Then he turned and walked away.",
+   "say": "I shouted, what do you want? He stopped. Then he turned and walked away.",
+   "gap": 0.4
+  },
+  {
+   "shot": "run",
+   "cap": "I breathed out. Far down the street, he stopped again. And ran straight at me.",
+   "say": "I breathed out. Far down the street, he stopped again. And ran straight at me.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "I locked my door and checked the window. The street was empty. Then something started dancing in my hallway.",
+   "say": "I locked my door and checked the window. The street was empty. Then something started dancing in my hallway.",
+   "gap": 0.4
+  }
+ ],
+ "hook": [
+  "HE WAS *DANCING*",
+  "AT *3 A.M.*"
+ ],
+ "onetake": "all"
+}

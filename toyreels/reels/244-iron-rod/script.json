@@ -1,0 +1,44 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "An iron rod went straight through his skull. He stood up and talked.",
+   "say": "An iron rod went straight through his skull. He stood up and talked."
+  },
+  {
+   "shot": "job",
+   "cap": "1848. Phineas Gage was blasting rock for a new railway in Vermont.",
+   "say": "Eighteen forty eight. Phineas Gage was blasting rock for a new railway in Vermont."
+  },
+  {
+   "shot": "blast",
+   "cap": "One spark. The powder exploded, and fired a metre long iron rod through his head.",
+   "say": "One spark. The powder exploded, and fired a metre long iron rod through his head."
+  },
+  {
+   "shot": "far",
+   "cap": "It went in under his cheek, out the top, and landed about 25 metres away.",
+   "say": "It went in under his cheek, out the top, and landed about twenty five metres away."
+  },
+  {
+   "shot": "doc",
+   "cap": "Minutes later he was talking. He told the doctor, \"Here is business enough for you.\"",
+   "say": "Minutes later he was talking. He told the doctor, here is business enough for you."
+  },
+  {
+   "shot": "change",
+   "cap": "He lived. But his friends said something was wrong. He was \"no longer Gage.\"",
+   "say": "He lived. But his friends said something was wrong. He was no longer Gage."
+  },
+  {
+   "shot": "twist",
+   "cap": "Today his skull, and the rod, sit side by side in a museum at Harvard.",
+   "say": "Today his skull, and the rod, sit side by side in a museum at Harvard."
+  },
+  {
+   "shot": "cta",
+   "cap": "Send this to your most hard headed friend.",
+   "say": "Send this to your most hard headed friend."
+  }
+ ]
+}

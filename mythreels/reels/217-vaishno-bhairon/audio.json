@@ -6,32 +6,25 @@
  },
  "sfx": [
   {
-   "beat": "b2",
-   "word": "भैरोंनाथ",
-   "prompt": "running footsteps on rocks and wind",
+   "beat": "h1",
+   "word": "सिर",
+   "prompt": "wind and passing seasons",
    "dur": 1.6,
    "gain": -8
   },
   {
-   "beat": "b4",
-   "word": "भैरों",
-   "prompt": "a fierce roar and a sword slash",
+   "beat": "b3",
+   "word": "काट",
+   "prompt": "deep suspense drum hit and rising whoosh",
    "dur": 1.6,
    "gain": -8
   },
   {
    "beat": "end",
-   "word": "माँ",
-   "prompt": "temple bells and jai mata di chant hum",
+   "word": "वरदान",
+   "prompt": "temple bells and conch",
    "dur": 1.6,
    "gain": -8
-  },
-  {
-   "beat": "nx",
-   "word": "अगले",
-   "prompt": "deep suspense drum hit and rising whoosh",
-   "dur": 1.8,
-   "gain": -7
   }
  ]
 }

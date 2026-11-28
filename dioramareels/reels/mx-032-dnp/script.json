@@ -1,0 +1,39 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "This diet pill burns fat by cooking you from the inside.",
+   "say": "This diet pill burns fat by cooking you from the inside."
+  },
+  {
+   "shot": "name",
+   "cap": "It is called DNP, a chemical once used in explosives.",
+   "say": "It is called DNP, a chemical once used in explosives."
+  },
+  {
+   "shot": "cell",
+   "cap": "Your cells turn food into usable energy. DNP breaks that machine.",
+   "say": "Your cells turn food into usable energy. DNP breaks that machine."
+  },
+  {
+   "shot": "heat",
+   "cap": "The energy escapes as heat, and your body cannot switch it off.",
+   "say": "The energy escapes as heat, and your body cannot switch it off."
+  },
+  {
+   "shot": "fever",
+   "cap": "Pouring sweat. Racing heart. A fever that keeps climbing.",
+   "say": "Pouring sweat. Racing heart. A fever that keeps climbing."
+  },
+  {
+   "shot": "antidote",
+   "cap": "The worst part? There is no antidote.",
+   "say": "The worst part? There is no antidote."
+  },
+  {
+   "shot": "send",
+   "cap": "Send this to anyone buying fat burners online.",
+   "say": "Send this to anyone buying fat burners online."
+  }
+ ]
+}

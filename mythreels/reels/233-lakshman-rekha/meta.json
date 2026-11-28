@@ -1,12 +1,12 @@
 {
- "title": "लक्ष्मण रेखा वाल्मीकि रामायण में है ही नहीं! 😱 | ऐसा क्यों हुआ?",
- "caption": "जिस रेखा को हम सब जानते हैं, वो सबसे पुरानी रामायण में नहीं है। फिर आई कहाँ से? 😱\nक्या आप ये जानते थे? 👇",
+ "title": "वाल्मीकि रामायण में लक्ष्मण रेखा है ही नहीं! 😱 | ऐसा क्यों हुआ?",
+ "caption": "जिस रेखा को हम सब जानते हैं, वो वाल्मीकि रामायण में नहीं है। फिर आई कहाँ से? 😱\nक्या आप ये जानते थे? 👇",
  "hashtags": [
-  "ravan",
   "ramayan",
+  "lakshmanrekha",
+  "sita",
   "ram",
-  "hanuman",
-  "ramayana",
+  "valmiki",
   "hindumythology",
   "sanatandharma",
   "animation",
@@ -16,16 +16,16 @@
  "first_comment": "जय सिया राम 🙏 लिखें",
  "cover_t": 1.2,
  "series": "ऐसा क्यों हुआ?",
- "part": 5,
  "potential": 9,
  "libs": [
   "kit/myth.js",
   "kit/katha.js"
  ],
  "sources": [
-  "Valmiki Ramayana, Aranya Kanda 45 (Lakshmana leaves Sita after her harsh words; no line is drawn)",
-  "Ramcharitmanas, Lanka Kand (Mandodari: रामानुज लघु रेख खचाई, सोउ नहिं नाघेहु असि मनुसाई)",
-  "The full line story spread through later retellings and Ramlila"
+  "Valmiki Ramayana, Aranya Kanda sarga 45 (Lakshmana leaves after Sita's harsh words, prays that the forest deities protect her; no line is drawn)",
+  "Valmiki Ramayana, Aranya Kanda sargas 46-47 (Ravana comes as a mendicant; Sita receives him as a guest)",
+  "Ramcharitmanas, Lanka Kand (Mandodari to Ravana: रामानुज लघु रेख खचाई, सोउ नहिं नाघेहु असि मनुसाई)",
+  "The drawn-line story as spread by later retellings and Ramlila"
  ],
  "standalone": true
 }

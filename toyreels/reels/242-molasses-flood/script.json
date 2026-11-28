@@ -1,0 +1,44 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "In 1919 a wave of syrup killed 21 people in Boston.",
+   "say": "In nineteen nineteen, a wave of syrup killed twenty one people in Boston."
+  },
+  {
+   "shot": "tank",
+   "cap": "A giant steel tank was holding over 2 million gallons of molasses.",
+   "say": "A giant steel tank was holding over two million gallons of molasses."
+  },
+  {
+   "shot": "burst",
+   "cap": "Just after lunch on January 15th, it exploded.",
+   "say": "Just after lunch on January fifteenth, it exploded."
+  },
+  {
+   "shot": "wave",
+   "cap": "A wave as tall as a 2 storey house rushed down the street, at 35 miles an hour.",
+   "say": "A wave as tall as a two storey house rushed down the street, at thirty five miles an hour."
+  },
+  {
+   "shot": "stuck",
+   "cap": "People could not swim in it. The more they fought, the deeper they sank.",
+   "say": "People could not swim in it. The more they fought, the deeper they sank."
+  },
+  {
+   "shot": "blame",
+   "cap": "The company blamed bombers. The court blamed the company.",
+   "say": "The company blamed bombers. The court blamed the company."
+  },
+  {
+   "shot": "twist",
+   "cap": "The tank had been leaking for years. So they just painted it brown, to hide the leaks.",
+   "say": "The tank had been leaking for years. So they just painted it brown, to hide the leaks."
+  },
+  {
+   "shot": "cta",
+   "cap": "Send this to someone with a sweet tooth.",
+   "say": "Send this to someone with a sweet tooth."
+  }
+ ]
+}

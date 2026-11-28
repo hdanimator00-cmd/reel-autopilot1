@@ -1,5 +1,5 @@
 {
- "title": "वैष्णो देवी के बाद भैरों के दर्शन क्यों? 🙏 | मंदिरों के रहस्य भाग 3",
+ "title": "वैष्णो देवी के बाद भैरों के दर्शन क्यों? 🔱 | मंदिरों के रहस्य",
  "caption": "माँ के हाथों मुक्ति पाकर भैरोंनाथ को मिला वरदान, उनके दर्शन बिना यात्रा अधूरी। 🔱\nजय माता दी लिखें 👇",
  "hashtags": [
   "vaishnodevi",
@@ -16,14 +16,14 @@
  "first_comment": "जय माता दी 🙏🔱",
  "cover_t": 1.2,
  "series": "मंदिरों के रहस्य",
- "part": 3,
  "potential": 9,
  "libs": [
   "kit/myth.js",
   "kit/katha.js"
  ],
  "sources": [
-  "Shri Mata Vaishno Devi Shrine Board account of the shrine's tradition (Bhairon Nath, the Ardhkuwari cave, the boon)",
-  "Jammu folk and pilgrimage tradition of Bhairon Ghati, told as कहते हैं"
- ]
+  "Vaishno Devi pilgrimage tradition (Bhairon Nath, the Ardhkuwari cave where the Devi stays nine months, the beheading at the Bhawan cave, the head falling at Bhairon Ghati, repentance and the boon), told as कहते हैं",
+  "The distance of the head's fall is the popular figure; retellings and guides give about 1.5 to 3 km"
+ ],
+ "standalone": true
 }

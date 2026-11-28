@@ -1,6 +1,6 @@
 {
- "title": "भगवान ने लिया कुबेर से कर्ज़! 💰 | मंदिरों के रहस्य भाग 2",
- "caption": "तिरुपति बालाजी के विवाह के लिए कुबेर से कर्ज़, और भक्तों का दान उसकी किस्त। 🙏💰\nगोविंदा गोविंदा लिखें 👇",
+ "title": "भगवान विष्णु आज तक उधार चुका रहे हैं! 💰 | तिरुपति बालाजी",
+ "caption": "विवाह के लिए कुबेर से कर्ज़, और भक्तों का चढ़ावा उसकी किस्त। मान्यता तिरुपति की। 🙏💰\nगोविंदा गोविंदा लिखें 👇",
  "hashtags": [
   "tirupati",
   "balaji",
@@ -16,14 +16,14 @@
  "first_comment": "गोविंदा गोविंदा 🙏",
  "cover_t": 1.2,
  "series": "मंदिरों के रहस्य",
- "part": 2,
  "potential": 9,
  "libs": [
   "kit/myth.js",
   "kit/katha.js"
  ],
  "sources": [
-  "Venkatachala Mahatmya (Bhavishyottara Purana tradition): Srinivasa borrows from Kubera for his marriage to Padmavati, with Brahma and Shiva as witnesses",
-  "Tirumala Tirupati Devasthanams temple tradition on offerings repaying the loan"
- ]
+  "Venkatachala Mahatmya (Bhavishyottara Purana tradition): Srinivasa borrows from Kubera for his marriage to Padmavati; Brahma and Shiva as witnesses; interest until the end of Kali Yuga (popular temple tradition)",
+  "Tirumala temple belief that hundi offerings go toward the debt (told as मान्यता)"
+ ],
+ "standalone": true
 }

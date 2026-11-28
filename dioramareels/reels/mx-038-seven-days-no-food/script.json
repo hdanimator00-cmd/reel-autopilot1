@@ -1,0 +1,39 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Day 3 without food, your body starts eating itself.",
+   "say": "Day three without food, your body starts eating itself."
+  },
+  {
+   "shot": "day1",
+   "cap": "Day 1, you run on stored sugar.",
+   "say": "Day one, you run on stored sugar."
+  },
+  {
+   "shot": "day3",
+   "cap": "Soon it runs low. Your brain still wants sugar, so your body breaks down muscle to make it.",
+   "say": "Soon it runs low. Your brain still wants sugar, so your body breaks down muscle to make it."
+  },
+  {
+   "shot": "switch",
+   "cap": "Then the brain starts feeding on fat fuel, to save muscle.",
+   "say": "Then the brain starts feeding on fat fuel, to save muscle."
+  },
+  {
+   "shot": "study",
+   "cap": "In a supervised 7 day fast, volunteers lost nearly 6 kilos, and not all of it was fat.",
+   "say": "In a supervised seven day fast, volunteers lost nearly six kilos, and not all of it was fat."
+  },
+  {
+   "shot": "twist",
+   "cap": "The deadly surprise? Eating again. After starving, a big meal can stop your heart.",
+   "say": "The deadly surprise? Eating again. After starving, a big meal can stop your heart."
+  },
+  {
+   "shot": "send",
+   "cap": "Never try this. Send it to a crash dieter.",
+   "say": "Never try this. Send it to a crash dieter."
+  }
+ ]
+}

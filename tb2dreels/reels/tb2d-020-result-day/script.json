@@ -1,0 +1,181 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Result day. Papa's mood bar is already in the red.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "npc",
+   "who": "dad",
+   "say": "Result. Show me.",
+   "bubble": "RESULT. Show me. 📄",
+   "attack": "THE DEMAND 📄",
+   "meter": 0.9
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "📶 \"The website crashed\"",
+    "😭 Cry first",
+    "📄 Show it quickly"
+   ],
+   "pick": 0,
+   "hold": 1.2,
+   "prompt": "PICK ONE · COMMENT YOURS 👇"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Papa, the website crashed.",
+   "bubble": "Papa, the website crashed. 📶",
+   "set": {
+    "you": {
+     "arms": [
+      "shrug",
+      "shrug"
+     ],
+     "prop": null
+    }
+   }
+  },
+  {
+   "kind": "npc",
+   "who": "dad",
+   "say": "I already checked. Two times.",
+   "bubble": "I already checked. TWO times. 😐",
+   "attack": "FAST WIFI 📶",
+   "mood": "smug",
+   "meter": 1.0
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "DAD REFRESHED FIRST",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "📶 \"The website crashed\"",
+    "😭 Cry first",
+    "📄 Show it quickly"
+   ],
+   "pick": 1,
+   "hold": 1.0
+  },
+  {
+   "kind": "act",
+   "text": "😭 *cries before saying anything*",
+   "hold": 1.0,
+   "set": {
+    "you": {
+     "mood": "sad",
+     "arms": [
+      "face",
+      "face"
+     ],
+     "prop": null
+    }
+   }
+  },
+  {
+   "kind": "npc",
+   "who": "dad",
+   "say": "Good. Now cry with the marks.",
+   "bubble": "Good. Now cry WITH the marks. 📉",
+   "attack": "NO MERCY 📉",
+   "meter": 1.0
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "TEARS: NOT EFFECTIVE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "📶 \"The website crashed\"",
+    "😭 Cry first",
+    "📄 Show it quickly",
+    "📜 Show DAD'S old result"
+   ],
+   "pick": 3,
+   "hold": 1.9,
+   "secret": 3,
+   "prompt": "LAST LIFE ❤️"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Papa, I found your tenth result.",
+   "bubble": "Papa… I found YOUR 10th result. 📜",
+   "mood": "smug",
+   "prop": "book",
+   "arms": [
+    "down",
+    "offer"
+   ],
+   "set": {
+    "dad": {
+     "mood": "shock"
+    }
+   }
+  },
+  {
+   "kind": "npc",
+   "who": "dad",
+   "say": "Where did you get that?",
+   "bubble": "WHERE did you get that? 😰",
+   "mood": "shock",
+   "arms": [
+    "shrug",
+    "shrug"
+   ],
+   "meter": 0.35
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "Forty two percent! With grace marks!",
+   "bubble": "42%! With GRACE MARKS! 😂",
+   "mood": "joy",
+   "meter": 0.0
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "You survived result day!",
+   "badge": "ANCIENT WEAPON: 42% 📜",
+   "emotion": "excited",
+   "hold_after": 0.35,
+   "title": "SURVIVED!"
+  },
+  {
+   "kind": "banner",
+   "text": "DAD HAS A NEW QUEST",
+   "sub": "WHO LEAKED IT? 👀",
+   "who": "host",
+   "say": "Dad has a new quest. Who gave you that file?",
+   "hold_after": 0.15,
+   "y": 720
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO SOMEONE WHO SURVIVED RESULT DAY 👇",
+   "hold": 2.0
+  }
+ ]
+}

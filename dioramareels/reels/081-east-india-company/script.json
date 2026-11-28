@@ -2,43 +2,43 @@
  "lines": [
   {
    "shot": "hook",
-   "cap": "There was once a company with twice as many soldiers as the British Army. And it answered to its shareholders.",
-   "say": "There was once a company with twice as many soldiers as the British Army. And it answered to its shareholders."
+   "cap": "A company had an army twice the size of Britain's, and it ruled India.",
+   "say": "A company had an army twice the size of Britain's, and it ruled India."
   },
   {
    "shot": "start",
-   "cap": "The East India Company. It started in 1600 with a royal charter, to trade spices and silk.",
-   "say": "The East India Company. It started in 1600 with a royal charter, to trade spices and silk."
+   "cap": "The East India Company. It began in 1600, to trade spices and silk.",
+   "say": "The East India Company. It began in sixteen hundred, to trade spices and silk."
   },
   {
    "shot": "army",
-   "cap": "Trade needed protection. So it hired soldiers. By 1803, around two hundred and sixty thousand. Twice the British Army.",
-   "say": "Trade needed protection. So it hired soldiers. By 1803, around two hundred and sixty thousand. Twice the British Army."
+   "cap": "Trade needed guards. By 1803, it had about 260,000 soldiers.",
+   "say": "Trade needed guards. By eighteen oh three, it had about two hundred and sixty thousand soldiers."
   },
   {
    "shot": "plassey",
-   "cap": "In 1757, its army defeated the ruler of Bengal. Partly by bribing his commander to stand aside.",
-   "say": "In 1757, its army defeated the ruler of Bengal. Partly by bribing his commander to stand aside."
+   "cap": "It beat the ruler of Bengal, partly by bribing his own commander to stand aside.",
+   "say": "It beat the ruler of Bengal, partly by bribing his own commander to stand aside."
   },
   {
    "shot": "rule",
-   "cap": "Soon a business, run from an office in London, was ruling millions of people in India. Collecting their taxes.",
-   "say": "Soon a business, run from an office in London, was ruling millions of people in India. Collecting their taxes."
+   "cap": "Soon an office in London was ruling millions of people, and collecting their taxes.",
+   "say": "Soon an office in London was ruling millions of people, and collecting their taxes."
   },
   {
    "shot": "famine",
-   "cap": "In 1770, a terrible famine hit Bengal. Millions died. The company kept collecting taxes.",
-   "say": "In 1770, a terrible famine hit Bengal. Millions died. The company kept collecting taxes."
+   "cap": "Then famine hit Bengal. Millions died. The company kept collecting.",
+   "say": "Then famine hit Bengal. Millions died. The company kept collecting."
   },
   {
    "shot": "end",
-   "cap": "After a huge uprising in 1857, the British government took over. The company was shut down in 1874.",
-   "say": "After a huge uprising in 1857, the British government took over. The company was shut down in 1874."
+   "cap": "Only after a huge uprising in 1857 did the British government take India off it.",
+   "say": "Only after a huge uprising in eighteen fifty seven did the British government take India off it."
   },
   {
    "shot": "gag",
-   "cap": "Imagine your company's annual report. Revenue: up. Countries conquered: also up.",
-   "say": "Imagine your company's annual report. Revenue: up. Countries conquered: also up."
+   "cap": "Imagine that annual report. Profit: up. Countries conquered: also up.",
+   "say": "Imagine that annual report. Profit: up. Countries conquered: also up."
   },
   {
    "shot": "outro",

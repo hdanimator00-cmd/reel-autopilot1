@@ -1,0 +1,54 @@
+{
+ "kind": "fiction",
+ "title": "This hotel has no 13th floor",
+ "tail": 3.2,
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Rule one: this hotel has no 13th floor. If the lift stops there, do not step out.",
+   "say": "Rule one: this hotel has no 13th floor. If the lift stops there, do not step out.",
+   "gap": 0.4
+  },
+  {
+   "shot": "rule2",
+   "cap": "Rule two: if someone in the corridor knows your name, do not answer.",
+   "say": "Rule two: if someone in the corridor knows your name, do not answer.",
+   "gap": 0.4
+  },
+  {
+   "shot": "rule3",
+   "cap": "Rule three: the doors stay open for ten seconds. Count them quietly.",
+   "say": "Rule three: the doors stay open for ten seconds. Count them quietly.",
+   "gap": 0.4
+  },
+  {
+   "shot": "stop",
+   "cap": "At 2 a.m., my lift stopped. The screen said thirteen.",
+   "say": "At 2 a.m., my lift stopped. The screen said thirteen.",
+   "gap": 0.4
+  },
+  {
+   "shot": "boy",
+   "cap": "A bellboy stood there, smiling. He said my name. I counted. Eight. Nine. Ten. The doors shut.",
+   "say": "A bellboy stood there, smiling. He said my name. I counted. Eight. Nine. Ten. The doors shut.",
+   "gap": 0.4
+  },
+  {
+   "shot": "room",
+   "cap": "I ran to my room and locked it. On the pillow was a card. Rule four.",
+   "say": "I ran to my room and locked it. On the pillow was a card. Rule four.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "The lift never took you down. Welcome to the thirteenth floor.",
+   "say": "The lift never took you down. Welcome to the thirteenth floor.",
+   "gap": 0.4
+  }
+ ],
+ "hook": [
+  "THERE IS *NO*",
+  "*13TH* FLOOR"
+ ],
+ "onetake": "all"
+}

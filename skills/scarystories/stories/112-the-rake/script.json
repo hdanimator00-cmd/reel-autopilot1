@@ -1,0 +1,54 @@
+{
+ "kind": "legend",
+ "title": "The Rake at the foot of the bed",
+ "tail": 3.2,
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Four families woke up to the same thing standing at the foot of their bed.",
+   "say": "Four families woke up to the same thing standing at the foot of their bed.",
+   "gap": 0.4
+  },
+  {
+   "shot": "look",
+   "cap": "Pale. Thin. Long claws, and eyes like two empty holes.",
+   "say": "Pale. Thin. Long claws, and eyes like two empty holes.",
+   "gap": 0.4
+  },
+  {
+   "shot": "watch",
+   "cap": "In one house, a woman woke and saw it crouched there, watching her husband sleep.",
+   "say": "In one house, a woman woke and saw it crouched there, watching her husband sleep.",
+   "gap": 0.4
+  },
+  {
+   "shot": "crawl",
+   "cap": "It crawled onto the bed. It stared at her. Then it ran down the hall to her daughter's room.",
+   "say": "It crawled onto the bed. It stared at her. Then it ran down the hall to her daughter's room.",
+   "gap": 0.4
+  },
+  {
+   "shot": "girl",
+   "cap": "The little girl said only one thing that night. He is called the Rake.",
+   "say": "The little girl said only one thing that night. He is called the Rake.",
+   "gap": 0.4
+  },
+  {
+   "shot": "whisper",
+   "cap": "The legend says it always comes back. And when it does, it whispers first.",
+   "say": "The legend says it always comes back. And when it does, it whispers first.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "So if you hear a whisper tonight, don't look at the foot of your bed.",
+   "say": "So if you hear a whisper tonight, don't look at the foot of your bed.",
+   "gap": 0.4
+  }
+ ],
+ "hook": [
+  "*FOUR* FAMILIES",
+  "SAW THE SAME *THING*"
+ ],
+ "onetake": "all"
+}

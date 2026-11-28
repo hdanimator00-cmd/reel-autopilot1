@@ -1,20 +1,9 @@
-// motion: camera moves + living characters (kit/katha.js)
-// narrator: Anuj (Cartesia), 13 Nov 2026
-// cinematic finish: kit/katha.js CINEMA (13 Nov 2026)
+// 213-kuber-naravahan: shock-hook reel (week to 5 Dec 2026), narrator Anuj, ends on its own reveal
 KATHA((h) => {
-  const { V, at, char, CAM, one, two, cardOn } = h;
-
+  const { V, at, char, CAM } = h;
   const INK = '#2a1206';
   const stroke = (ctx, w = 4) => { ctx.strokeStyle = INK; ctx.lineWidth = w; ctx.lineJoin = 'round'; ctx.stroke(); };
   const E = (ctx, x, y, rx, ry, col, rot = 0) => { ctx.beginPath(); ctx.ellipse(x, y, rx, ry, rot, 0, Math.PI * 2); ctx.fillStyle = col; ctx.fill(); stroke(ctx); };
-  const owl = (ctx, x, y, s, t) => { ctx.save(); ctx.translate(x, y + Math.sin(t * 2) * 4); ctx.scale(s, s);
-    E(ctx, 0, 0, 95, 120, '#8a5a2a'); E(ctx, -70, 10, 40, 85, '#6a4220', 0.2); E(ctx, 70, 10, 40, 85, '#6a4220', -0.2); E(ctx, 0, -40, 80, 62, '#e8c890');
-    [-34, 34].forEach((ex) => { E(ctx, ex, -45, 30, 30, '#ffd23f'); E(ctx, ex, -45, 14, 14 * (Math.sin(t * 1.3) > 0.97 ? 0.1 : 1), '#1a0a04'); });
-    ctx.beginPath(); ctx.moveTo(-10, -22); ctx.lineTo(10, -22); ctx.lineTo(0, 2); ctx.closePath(); ctx.fillStyle = '#e8901a'; ctx.fill(); stroke(ctx, 3);
-    [-1, 1].forEach((d) => { ctx.beginPath(); ctx.moveTo(d * 50, -95); ctx.lineTo(d * 78, -140); ctx.lineTo(d * 78, -85); ctx.closePath(); ctx.fillStyle = '#8a5a2a'; ctx.fill(); stroke(ctx, 3); });
-    for (let i = 0; i < 5; i++) { ctx.beginPath(); ctx.arc(-40 + i * 20, 40 + (i % 2) * 12, 9, 0, Math.PI); stroke(ctx, 3); }
-    [-30, 30].forEach((fx) => { ctx.beginPath(); ctx.moveTo(fx - 14, 120); ctx.lineTo(fx, 104); ctx.lineTo(fx + 14, 120); stroke(ctx, 6); });
-    ctx.restore(); };
   const swan = (ctx, x, y, s, t) => { ctx.save(); ctx.translate(x, y + Math.sin(t * 1.6) * 5); ctx.scale(s, s);
     ctx.beginPath(); ctx.moveTo(-150, 0); ctx.quadraticCurveTo(-120, 80, 30, 70); ctx.quadraticCurveTo(140, 60, 150, -20); ctx.quadraticCurveTo(60, 10, -150, 0); ctx.fillStyle = '#fbf8f0'; ctx.fill(); stroke(ctx);
     ctx.beginPath(); ctx.moveTo(-60, 10); ctx.quadraticCurveTo(10, -50, 90, 20); stroke(ctx, 3);
@@ -22,19 +11,6 @@ KATHA((h) => {
     E(ctx, -150, -205, 26, 22, '#fbf8f0'); ctx.beginPath(); ctx.moveTo(-172, -210); ctx.lineTo(-215, -198); ctx.lineTo(-170, -194); ctx.closePath(); ctx.fillStyle = '#f08a20'; ctx.fill(); stroke(ctx, 3);
     E(ctx, -150, -212, 4, 4, '#1a0a04'); ctx.strokeStyle = 'rgba(80,140,200,0.7)'; ctx.lineWidth = 4; for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.ellipse(0, 75 + i * 14, 170 + i * 30 + Math.sin(t * 2 + i) * 8, 10, 0, 0, Math.PI * 2); ctx.stroke(); }
     ctx.restore(); };
-  const horse = (ctx, x, y, s, t, col = '#f4efe2', run = 1) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); const g = Math.sin(t * 9) * 0.5 * run;
-    [[-60, g], [-35, -g], [50, -g], [75, g]].forEach(([lx, a]) => { ctx.save(); ctx.translate(lx, 20); ctx.rotate(a); ctx.fillStyle = col; ctx.fillRect(-9, 0, 18, 90); ctx.strokeStyle = INK; ctx.lineWidth = 3; ctx.strokeRect(-9, 0, 18, 90); ctx.restore(); });
-    E(ctx, 0, 0, 105, 48, col); ctx.beginPath(); ctx.moveTo(70, -20); ctx.lineTo(120, -110); ctx.lineTo(170, -95); ctx.lineTo(175, -70); ctx.lineTo(125, -60); ctx.lineTo(100, 10); ctx.closePath(); ctx.fillStyle = col; ctx.fill(); stroke(ctx);
-    ctx.beginPath(); ctx.moveTo(78, -30); ctx.quadraticCurveTo(95, -100, 120, -112); ctx.lineWidth = 14; ctx.strokeStyle = '#c8402a'; ctx.stroke();
-    ctx.beginPath(); ctx.moveTo(-100, -10); ctx.quadraticCurveTo(-150, 0, -140, 70); ctx.lineWidth = 12; ctx.strokeStyle = '#c8402a'; ctx.stroke(); E(ctx, 148, -92, 4, 4, '#1a0a04');
-    ctx.restore(); };
-  const dog = (ctx, x, y, s, t, col = '#c8a070') => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
-    [-35, -15, 25, 45].forEach((lx) => { ctx.fillStyle = col; ctx.fillRect(lx - 7, 10, 14, 50); ctx.strokeStyle = INK; ctx.lineWidth = 3; ctx.strokeRect(lx - 7, 10, 14, 50); });
-    E(ctx, 0, 0, 62, 30, col); E(ctx, 62, -38, 30, 26, col); E(ctx, 88, -32, 16, 11, col); E(ctx, 100, -34, 5, 5, '#1a0a04'); E(ctx, 50, -55, 10, 22, '#8a5a30', 0.4); E(ctx, 66, -44, 4, 4, '#1a0a04');
-    ctx.save(); ctx.translate(-58, -10); ctx.rotate(-0.8 + Math.sin(t * 8) * 0.4); ctx.fillStyle = col; ctx.fillRect(-4, -36, 9, 36); ctx.restore(); ctx.restore(); };
-  const bear = (ctx, x, y, s, t) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); const b = Math.sin(t * 3) * 6;
-    E(ctx, 0, 0, 120, 150, '#3a2a22'); E(ctx, 0, -190 + b, 80, 70, '#3a2a22'); E(ctx, -60, -245 + b, 22, 22, '#3a2a22'); E(ctx, 60, -245 + b, 22, 22, '#3a2a22'); E(ctx, 0, -165 + b, 38, 28, '#8a6a52'); E(ctx, 0, -180 + b, 12, 9, '#120804');
-    E(ctx, -30, -205 + b, 7, 7, '#ffd23f'); E(ctx, 30, -205 + b, 7, 7, '#ffd23f'); E(ctx, -120, -40, 34, 90, '#3a2a22', 0.4); E(ctx, 120, -40, 34, 90, '#3a2a22', -0.4); ctx.restore(); };
   const palki = (ctx, x, y, s) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.fillStyle = '#7a3a14'; ctx.fillRect(-240, -10, 480, 16); ctx.fillStyle = '#c8402a'; ctx.fillRect(-110, -150, 220, 140); ctx.strokeStyle = '#e2a83a'; ctx.lineWidth = 6; ctx.strokeRect(-110, -150, 220, 140);
     ctx.beginPath(); ctx.moveTo(-130, -150); ctx.quadraticCurveTo(0, -230, 130, -150); ctx.closePath(); ctx.fillStyle = '#e2a83a'; ctx.fill(); stroke(ctx); ctx.restore(); };
   const temple = (ctx, x, y, s, col = '#e8d8b8') => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
@@ -46,18 +22,31 @@ KATHA((h) => {
   const linga = (ctx, x, y, s, col = '#3a3a44', glow = 0) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); if (glow) { ctx.shadowColor = '#ffd23f'; ctx.shadowBlur = 40 * glow; }
     ctx.beginPath(); ctx.ellipse(0, 0, 120, 26, 0, 0, Math.PI * 2); ctx.fillStyle = '#5a5a64'; ctx.fill(); stroke(ctx); ctx.beginPath(); ctx.moveTo(-55, 0); ctx.lineTo(-55, -120); ctx.quadraticCurveTo(0, -190, 55, -120); ctx.lineTo(55, 0); ctx.closePath(); ctx.fillStyle = col; ctx.fill(); stroke(ctx);
     ctx.strokeStyle = '#f4f0e8'; ctx.lineWidth = 6; for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.moveTo(-40, -80 - i * 14); ctx.lineTo(40, -80 - i * 14); ctx.stroke(); } ctx.restore(); };
-  const gem = (ctx, x, y, s, t) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.shadowColor = '#ffd23f'; ctx.shadowBlur = 30 + Math.sin(t * 4) * 15; ctx.beginPath(); ctx.moveTo(0, -40); ctx.lineTo(34, -10); ctx.lineTo(0, 44); ctx.lineTo(-34, -10); ctx.closePath(); ctx.fillStyle = '#ff4a5a'; ctx.fill(); stroke(ctx, 3); ctx.restore(); };
-  const brick = (ctx, x, y, s) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.fillStyle = '#b8542a'; ctx.fillRect(-90, -30, 180, 40); ctx.strokeStyle = INK; ctx.lineWidth = 4; ctx.strokeRect(-90, -30, 180, 40); ctx.restore(); };
   const cave = (ctx, k = 1) => { ctx.save(); ctx.fillStyle = `rgba(10,4,2,${0.55 * k})`; ctx.fillRect(0, 0, 720, 1280); const g = ctx.createRadialGradient(360, 900, 60, 360, 900, 520); g.addColorStop(0, 'rgba(255,190,110,0.35)'); g.addColorStop(1, 'rgba(255,190,110,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, 720, 1280); ctx.restore(); };
   const glowAt = (ctx, x, y, r, col = 'rgba(255,214,120,0.55)') => { const g = ctx.createRadialGradient(x, y, 10, x, y, r); g.addColorStop(0, col); g.addColorStop(1, 'rgba(255,214,120,0)'); ctx.fillStyle = g; ctx.fillRect(x - r, y - r, r * 2, r * 2); };
+  const F = (a, b) => Object.assign({}, a, b);
+  const CW = [[360, 700, 1.0], [360, 692, 1.07]], UP = [[360, 810, 1.0], [360, 800, 1.05]];
+  const calm = { eyes: 'calm', mouth: 'calm' }, sad = { eyes: 'sad', mouth: 'frown' }, happy = { eyes: 'happy', mouth: 'smile' }, wide = { eyes: 'wide', mouth: 'o' }, angry = { eyes: 'angry', mouth: 'shout' };
+  const clamp = (v) => Math.max(0, Math.min(1, v));
+  const flash = (ctx, a) => { if (a > 0) { ctx.fillStyle = `rgba(255,236,190,${a})`; ctx.fillRect(-200, -200, 1120, 1680); } };
+  const coin = (ctx, x, y, r) => { E(ctx, x, y, r, r * 0.55, '#ffd23f'); E(ctx, x, y, r * 0.55, r * 0.3, '#e8a81c'); };
+  const coins = (ctx, x, y, n, w = 70) => { let k = 0; for (let row = 0; k < n; row++) { const m = Math.max(2, 7 - row); for (let i = 0; i < m && k < n; i++, k++) coin(ctx, x + (i - (m - 1) / 2) * w * 0.82, y - row * 30, w * 0.5); } };
+  const coinRain = (ctx, x, t, n = 14, spread = 420, y0 = 500, y1 = 1120) => { for (let i = 0; i < n; i++) { const u = (t * 0.55 + i * 0.137) % 1; coin(ctx, x + ((i * 97) % spread) - spread / 2, y0 + (y1 - y0) * u, 22); } };
+  const label = (ctx, txt, x, y, size = 38) => { ctx.save(); ctx.font = `700 ${size}px "Noto Sans Devanagari", sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; const w = ctx.measureText(txt).width / 2 + 18; ctx.fillStyle = 'rgba(50,10,6,0.92)'; ctx.strokeStyle = '#f4c03e'; ctx.lineWidth = 4; ctx.beginPath(); ctx.roundRect(x - w, y - size * 0.8, w * 2, size * 1.6, 14); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#fff0a8'; ctx.fillText(txt, x, y + 3); ctx.restore(); };
+  const card = (beat, word, txt, y = 330, size = 64, n = 1) => (ctx, W, H_, t) => { const a = V(beat, word, n); MYTH.card(ctx, W, H_, t, a, txt, { y, size }); };
+  const cards = (...list) => (ctx, W, H_, t) => list.forEach((f) => f(ctx, W, H_, t));
+  const ride = (ctx, x, y, s, t, mood) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.translate(-x, -y); char(ctx, 'villager', x, y, 0.72, t, { arms: 'carry', face: calm, still: true }); char(ctx, 'kubera', x, y - 330, 0.52, t, { pose: 'sit', arms: 'bless', halo: true, still: true, face: mood === 'happy' ? happy : calm }); ctx.restore(); };
+  const garuda = (ctx, x, y, s, t) => { ctx.save(); ctx.translate(x, y + Math.sin(t * 2) * 10); ctx.scale(s, s); const f = Math.sin(t * 5) * 0.2; [-1, 1].forEach((d) => { ctx.save(); ctx.scale(d, 1); ctx.rotate(-f); ctx.beginPath(); ctx.moveTo(20, -20); ctx.quadraticCurveTo(110, -150, 210, -110); ctx.lineTo(180, -75); ctx.lineTo(195, -45); ctx.lineTo(150, -30); ctx.lineTo(155, 0); ctx.quadraticCurveTo(90, 30, 25, 30); ctx.closePath(); ctx.fillStyle = '#c8501a'; ctx.fill(); stroke(ctx); ctx.restore(); }); E(ctx, 0, 20, 45, 80, '#e8901a'); E(ctx, 0, -70, 40, 38, '#fbf4e0'); ctx.beginPath(); ctx.moveTo(-12, -62); ctx.lineTo(12, -62); ctx.lineTo(0, -28); ctx.closePath(); ctx.fillStyle = '#ffd23f'; ctx.fill(); stroke(ctx, 3); [-14, 14].forEach((e) => E(ctx, e, -80, 6, 6, '#1a0a04')); ctx.restore(); };
+  const book = (ctx, x, y, s) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); glowAt(ctx, 0, 0, 260); for (let i = 3; i >= 0; i--) { ctx.fillStyle = '#e8d098'; ctx.beginPath(); ctx.roundRect(-210, -60 + i * 22, 420, 120, 10); ctx.fill(); stroke(ctx, 4); } ctx.fillStyle = '#4a1a08'; ctx.font = '64px "Yatra One", "Noto Sans Devanagari", sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('अमरकोश', 0, 4); ctx.restore(); };
+  const sack = (ctx, x, y, s) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.beginPath(); ctx.moveTo(-30, -80); ctx.bezierCurveTo(-170, -30, -150, 90, 0, 90); ctx.bezierCurveTo(150, 90, 170, -30, 30, -80); ctx.closePath(); ctx.fillStyle = '#b8843a'; ctx.fill(); stroke(ctx, 6); E(ctx, 0, -88, 44, 18, '#8a5a22'); coin(ctx, 0, 15, 48); ctx.restore(); };
 
   return {
-    h1: { set: 'palace', cam: CAM.mid, draw: (ctx, t) => { char(ctx, 'villager', 360, 1170, 0.8, t, { arms: 'up', face: { eyes: 'sad', mouth: 'frown' } }); char(ctx, 'kubera', 360, 830, 0.5, t, { arms: 'bless', face: { eyes: 'happy', mouth: 'smile' }, halo: true }); } },
-    b1: { set: 'heaven', cam: CAM.wide, draw: (ctx, t) => { MYTH.elephant(ctx, 150, 1140, 0.5, t); MYTH.bull(ctx, 570, 1150, 0.5, t, true); owl(ctx, 360, 700, 0.5, t); }, over: (ctx, W, H_, t) => { cardOn('b1', 9, 'नरवाहन', { y: 300, size: 90 })(ctx, W, H_, t); } },
-    b2: { set: 'palace', cam: CAM.wide, draw: (ctx, t) => { char(ctx, 'villager', 180, 1170, 0.7, t, { arms: 'up', face: { eyes: 'calm', mouth: 'calm' } }); char(ctx, 'villager', 540, 1170, 0.7, t, { arms: 'up', face: { eyes: 'calm', mouth: 'calm' }, flip: true }); palki(ctx, 360, 900, 1.0); char(ctx, 'kubera', 360, 880, 0.42, t, { arms: 'bless', face: { eyes: 'happy', mouth: 'smile' }, halo: true }); } },
-    b3: { set: 'palace', cam: CAM.push, draw: (ctx, t) => { for (let i = 0; i < 9; i++) { ctx.save(); ctx.fillStyle = '#ffd23f'; ctx.beginPath(); ctx.ellipse(160 + (i % 5) * 100, 1150 - Math.floor(i / 5) * 30, 34, 12, 0, 0, Math.PI * 2); ctx.fill(); ctx.strokeStyle = '#8a5a10'; ctx.lineWidth = 3; ctx.stroke(); ctx.restore(); } char(ctx, 'kubera', 360, 1100, 0.85, t, { arms: 'bless', face: { eyes: 'happy', mouth: 'smile' }, halo: true }); } },
-    b4: { set: 'village', cam: CAM.mid, draw: (ctx, t) => { char(ctx, 'villager', 360, 1170, 0.85, t, { arms: 'carry', face: { eyes: 'sad', mouth: 'frown' } }); } },
-    b5: { set: 'village', cam: CAM.close(480), draw: (ctx, t) => { char(ctx, 'villager', 480, 1170, 0.9, t, { arms: 'carry', face: { eyes: 'sad', mouth: 'frown' } }); } },
-    end: { set: 'palace', cam: CAM.mid, draw: (ctx, t) => { char(ctx, 'kubera', 360, 1170, 0.85, t, { arms: 'bless', face: { eyes: 'calm', mouth: 'calm' }, halo: true }); } },
+    h1: { set: 'palace', cam: CW, draw: (ctx, t) => { glowAt(ctx, 360, 800, 300); ride(ctx, 360, 1190, 0.92, t, happy); coinRain(ctx, 360, t, 8, 620, 600, 1150); } },
+    b1: { set: 'heaven', cam: CW, draw: (ctx, t) => { if (t < V('b1', 'पर')) { MYTH.bull(ctx, 220, 850, 0.7, t); garuda(ctx, 500, 640, 0.9, t); label(ctx, 'नंदी', 220, 895); label(ctx, 'गरुड़', 500, 800); } else { glowAt(ctx, 360, 740, 280); ride(ctx, 360, 1110, 0.9, t, 'happy'); } }, over: card('b1', 'नरवाहन', 'नरवाहन', 250, 78) },
+    b2: { set: 'palace', setOpt: { time: 'night' }, cam: CW, draw: (ctx, t) => { if (t < V('b2', 'पुरानी')) { book(ctx, 360, 700, 1.15); } else if (t < V('b2', 'पालकी')) { ctx.save(); ctx.filter = 'grayscale(1) sepia(0.55)'; ride(ctx, 360, 1190, 0.92, t, calm); ctx.restore(); ctx.fillStyle = '#6a5a4a'; ctx.fillRect(150, 1190, 420, 60); } else { char(ctx, 'villager', 150, 1170, 0.62, t, { arms: 'carry', face: calm }); char(ctx, 'villager', 570, 1170, 0.62, t, { flip: true, arms: 'carry', face: calm }); palki(ctx, 360, 900, 1.0); char(ctx, 'kubera', 360, 890, 0.4, t, { arms: 'bless', halo: true, face: happy }); } }, over: card('b2', 'अमरकोश', 'अमरकोश: नरवाहन', 330, 62) },
+    b3: { set: 'sky', setOpt: { time: 'dusk' }, cam: CW, draw: (ctx, t) => { if (t < V('b3', 'पर')) { MYTH.aura(ctx, 360, 850, 260, t); char(ctx, 'deva', 360, 1150, 0.78, t, { as: 'nara', halo: true, arms: 'carry', face: calm }); } else { char(ctx, 'villager', 360, 1150, 0.8, t, { arms: 'carry', face: calm }); } }, over: cards(card('b3', 'दिव्य', 'दिव्य प्राणी?', 260, 60), card('b3', 'इंसान', 'या इंसान?', 370, 54)) },
+    b4: { set: 'village', cam: CW, draw: (ctx, t) => { char(ctx, 'villager', 360, 1160, 0.82, t, { arms: 'carry', face: sad }); sack(ctx, 360, 545 + Math.sin(t * 5) * 6, 0.75); }, over: card('b4', 'सोना', 'सोना खुद नहीं चलता', 330, 58) },
+    b5: { set: 'village', setOpt: { time: 'night' }, cam: CW, draw: (ctx, t) => { char(ctx, 'villager', 230, 1160, 0.76, t, { arms: 'rest', face: { eyes: 'wide', mouth: 'frown' } }); sack(ctx, 500, 840, 1.05); coins(ctx, 500, 960, 12, 56); MYTH.flame(ctx, 90, 1160, 0.8, t); } },
+    end: { set: 'palace', cam: CW, draw: (ctx, t) => { if (t < V('end', 'सोचिए')) { glowAt(ctx, 360, 720, 300); ride(ctx, 360, 1090, 0.9, t, 'happy'); } else { char(ctx, 'villager', 360, 1160, 0.82, t, { arms: 'carry', face: calm }); sack(ctx, 360, 545, 0.75); } }, over: card('end', 'सोचिए', 'कौन किसे ढो रहा है?', 330, 56) }
   };
-}, {"series": "देवताओं के वाहन क्यों?", "part": 6, "hook": "धन के देवता\nइंसान पर सवार!", "nextAt": "nx", "gold": ["कुबेर", "नरवाहन", "यक्ष", "धन"], "next": "दत्तात्रेय के साथ\nचार कुत्ते क्यों?"});
+}, {"series": "देवताओं के वाहन क्यों?", "hook": "कुबेर की सवारी\nकोई जानवर नहीं,\nएक इंसान!", "gold": ["कुबेर", "नरवाहन", "इंसान", "धन"], "gentle": true});

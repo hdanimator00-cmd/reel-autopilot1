@@ -1,0 +1,44 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "She survived the Titanic sinking.",
+   "say": "She survived the Titanic sinking."
+  },
+  {
+   "shot": "again",
+   "cap": "Four years later, she was on its sister ship when that sank too.",
+   "say": "Four years later, she was on its sister ship when that sank too."
+  },
+  {
+   "shot": "baby",
+   "cap": "Her name was Violet Jessop. On the Titanic, someone handed her a baby in a lifeboat, and they both made it.",
+   "say": "Her name was Violet Jessop. On the Titanic, someone handed her a baby in a lifeboat, and they both made it."
+  },
+  {
+   "shot": "brit",
+   "cap": "4 years on, she was a nurse on the Britannic. It hit a mine.",
+   "say": "Four years on, she was a nurse on the Britannic. It hit a mine."
+  },
+  {
+   "shot": "head",
+   "cap": "The propellers pulled her lifeboat in. She jumped, cracked her head, and still survived.",
+   "say": "The propellers pulled her lifeboat in. She jumped, cracked her head, and still survived."
+  },
+  {
+   "shot": "olympic",
+   "cap": "And there is a third one. Before the Titanic, she was on the Olympic when it crashed into a warship.",
+   "say": "And there is a third one. Before the Titanic, she was on the Olympic when it crashed into a warship."
+  },
+  {
+   "shot": "twist",
+   "cap": "And then? She went back to work at sea, for decades.",
+   "say": "And then? She went back to work at sea, for decades."
+  },
+  {
+   "shot": "cta",
+   "cap": "Send this to the friend you would never get on a boat with.",
+   "say": "Send this to the friend you would never get on a boat with."
+  }
+ ]
+}

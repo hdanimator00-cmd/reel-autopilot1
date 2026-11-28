@@ -1,0 +1,39 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Gym bros are taking an asthma drug made for horses.",
+   "say": "Gym bros are taking an asthma drug made for horses."
+  },
+  {
+   "shot": "name",
+   "cap": "It's called clenbuterol. Vets use it to help horses breathe.",
+   "say": "It's called clenbuterol. Vets use it to help horses breathe."
+  },
+  {
+   "shot": "why",
+   "cap": "People take it to get shredded, because it revs the body up.",
+   "say": "People take it to get shredded, because it revs the body up."
+  },
+  {
+   "shot": "heart",
+   "cap": "But your heart gets the same message. Pounding. Shaking hands. Cramps. No sleep.",
+   "say": "But your heart gets the same message. Pounding. Shaking hands. Cramps. No sleep."
+  },
+  {
+   "shot": "long",
+   "cap": "And it does not wear off quickly. It can stay in you for days, piling up with every dose.",
+   "say": "And it does not wear off quickly. It can stay in you for days, piling up with every dose."
+  },
+  {
+   "shot": "attack",
+   "cap": "Doctors even reported a heart attack in a 17 year old bodybuilder who used it.",
+   "say": "Doctors even reported a heart attack in a seventeen year old bodybuilder who used it."
+  },
+  {
+   "shot": "send",
+   "cap": "Send this to the friend who is cutting a bit too hard.",
+   "say": "Send this to the friend who is cutting a bit too hard."
+  }
+ ]
+}

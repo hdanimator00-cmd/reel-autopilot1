@@ -6,32 +6,25 @@
  },
  "sfx": [
   {
-   "beat": "b2",
-   "word": "पुरानी",
-   "prompt": "footsteps and a creaking palanquin",
+   "beat": "h1",
+   "word": "इंसान",
+   "prompt": "deep suspense drum hit and rising whoosh",
    "dur": 1.6,
    "gain": -8
   },
   {
-   "beat": "b3",
-   "word": "कुबेर",
-   "prompt": "gold coins jingling",
+   "beat": "b1",
+   "word": "नरवाहन",
+   "prompt": "temple bells and conch",
    "dur": 1.6,
    "gain": -8
   },
   {
    "beat": "end",
-   "word": "कुबेर",
-   "prompt": "a soft temple bell",
+   "word": "सोचिए",
+   "prompt": "deep suspense drum hit and rising whoosh",
    "dur": 1.6,
    "gain": -8
-  },
-  {
-   "beat": "nx",
-   "word": "अगले",
-   "prompt": "deep suspense drum hit and rising whoosh",
-   "dur": 1.8,
-   "gain": -7
   }
  ]
 }

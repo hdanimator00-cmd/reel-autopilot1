@@ -6,32 +6,32 @@
  },
  "sfx": [
   {
-   "beat": "b2",
-   "word": "वो",
-   "prompt": "howling mountain wind and distant bells",
+   "beat": "h1",
+   "word": "बैल",
+   "prompt": "deep suspense drum hit and rising whoosh",
    "dur": 1.6,
    "gain": -8
   },
   {
    "beat": "b4",
-   "word": "भीम",
-   "prompt": "a herd of cattle and a heavy stomp",
+   "word": "धरती",
+   "prompt": "deep suspense drum hit and rising whoosh",
    "dur": 1.6,
    "gain": -8
   },
   {
    "beat": "b5",
-   "word": "भीम",
-   "prompt": "earth rumbling and cracking",
+   "word": "पंच",
+   "prompt": "temple bells and conch",
    "dur": 1.6,
    "gain": -8
   },
   {
-   "beat": "nx",
-   "word": "अगले",
-   "prompt": "deep suspense drum hit and rising whoosh",
-   "dur": 1.8,
-   "gain": -7
+   "beat": "end",
+   "word": "और",
+   "prompt": "wind and passing seasons",
+   "dur": 1.6,
+   "gain": -8
   }
  ]
 }

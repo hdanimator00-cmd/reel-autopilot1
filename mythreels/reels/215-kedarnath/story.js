@@ -1,20 +1,9 @@
-// motion: camera moves + living characters (kit/katha.js)
-// narrator: Anuj (Cartesia), 13 Nov 2026
-// cinematic finish: kit/katha.js CINEMA (13 Nov 2026)
+// 215-kedarnath: shock-hook reel (week to 5 Dec 2026), narrator Anuj, ends on its own reveal
 KATHA((h) => {
-  const { V, at, char, CAM, one, two, cardOn } = h;
-
+  const { V, at, char, CAM } = h;
   const INK = '#2a1206';
   const stroke = (ctx, w = 4) => { ctx.strokeStyle = INK; ctx.lineWidth = w; ctx.lineJoin = 'round'; ctx.stroke(); };
   const E = (ctx, x, y, rx, ry, col, rot = 0) => { ctx.beginPath(); ctx.ellipse(x, y, rx, ry, rot, 0, Math.PI * 2); ctx.fillStyle = col; ctx.fill(); stroke(ctx); };
-  const owl = (ctx, x, y, s, t) => { ctx.save(); ctx.translate(x, y + Math.sin(t * 2) * 4); ctx.scale(s, s);
-    E(ctx, 0, 0, 95, 120, '#8a5a2a'); E(ctx, -70, 10, 40, 85, '#6a4220', 0.2); E(ctx, 70, 10, 40, 85, '#6a4220', -0.2); E(ctx, 0, -40, 80, 62, '#e8c890');
-    [-34, 34].forEach((ex) => { E(ctx, ex, -45, 30, 30, '#ffd23f'); E(ctx, ex, -45, 14, 14 * (Math.sin(t * 1.3) > 0.97 ? 0.1 : 1), '#1a0a04'); });
-    ctx.beginPath(); ctx.moveTo(-10, -22); ctx.lineTo(10, -22); ctx.lineTo(0, 2); ctx.closePath(); ctx.fillStyle = '#e8901a'; ctx.fill(); stroke(ctx, 3);
-    [-1, 1].forEach((d) => { ctx.beginPath(); ctx.moveTo(d * 50, -95); ctx.lineTo(d * 78, -140); ctx.lineTo(d * 78, -85); ctx.closePath(); ctx.fillStyle = '#8a5a2a'; ctx.fill(); stroke(ctx, 3); });
-    for (let i = 0; i < 5; i++) { ctx.beginPath(); ctx.arc(-40 + i * 20, 40 + (i % 2) * 12, 9, 0, Math.PI); stroke(ctx, 3); }
-    [-30, 30].forEach((fx) => { ctx.beginPath(); ctx.moveTo(fx - 14, 120); ctx.lineTo(fx, 104); ctx.lineTo(fx + 14, 120); stroke(ctx, 6); });
-    ctx.restore(); };
   const swan = (ctx, x, y, s, t) => { ctx.save(); ctx.translate(x, y + Math.sin(t * 1.6) * 5); ctx.scale(s, s);
     ctx.beginPath(); ctx.moveTo(-150, 0); ctx.quadraticCurveTo(-120, 80, 30, 70); ctx.quadraticCurveTo(140, 60, 150, -20); ctx.quadraticCurveTo(60, 10, -150, 0); ctx.fillStyle = '#fbf8f0'; ctx.fill(); stroke(ctx);
     ctx.beginPath(); ctx.moveTo(-60, 10); ctx.quadraticCurveTo(10, -50, 90, 20); stroke(ctx, 3);
@@ -22,19 +11,6 @@ KATHA((h) => {
     E(ctx, -150, -205, 26, 22, '#fbf8f0'); ctx.beginPath(); ctx.moveTo(-172, -210); ctx.lineTo(-215, -198); ctx.lineTo(-170, -194); ctx.closePath(); ctx.fillStyle = '#f08a20'; ctx.fill(); stroke(ctx, 3);
     E(ctx, -150, -212, 4, 4, '#1a0a04'); ctx.strokeStyle = 'rgba(80,140,200,0.7)'; ctx.lineWidth = 4; for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.ellipse(0, 75 + i * 14, 170 + i * 30 + Math.sin(t * 2 + i) * 8, 10, 0, 0, Math.PI * 2); ctx.stroke(); }
     ctx.restore(); };
-  const horse = (ctx, x, y, s, t, col = '#f4efe2', run = 1) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); const g = Math.sin(t * 9) * 0.5 * run;
-    [[-60, g], [-35, -g], [50, -g], [75, g]].forEach(([lx, a]) => { ctx.save(); ctx.translate(lx, 20); ctx.rotate(a); ctx.fillStyle = col; ctx.fillRect(-9, 0, 18, 90); ctx.strokeStyle = INK; ctx.lineWidth = 3; ctx.strokeRect(-9, 0, 18, 90); ctx.restore(); });
-    E(ctx, 0, 0, 105, 48, col); ctx.beginPath(); ctx.moveTo(70, -20); ctx.lineTo(120, -110); ctx.lineTo(170, -95); ctx.lineTo(175, -70); ctx.lineTo(125, -60); ctx.lineTo(100, 10); ctx.closePath(); ctx.fillStyle = col; ctx.fill(); stroke(ctx);
-    ctx.beginPath(); ctx.moveTo(78, -30); ctx.quadraticCurveTo(95, -100, 120, -112); ctx.lineWidth = 14; ctx.strokeStyle = '#c8402a'; ctx.stroke();
-    ctx.beginPath(); ctx.moveTo(-100, -10); ctx.quadraticCurveTo(-150, 0, -140, 70); ctx.lineWidth = 12; ctx.strokeStyle = '#c8402a'; ctx.stroke(); E(ctx, 148, -92, 4, 4, '#1a0a04');
-    ctx.restore(); };
-  const dog = (ctx, x, y, s, t, col = '#c8a070') => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
-    [-35, -15, 25, 45].forEach((lx) => { ctx.fillStyle = col; ctx.fillRect(lx - 7, 10, 14, 50); ctx.strokeStyle = INK; ctx.lineWidth = 3; ctx.strokeRect(lx - 7, 10, 14, 50); });
-    E(ctx, 0, 0, 62, 30, col); E(ctx, 62, -38, 30, 26, col); E(ctx, 88, -32, 16, 11, col); E(ctx, 100, -34, 5, 5, '#1a0a04'); E(ctx, 50, -55, 10, 22, '#8a5a30', 0.4); E(ctx, 66, -44, 4, 4, '#1a0a04');
-    ctx.save(); ctx.translate(-58, -10); ctx.rotate(-0.8 + Math.sin(t * 8) * 0.4); ctx.fillStyle = col; ctx.fillRect(-4, -36, 9, 36); ctx.restore(); ctx.restore(); };
-  const bear = (ctx, x, y, s, t) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); const b = Math.sin(t * 3) * 6;
-    E(ctx, 0, 0, 120, 150, '#3a2a22'); E(ctx, 0, -190 + b, 80, 70, '#3a2a22'); E(ctx, -60, -245 + b, 22, 22, '#3a2a22'); E(ctx, 60, -245 + b, 22, 22, '#3a2a22'); E(ctx, 0, -165 + b, 38, 28, '#8a6a52'); E(ctx, 0, -180 + b, 12, 9, '#120804');
-    E(ctx, -30, -205 + b, 7, 7, '#ffd23f'); E(ctx, 30, -205 + b, 7, 7, '#ffd23f'); E(ctx, -120, -40, 34, 90, '#3a2a22', 0.4); E(ctx, 120, -40, 34, 90, '#3a2a22', -0.4); ctx.restore(); };
   const palki = (ctx, x, y, s) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.fillStyle = '#7a3a14'; ctx.fillRect(-240, -10, 480, 16); ctx.fillStyle = '#c8402a'; ctx.fillRect(-110, -150, 220, 140); ctx.strokeStyle = '#e2a83a'; ctx.lineWidth = 6; ctx.strokeRect(-110, -150, 220, 140);
     ctx.beginPath(); ctx.moveTo(-130, -150); ctx.quadraticCurveTo(0, -230, 130, -150); ctx.closePath(); ctx.fillStyle = '#e2a83a'; ctx.fill(); stroke(ctx); ctx.restore(); };
   const temple = (ctx, x, y, s, col = '#e8d8b8') => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
@@ -46,18 +22,31 @@ KATHA((h) => {
   const linga = (ctx, x, y, s, col = '#3a3a44', glow = 0) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); if (glow) { ctx.shadowColor = '#ffd23f'; ctx.shadowBlur = 40 * glow; }
     ctx.beginPath(); ctx.ellipse(0, 0, 120, 26, 0, 0, Math.PI * 2); ctx.fillStyle = '#5a5a64'; ctx.fill(); stroke(ctx); ctx.beginPath(); ctx.moveTo(-55, 0); ctx.lineTo(-55, -120); ctx.quadraticCurveTo(0, -190, 55, -120); ctx.lineTo(55, 0); ctx.closePath(); ctx.fillStyle = col; ctx.fill(); stroke(ctx);
     ctx.strokeStyle = '#f4f0e8'; ctx.lineWidth = 6; for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.moveTo(-40, -80 - i * 14); ctx.lineTo(40, -80 - i * 14); ctx.stroke(); } ctx.restore(); };
-  const gem = (ctx, x, y, s, t) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.shadowColor = '#ffd23f'; ctx.shadowBlur = 30 + Math.sin(t * 4) * 15; ctx.beginPath(); ctx.moveTo(0, -40); ctx.lineTo(34, -10); ctx.lineTo(0, 44); ctx.lineTo(-34, -10); ctx.closePath(); ctx.fillStyle = '#ff4a5a'; ctx.fill(); stroke(ctx, 3); ctx.restore(); };
-  const brick = (ctx, x, y, s) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.fillStyle = '#b8542a'; ctx.fillRect(-90, -30, 180, 40); ctx.strokeStyle = INK; ctx.lineWidth = 4; ctx.strokeRect(-90, -30, 180, 40); ctx.restore(); };
   const cave = (ctx, k = 1) => { ctx.save(); ctx.fillStyle = `rgba(10,4,2,${0.55 * k})`; ctx.fillRect(0, 0, 720, 1280); const g = ctx.createRadialGradient(360, 900, 60, 360, 900, 520); g.addColorStop(0, 'rgba(255,190,110,0.35)'); g.addColorStop(1, 'rgba(255,190,110,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, 720, 1280); ctx.restore(); };
   const glowAt = (ctx, x, y, r, col = 'rgba(255,214,120,0.55)') => { const g = ctx.createRadialGradient(x, y, 10, x, y, r); g.addColorStop(0, col); g.addColorStop(1, 'rgba(255,214,120,0)'); ctx.fillStyle = g; ctx.fillRect(x - r, y - r, r * 2, r * 2); };
+  const F = (a, b) => Object.assign({}, a, b);
+  const CW = [[360, 700, 1.0], [360, 692, 1.07]], UP = [[360, 810, 1.0], [360, 800, 1.05]];
+  const calm = { eyes: 'calm', mouth: 'calm' }, sad = { eyes: 'sad', mouth: 'frown' }, happy = { eyes: 'happy', mouth: 'smile' }, wide = { eyes: 'wide', mouth: 'o' }, angry = { eyes: 'angry', mouth: 'shout' };
+  const clamp = (v) => Math.max(0, Math.min(1, v));
+  const flash = (ctx, a) => { if (a > 0) { ctx.fillStyle = `rgba(255,236,190,${a})`; ctx.fillRect(-200, -200, 1120, 1680); } };
+  const coin = (ctx, x, y, r) => { E(ctx, x, y, r, r * 0.55, '#ffd23f'); E(ctx, x, y, r * 0.55, r * 0.3, '#e8a81c'); };
+  const coins = (ctx, x, y, n, w = 70) => { let k = 0; for (let row = 0; k < n; row++) { const m = Math.max(2, 7 - row); for (let i = 0; i < m && k < n; i++, k++) coin(ctx, x + (i - (m - 1) / 2) * w * 0.82, y - row * 30, w * 0.5); } };
+  const coinRain = (ctx, x, t, n = 14, spread = 420, y0 = 500, y1 = 1120) => { for (let i = 0; i < n; i++) { const u = (t * 0.55 + i * 0.137) % 1; coin(ctx, x + ((i * 97) % spread) - spread / 2, y0 + (y1 - y0) * u, 22); } };
+  const label = (ctx, txt, x, y, size = 38) => { ctx.save(); ctx.font = `700 ${size}px "Noto Sans Devanagari", sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; const w = ctx.measureText(txt).width / 2 + 18; ctx.fillStyle = 'rgba(50,10,6,0.92)'; ctx.strokeStyle = '#f4c03e'; ctx.lineWidth = 4; ctx.beginPath(); ctx.roundRect(x - w, y - size * 0.8, w * 2, size * 1.6, 14); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#fff0a8'; ctx.fillText(txt, x, y + 3); ctx.restore(); };
+  const card = (beat, word, txt, y = 330, size = 64, n = 1) => (ctx, W, H_, t) => { const a = V(beat, word, n); MYTH.card(ctx, W, H_, t, a, txt, { y, size }); };
+  const cards = (...list) => (ctx, W, H_, t) => list.forEach((f) => f(ctx, W, H_, t));
+  const hump = (ctx, x, y, s) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); glowAt(ctx, 0, -50, 150); ctx.beginPath(); ctx.moveTo(-115, 0); ctx.bezierCurveTo(-100, -60, -50, -160, 5, -140); ctx.bezierCurveTo(60, -125, 105, -50, 115, 0); ctx.closePath(); ctx.fillStyle = '#4a4650'; ctx.fill(); stroke(ctx, 6); ctx.strokeStyle = '#f4f0e8'; ctx.lineWidth = 7; for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.moveTo(-45, -45 - i * 17); ctx.lineTo(48, -45 - i * 17); ctx.stroke(); } E(ctx, 0, -62, 9, 9, '#e8402a'); ctx.restore(); };
+  const herd = (ctx, t) => { [[110, 940, 0.42, 0], [330, 880, 0.36, 1], [590, 950, 0.45, 1], [130, 1140, 0.55, 0], [600, 1160, 0.55, 1]].forEach(([x, y, s, f], i) => MYTH.bull(ctx, x + Math.sin(t * 1.4 + i) * 8, y, s, t, !!f)); };
+  const rock = (ctx, x, y) => { ctx.beginPath(); ctx.moveTo(x - 110, y + 20); ctx.lineTo(x - 80, y - 170); ctx.lineTo(x - 10, y - 215); ctx.lineTo(x + 75, y - 175); ctx.lineTo(x + 110, y + 20); ctx.closePath(); ctx.fillStyle = '#6a625a'; ctx.fill(); stroke(ctx, 6); };
+  const pagoda = (ctx, x, y, s) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.fillStyle = '#8a3a1a'; ctx.fillRect(-150, -150, 300, 150); ctx.strokeStyle = INK; ctx.lineWidth = 5; ctx.strokeRect(-150, -150, 300, 150); ctx.fillStyle = '#e2a83a'; ctx.beginPath(); ctx.roundRect(-45, -105, 90, 105, 30); ctx.fill(); stroke(ctx, 4); const roof = (yy, w) => { ctx.beginPath(); ctx.moveTo(-w, yy); ctx.lineTo(-w * 0.5, yy - 80); ctx.lineTo(w * 0.5, yy - 80); ctx.lineTo(w, yy); ctx.closePath(); ctx.fillStyle = '#f4c03e'; ctx.fill(); stroke(ctx, 5); }; roof(-150, 220); ctx.fillStyle = '#8a3a1a'; ctx.fillRect(-85, -300, 170, 70); ctx.strokeRect(-85, -300, 170, 70); roof(-300, 155); ctx.beginPath(); ctx.moveTo(0, -380); ctx.lineTo(0, -450); stroke(ctx, 8); E(ctx, 0, -462, 16, 16, '#ffd23f'); ctx.restore(); };
 
   return {
-    h1: { set: 'kailash', cam: CAM.mid, draw: (ctx, t) => { temple(ctx, 360, 1060, 1.0, '#c8c0b0'); MYTH.bull(ctx, 360, 1170, 0.8, t); } },
-    b1: { set: 'battle', setOpt: { sun: false }, cam: CAM.wide, draw: (ctx, t) => { char(ctx, 'arjuna', 210, 1170, 0.72, t, { arms: 'cover', face: { eyes: 'sad', mouth: 'frown' } }); char(ctx, 'bhima', 510, 1170, 0.72, t, { arms: 'cover', face: { eyes: 'sad', mouth: 'frown' }, flip: true }); } },
-    b2: { set: 'kailash', cam: CAM.wide, draw: (ctx, t) => { char(ctx, 'arjuna', 210, 1170, 0.72, t, { arms: 'namaste', face: { eyes: 'calm', mouth: 'calm' } }); char(ctx, 'bhima', 510, 1170, 0.72, t, { arms: 'namaste', face: { eyes: 'calm', mouth: 'calm' }, flip: true }); }, over: (ctx, W, H_, t) => { cardOn('b2', 3, 'हिमालय', { y: 300, size: 90 })(ctx, W, H_, t); } },
-    b3: { set: 'kailash', cam: CAM.wide, draw: (ctx, t) => { MYTH.bull(ctx, 160, 1150, 0.55, t); MYTH.bull(ctx, 360, 1170, 0.7, t, true); MYTH.bull(ctx, 560, 1150, 0.55, t); glowAt(ctx, 360, 1060, 160); } },
-    b4: { set: 'kailash', cam: CAM.push, shake: at('b4', 3), draw: (ctx, t) => { char(ctx, 'bhima', 360, 1170, 1.0, t, { arms: 'wide', face: { eyes: 'angry', mouth: 'shout' }, hold: 'gada' }); MYTH.bull(ctx, 360, 1180, 0.45, t); } },
-    b5: { set: 'kailash', cam: CAM.push, shake: at('b5', 6), draw: (ctx, t) => { char(ctx, 'bhima', 360, 1170, 0.85, t, { arms: 'fist', face: { eyes: 'wide', mouth: 'o' } }); }, over: (ctx, W, H_, t) => { cardOn('b5', 15, 'पीठ', { y: 300, size: 100 })(ctx, W, H_, t); } },
-    end: { set: 'kailash', cam: CAM.mid, draw: (ctx, t) => { temple(ctx, 360, 1080, 1.1, '#c8c0b0'); glowAt(ctx, 360, 900, 220); }, over: (ctx, W, H_, t) => { cardOn('end', 15, 'पंच केदार', { y: 300, size: 90 })(ctx, W, H_, t); } },
+    h1: { set: 'kailash', cam: CW, draw: (ctx, t) => { if (t < V('h1', 'केदारनाथ')) { const u = clamp((t - V('h1', 'बैल') + 0.15) / 0.3); if (u < 0.5) char(ctx, 'shiva', 360, 1140, 0.76, t, { halo: true, arms: 'rest', face: calm }); else { glowAt(ctx, 360, 950, 280); MYTH.bull(ctx, 360, 1130, 1.25, t); } flash(ctx, 0.9 * Math.sin(u * Math.PI)); } else { temple(ctx, 360, 1160, 1.05, '#c8c0b0'); glowAt(ctx, 360, 1000, 230); hump(ctx, 360, 1140, 0.85); } } },
+    b1: { set: 'battle', setOpt: { sun: false }, cam: CW, draw: (ctx, t) => { if (t < V('b1', 'पर')) { char(ctx, 'arjuna', 180, 1160, 0.66, t, { arms: 'cover', face: sad }); char(ctx, 'arjuna', 360, 1140, 0.7, t, { as: 'yudhishthira', style: { cloth: '#f4f0e8', cloth2: '#3a6ad8', crown: 'tall' }, arms: 'namaste', face: sad }); char(ctx, 'bhima', 550, 1160, 0.66, t, { flip: true, arms: 'cover', face: sad }); } else { MYTH.sets.kailash(ctx, 720, 1280, t, {}); char(ctx, 'shiva', 360, 1150, 0.8, t, { halo: true, arms: 'rest', face: { eyes: 'closed', mouth: 'calm' } }); } } },
+    b2: { set: 'kailash', cam: CW, draw: (ctx, t) => { ctx.translate(0, -150); herd(ctx, t); glowAt(ctx, 360, 1030, 190); MYTH.bull(ctx, 360, 1150, 0.78, t, true); } },
+    b3: { set: 'kailash', cam: UP, draw: (ctx, t) => { [100, 620].forEach((x) => rock(ctx, x, 1110)); char(ctx, 'bhima', 360, 900, 0.62, t, { arms: 'hips', face: { eyes: 'angry', mouth: 'calm' }, still: true }); const w = V('b3', 'पर'); for (let i = 0; i < 3; i++) { const x = ((t * 190 + i * 300) % 1000) - 140; if (t < w) MYTH.bull(ctx, x, 1090, 0.34, t, false); } if (t >= w) { glowAt(ctx, 360, 1000, 170); MYTH.bull(ctx, 360, 1090, 0.55, t); } ctx.strokeStyle = '#d8742a'; ctx.lineCap = 'round'; ctx.lineWidth = 34; [-1, 1].forEach((d) => { ctx.beginPath(); ctx.moveTo(360 + d * 30, 840); ctx.lineTo(360 + d * 255, 905); ctx.stroke(); }); } },
+    b4: { set: 'kailash', cam: UP, shake: V('b4', 'धरती'), draw: (ctx, t) => { const u = clamp((t - V('b4', 'धरती')) / 1.4); ctx.save(); ctx.beginPath(); ctx.rect(0, 0, 720, 1140); ctx.clip(); MYTH.bull(ctx, 470, 1130 + u * 130, 0.85, t); if (t > V('b4', 'पीठ') - 0.2) hump(ctx, 470, 1140, 0.85); ctx.restore(); for (let i = 0; i < 7; i++) { ctx.strokeStyle = '#1a0a04'; ctx.lineWidth = 6 * u; ctx.beginPath(); ctx.moveTo(470, 1142); ctx.lineTo(470 + (i - 3) * 90 * u, 1175 + (i % 2) * 30 * u); ctx.stroke(); } char(ctx, 'bhima', 180, 1160, 0.72, t, { arms: 'point', lean: 0.2, face: { eyes: 'wide', mouth: 'o' } }); }, over: card('b4', 'पीठ', 'बस पीठ!', 330, 90) },
+    b5: { set: 'kailash', cam: UP, draw: (ctx, t) => { [['पीठ', 360, 870, 'केदारनाथ', 'बाकी'], ['भुजाएँ', 250, 720, 'तुंगनाथ', 'भुजाएँ'], ['मुख', 470, 720, 'रुद्रनाथ', 'मुख'], ['नाभि', 250, 550, 'मध्यमहेश्वर', 'नाभि'], ['जटाएँ', 470, 550, 'कल्पेश्वर', 'जटाएँ']].forEach(([part, x, y, name, w]) => { const a = V('b5', w); if (t < a) return; glowAt(ctx, x, y - 70, 120); temple(ctx, x, y, 0.26, '#e0d4c0'); label(ctx, part + ': ' + name, x, y + 28, 24); }); }, over: card('b5', 'पंच', 'पंच केदार', 230, 70) },
+    end: { set: 'sky', setOpt: { time: 'dawn' }, cam: UP, draw: (ctx, t) => { if (t < V('end', 'यानी')) { pagoda(ctx, 360, 970, 0.9); glowAt(ctx, 360, 800, 250); } else { temple(ctx, 225, 900, 0.5, '#c8c0b0'); pagoda(ctx, 500, 900, 0.46); label(ctx, 'केदारनाथ, भारत', 225, 940, 26); label(ctx, 'पशुपतिनाथ, नेपाल', 495, 600, 26); MYTH.om(ctx, 360, 560, 100, 0.9); } } }
   };
-}, {"series": "मंदिरों के रहस्य", "part": 1, "hook": "केदारनाथ में\nशिव की सिर्फ़ पीठ!", "nextAt": "nx", "gold": ["केदारनाथ", "पांडव", "शिव", "भीम", "बैल", "पंच केदार"], "next": "भगवान ने लिया\nकुबेर से कर्ज़!"});
+}, {"series": "मंदिरों के रहस्य", "hook": "शिव बैल\nक्यों बने?\nकेदारनाथ का रहस्य", "gold": ["पांडवों", "शिव", "बैल", "पीठ", "भीम", "पशुपतिनाथ"], "gentle": true});

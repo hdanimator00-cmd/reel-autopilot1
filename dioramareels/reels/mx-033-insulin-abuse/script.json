@@ -1,0 +1,39 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "The most dangerous drug in bodybuilding is sold in every pharmacy.",
+   "say": "The most dangerous drug in bodybuilding is sold in every pharmacy."
+  },
+  {
+   "shot": "name",
+   "cap": "Insulin. It keeps people with diabetes alive.",
+   "say": "Insulin. It keeps people with diabetes alive."
+  },
+  {
+   "shot": "why",
+   "cap": "Some bodybuilders inject it to shove more sugar and protein into their muscles.",
+   "say": "Some bodybuilders inject it to shove more sugar and protein into their muscles."
+  },
+  {
+   "shot": "crash",
+   "cap": "In a healthy body, it can drain your blood sugar.",
+   "say": "In a healthy body, it can drain your blood sugar."
+  },
+  {
+   "shot": "brain",
+   "cap": "Your brain runs on that sugar. First you shake and sweat. Then you get confused.",
+   "say": "Your brain runs on that sugar. First you shake and sweat. Then you get confused."
+  },
+  {
+   "shot": "sleep",
+   "cap": "Then you pass out. If nobody notices, you may never wake up.",
+   "say": "Then you pass out. If nobody notices, you may never wake up."
+  },
+  {
+   "shot": "send",
+   "cap": "Send this to your gym partner.",
+   "say": "Send this to your gym partner."
+  }
+ ]
+}

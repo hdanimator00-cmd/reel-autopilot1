@@ -778,7 +778,8 @@
           const p = 1 + 0.05 * Math.abs(Math.sin(t * 5));
           ctx.save(); ctx.translate(360, 1150); ctx.rotate(0.03 + Math.sin(t * 7) * 0.02); ctx.scale(p, p);
           shape(ctx, rr(-310, -66, 620, 132, 24), { fill: comic ? '#ffe02e' : '#ffe36b', fa: 1, k: 690, w: 1.2 });
-          text(ctx, spec.hook, 0, 2, fit(ctx, spec.hook, 52, 570, true), { head: true });
+          const hk = spec.hook.split('\n'), hs = Math.min(...hk.map((q) => fit(ctx, q, hk.length > 1 ? 48 : 52, 570, true))); // two-line hooks
+          hk.forEach((q, j) => text(ctx, q, 0, 2 + (j - (hk.length - 1) / 2) * 54, hs, { head: true }));
           ctx.restore();
         }
         ctx.restore();

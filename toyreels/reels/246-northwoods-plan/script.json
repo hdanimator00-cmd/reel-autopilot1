@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "The US military once planned to attack its own people and blame Cuba.",
+   "say": "The U S military once planned to attack its own people, and blame Cuba."
+  },
+  {
+   "shot": "when",
+   "cap": "1962. The top generals wanted a reason to invade.",
+   "say": "Nineteen sixty two. The top generals wanted a reason to invade."
+  },
+  {
+   "shot": "name",
+   "cap": "Code name? Operation Northwoods.",
+   "say": "Code name? Operation Northwoods."
+  },
+  {
+   "shot": "ship",
+   "cap": "Idea 1. Blow up an American ship, and say Cuba did it.",
+   "say": "Idea one. Blow up an American ship, and say Cuba did it."
+  },
+  {
+   "shot": "terror",
+   "cap": "Idea 2. Stage a terror campaign in Miami, and even in Washington.",
+   "say": "Idea two. Stage a terror campaign in Miami, and even in Washington."
+  },
+  {
+   "shot": "plane",
+   "cap": "Idea 3. Fake the shooting down of a passenger plane, using an empty drone.",
+   "say": "Idea three. Fake the shooting down of a passenger plane, using an empty drone."
+  },
+  {
+   "shot": "no",
+   "cap": "The top general signed it. President Kennedy's government said no.",
+   "say": "The top general signed it. President Kennedy's government said no."
+  },
+  {
+   "shot": "twist",
+   "cap": "It stayed secret for 35 years. Today, anyone can read it.",
+   "say": "It stayed secret for thirty five years. Today, anyone can read it."
+  },
+  {
+   "shot": "cta",
+   "cap": "Send this to your friend who loves secret files.",
+   "say": "Send this to your friend who loves secret files."
+  }
+ ]
+}

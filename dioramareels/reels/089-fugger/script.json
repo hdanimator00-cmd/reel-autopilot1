@@ -2,43 +2,43 @@
  "lines": [
   {
    "shot": "hook",
-   "cap": "The richest man in history bought a king his crown. And then sent him the bill.",
-   "say": "The richest man in history bought a king his crown. And then sent him the bill."
+   "cap": "The richest man in history bought an emperor.",
+   "say": "The richest man in history bought an emperor."
   },
   {
    "shot": "who",
-   "cap": "Jakob Fugger. A banker from Augsburg, Germany, around 1500. Many historians call him the richest person who ever lived.",
-   "say": "Jakob Fugger. A banker from Augsburg, Germany, around 1500. Many historians call him the richest person who ever lived."
+   "cap": "Jakob Fugger, a German banker. Many historians call him the richest person who ever lived.",
+   "say": "Jakob Fugger, a German banker. Many historians call him the richest person who ever lived."
   },
   {
    "shot": "mines",
-   "cap": "He lent money to the Habsburgs. In return, he got their silver and copper mines.",
-   "say": "He lent money to the Habsburgs. In return, he got their silver and copper mines."
+   "cap": "He lent cash to the Habsburg family, and took silver and copper mines in return.",
+   "say": "He lent cash to the Habsburg family, and took silver and copper mines in return."
   },
   {
    "shot": "election",
-   "cap": "In 1519, the job of Holy Roman Emperor was up for grabs. Chosen by seven electors. Who could be bribed.",
-   "say": "In 1519, the job of Holy Roman Emperor was up for grabs. Chosen by seven electors. Who could be bribed."
+   "cap": "In 1519, just 7 men chose the Holy Roman Emperor. And they could be bought.",
+   "say": "In fifteen nineteen, just seven men chose the Holy Roman Emperor. And they could be bought."
   },
   {
    "shot": "bribe",
-   "cap": "Fugger paid most of the bribes for his client, Charles of Habsburg. Around half a million florins. Charles won.",
-   "say": "Fugger paid most of the bribes for his client, Charles of Habsburg. Around half a million florins. Charles won."
+   "cap": "Fugger funded most of the bribes, about half a million florins. His man, Charles, won.",
+   "say": "Fugger funded most of the bribes, about half a million florins. His man, Charles, won."
   },
   {
    "shot": "letter",
-   "cap": "Years later, Charles was slow to repay. So Fugger wrote to him. Without me, Your Majesty would not have the crown. Please pay.",
-   "say": "Years later, Charles was slow to repay. So Fugger wrote to him. Without me, Your Majesty would not have the crown. Please pay."
+   "cap": "Then Charles was slow to pay. So the banker wrote to the emperor. Without me, you would not have the crown. Pay up.",
+   "say": "Then Charles was slow to pay. So the banker wrote to the emperor. Without me, you would not have the crown. Pay up."
   },
   {
    "shot": "housing",
-   "cap": "He also built the Fuggerei. Cheap housing for the poor. It still exists. The rent is still less than one euro a year.",
-   "say": "He also built the Fuggerei. Cheap housing for the poor. It still exists. The rent is still less than one euro a year."
+   "cap": "He also built homes for the poor that still exist. The yearly rent? Less than one euro.",
+   "say": "He also built homes for the poor that still exist. The yearly rent? Less than one euro."
   },
   {
    "shot": "outro",
-   "cap": "Tag the friend who always collects what they're owed. Because,",
-   "say": "Tag the friend who always collects what they're owed. Because,"
+   "cap": "Tag the friend who always collects. Because,",
+   "say": "Tag the friend who always collects. Because,"
   }
  ]
 }

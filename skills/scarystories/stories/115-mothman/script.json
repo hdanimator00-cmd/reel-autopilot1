@@ -1,0 +1,54 @@
+{
+ "kind": "true events",
+ "title": "Red eyes before the bridge fell",
+ "tail": 3.2,
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "For a year, a town saw red eyes in the dark. Then the bridge fell.",
+   "say": "For a year, a town saw red eyes in the dark. Then the bridge fell.",
+   "gap": 0.4
+  },
+  {
+   "shot": "drive",
+   "cap": "Point Pleasant, West Virginia. November 1966. Two young couples were driving past an old explosives plant.",
+   "say": "Point Pleasant, West Virginia. November 1966. Two young couples were driving past an old explosives plant.",
+   "gap": 0.4
+  },
+  {
+   "shot": "saw",
+   "cap": "Something grey stood there. Taller than a man, with huge wings and glowing red eyes.",
+   "say": "Something grey stood there. Taller than a man, with huge wings and glowing red eyes.",
+   "gap": 0.4
+  },
+  {
+   "shot": "chase",
+   "cap": "They sped away. They said it flew after their car without flapping once.",
+   "say": "They sped away. They said it flew after their car without flapping once.",
+   "gap": 0.4
+  },
+  {
+   "shot": "more",
+   "cap": "Soon others saw it too. The newspapers called it the Mothman.",
+   "say": "Soon others saw it too. The newspapers called it the Mothman.",
+   "gap": 0.4
+  },
+  {
+   "shot": "fall",
+   "cap": "On December 15th, 1967, at rush hour, the Silver Bridge collapsed. Forty six people died.",
+   "say": "On December 15th, 1967, at rush hour, the Silver Bridge collapsed. Forty six people died.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "Engineers blamed one tiny crack in the steel. But some people still ask. Was it trying to warn them?",
+   "say": "Engineers blamed one tiny crack in the steel. But some people still ask. Was it trying to warn them?",
+   "gap": 0.4
+  }
+ ],
+ "hook": [
+  "*RED EYES* IN THE DARK",
+  "THEN THE BRIDGE *FELL*"
+ ],
+ "onetake": "all"
+}

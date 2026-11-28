@@ -1,0 +1,54 @@
+{
+ "kind": "folklore",
+ "title": "Nale Ba: do not open the door",
+ "tail": 3.2,
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "If a woman knocks at night and calls your name in your mother's voice, don't open the door.",
+   "say": "If a woman knocks at night and calls your name in your mother's voice, don't open the door.",
+   "gap": 0.4
+  },
+  {
+   "shot": "village",
+   "cap": "In Karnataka, they say she walks from house to house after dark. Answer her, and you're gone by morning.",
+   "say": "In Karnataka, they say she walks from house to house after dark. Answer her, and you're gone by morning.",
+   "gap": 0.4
+  },
+  {
+   "shot": "chalk",
+   "cap": "So people wrote two words on their doors. Nale Ba. It means, come tomorrow.",
+   "say": "So people wrote two words on their doors. Nale Ba. It means, come tomorrow.",
+   "gap": 0.4
+  },
+  {
+   "shot": "read",
+   "cap": "She reads it, and leaves. The next night, she reads it again.",
+   "say": "She reads it, and leaves. The next night, she reads it again.",
+   "gap": 0.4
+  },
+  {
+   "shot": "knock",
+   "cap": "Tonight, I heard three knocks. Then Mum's voice. Open the door, it's me.",
+   "say": "Tonight, I heard three knocks. Then Mum's voice. Open the door, it's me.",
+   "gap": 0.4
+  },
+  {
+   "shot": "mum",
+   "cap": "I reached for the latch. Then Mum whispered, right behind me. Don't.",
+   "say": "I reached for the latch. Then Mum whispered, right behind me. Don't.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "Outside, the voice laughed. And said, someone has wiped your door.",
+   "say": "Outside, the voice laughed. And said, someone has wiped your door.",
+   "gap": 0.4
+  }
+ ],
+ "hook": [
+  "IF *MUM* CALLS AT NIGHT",
+  "*DON'T* OPEN IT"
+ ],
+ "onetake": "all"
+}

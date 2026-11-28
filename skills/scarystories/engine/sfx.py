@@ -198,6 +198,22 @@ if story.startswith('108'):  # The Churel (long-form)
 if story.startswith('109'):  # The Quiet Street (long-form): almost silent on purpose
     sting(word_t('m04', 'facing')); sting(word_t('w03', 'stopped')); [tap(word_t('h03', 'tapped') + d, 0.4) for d in (0, 0.35, 0.7)]
     creak(word_t('n02', 'opened'), 1.2, 0.2); boom(word_t('n04', 'facing')); sting(word_t('e04', 'nothing')); ln = tl['lines'][-1]['t1']; sting(ln + 0.45)
+if story.startswith('110'):  # Nale Ba
+    tk = word_t('hook', 'knocks'); [knock(tk + d) for d in (0, 0.35, 0.7)]; scribble(word_t('chalk', 'nale') - 1.0, 1.0); tk = word_t('knock', 'three'); [knock(tk + d) for d in (0, 0.4, 0.8)]; creak(word_t('end', 'door') + 0.3, 0.9, 0.25); sting(word_t('end', 'door') + 0.2)
+if story.startswith('111'):  # The smiling man
+    sting(word_t('hook', 'saw')); heart_up(A['run'] + 0.2, nxt('run') + 0.2, 0.8, 0.35); sting(word_t('run', 'ran')); creak(word_t('end', 'then'), 1.0, 0.2); boom(word_t('end', 'hallway'))
+if story.startswith('112'):  # The Rake
+    creak(word_t('hook', 'standing'), 1.2, 0.18); scratch(word_t('crawl', 'crawled'), 3); whoosh(word_t('crawl', 'ran'), 0.8, 0.35); breathe(word_t('whisper', 'whispers'), nxt('whisper') + 0.2, 0.14); sting(word_t('end', 'bed'))
+if story.startswith('113'):  # Bhangarh
+    boom(word_t('hook', 'sunset')); crack(word_t('rock', 'crushed')); thud(word_t('rock', 'crushed') + 0.05); sting(word_t('curse', 'cursed')); tA = word_t('end', 'anklets'); [jingle(tA + d, 6, 0.13) for d in (0, 0.7, 1.4)]
+if story.startswith('114'):  # No 13th floor
+    ding(word_t('hook', 'stops')); slide(word_t('hook', 'stops') + 0.2, 1.4); thunk(word_t('stop', 'stopped')); [beep(word_t('boy', w)) for w in ('eight', 'nine', 'ten')]; slide(word_t('boy', 'ten') + 0.3, 1.2); sting(word_t('end', 'welcome'))
+if story.startswith('115'):  # Mothman
+    sting(word_t('hook', 'red')); boom(word_t('hook', 'fell')); whoosh(word_t('saw', 'wings'), 0.9, 0.35); heart_up(A['chase'] + 0.2, nxt('chase'), 0.8, 0.4); crack(word_t('fall', 'collapsed')); boom(word_t('fall', 'collapsed') + 0.1); sting(word_t('end', 'warn'))
+if story.startswith('116'):  # Bell Witch
+    crack(word_t('hook', 'slapped') + 0.15); scratch(word_t('noise', 'gnawing'), 3); [jingle(word_t('noise', 'chains') + d, 7, 0.14) for d in (0, 0.5)]; crack(word_t('betsy', 'slapped') + 0.15); crack(word_t('betsy', 'slapped') + 0.8); bell(word_t('dose', 'morning'), 2, 1.2); sting(word_t('end', 'sing'))
+if story[:2] == '11':  # a hit on the jump scare after the last line
+    jt = tl['lines'][-1]['t1'] + 0.45; sting(jt); boom(jt)
 # two stems: the cues (sfx.wav, kept punchy) and the bed (bed.wav, quiet and ducked under the voice)
 for arr, path in ((out, sys.argv[2]), (bed, sys.argv[2].replace('sfx.wav', 'bed.wav'))):
     arr = arr / max(1e-6, np.max(np.abs(arr))) * 0.8

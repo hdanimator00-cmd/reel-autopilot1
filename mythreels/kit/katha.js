@@ -120,7 +120,7 @@
         let z = 1, px = 0, py = 0; if (mode === 0) z = 1 + 0.13 * e; else if (mode === 1) { z = 1.08; px = -40 + 80 * e; } else if (mode === 2) z = 1.13 - 0.13 * e; else if (mode === 3) { z = 1.08; px = 40 - 80 * e; } else { z = 1.07 + 0.05 * e; py = 30 - 60 * e; }
         z *= 1 + 0.05 * cutU * cutU; px += Math.sin(t * 0.9) * 6 + Math.sin(t * 2.3) * 2; py += Math.cos(t * 0.7) * 5 + Math.cos(t * 1.9) * 2;
         ctx.translate(360, 640); ctx.scale(z, z); ctx.rotate(Math.sin(t * 0.5) * 0.004); ctx.translate(-360 + px, -640 + py);
-        const sub = subCut(t, a, b), FR = [[1, 360, 700], [1.32, 360, 660], [1.62, 300, 600], [1.62, 420, 600], [1.2, 360, 760]], fr = FR[(sub.i + si) % FR.length]; // a new framing every ~2.3 s inside the shot
+        const sub = subCut(t, a, b), FR = o.gentle ? [[1, 360, 640], [1.14, 360, 660], [1.22, 330, 660], [1.22, 390, 660], [1.08, 360, 660]] : [[1, 360, 700], [1.32, 360, 660], [1.62, 300, 600], [1.62, 420, 600], [1.2, 360, 760]], fr = FR[(sub.i + si) % FR.length]; // a new framing every ~2.3 s inside the shot
         if (sub.i > 0) { ctx.translate(360, 640); ctx.scale(fr[0], fr[0]); ctx.translate(-fr[1], -fr[2] + (640 - 640 / fr[0]) * 0); } }
       shotCam(ctx, sp.cam[0], sp.cam[1] || sp.cam[0], u); MYTH.sets[sp.set](ctx, 720, 1280, t, sp.setOpt || {}); if (sp.draw) sp.draw(ctx, t); ctx.restore();
       if (CINE) { CINEMA.grade(ctx, W, H_, t, name); } else { MYTH.light(ctx, W, H_); MYTH.folkFinish(ctx, W, H_); }

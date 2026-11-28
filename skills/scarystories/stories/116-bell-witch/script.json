@@ -1,0 +1,60 @@
+{
+ "kind": "legend",
+ "title": "The spirit that swore to kill one man",
+ "tail": 3.2,
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "A spirit that spoke, slapped children, and swore to kill one man. It kept its promise.",
+   "say": "A spirit that spoke, slapped children, and swore to kill one man. It kept its promise.",
+   "gap": 0.4
+  },
+  {
+   "shot": "noise",
+   "cap": "Tennessee, 1817. The Bell family heard gnawing on their beds, and chains dragging in the dark.",
+   "say": "Tennessee, 1817. The Bell family heard gnawing on their beds, and chains dragging in the dark.",
+   "gap": 0.4
+  },
+  {
+   "shot": "voice",
+   "cap": "Then it found its voice. It sang hymns. It repeated sermons. It knew their secrets.",
+   "say": "Then it found its voice. It sang hymns. It repeated sermons. It knew their secrets.",
+   "gap": 0.4
+  },
+  {
+   "shot": "betsy",
+   "cap": "It pulled young Betsy's hair, and slapped her until her cheeks burned red.",
+   "say": "It pulled young Betsy's hair, and slapped her until her cheeks burned red.",
+   "gap": 0.4
+  },
+  {
+   "shot": "john",
+   "cap": "But it hated her father, John Bell, the most. It promised to see him dead.",
+   "say": "But it hated her father, John Bell, the most. It promised to see him dead.",
+   "gap": 0.4
+  },
+  {
+   "shot": "bottle",
+   "cap": "In December 1820, he would not wake. Beside him stood a strange little bottle.",
+   "say": "In December 1820, he would not wake. Beside him stood a strange little bottle.",
+   "gap": 0.4
+  },
+  {
+   "shot": "dose",
+   "cap": "The voice laughed. I gave him a big dose of that last night, it said. By morning he was dead.",
+   "say": "The voice laughed. I gave him a big dose of that last night, it said. By morning he was dead.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "And at his grave, as the mourners walked away, something began to sing.",
+   "say": "And at his grave, as the mourners walked away, something began to sing.",
+   "gap": 0.4
+  }
+ ],
+ "hook": [
+  "IT *SWORE*",
+  "TO KILL ONE *MAN*"
+ ],
+ "onetake": "all"
+}

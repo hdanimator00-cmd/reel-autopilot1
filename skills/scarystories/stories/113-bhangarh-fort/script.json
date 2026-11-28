@@ -1,0 +1,54 @@
+{
+ "kind": "true place, legend",
+ "title": "Bhangarh: leave before sunset",
+ "tail": 3.2,
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "This is the only place in India where the government forbids you to stay after sunset.",
+   "say": "This is the only place in India where the government forbids you to stay after sunset.",
+   "gap": 0.4
+  },
+  {
+   "shot": "board",
+   "cap": "Bhangarh, Rajasthan. The official board at the gate says no entry between sunset and sunrise.",
+   "say": "Bhangarh, Rajasthan. The official board at the gate says no entry between sunset and sunrise.",
+   "gap": 0.4
+  },
+  {
+   "shot": "magic",
+   "cap": "The legend says a magician wanted the princess, Ratnavati. He cast a spell on her perfume oil.",
+   "say": "The legend says a magician wanted the princess, Ratnavati. He cast a spell on her perfume oil.",
+   "gap": 0.4
+  },
+  {
+   "shot": "rock",
+   "cap": "She saw through it and threw the bottle at a rock. The rock rolled, and crushed him.",
+   "say": "She saw through it and threw the bottle at a rock. The rock rolled, and crushed him.",
+   "gap": 0.4
+  },
+  {
+   "shot": "curse",
+   "cap": "With his last breath, he cursed the city, so nobody would ever live there again.",
+   "say": "With his last breath, he cursed the city, so nobody would ever live there again.",
+   "gap": 0.4
+  },
+  {
+   "shot": "empty",
+   "cap": "Today the streets are empty. Locals say a roof built here never stays up.",
+   "say": "Today the streets are empty. Locals say a roof built here never stays up.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "And after dark, they say you can hear anklets. Walking right behind you.",
+   "say": "And after dark, they say you can hear anklets. Walking right behind you.",
+   "gap": 0.4
+  }
+ ],
+ "hook": [
+  "LEAVE BEFORE",
+  "*SUNSET*"
+ ],
+ "onetake": "all"
+}

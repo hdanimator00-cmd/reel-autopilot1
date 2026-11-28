@@ -1,12 +1,12 @@
 {
- "title": "धृतराष्ट्र अंधे क्यों पैदा हुए? 👁️ | ऐसा क्यों हुआ?",
- "caption": "एक रानी ने डर से आँखें बंद कीं... और हस्तिनापुर का राजा अंधा पैदा हुआ। 👁️\nक्या आप ये जानते थे? 👇",
+ "title": "धृतराष्ट्र ने सौ बेटे क्यों खोए? 👁️ | ऐसा क्यों हुआ?",
+ "caption": "एक लोककथा के अनुसार, धृतराष्ट्र के दुख की जड़ पिछले जन्म का एक पाप था। 👁️\nक्या आप कर्म के फल में विश्वास करते हैं? 👇",
  "hashtags": [
   "mahabharat",
+  "dhritarashtra",
   "krishna",
-  "arjun",
-  "pandav",
   "kaurav",
+  "karma",
   "hindumythology",
   "sanatandharma",
   "animation",
@@ -16,14 +16,14 @@
  "first_comment": "जय श्री कृष्ण 🙏 लिखें",
  "cover_t": 1.2,
  "series": "ऐसा क्यों हुआ?",
- "part": 9,
  "potential": 9,
  "libs": [
   "kit/myth.js",
   "kit/katha.js"
  ],
  "sources": [
-  "Mahabharata, Adi Parva (Vichitravirya dies childless; Satyavati calls Vyasa; Ambika shuts her eyes, Ambalika turns pale: Dhritarashtra born blind, Pandu pale)"
+  "Popular folk tradition (not in the Mahabharata's own account, told in the script as लोककथा): in a past life Dhritarashtra was a cruel king who had a swan blinded and its hundred young killed; Krishna explains the delay through accumulated merit",
+  "Mahabharata, Adi Parva gives the separate explanation of his blindness (Ambika closes her eyes)"
  ],
  "standalone": true
 }

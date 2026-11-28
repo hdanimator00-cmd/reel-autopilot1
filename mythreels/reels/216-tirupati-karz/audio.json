@@ -6,32 +6,25 @@
  },
  "sfx": [
   {
-   "beat": "b2",
-   "word": "वहाँ",
-   "prompt": "wedding shehnai and drums",
+   "beat": "h1",
+   "word": "उधार",
+   "prompt": "deep suspense drum hit and rising whoosh",
    "dur": 1.6,
    "gain": -8
   },
   {
    "beat": "b3",
-   "word": "तब",
-   "prompt": "gold coins pouring",
+   "word": "कुबेर",
+   "prompt": "deep suspense drum hit and rising whoosh",
    "dur": 1.6,
    "gain": -8
   },
   {
    "beat": "b5",
-   "word": "कहते",
-   "prompt": "temple bells and crowd chanting",
+   "word": "वेंकटेश्वर",
+   "prompt": "temple bells and conch",
    "dur": 1.6,
    "gain": -8
-  },
-  {
-   "beat": "nx",
-   "word": "अगले",
-   "prompt": "deep suspense drum hit and rising whoosh",
-   "dur": 1.8,
-   "gain": -7
   }
  ]
 }

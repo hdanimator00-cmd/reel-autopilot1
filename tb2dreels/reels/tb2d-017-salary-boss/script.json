@@ -1,0 +1,159 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Final boss unlocked: Beta, salary kitni hai?",
+   "emotion": "excited"
+  },
+  {
+   "kind": "npc",
+   "who": "uncle",
+   "say": "So beta. Salary kitni hai?",
+   "bubble": "So beta… SALARY KITNI HAI? 💰",
+   "attack": "THE QUESTION 💰",
+   "mood": "smug",
+   "meter": 0.65
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🤐 \"Enough to survive\"",
+    "🔢 Tell the truth",
+    "🏃 \"Mum is calling me\""
+   ],
+   "pick": 0,
+   "hold": 1.2,
+   "prompt": "PICK ONE · COMMENT YOURS 👇"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Enough to survive, uncle.",
+   "bubble": "Enough to survive, uncle. 🤐",
+   "mood": "happy"
+  },
+  {
+   "kind": "npc",
+   "who": "uncle",
+   "say": "In hand, or C T C?",
+   "bubble": "In hand… or CTC? 🧾",
+   "attack": "THE FOLLOW-UP 🧾",
+   "mood": "suspicious",
+   "meter": 0.85
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "HE KNOWS WHAT CTC MEANS",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🤐 \"Enough to survive\"",
+    "🔢 Tell the truth",
+    "🏃 \"Mum is calling me\""
+   ],
+   "pick": 1,
+   "hold": 1.0
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Forty thousand, uncle.",
+   "bubble": "Forty thousand, uncle. 🔢",
+   "mood": "nervous"
+  },
+  {
+   "kind": "npc",
+   "who": "uncle",
+   "say": "Only? My son gets that as a bonus!",
+   "bubble": "ONLY? My son gets that as a BONUS! 🥇",
+   "attack": "SON COMBO 🥇",
+   "mood": "joy",
+   "meter": 1.0
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "SHARMA JI'S SON. AGAIN.",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🤐 \"Enough to survive\"",
+    "🔢 Tell the truth",
+    "🏃 \"Mum is calling me\"",
+    "🔄 \"Uncle, how much is your pension?\""
+   ],
+   "pick": 3,
+   "hold": 1.9,
+   "secret": 3,
+   "prompt": "LAST LIFE ❤️"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Uncle, how much is your pension?",
+   "bubble": "Uncle… how much is YOUR pension? 🔄",
+   "mood": "smug",
+   "arms": [
+    "down",
+    "point"
+   ],
+   "set": {
+    "uncle": {
+     "mood": "shock"
+    }
+   }
+  },
+  {
+   "kind": "npc",
+   "who": "uncle",
+   "say": "Arre! I left the milk on the gas!",
+   "bubble": "Arre! I left the MILK on the gas! 🏃",
+   "mood": "shock",
+   "meter": 0.0,
+   "set": {
+    "uncle": {
+     "x": 600
+    }
+   }
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Boss defeated!",
+   "badge": "UNO REVERSE 🔄",
+   "emotion": "excited",
+   "hold_after": 0.35,
+   "title": "BOSS DEFEATED!"
+  },
+  {
+   "kind": "banner",
+   "text": "BOSS RETURNS",
+   "sub": "WITH A RISHTA 💍",
+   "who": "host",
+   "say": "Boss returns. With a rishta.",
+   "hold_after": 0.15,
+   "y": 720
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO THE FRIEND WHO JUST GOT A JOB 👇",
+   "hold": 2.0
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Mummy said, bas ek minute. Timer: three hours.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "Bas ek minute, beta!",
+   "bubble": "Bas ek minute, beta! ☝️",
+   "attack": "ONE MINUTE ☝️",
+   "arms": [
+    "down",
+    "wag"
+   ]
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "⏳ Wait quietly",
+    "👉 \"Mum, can we go?\"",
+    "🛵 Start the scooter"
+   ],
+   "pick": 0,
+   "hold": 1.1,
+   "prompt": "PICK ONE · COMMENT YOURS 👇"
+  },
+  {
+   "kind": "act",
+   "text": "⏳ *1 hour later*",
+   "hold": 1.1,
+   "count": 1,
+   "set": {
+    "you": {
+     "mood": "bored",
+     "arms": [
+      "cross",
+      "cross"
+     ]
+    }
+   }
+  },
+  {
+   "kind": "npc",
+   "who": "aunty",
+   "say": "And did you hear about Pinky's wedding?",
+   "bubble": "And did you HEAR about Pinky's wedding? 🗣️",
+   "attack": "NEW TOPIC 🗣️",
+   "mood": "joy"
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "NEW TOPIC UNLOCKED",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "⏳ Wait quietly",
+    "👉 \"Mum, can we go?\"",
+    "🛵 Start the scooter"
+   ],
+   "pick": 1,
+   "hold": 1.0
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Mum, can we go?",
+   "bubble": "Mum, can we GO? 👉",
+   "mood": "sad"
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "See how tall he is! Tell Aunty your marks.",
+   "bubble": "See how TALL he is! Tell Aunty your marks. 📏",
+   "attack": "YOU ARE THE TOPIC 📏",
+   "mood": "joy",
+   "count": 2
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "NOW YOU ARE THE TOPIC",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "⏳ Wait quietly",
+    "👉 \"Mum, can we go?\"",
+    "🛵 Start the scooter",
+    "📱 Tell Dad she is buying gold"
+   ],
+   "pick": 3,
+   "hold": 1.9,
+   "secret": 3,
+   "prompt": "LAST LIFE ❤️"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Papa, Mum is looking at gold.",
+   "bubble": "Papa, Mum is looking at GOLD. 📱",
+   "mood": "smug",
+   "prop": "phone",
+   "arms": [
+    "down",
+    "hold"
+   ]
+  },
+  {
+   "kind": "npc",
+   "who": "dad",
+   "say": "Stop everything! I am coming!",
+   "bubble": "STOP EVERYTHING! I am coming! 😱",
+   "mood": "shock",
+   "count": 3,
+   "set": {
+    "dad": {
+     "hide": false
+    },
+    "aunty": {
+     "hide": true
+    },
+    "mum": {
+     "mood": "shock"
+    }
+   }
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "Okay okay, chalo.",
+   "bubble": "Okay okay… chalo. 🙄",
+   "mood": "bored",
+   "set": {
+    "dad": {
+     "hide": true
+    }
+   }
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Time trial complete!",
+   "badge": "MUM IS WALKING 🏁",
+   "emotion": "excited",
+   "hold_after": 0.35,
+   "title": "FINALLY!"
+  },
+  {
+   "kind": "banner",
+   "text": "AT THE CORNER…",
+   "sub": "\"RUKO!\" ⏱",
+   "who": "host",
+   "say": "At the corner. Bas ek minute.",
+   "hold_after": 0.15,
+   "y": 720
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO THE MUM WHOSE 'ONE MINUTE' IS A MOVIE 👇",
+   "hold": 2.0
+  }
+ ]
+}

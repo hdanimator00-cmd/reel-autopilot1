@@ -1,0 +1,39 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Do 1,000 squats today and tomorrow your pee turns brown.",
+   "say": "Do one thousand squats today and tomorrow your pee turns brown."
+  },
+  {
+   "shot": "go",
+   "cap": "Not for everyone. But if your legs are not used to it, the risk is real.",
+   "say": "Not for everyone. But if your legs are not used to it, the risk is real."
+  },
+  {
+   "shot": "burst",
+   "cap": "Push far past your limit, and muscle cells start bursting open.",
+   "say": "Push far past your limit, and muscle cells start bursting open."
+  },
+  {
+   "shot": "leak",
+   "cap": "What was inside them spills into your blood, including a red brown protein.",
+   "say": "What was inside them spills into your blood, including a red brown protein."
+  },
+  {
+   "shot": "kidney",
+   "cap": "Your kidneys have to filter it, and it can clog and damage them.",
+   "say": "Your kidneys have to filter it, and it can clog and damage them."
+  },
+  {
+   "shot": "signs",
+   "cap": "Swollen legs, brutal pain, cola coloured pee? That is rhabdo. Go to hospital, today.",
+   "say": "Swollen legs, brutal pain, cola coloured pee? That is rhabdo. Go to hospital, today."
+  },
+  {
+   "shot": "send",
+   "cap": "Send this to the friend who loves fitness challenges.",
+   "say": "Send this to the friend who loves fitness challenges."
+  }
+ ]
+}

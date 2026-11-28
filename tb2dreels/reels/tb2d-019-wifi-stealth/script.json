@@ -1,0 +1,158 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Mission: get the neighbour's wifi password, without them knowing.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🔢 Guess 12345678",
+    "👀 Peek at her router",
+    "🙏 Just ask"
+   ],
+   "pick": 0,
+   "hold": 1.2,
+   "prompt": "PICK ONE · COMMENT YOURS 👇"
+  },
+  {
+   "kind": "act",
+   "text": "⌨️ *types 12345678*",
+   "hold": 1.0,
+   "meter": 0.5,
+   "set": {
+    "you": {
+     "mood": "confident"
+    }
+   }
+  },
+  {
+   "kind": "npc",
+   "who": "neighbour",
+   "say": "Who is Bunty's phone, and why is it trying my wifi?",
+   "bubble": "Who is 'BUNTY'S PHONE'? 👁️",
+   "attack": "DEVICE ALERT 📱",
+   "mood": "angry",
+   "arms": [
+    "point",
+    "hip"
+   ],
+   "meter": 1.0
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "YOUR PHONE IS NAMED 'BUNTY'",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🔢 Guess 12345678",
+    "👀 Peek at her router",
+    "🙏 Just ask"
+   ],
+   "pick": 1,
+   "hold": 1.0
+  },
+  {
+   "kind": "act",
+   "text": "👀 *peeks through her window*",
+   "hold": 1.0,
+   "meter": 0.7,
+   "set": {
+    "you": {
+     "x": 280,
+     "arms": [
+      "sneak",
+      "sneak"
+     ]
+    }
+   }
+  },
+  {
+   "kind": "npc",
+   "who": "neighbour",
+   "say": "Beta, I can see you on the doorbell camera.",
+   "bubble": "I can SEE you on the doorbell camera. 📹",
+   "attack": "DOORBELL CAM 📹",
+   "mood": "smug",
+   "meter": 1.0
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "CAUGHT IN FULL HD",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "🔢 Guess 12345678",
+    "👀 Peek at her router",
+    "🙏 Just ask",
+    "🍮 Return her box and wait"
+   ],
+   "pick": 3,
+   "hold": 1.8,
+   "secret": 3,
+   "prompt": "LAST LIFE ❤️"
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Aunty, your box. I will wait.",
+   "bubble": "Aunty, your box. I will wait. 🍮",
+   "mood": "happy",
+   "arms": [
+    "down",
+    "offer"
+   ],
+   "prop": "tupper"
+  },
+  {
+   "kind": "npc",
+   "who": "neighbour",
+   "say": "Pinky! The password is still, padhai karo, one two three!",
+   "bubble": "PINKY! Password is still 'padhaikaro123'! 📢",
+   "mood": "angry",
+   "meter": 0.2
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Mission complete!",
+   "badge": "PASSWORD ACQUIRED 📶",
+   "emotion": "excited",
+   "hold_after": 0.35,
+   "title": "MISSION COMPLETE!"
+  },
+  {
+   "kind": "banner",
+   "text": "NEW WIFI NAME:",
+   "sub": "BUNTY PAY ₹200 💸",
+   "who": "host",
+   "say": "New wifi name: Bunty, pay two hundred rupees.",
+   "hold_after": 0.15,
+   "y": 720,
+   "color": "blue"
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO WHOEVER USES THE NEIGHBOUR'S WIFI 👇",
+   "hold": 2.0
+  }
+ ]
+}

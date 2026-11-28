@@ -1,42 +1,28 @@
 {
  "music": {
-  "prompt": "Indian mythological cinematic underscore: tanpura drone, tabla, bansuri, temple bells, war drums at the climax, swelling shehnai, no vocals, dramatic and devotional",
+  "prompt": "Indian mythological cinematic underscore: tanpura drone, soft tabla, bansuri, temple bells, swelling shehnai at the climax, no vocals, warm devotional temple feeling",
   "gain": -7,
   "tail": 3
  },
  "sfx": [
   {
-   "beat": "b1",
-   "word": "लक्ष्मण",
-   "prompt": "a distant echoing cry in a forest",
+   "beat": "h1",
+   "word": "नहीं",
+   "prompt": "deep suspense drum hit and rising whoosh",
    "dur": 1.6,
    "gain": -8
   },
   {
-   "beat": "b2",
-   "word": "रेखा",
-   "prompt": "a magical glowing line drawn with a shimmer",
+   "beat": "b4",
+   "word": "तो",
+   "prompt": "deep suspense drum hit and rising whoosh",
    "dur": 1.6,
    "gain": -8
   },
   {
-   "beat": "b3",
-   "word": "वाल्मीकि",
-   "prompt": "a record scratch and a dramatic hit",
-   "dur": 1.6,
-   "gain": -8
-  },
-  {
-   "beat": "b5",
-   "word": "रामलीलाओं",
-   "prompt": "a village festival with drums and crowd",
-   "dur": 1.6,
-   "gain": -8
-  },
-  {
-   "beat": "cta",
-   "word": "जानते",
-   "prompt": "a soft temple bell and a gentle rising chime",
+   "beat": "end",
+   "word": "और",
+   "prompt": "temple bells and conch",
    "dur": 1.6,
    "gain": -8
   }
