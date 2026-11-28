@@ -127,5 +127,18 @@
    "media_id": "18103209803540387",
    "posted_at": "2026-11-28T03:10:59+00:00"
   }
+ },
+ "008-babysitter-rules": {
+  "slot": "2026-11-28T15:00Z",
+  "youtube": {
+   "id": "Zx7aeaclzOo",
+   "url": "https://youtu.be/Zx7aeaclzOo",
+   "publish_utc": "now",
+   "title": "The note said no hide and seek after midnight #shorts"
+  },
+  "instagram": {
+   "media_id": "18059516588583316",
+   "posted_at": "2026-11-28T15:10:06+00:00"
+  }
  }
 }
