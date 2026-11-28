@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Anton&display=block" rel="stylesheet">
+<style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script src="film.js"></script>
+<script>
+// film.html?film=doom&ch=1 loads three.js + the 3D model library (rigged CC0 bodies, served by render.py at https://kit.assets/),
+// the 3D actor layer, ../<film>/kit.js (sets + cast) and ../<film>/ch<ch>.js (its shots), loads the models, then sets window.LOADED.
+(() => { const q = new URLSearchParams(location.search), dir = `../${q.get('film')}/`, refs = '../../dioramareels/kit/references/';
+  const load = (src) => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => no(new Error('cannot load ' + src)); document.body.appendChild(s); });
+  load('https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js').then(() => load(refs + 'hands.js')).then(() => load(refs + 'lib3d.js')).then(() => load('a3.js'))
+    .then(() => load(dir + 'kit.js')).then(() => load(dir + 'cast2d.js').catch(() => null)).then(() => load(dir + `ch${q.get('ch')}.js`))
+    .then(() => Promise.all([LIB.need((window.K && K.ASSETS) || []), window.HANDS_READY, document.fonts.load('400 34px "Cormorant Garamond"'), document.fonts.load('400 40px Anton')]))
+    .then(() => { window.LOADED = true; }, (e) => { window.LOAD_ERROR = String(e); window.LOADED = true; }); })();
+</script></body></html>
