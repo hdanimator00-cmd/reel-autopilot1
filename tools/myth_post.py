@@ -121,7 +121,12 @@ def yt_post(tok, rid, title, desc, tags, at):
     d = tempfile.mkdtemp()
     if not yt.release_assets(TAG + rid, d):
         raise RuntimeError(f'could not download Release {TAG}{rid}')
-    yid, st = yt.upload(tok, os.path.join(d, rid + '.mp4'), title, desc, tags, at, yt.localized('myth', rid, desc), lang='hi', category='24')  # Hindi audio, Entertainment (13 Nov 2026: uploads were marked English / Science & Tech)
+    evening_slot = not _CH and at.time() == dt.time(12, 30)
+    yid, st = yt.upload(
+        tok, os.path.join(d, rid + '.mp4'), title, desc, tags, at,
+        yt.localized('myth', rid, desc), lang='hi', category='24',
+        min_schedule_lead_minutes=0 if evening_slot else 20,
+    )
     if os.path.exists(os.path.join(d, 'cover.jpg')):
         try:
             yt.set_thumb(tok, yid, os.path.join(d, 'cover.jpg'))
@@ -231,7 +236,7 @@ def main():
             pick = next((r for r in queue if r not in yf), None)
         if yf and pick in yf and not rendered(pick):  # not rendered yet: post the normal queue in this slot instead of skipping it
             pick = next((r for r in queue if r not in yf), None)
-        if ist in reserved:  # only this series uses this slot, and it never uses another
+        if conf.get('reserved_enabled', True) and ist in reserved:
             pick = next((r for r in reserved[ist] if r not in log), None)
     held = bool(pick and not a.id and not rendered(pick))  # keeps the parts in order
     at = slot or t

@@ -1,7 +1,7 @@
 {
  "note": "Which of each channel's IST slots post on which IST weekday (owner, 21 Nov 2026: some days 1 post, some days 2, by what suits each channel). local/ci.py only runs a channel at a slot listed for that day; a day not listed uses all the channel's times. Picked from Instagram median views by IST weekday and posting hour (tools/ig_stats.py, 21 Nov 2026). Every time here must also be in the channel's own schedule file. Moonlit Dread's plan lives in skills/scarystories/posting.json \"days\".",
  "riddles": {"Mon": ["20:30"], "Tue": ["20:30"], "Wed": ["12:30", "20:30"], "Thu": ["20:30"], "Fri": ["12:30", "20:30"], "Sat": ["20:30"], "Sun": ["12:30", "20:30"]},
- "myth": {"Mon": ["12:30", "20:30"], "Tue": ["12:30", "20:30"], "Wed": ["12:30", "20:30"], "Thu": ["20:30"], "Fri": ["20:30"], "Sat": ["12:30", "20:30"], "Sun": ["20:30"]},
+ "myth": {"Mon": ["12:30", "18:00"], "Tue": ["12:30", "18:00"], "Wed": ["12:30", "18:00"], "Thu": ["18:00"], "Fri": ["18:00"], "Sat": ["12:30", "18:00"], "Sun": ["18:00"]},
  "chalisa": {"Mon": ["18:30"], "Tue": ["06:30", "18:30"], "Wed": ["18:30"], "Thu": ["18:30"], "Fri": ["18:30"], "Sat": ["06:30", "18:30"], "Sun": ["18:30"]},
  "thoughtbubble": {"Mon": ["06:30"], "Tue": ["06:30"], "Wed": ["06:30"], "Thu": ["06:30", "20:30"], "Fri": ["06:30", "20:30"], "Sat": ["06:30", "20:30"], "Sun": ["06:30"]},
  "elite": {"Mon": ["20:30"], "Tue": ["20:30"], "Wed": ["20:30"], "Thu": ["20:30"], "Fri": ["06:30", "20:30"], "Sat": ["06:30", "20:30"], "Sun": ["06:30", "20:30"]},

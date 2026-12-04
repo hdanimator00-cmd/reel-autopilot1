@@ -62,11 +62,11 @@ def localized(series, rid, desc):
     return out
 
 
-def upload(tok, mp4, title, desc, tags, publish_at, loc=None, lang='en', category=None):
+def upload(tok, mp4, title, desc, tags, publish_at, loc=None, lang='en', category=None, *, min_schedule_lead_minutes=20):
     import requests
     now = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
     status = {'selfDeclaredMadeForKids': False, 'embeddable': True}
-    if publish_at > now + dt.timedelta(minutes=20):
+    if publish_at > now + dt.timedelta(minutes=min_schedule_lead_minutes):
         status.update(privacyStatus='private', publishAt=publish_at.strftime('%Y-%m-%dT%H:%M:%S.000Z'))
     else:
         status['privacyStatus'] = 'public'
