@@ -1,0 +1,42 @@
+{
+ "kind": "fiction",
+ "title": "The Second Candle",
+ "tail": 2.7,
+ "hook": [
+  "ONE WISH",
+  "TWO FLAMES"
+ ],
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "I blew out my candle. Something behind me blew out the other one.",
+   "say": "I blew out my candle. Something behind me blew out the other one.",
+   "gap": 0.4
+  },
+  {
+   "shot": "setup",
+   "cap": "I'd put a single candle on the kitchen table. The reflected flame in the dark window went out a second later.",
+   "say": "I'd put a single candle on the kitchen table. The reflected flame in the dark window went out a second later.",
+   "gap": 0.4
+  },
+  {
+   "shot": "clue",
+   "cap": "I relit mine. Its reflection stayed dark. A face leaned forward in the glass to watch it burn.",
+   "say": "I relit mine. Its reflection stayed dark. A face leaned forward in the glass to watch it burn.",
+   "gap": 0.4
+  },
+  {
+   "shot": "turn",
+   "cap": "I counted three steps to the light switch. In the glass, the face took two steps and stopped beside it.",
+   "say": "I counted three steps to the light switch. In the glass, the face took two steps and stopped beside it.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "The light came on before I touched the switch. The window was empty. The face was now on my side.",
+   "say": "The light came on before I touched the switch. The window was empty. The face was now on my side.",
+   "gap": 0.4
+  }
+ ]
+}

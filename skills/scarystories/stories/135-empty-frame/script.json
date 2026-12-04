@@ -1,0 +1,42 @@
+{
+ "kind": "fiction",
+ "title": "The Empty Frame",
+ "tail": 2.7,
+ "hook": [
+  "THE FRAME HUNG",
+  "A DIFFERENT ROOM"
+ ],
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "An empty picture frame showed a room behind my wall.",
+   "say": "An empty picture frame showed a room behind my wall.",
+   "gap": 0.4
+  },
+  {
+   "shot": "setup",
+   "cap": "Through it I saw a table, a lamp, and a man standing with his back to me.",
+   "say": "Through it I saw a table, a lamp, and a man standing with his back to me.",
+   "gap": 0.4
+  },
+  {
+   "shot": "clue",
+   "cap": "I moved the frame to another wall. The room moved with it. This time the man stood closer to the table.",
+   "say": "I moved the frame to another wall. The room moved with it. This time the man stood closer to the table.",
+   "gap": 0.4
+  },
+  {
+   "shot": "turn",
+   "cap": "I put the frame face down. The lamp clicked off in my room, and something set a picture hook into the wall.",
+   "say": "I put the frame face down. The lamp clicked off in my room, and something set a picture hook into the wall.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "I turned around. The frame was hanging again, and through it I could see the back of my own head.",
+   "say": "I turned around. The frame was hanging again, and through it I could see the back of my own head.",
+   "gap": 0.4
+  }
+ ]
+}

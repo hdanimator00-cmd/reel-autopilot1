@@ -1,0 +1,42 @@
+{
+ "kind": "fiction",
+ "title": "The Rain Window",
+ "tail": 2.7,
+ "hook": [
+  "RAIN HIT THE WINDOW",
+  "FROM INSIDE"
+ ],
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Rain hit my bedroom window from the inside.",
+   "say": "Rain hit my bedroom window from the inside.",
+   "gap": 0.4
+  },
+  {
+   "shot": "setup",
+   "cap": "Beyond the glass, the street was dry. Inside each drop I could see something moving by the bed.",
+   "say": "Beyond the glass, the street was dry. Inside each drop I could see something moving by the bed.",
+   "gap": 0.4
+  },
+  {
+   "shot": "clue",
+   "cap": "I put a towel on the sill. It came away salty, with a loose strand of hair stuck to it.",
+   "say": "I put a towel on the sill. It came away salty, with a loose strand of hair stuck to it.",
+   "gap": 0.4
+  },
+  {
+   "shot": "turn",
+   "cap": "Then the drops started to fall upward. The water collected on the ceiling into the shape of a window.",
+   "say": "Then the drops started to fall upward. The water collected on the ceiling into the shape of a window.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "I looked through it. Below me, someone in my bed was reaching up with a towel.",
+   "say": "I looked through it. Below me, someone in my bed was reaching up with a towel.",
+   "gap": 0.4
+  }
+ ]
+}

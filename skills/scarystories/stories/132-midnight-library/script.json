@@ -1,0 +1,42 @@
+{
+ "kind": "fiction",
+ "title": "The Return Slot",
+ "tail": 2.7,
+ "hook": [
+  "THE BOOK REMEMBERED",
+  "WHAT I FORGOT"
+ ],
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "A library book remembered a day I'd forgotten.",
+   "say": "A library book remembered a day I'd forgotten.",
+   "gap": 0.4
+  },
+  {
+   "shot": "setup",
+   "cap": "The first page described my red coat, the lunch I packed, and my name written wrong on a cup.",
+   "say": "The first page described my red coat, the lunch I packed, and my name written wrong on a cup.",
+   "gap": 0.4
+  },
+  {
+   "shot": "clue",
+   "cap": "On the next page I took the book home. I was standing in the library reading about it instead.",
+   "say": "On the next page I took the book home. I was standing in the library reading about it instead.",
+   "gap": 0.4
+  },
+  {
+   "shot": "turn",
+   "cap": "I turned ahead. On the last page, a librarian put a book into the return slot and waited for a scream.",
+   "say": "I turned ahead. On the last page, a librarian put a book into the return slot and waited for a scream.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "I shut the cover. The librarian looked up and whispered, You're due back now.",
+   "say": "I shut the cover. The librarian looked up and whispered, You're due back now.",
+   "gap": 0.4
+  }
+ ]
+}

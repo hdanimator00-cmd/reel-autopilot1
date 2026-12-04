@@ -1,0 +1,42 @@
+{
+ "kind": "fiction",
+ "title": "The Last Ferry",
+ "tail": 2.7,
+ "hook": [
+  "THE FERRY CAME BACK",
+  "WITH MY SHOES"
+ ],
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "The last ferry came back empty. My shoes were on the deck.",
+   "say": "The last ferry came back empty. My shoes were on the deck.",
+   "gap": 0.4
+  },
+  {
+   "shot": "setup",
+   "cap": "I'd been waiting on the island since dusk. Across the water, my sister flashed the porch light three times.",
+   "say": "I'd been waiting on the island since dusk. Across the water, my sister flashed the porch light three times.",
+   "gap": 0.4
+  },
+  {
+   "shot": "clue",
+   "cap": "The ferryman pointed under the bench. My wet jacket lay beside the shoes, with my phone still buzzing inside.",
+   "say": "The ferryman pointed under the bench. My wet jacket lay beside the shoes, with my phone still buzzing inside.",
+   "gap": 0.4
+  },
+  {
+   "shot": "turn",
+   "cap": "A new message appeared from my sister. I'm on the island. Whatever is flashing the light, don't bring it home.",
+   "say": "A new message appeared from my sister. I'm on the island. Whatever is flashing the light, don't bring it home.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "Across the water, the porch light flashed again. This time, the ferry answered with three flashes from under the deck.",
+   "say": "Across the water, the porch light flashed again. This time, the ferry answered with three flashes from under the deck.",
+   "gap": 0.4
+  }
+ ]
+}

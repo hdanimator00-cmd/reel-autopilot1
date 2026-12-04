@@ -1,0 +1,42 @@
+{
+ "kind": "fiction",
+ "title": "The Test Print",
+ "tail": 2.7,
+ "hook": [
+  "THE PHOTO CHANGED",
+  "WHILE I WATCHED"
+ ],
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "A test photo printed with my face scratched out.",
+   "say": "A test photo printed with my face scratched out.",
+   "gap": 0.4
+  },
+  {
+   "shot": "setup",
+   "cap": "I was alone in the shop. I checked the file, and the face on the screen was fine.",
+   "say": "I was alone in the shop. I checked the file, and the face on the screen was fine.",
+   "gap": 0.4
+  },
+  {
+   "shot": "clue",
+   "cap": "The second print showed the same scratch, and a little more of the room around me.",
+   "say": "The second print showed the same scratch, and a little more of the room around me.",
+   "gap": 0.4
+  },
+  {
+   "shot": "turn",
+   "cap": "Each new print moved the camera closer. In the fifth one I could see a hand over my shoulder.",
+   "say": "Each new print moved the camera closer. In the fifth one I could see a hand over my shoulder.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "I turned around. The printer clicked again. In the new photo, I was the one reaching for the next person's face.",
+   "say": "I turned around. The printer clicked again. In the new photo, I was the one reaching for the next person's face.",
+   "gap": 0.4
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "kind": "fiction",
+ "title": "Night Laundry",
+ "tail": 2.7,
+ "hook": [
+  "THE WASHER SPUN",
+  "WITH NO POWER"
+ ],
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "The laundromat washer kept spinning through a blackout.",
+   "say": "The laundromat washer kept spinning through a blackout.",
+   "gap": 0.4
+  },
+  {
+   "shot": "setup",
+   "cap": "I put my torch to the glass. A red sock rose and fell, though the drum was completely empty a moment earlier.",
+   "say": "I put my torch to the glass. A red sock rose and fell, though the drum was completely empty a moment earlier.",
+   "gap": 0.4
+  },
+  {
+   "shot": "clue",
+   "cap": "The letters on its label were the initials I'd sewn onto my daughter's clothes that morning.",
+   "say": "The letters on its label were the initials I'd sewn onto my daughter's clothes that morning.",
+   "gap": 0.4
+  },
+  {
+   "shot": "turn",
+   "cap": "I ran home and checked the washing line. Her sock hung just where I left it. It was soaking wet.",
+   "say": "I ran home and checked the washing line. Her sock hung just where I left it. It was soaking wet.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "Then my daughter called from upstairs, asking why there was a light shining through her bedroom window in slow circles.",
+   "say": "Then my daughter called from upstairs, asking why there was a light shining through her bedroom window in slow circles.",
+   "gap": 0.4
+  }
+ ]
+}

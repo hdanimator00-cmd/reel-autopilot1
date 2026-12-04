@@ -1,0 +1,42 @@
+{
+ "kind": "fiction",
+ "title": "Tomorrow's Ticket",
+ "tail": 2.7,
+ "hook": [
+  "THE TICKET HAD",
+  "MY FUNERAL DATE"
+ ],
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "The conductor handed me a ticket dated the day of my funeral.",
+   "say": "The conductor handed me a ticket dated the day of my funeral.",
+   "gap": 0.4
+  },
+  {
+   "shot": "setup",
+   "cap": "It had my stop on it, but the time was a minute I knew had already gone by.",
+   "say": "It had my stop on it, but the time was a minute I knew had already gone by.",
+   "gap": 0.4
+  },
+  {
+   "shot": "clue",
+   "cap": "I stood up. Everyone else in the carriage held a ticket with the same date as mine.",
+   "say": "I stood up. Everyone else in the carriage held a ticket with the same date as mine.",
+   "gap": 0.4
+  },
+  {
+   "shot": "turn",
+   "cap": "Outside, there were no houses. The windows showed photographs of the passengers as children.",
+   "say": "Outside, there were no houses. The windows showed photographs of the passengers as children.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "When mine came up, I looked for the park I remembered. The conductor was standing beside me in every photo.",
+   "say": "When mine came up, I looked for the park I remembered. The conductor was standing beside me in every photo.",
+   "gap": 0.4
+  }
+ ]
+}

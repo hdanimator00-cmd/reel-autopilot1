@@ -1,0 +1,42 @@
+{
+ "kind": "fiction",
+ "title": "The Well Rope",
+ "tail": 2.7,
+ "hook": [
+  "THE BUCKET CAME UP",
+  "WITH A LIGHT"
+ ],
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "I lowered a bucket into a dry well. It came back full of light.",
+   "say": "I lowered a bucket into a dry well. It came back full of light.",
+   "gap": 0.4
+  },
+  {
+   "shot": "setup",
+   "cap": "The glow showed a kitchen far below. The table was set for two, with a window the size of my hand.",
+   "say": "The glow showed a kitchen far below. The table was set for two, with a window the size of my hand.",
+   "gap": 0.4
+  },
+  {
+   "shot": "clue",
+   "cap": "I moved my torch. The little window brightened too. Someone inside pulled a curtain across it.",
+   "say": "I moved my torch. The little window brightened too. Someone inside pulled a curtain across it.",
+   "gap": 0.4
+  },
+  {
+   "shot": "turn",
+   "cap": "I stepped back. A shadow passed over the garden, as if a hand had moved across the sky.",
+   "say": "I stepped back. A shadow passed over the garden, as if a hand had moved across the sky.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "When I looked down again, there was no kitchen. There was a well, and someone was lowering a bucket at me.",
+   "say": "When I looked down again, there was no kitchen. There was a well, and someone was lowering a bucket at me.",
+   "gap": 0.4
+  }
+ ]
+}

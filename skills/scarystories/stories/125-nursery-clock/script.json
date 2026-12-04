@@ -1,0 +1,42 @@
+{
+ "kind": "fiction",
+ "title": "The Nursery Clock",
+ "tail": 2.7,
+ "hook": [
+  "THE CLOCK COUNTED",
+  "BACK TO ONE"
+ ],
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "The nursery clock counted backward from thirteen.",
+   "say": "The nursery clock counted backward from thirteen.",
+   "gap": 0.4
+  },
+  {
+   "shot": "setup",
+   "cap": "Every tick took something out of the room. First a toy. Then the curtains. Then the stain we'd never managed to wash off.",
+   "say": "Every tick took something out of the room. First a toy. Then the curtains. Then the stain we'd never managed to wash off.",
+   "gap": 0.4
+  },
+  {
+   "shot": "clue",
+   "cap": "At five, the carpet turned into bare floorboards. At two, I could smell smoke.",
+   "say": "At five, the carpet turned into bare floorboards. At two, I could smell smoke.",
+   "gap": 0.4
+  },
+  {
+   "shot": "turn",
+   "cap": "I grabbed my daughter and opened the door. A man in a fireman's coat tried to take her from me.",
+   "say": "I grabbed my daughter and opened the door. A man in a fireman's coat tried to take her from me.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "The clock struck one. He looked at my empty arms and said, We didn't find her last time either.",
+   "say": "The clock struck one. He looked at my empty arms and said, We didn't find her last time either.",
+   "gap": 0.4
+  }
+ ]
+}

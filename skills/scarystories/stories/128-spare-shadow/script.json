@@ -1,0 +1,42 @@
+{
+ "kind": "fiction",
+ "title": "The Spare Shadow",
+ "tail": 2.7,
+ "hook": [
+  "I HAD TWO SHADOWS",
+  "ONLY ONE MOVED"
+ ],
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Under one streetlight, I had two shadows.",
+   "say": "Under one streetlight, I had two shadows.",
+   "gap": 0.4
+  },
+  {
+   "shot": "setup",
+   "cap": "One followed my feet. The other stood perfectly still, with both hands in its pockets.",
+   "say": "One followed my feet. The other stood perfectly still, with both hands in its pockets.",
+   "gap": 0.4
+  },
+  {
+   "shot": "clue",
+   "cap": "I stepped into the dark. All I could see was that second shadow, darker than the road around it.",
+   "say": "I stepped into the dark. All I could see was that second shadow, darker than the road around it.",
+   "gap": 0.4
+  },
+  {
+   "shot": "turn",
+   "cap": "I ran to the next light. My shadow didn't come with me. I could hear it trying to catch up.",
+   "say": "I ran to the next light. My shadow didn't come with me. I could hear it trying to catch up.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "Someone else stepped into the light with my face. The still shadow moved for him.",
+   "say": "Someone else stepped into the light with my face. The still shadow moved for him.",
+   "gap": 0.4
+  }
+ ]
+}

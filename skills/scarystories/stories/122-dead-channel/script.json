@@ -1,0 +1,42 @@
+{
+ "kind": "fiction",
+ "title": "Channel Zero",
+ "tail": 2.7,
+ "hook": [
+  "THE TV SHOWED",
+  "TOMORROW'S NEWS"
+ ],
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "My TV showed tomorrow's news. I was the witness.",
+   "say": "My TV showed tomorrow's news. I was the witness.",
+   "gap": 0.4
+  },
+  {
+   "shot": "setup",
+   "cap": "The reporter asked what I'd seen at the crossing. On the screen, I kept saying I hadn't looked.",
+   "say": "The reporter asked what I'd seen at the crossing. On the screen, I kept saying I hadn't looked.",
+   "gap": 0.4
+  },
+  {
+   "shot": "clue",
+   "cap": "I drove there before sunrise. There was no crash, no police tape, just an old television on the pavement.",
+   "say": "I drove there before sunrise. There was no crash, no police tape, just an old television on the pavement.",
+   "gap": 0.4
+  },
+  {
+   "shot": "turn",
+   "cap": "On its screen I could see my living room. Someone was sitting on the couch in the clothes I'd just taken off.",
+   "say": "On its screen I could see my living room. Someone was sitting on the couch in the clothes I'd just taken off.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "The news was playing behind them. This time, the witness said he knew exactly where to find me.",
+   "say": "The news was playing behind them. This time, the witness said he knew exactly where to find me.",
+   "gap": 0.4
+  }
+ ]
+}

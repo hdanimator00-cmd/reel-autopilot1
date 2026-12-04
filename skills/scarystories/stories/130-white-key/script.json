@@ -1,0 +1,42 @@
+{
+ "kind": "fiction",
+ "title": "The White Key",
+ "tail": 2.7,
+ "hook": [
+  "THE KEY FIT",
+  "A DOOR IN THE WALL"
+ ],
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "I found a key that fit a door I'd never seen.",
+   "say": "I found a key that fit a door I'd never seen.",
+   "gap": 0.4
+  },
+  {
+   "shot": "setup",
+   "cap": "I was stripping wallpaper when a lock came away under the brush. A white key had been painted into the skirting board.",
+   "say": "I was stripping wallpaper when a lock came away under the brush. A white key had been painted into the skirting board.",
+   "gap": 0.4
+  },
+  {
+   "shot": "clue",
+   "cap": "Inside there was another room exactly like mine, except its wallpaper was still intact.",
+   "say": "Inside there was another room exactly like mine, except its wallpaper was still intact.",
+   "gap": 0.4
+  },
+  {
+   "shot": "turn",
+   "cap": "On the far side of that room, someone began scraping. With every stroke, the walls around me grew thinner.",
+   "say": "On the far side of that room, someone began scraping. With every stroke, the walls around me grew thinner.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "I backed out to lock the door. The key was warm. Someone on the other side was turning it first.",
+   "say": "I backed out to lock the door. The key was warm. Someone on the other side was turning it first.",
+   "gap": 0.4
+  }
+ ]
+}

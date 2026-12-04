@@ -1,0 +1,42 @@
+{
+ "kind": "fiction",
+ "title": "The Hallway Tape",
+ "tail": 2.7,
+ "hook": [
+  "THE TAPE SAID",
+  "DON'T TURN AROUND"
+ ],
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "I recorded an empty hallway. The tape begged me to turn around.",
+   "say": "I recorded an empty hallway. The tape begged me to turn around.",
+   "gap": 0.4
+  },
+  {
+   "shot": "setup",
+   "cap": "On the first recording there was only the hum of the lights. Each time I rewound it, the whisper got closer.",
+   "say": "On the first recording there was only the hum of the lights. Each time I rewound it, the whisper got closer.",
+   "gap": 0.4
+  },
+  {
+   "shot": "clue",
+   "cap": "To test it, I left the recorder on the ground and walked away without turning.",
+   "say": "To test it, I left the recorder on the ground and walked away without turning.",
+   "gap": 0.4
+  },
+  {
+   "shot": "turn",
+   "cap": "On playback, something picked it up. It made the same sound my lame right shoe makes on tile.",
+   "say": "On playback, something picked it up. It made the same sound my lame right shoe makes on tile.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "The last thing on the tape was my voice. It said, I've stopped limping. He won't know which one came back.",
+   "say": "The last thing on the tape was my voice. It said, I've stopped limping. He won't know which one came back.",
+   "gap": 0.4
+  }
+ ]
+}

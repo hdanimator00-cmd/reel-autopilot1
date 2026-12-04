@@ -1,0 +1,42 @@
+{
+ "kind": "fiction",
+ "title": "The Last Seat",
+ "tail": 2.7,
+ "hook": [
+  "THE BUS KEPT",
+  "MY SEAT WARM"
+ ],
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Every empty bus had the same warm seat.",
+   "say": "Every empty bus had the same warm seat.",
+   "gap": 0.4
+  },
+  {
+   "shot": "setup",
+   "cap": "I tried six different routes. The seat was always at the back, with a child's mitten tucked in the window latch.",
+   "say": "I tried six different routes. The seat was always at the back, with a child's mitten tucked in the window latch.",
+   "gap": 0.4
+  },
+  {
+   "shot": "clue",
+   "cap": "On the seventh bus a passenger asked if I could move. I hadn't sat down yet.",
+   "say": "On the seventh bus a passenger asked if I could move. I hadn't sat down yet.",
+   "gap": 0.4
+  },
+  {
+   "shot": "turn",
+   "cap": "She pointed at the window. My reflection sat in the warm seat. It waved as the bus stopped.",
+   "say": "She pointed at the window. My reflection sat in the warm seat. It waved as the bus stopped.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "When I got off, the bus went dark. My reflection stayed bright as the bus pulled away.",
+   "say": "When I got off, the bus went dark. My reflection stayed bright as the bus pulled away.",
+   "gap": 0.4
+  }
+ ]
+}

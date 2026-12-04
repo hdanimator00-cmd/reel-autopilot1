@@ -1,0 +1,42 @@
+{
+ "kind": "fiction",
+ "title": "The Borrowed Coat",
+ "tail": 2.7,
+ "hook": [
+  "THE COAT WALKED",
+  "WITHOUT ME"
+ ],
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "My coat walked home without me.",
+   "say": "My coat walked home without me.",
+   "gap": 0.4
+  },
+  {
+   "shot": "setup",
+   "cap": "The café owner showed me the camera. My coat stepped out at closing time, with nothing where my head should have been.",
+   "say": "The café owner showed me the camera. My coat stepped out at closing time, with nothing where my head should have been.",
+   "gap": 0.4
+  },
+  {
+   "shot": "clue",
+   "cap": "I got home first. My keys were on the hook. They'd been in the coat's inside pocket.",
+   "say": "I got home first. My keys were on the hook. They'd been in the coat's inside pocket.",
+   "gap": 0.4
+  },
+  {
+   "shot": "turn",
+   "cap": "At midnight the sleeves slid through the letterbox. I heard a little voice ask if I was dressed yet.",
+   "say": "At midnight the sleeves slid through the letterbox. I heard a little voice ask if I was dressed yet.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "The next morning there were two coats on the hook. One still had my hands inside the sleeves.",
+   "say": "The next morning there were two coats on the hook. One still had my hands inside the sleeves.",
+   "gap": 0.4
+  }
+ ]
+}

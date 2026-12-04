@@ -212,7 +212,29 @@ if story.startswith('115'):  # Mothman
     sting(word_t('hook', 'red')); boom(word_t('hook', 'fell')); whoosh(word_t('saw', 'wings'), 0.9, 0.35); heart_up(A['chase'] + 0.2, nxt('chase'), 0.8, 0.4); crack(word_t('fall', 'collapsed')); boom(word_t('fall', 'collapsed') + 0.1); sting(word_t('end', 'warn'))
 if story.startswith('116'):  # Bell Witch
     crack(word_t('hook', 'slapped') + 0.15); scratch(word_t('noise', 'gnawing'), 3); [jingle(word_t('noise', 'chains') + d, 7, 0.14) for d in (0, 0.5)]; crack(word_t('betsy', 'slapped') + 0.15); crack(word_t('betsy', 'slapped') + 0.8); bell(word_t('dose', 'morning'), 2, 1.2); sting(word_t('end', 'sing'))
-if story[:2] == '11':  # a hit on the jump scare after the last line
+batch_prop = {
+    '117': 'ferry', '118': 'radio', '119': 'snow', '120': 'box',
+    '121': 'candle', '122': 'screen', '123': 'bus', '124': 'well',
+    '125': 'clock', '126': 'coat', '127': 'photo', '128': 'shadow',
+    '129': 'rain', '130': 'key', '131': 'tape', '132': 'book',
+    '133': 'ticket', '134': 'washer', '135': 'frame',
+}.get(story[:3])
+if batch_prop:
+    cues = {
+        'ferry': creak, 'radio': vbuzz, 'snow': scratch, 'box': knock,
+        'candle': whoosh, 'screen': vbuzz, 'bus': ding, 'well': jingle,
+        'clock': tap, 'coat': rip, 'photo': thunk, 'shadow': whoosh,
+        'rain': tap, 'key': coins, 'tape': beep, 'book': slide,
+        'ticket': chime, 'washer': thunk, 'frame': crack,
+    }
+    cue = cues[batch_prop]
+    for shot in ('hook', 'clue'):
+        line = next(l for l in tl['lines'] if l['shot'] == shot)
+        cue(line['t1'] + 0.08)
+    sting(tl['lines'][-1]['t1'] + 0.24)
+    if batch_prop in ('ferry', 'well', 'screen', 'frame'):
+        boom(tl['lines'][-1]['t1'] + 0.25)
+if story[:3] in ('110', '111', '112', '113', '114', '115', '116'):  # a hit on the jump scare after the last line
     jt = tl['lines'][-1]['t1'] + 0.45; sting(jt); boom(jt)
 # two stems: the cues (sfx.wav, kept punchy) and the bed (bed.wav, quiet and ducked under the voice)
 for arr, path in ((out, sys.argv[2]), (bed, sys.argv[2].replace('sfx.wav', 'bed.wav'))):

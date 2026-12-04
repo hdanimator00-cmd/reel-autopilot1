@@ -1,0 +1,42 @@
+{
+ "kind": "fiction",
+ "title": "The Snow Tracks",
+ "tail": 2.7,
+ "hook": [
+  "THE TRACKS ENDED",
+  "AT MY PILLOW"
+ ],
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "The footprints in the snow ended at my upstairs pillow.",
+   "say": "The footprints in the snow ended at my upstairs pillow.",
+   "gap": 0.4
+  },
+  {
+   "shot": "setup",
+   "cap": "They climbed the wall in pairs. On the outside of the window, the last print faced in.",
+   "say": "They climbed the wall in pairs. On the outside of the window, the last print faced in.",
+   "gap": 0.4
+  },
+  {
+   "shot": "clue",
+   "cap": "Inside, snow had melted across my duvet. There was only enough to fill one footprint.",
+   "say": "Inside, snow had melted across my duvet. There was only enough to fill one footprint.",
+   "gap": 0.4
+  },
+  {
+   "shot": "turn",
+   "cap": "I went to wake my brother. He was standing in the kitchen, staring at a pair of tracks on the ceiling.",
+   "say": "I went to wake my brother. He was standing in the kitchen, staring at a pair of tracks on the ceiling.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "His tracks led to the door. Mine were still appearing, one at a time, across the ceiling toward him.",
+   "say": "His tracks led to the door. Mine were still appearing, one at a time, across the ceiling toward him.",
+   "gap": 0.4
+  }
+ ]
+}

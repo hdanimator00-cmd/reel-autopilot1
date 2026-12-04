@@ -1,0 +1,42 @@
+{
+ "kind": "fiction",
+ "title": "Lost Property",
+ "tail": 2.7,
+ "hook": [
+  "THE BOX HAD",
+  "MY NEXT SCAR"
+ ],
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "The lost-property box had a photograph of my next scar.",
+   "say": "The lost-property box had a photograph of my next scar.",
+   "gap": 0.4
+  },
+  {
+   "shot": "setup",
+   "cap": "On Monday, a picture showed me with a cut above my eyebrow. On Tuesday, I walked into an open cupboard.",
+   "say": "On Monday, a picture showed me with a cut above my eyebrow. On Tuesday, I walked into an open cupboard.",
+   "gap": 0.4
+  },
+  {
+   "shot": "clue",
+   "cap": "On Wednesday, the box held a photo of my empty desk. I stayed at work late so the picture couldn't come true.",
+   "say": "On Wednesday, the box held a photo of my empty desk. I stayed at work late so the picture couldn't come true.",
+   "gap": 0.4
+  },
+  {
+   "shot": "turn",
+   "cap": "Just before midnight, a colleague opened the box. He pulled out a photo of himself looking into it.",
+   "say": "Just before midnight, a colleague opened the box. He pulled out a photo of himself looking into it.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "I was behind him in the photograph. I could see through my own face.",
+   "say": "I was behind him in the photograph. I could see through my own face.",
+   "gap": 0.4
+  }
+ ]
+}

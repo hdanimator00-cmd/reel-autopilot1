@@ -1,0 +1,42 @@
+{
+ "kind": "fiction",
+ "title": "The Wrong Lullaby",
+ "tail": 2.7,
+ "hook": [
+  "THE RADIO SANG",
+  "IN MY VOICE"
+ ],
+ "onetake": "all",
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "My radio sang a lullaby in my voice.",
+   "say": "My radio sang a lullaby in my voice.",
+   "gap": 0.4
+  },
+  {
+   "shot": "setup",
+   "cap": "I'd never sung it. But the recording had the little cough I'd been trying to hide from my daughter.",
+   "say": "I'd never sung it. But the recording had the little cough I'd been trying to hide from my daughter.",
+   "gap": 0.4
+  },
+  {
+   "shot": "clue",
+   "cap": "Then it stopped singing. My daughter said, Daddy, you're doing it wrong. Sing the bit about the hole in the floor.",
+   "say": "Then it stopped singing. My daughter said, Daddy, you're doing it wrong. Sing the bit about the hole in the floor.",
+   "gap": 0.4
+  },
+  {
+   "shot": "turn",
+   "cap": "She was asleep upstairs. I unplugged the radio and heard the same song under my feet.",
+   "say": "She was asleep upstairs. I unplugged the radio and heard the same song under my feet.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "cap": "My voice stopped mid-note. A second voice whispered, We'll open the floor when he's asleep.",
+   "say": "My voice stopped mid-note. A second voice whispered, We'll open the floor when he's asleep.",
+   "gap": 0.4
+  }
+ ]
+}
