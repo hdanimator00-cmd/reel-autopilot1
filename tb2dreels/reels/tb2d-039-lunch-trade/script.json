@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Lunch break. Sabko mera paratha chahiye.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Ek paratha ke badle do chips?",
+    "Theek hai. Achar ka swap alag hoga."
+   ],
+   "pick": 0,
+   "hold": 1.05
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Ek paratha ke badle do chips?",
+   "bubble": "Ek paratha ke badle do chips?"
+  },
+  {
+   "kind": "npc",
+   "who": "bro",
+   "say": "Main saara packet de dunga. Achar bhi chahiye.",
+   "bubble": "Main saara packet de dunga. Achar bhi chahiye.",
+   "meter": 0.92
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "TRY ANOTHER MOVE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Ek paratha ke badle do chips?",
+    "Theek hai. Achar ka swap alag hoga."
+   ],
+   "pick": 1,
+   "hold": 1.12
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Theek hai. Achar ka swap alag hoga.",
+   "bubble": "Theek hai. Achar ka swap alag hoga.",
+   "mood": "happy"
+  },
+  {
+   "kind": "npc",
+   "who": "bro",
+   "say": "Mere paas aam ki candy hai. Deal?",
+   "bubble": "Mere paas aam ki candy hai. Deal?",
+   "mood": "happy",
+   "meter": 0.12
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level clear!",
+   "badge": "TRADE COMPLETE",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "banner",
+   "text": "BONUS SCENE",
+   "who": "host",
+   "say": "Ghar aaya toh mummy ne poocha. Lunch mein paratha kisne khaya? Maine bola poori class ne.",
+   "hold_after": 0.15,
+   "y": 680
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO PLAYER TWO",
+   "hold": 2.0
+  }
+ ]
+}

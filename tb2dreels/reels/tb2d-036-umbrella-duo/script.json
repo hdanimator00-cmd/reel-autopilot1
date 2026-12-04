@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Baarish tez. Chhata ek.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Chhata mere paas rakho. Main lamba hoon.",
+    "Bag beech mein. Hum dono paas chalte hain."
+   ],
+   "pick": 0,
+   "hold": 1.05
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Chhata mere paas rakho. Main lamba hoon.",
+   "bubble": "Chhata mere paas rakho. Main lamba hoon."
+  },
+  {
+   "kind": "npc",
+   "who": "didi",
+   "say": "Aur mera bag poora bheeg raha hai.",
+   "bubble": "Aur mera bag poora bheeg raha hai.",
+   "meter": 0.92
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "TRY ANOTHER MOVE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Chhata mere paas rakho. Main lamba hoon.",
+    "Bag beech mein. Hum dono paas chalte hain."
+   ],
+   "pick": 1,
+   "hold": 1.12
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Bag beech mein. Hum dono paas chalte hain.",
+   "bubble": "Bag beech mein. Hum dono paas chalte hain.",
+   "mood": "happy"
+  },
+  {
+   "kind": "npc",
+   "who": "didi",
+   "say": "Bas. Ab dono ka ek ek kandha geela.",
+   "bubble": "Bas. Ab dono ka ek ek kandha geela.",
+   "mood": "happy",
+   "meter": 0.12
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level clear!",
+   "badge": "BAG SAVED",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "banner",
+   "text": "BONUS SCENE",
+   "who": "host",
+   "say": "Bag khola. Andar kapde pehle se geele the. Swimming se aaye the.",
+   "hold_after": 0.15,
+   "y": 680
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO PLAYER TWO",
+   "hold": 2.0
+  }
+ ]
+}

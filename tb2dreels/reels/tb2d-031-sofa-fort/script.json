@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Do takiye. Ek mahal.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Sabse bada takiya chhat pe rakh.",
+    "Do kursi. Beech mein chadar."
+   ],
+   "pick": 0,
+   "hold": 1.05
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Sabse bada takiya chhat pe rakh.",
+   "bubble": "Sabse bada takiya chhat pe rakh."
+  },
+  {
+   "kind": "npc",
+   "who": "bro",
+   "say": "Chhat ke saath deewar bhi gir gayi.",
+   "bubble": "Chhat ke saath deewar bhi gir gayi.",
+   "meter": 0.92
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "TRY ANOTHER MOVE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Sabse bada takiya chhat pe rakh.",
+    "Do kursi. Beech mein chadar."
+   ],
+   "pick": 1,
+   "hold": 1.12
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Do kursi. Beech mein chadar.",
+   "bubble": "Do kursi. Beech mein chadar.",
+   "mood": "happy"
+  },
+  {
+   "kind": "npc",
+   "who": "bro",
+   "say": "Fort ready. Ab entry fee kya hai?",
+   "bubble": "Fort ready. Ab entry fee kya hai?",
+   "mood": "happy",
+   "meter": 0.12
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level clear!",
+   "badge": "FORT STANDS",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "banner",
+   "text": "BONUS SCENE",
+   "who": "host",
+   "say": "Mummy ne entry fee laga di. Saare takiye wapas apni jagah.",
+   "hold_after": 0.15,
+   "y": 680
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO PLAYER TWO",
+   "hold": 2.0
+  }
+ ]
+}

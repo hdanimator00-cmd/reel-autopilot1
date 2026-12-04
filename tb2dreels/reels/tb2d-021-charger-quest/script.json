@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Phone ek percent. Charger gayab.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Mera charger dekha?",
+    "Yeh power bank le. Charger de."
+   ],
+   "pick": 0,
+   "hold": 1.05
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Mera charger dekha?",
+   "bubble": "Mera charger dekha?"
+  },
+  {
+   "kind": "npc",
+   "who": "didi",
+   "say": "Haan. Mere phone mein laga hai.",
+   "bubble": "Haan. Mere phone mein laga hai.",
+   "meter": 0.92
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "TRY ANOTHER MOVE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Mera charger dekha?",
+    "Yeh power bank le. Charger de."
+   ],
+   "pick": 1,
+   "hold": 1.12
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Yeh power bank le. Charger de.",
+   "bubble": "Yeh power bank le. Charger de.",
+   "mood": "happy"
+  },
+  {
+   "kind": "npc",
+   "who": "didi",
+   "say": "Woh bhi maine charge nahi kiya.",
+   "bubble": "Woh bhi maine charge nahi kiya.",
+   "mood": "happy",
+   "meter": 0.12
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level clear!",
+   "badge": "BATTERY SAVED",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "banner",
+   "text": "BONUS SCENE",
+   "who": "host",
+   "say": "Mummy ke phone mein doosra socket mil gaya. Mummy ne phone hi le liya.",
+   "hold_after": 0.15,
+   "y": 680
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO PLAYER TWO",
+   "hold": 2.0
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Ek kambal. Do players.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Aadha tera, aadha mera.",
+    "Kambal ko ulta ghumao."
+   ],
+   "pick": 0,
+   "hold": 1.05
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Aadha tera, aadha mera.",
+   "bubble": "Aadha tera, aadha mera."
+  },
+  {
+   "kind": "npc",
+   "who": "bro",
+   "say": "Main sirf kona le raha hoon.",
+   "bubble": "Main sirf kona le raha hoon.",
+   "meter": 0.92
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "TRY ANOTHER MOVE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Aadha tera, aadha mera.",
+    "Kambal ko ulta ghumao."
+   ],
+   "pick": 1,
+   "hold": 1.12
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Kambal ko ulta ghumao.",
+   "bubble": "Kambal ko ulta ghumao.",
+   "mood": "happy"
+  },
+  {
+   "kind": "npc",
+   "who": "bro",
+   "say": "Ab pair dono ke bahar hain.",
+   "bubble": "Ab pair dono ke bahar hain.",
+   "mood": "happy",
+   "meter": 0.12
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level clear!",
+   "badge": "TEAM SURVIVES",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "banner",
+   "text": "BONUS SCENE",
+   "who": "host",
+   "say": "Subah pata chala mummy ne doosra kambal sofa pe rakha tha.",
+   "hold_after": 0.15,
+   "y": 680
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO PLAYER TWO",
+   "hold": 2.0
+  }
+ ]
+}

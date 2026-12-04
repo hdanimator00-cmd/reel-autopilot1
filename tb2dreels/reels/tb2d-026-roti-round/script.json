@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Mummy ki ek roti ka matlab kya hai?",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Bas ek aur. Pakka last.",
+    "Kal ke liye roll bana dein?"
+   ],
+   "pick": 0,
+   "hold": 1.05
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Bas ek aur. Pakka last.",
+   "bubble": "Bas ek aur. Pakka last."
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "Yeh toh aadhi hai. Doosri aadhi lo.",
+   "bubble": "Yeh toh aadhi hai. Doosri aadhi lo.",
+   "meter": 0.92
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "TRY ANOTHER MOVE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Bas ek aur. Pakka last.",
+    "Kal ke liye roll bana dein?"
+   ],
+   "pick": 1,
+   "hold": 1.12
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Kal ke liye roll bana dein?",
+   "bubble": "Kal ke liye roll bana dein?",
+   "mood": "happy"
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "Theek hai. Usme sabzi bhi rakh dungi.",
+   "bubble": "Theek hai. Usme sabzi bhi rakh dungi.",
+   "mood": "happy",
+   "meter": 0.12
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level clear!",
+   "badge": "PLATE CLEAR",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "banner",
+   "text": "BONUS SCENE",
+   "who": "host",
+   "say": "Roll ke saath mummy ne do extra roti pack kar di.",
+   "hold_after": 0.15,
+   "y": 680
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO PLAYER TWO",
+   "hold": 2.0
+  }
+ ]
+}

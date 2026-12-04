@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Raat ke do baje. Chips full volume.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Packet dheere kholunga.",
+    "Aapke liye bhi bowl le aaoon?"
+   ],
+   "pick": 0,
+   "hold": 1.05
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Packet dheere kholunga.",
+   "bubble": "Packet dheere kholunga."
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "Beta, maine packet ki awaaz sun li.",
+   "bubble": "Beta, maine packet ki awaaz sun li.",
+   "meter": 0.92
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "TRY ANOTHER MOVE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Packet dheere kholunga.",
+    "Aapke liye bhi bowl le aaoon?"
+   ],
+   "pick": 1,
+   "hold": 1.12
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Aapke liye bhi bowl le aaoon?",
+   "bubble": "Aapke liye bhi bowl le aaoon?",
+   "mood": "happy"
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "Haan. Par papa ko mat jagaana.",
+   "bubble": "Haan. Par papa ko mat jagaana.",
+   "mood": "happy",
+   "meter": 0.12
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level clear!",
+   "badge": "STEALTH TEAM FORMED",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "banner",
+   "text": "BONUS SCENE",
+   "who": "host",
+   "say": "Papa pehle se kitchen mein the. Unke bowl mein chutney bhi thi.",
+   "hold_after": 0.15,
+   "y": 680
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO PLAYER TWO",
+   "hold": 2.0
+  }
+ ]
+}

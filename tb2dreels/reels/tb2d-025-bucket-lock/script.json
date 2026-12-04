@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Chaabi gum. Mummy ko sab yaad.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Shayad chaabi auto mein gir gayi.",
+    "Jo kapde badle the, unki jeb dekho."
+   ],
+   "pick": 0,
+   "hold": 1.05
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Shayad chaabi auto mein gir gayi.",
+   "bubble": "Shayad chaabi auto mein gir gayi."
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "Jis auto mein chaabi se ghar khola tha?",
+   "bubble": "Jis auto mein chaabi se ghar khola tha?",
+   "meter": 0.92
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "TRY ANOTHER MOVE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Shayad chaabi auto mein gir gayi.",
+    "Jo kapde badle the, unki jeb dekho."
+   ],
+   "pick": 1,
+   "hold": 1.12
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Jo kapde badle the, unki jeb dekho.",
+   "bubble": "Jo kapde badle the, unki jeb dekho.",
+   "mood": "happy"
+  },
+  {
+   "kind": "npc",
+   "who": "mum",
+   "say": "Mil gayi. Kapde dhulne se pehle.",
+   "bubble": "Mil gayi. Kapde dhulne se pehle.",
+   "mood": "happy",
+   "meter": 0.12
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level clear!",
+   "badge": "KEY RECOVERED",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "banner",
+   "text": "BONUS SCENE",
+   "who": "host",
+   "say": "Jeb mein kal ka cinema ticket bhi tha. Ab mummy ko sab yaad hai.",
+   "hold_after": 0.15,
+   "y": 680
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO PLAYER TWO",
+   "hold": 2.0
+  }
+ ]
+}

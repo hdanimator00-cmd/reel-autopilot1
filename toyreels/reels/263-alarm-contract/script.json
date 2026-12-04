@@ -1,0 +1,19 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "His alarm clock offered him five extra minutes.",
+   "say": "His alarm clock offered him five extra minutes."
+  },
+  {
+   "shot": "setup",
+   "cap": "He hit snooze and got five minutes. Then another five. Then the clock printed a bill.",
+   "say": "He hit snooze and got five minutes. Then another five. Then the clock printed a bill."
+  },
+  {
+   "shot": "payoff",
+   "cap": "He had forgotten to read the terms. The minutes were extra. They were due back at bedtime.",
+   "say": "He had forgotten to read the terms. The minutes were extra. They were due back at bedtime."
+  }
+ ]
+}

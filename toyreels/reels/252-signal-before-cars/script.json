@@ -1,0 +1,19 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "The first traffic light was built before cars took over.",
+   "say": "The first traffic light was built before cars took over."
+  },
+  {
+   "shot": "setup",
+   "cap": "London put it near Westminster Bridge in eighteen sixty eight. A police officer operated the signal, and gas lit it at night.",
+   "say": "London put it near Westminster Bridge in eighteen sixty eight. A police officer operated the signal, and gas lit it at night."
+  },
+  {
+   "shot": "payoff",
+   "cap": "Then the gas signal exploded. The idea of a traffic light survived. The idea of lighting it with gas did not.",
+   "say": "Then the gas signal exploded. The idea of a traffic light survived. The idea of lighting it with gas did not."
+  }
+ ]
+}

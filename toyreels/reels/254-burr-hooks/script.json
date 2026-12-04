@@ -1,0 +1,19 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "A prickly weed inspired a fastener.",
+   "say": "A prickly weed inspired a fastener."
+  },
+  {
+   "shot": "setup",
+   "cap": "George de Mestral examined the burrs that stuck to fabric and fur. Under magnification he could see little hooks holding on to loops.",
+   "say": "George de Mestral examined the burrs that stuck to fabric and fur. Under magnification he could see little hooks holding on to loops."
+  },
+  {
+   "shot": "payoff",
+   "cap": "He turned that hitchhiker into a reusable fastener. The plant had already figured out how to hold on without glue.",
+   "say": "He turned that hitchhiker into a reusable fastener. The plant had already figured out how to hold on without glue."
+  }
+ ]
+}

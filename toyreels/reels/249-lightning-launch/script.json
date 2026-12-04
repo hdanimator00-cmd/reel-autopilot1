@@ -1,0 +1,19 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Lightning hit this rocket. Twice.",
+   "say": "Lightning hit this rocket. Twice."
+  },
+  {
+   "shot": "setup",
+   "cap": "Apollo Twelve was still climbing when the crew saw its instrument readings go haywire. The rocket kept flying while the astronauts and ground team worked the problem.",
+   "say": "Apollo Twelve was still climbing when the crew saw its instrument readings go haywire. The rocket kept flying while the astronauts and ground team worked the problem."
+  },
+  {
+   "shot": "payoff",
+   "cap": "They restored usable readings, checked the spacecraft in orbit and carried on. The flight that almost lost its instruments still landed on the Moon.",
+   "say": "They restored usable readings, checked the spacecraft in orbit and carried on. The flight that almost lost its instruments still landed on the Moon."
+  }
+ ]
+}

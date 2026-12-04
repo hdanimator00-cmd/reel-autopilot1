@@ -1,0 +1,19 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "The builder used every brick except one.",
+   "say": "The builder used every brick except one."
+  },
+  {
+   "shot": "setup",
+   "cap": "He checked the instructions and counted the windows twice. The spare brick did not fit the roof, the door or the stairs.",
+   "say": "He checked the instructions and counted the windows twice. The spare brick did not fit the roof, the door or the stairs."
+  },
+  {
+   "shot": "payoff",
+   "cap": "His daughter put it under the table leg. The building had been perfect. The table was the thing that needed fixing.",
+   "say": "His daughter put it under the table leg. The building had been perfect. The table was the thing that needed fixing."
+  }
+ ]
+}

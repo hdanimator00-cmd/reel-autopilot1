@@ -1,0 +1,19 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "There is a record player manual on a spacecraft.",
+   "say": "There is a record player manual on a spacecraft."
+  },
+  {
+   "shot": "setup",
+   "cap": "Each Voyager carries a gold plated record with sounds and pictures from Earth. Anyone finding it would need to know how to play it.",
+   "say": "Each Voyager carries a gold plated record with sounds and pictures from Earth. Anyone finding it would need to know how to play it."
+  },
+  {
+   "shot": "payoff",
+   "cap": "The cover carries diagrams showing how to play the disk. Our message to the stars came with instructions.",
+   "say": "The cover carries diagrams showing how to play the disk. Our message to the stars came with instructions."
+  }
+ ]
+}

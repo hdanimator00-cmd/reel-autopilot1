@@ -1,0 +1,19 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "He tried to return a time machine.",
+   "say": "He tried to return a time machine."
+  },
+  {
+   "shot": "setup",
+   "cap": "The clerk asked for the original receipt. He went back to yesterday and brought it in. The clerk checked the date twice.",
+   "say": "The clerk asked for the original receipt. He went back to yesterday and brought it in. The clerk checked the date twice."
+  },
+  {
+   "shot": "payoff",
+   "cap": "Then she asked whether the machine had been used. He looked at the receipt. Every answer he could give was evidence.",
+   "say": "Then she asked whether the machine had been used. He looked at the receipt. Every answer he could give was evidence."
+  }
+ ]
+}

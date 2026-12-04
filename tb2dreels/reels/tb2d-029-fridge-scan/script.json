@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Fridge mein cake ka dabba hai. Cake?",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Yeh wala box pakka cake hai.",
+    "Jo tray sabse peeche hai woh dikhao."
+   ],
+   "pick": 0,
+   "hold": 1.05
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Yeh wala box pakka cake hai.",
+   "bubble": "Yeh wala box pakka cake hai."
+  },
+  {
+   "kind": "npc",
+   "who": "bro",
+   "say": "Kholo. Kal ki bhindi hai.",
+   "bubble": "Kholo. Kal ki bhindi hai.",
+   "meter": 0.92
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "TRY ANOTHER MOVE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Yeh wala box pakka cake hai.",
+    "Jo tray sabse peeche hai woh dikhao."
+   ],
+   "pick": 1,
+   "hold": 1.12
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Jo tray sabse peeche hai woh dikhao.",
+   "bubble": "Jo tray sabse peeche hai woh dikhao.",
+   "mood": "happy"
+  },
+  {
+   "kind": "npc",
+   "who": "bro",
+   "say": "Us mein cake hai. Par mummy ka.",
+   "bubble": "Us mein cake hai. Par mummy ka.",
+   "mood": "happy",
+   "meter": 0.12
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level clear!",
+   "badge": "CAKE LOCATED",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "banner",
+   "text": "BONUS SCENE",
+   "who": "host",
+   "say": "Mummy ne dono ko cake diya. Pehle bhindi khatam karayi.",
+   "hold_after": 0.15,
+   "y": 680
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO PLAYER TWO",
+   "hold": 2.0
+  }
+ ]
+}

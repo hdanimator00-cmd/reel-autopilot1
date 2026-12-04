@@ -1,0 +1,19 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "A library hired a man to make it quieter.",
+   "say": "A library hired a man to make it quieter."
+  },
+  {
+   "shot": "setup",
+   "cap": "He took away the squeaky chairs and fixed the rattling windows. Soon you could hear a pin drop from across the room.",
+   "say": "He took away the squeaky chairs and fixed the rattling windows. Soon you could hear a pin drop from across the room."
+  },
+  {
+   "shot": "payoff",
+   "cap": "Then a pin actually dropped. Everyone turned to glare at the librarian. He had made silence too loud.",
+   "say": "Then a pin actually dropped. Everyone turned to glare at the librarian. He had made silence too loud."
+  }
+ ]
+}

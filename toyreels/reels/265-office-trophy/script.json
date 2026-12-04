@@ -1,0 +1,19 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "He won an award for never taking a day off.",
+   "say": "He won an award for never taking a day off."
+  },
+  {
+   "shot": "setup",
+   "cap": "The boss handed him a golden trophy and told him he could finally go home early. He packed up and headed to the lift.",
+   "say": "The boss handed him a golden trophy and told him he could finally go home early. He packed up and headed to the lift."
+  },
+  {
+   "shot": "payoff",
+   "cap": "Inside the trophy was a tiny clock. It told him to come back tomorrow to collect his actual day off.",
+   "say": "Inside the trophy was a tiny clock. It told him to come back tomorrow to collect his actual day off."
+  }
+ ]
+}

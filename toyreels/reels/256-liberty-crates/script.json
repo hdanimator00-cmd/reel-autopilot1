@@ -1,0 +1,19 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "The Statue of Liberty arrived with nowhere to stand.",
+   "say": "The Statue of Liberty arrived with nowhere to stand."
+  },
+  {
+   "shot": "setup",
+   "cap": "The statue was shipped from France in pieces. Across the ocean, the project to build its pedestal had run out of money.",
+   "say": "The statue was shipped from France in pieces. Across the ocean, the project to build its pedestal had run out of money."
+  },
+  {
+   "shot": "payoff",
+   "cap": "Joseph Pulitzer used his newspaper to bring in donations. A landmark nearly stranded in crates finally got its feet off the ground.",
+   "say": "Joseph Pulitzer used his newspaper to bring in donations. A landmark nearly stranded in crates finally got its feet off the ground."
+  }
+ ]
+}

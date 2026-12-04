@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Family photo. Kisi ki aankh band hai.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Sab log teen pe smile karo.",
+    "Main video chalaata hoon. Frame nikaal lenge."
+   ],
+   "pick": 0,
+   "hold": 1.05
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Sab log teen pe smile karo.",
+   "bubble": "Sab log teen pe smile karo."
+  },
+  {
+   "kind": "npc",
+   "who": "didi",
+   "say": "Papa ne do pe aankh band kar li.",
+   "bubble": "Papa ne do pe aankh band kar li.",
+   "meter": 0.92
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "TRY ANOTHER MOVE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Sab log teen pe smile karo.",
+    "Main video chalaata hoon. Frame nikaal lenge."
+   ],
+   "pick": 1,
+   "hold": 1.12
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Main video chalaata hoon. Frame nikaal lenge.",
+   "bubble": "Main video chalaata hoon. Frame nikaal lenge.",
+   "mood": "happy"
+  },
+  {
+   "kind": "npc",
+   "who": "didi",
+   "say": "Ek frame mil gaya. Mummy hass rahi hain.",
+   "bubble": "Ek frame mil gaya. Mummy hass rahi hain.",
+   "mood": "happy",
+   "meter": 0.12
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level clear!",
+   "badge": "FRAME SAVED",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "banner",
+   "text": "BONUS SCENE",
+   "who": "host",
+   "say": "Wahi photo mummy ne family group ka icon bana diya.",
+   "hold_after": 0.15,
+   "y": 680
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO PLAYER TWO",
+   "hold": 2.0
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "The museum bought a can of invisible paint.",
+   "say": "The museum bought a can of invisible paint."
+  },
+  {
+   "shot": "setup",
+   "cap": "The artist handed over a blank canvas. The guard leaned it against a wall and spent an hour making sure nobody touched it.",
+   "say": "The artist handed over a blank canvas. The guard leaned it against a wall and spent an hour making sure nobody touched it."
+  },
+  {
+   "shot": "payoff",
+   "cap": "Then the curator hung the receipt. It was the only thing in the exhibit anyone could see.",
+   "say": "Then the curator hung the receipt. It was the only thing in the exhibit anyone could see."
+  }
+ ]
+}

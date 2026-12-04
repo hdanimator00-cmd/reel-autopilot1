@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Exam shuru. Pencil ki nok gayi.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Maam, thoda time milega?",
+    "Maam, mere pouch mein spare hai."
+   ],
+   "pick": 0,
+   "hold": 1.05
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Maam, thoda time milega?",
+   "bubble": "Maam, thoda time milega?"
+  },
+  {
+   "kind": "npc",
+   "who": "teacher",
+   "say": "Time milega. Pencil kaun dega?",
+   "bubble": "Time milega. Pencil kaun dega?",
+   "meter": 0.92
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "TRY ANOTHER MOVE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Maam, thoda time milega?",
+    "Maam, mere pouch mein spare hai."
+   ],
+   "pick": 1,
+   "hold": 1.12
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Maam, mere pouch mein spare hai.",
+   "bubble": "Maam, mere pouch mein spare hai.",
+   "mood": "happy"
+  },
+  {
+   "kind": "npc",
+   "who": "teacher",
+   "say": "Achha. Ab naam likho.",
+   "bubble": "Achha. Ab naam likho.",
+   "mood": "happy",
+   "meter": 0.12
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level clear!",
+   "badge": "PENCIL EQUIPPED",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "banner",
+   "text": "BONUS SCENE",
+   "who": "host",
+   "say": "Naam likha. Phir pata chala aaj exam hi nahi tha.",
+   "hold_after": 0.15,
+   "y": 680
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO PLAYER TWO",
+   "hold": 2.0
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "The space pen story gets the punchline backward.",
+   "say": "The space pen story gets the punchline backward."
+  },
+  {
+   "shot": "setup",
+   "cap": "You may have heard that NASA spent a fortune inventing a pen while the Soviets just used pencils. A private company actually developed the pressure fed pen.",
+   "say": "You may have heard that NASA spent a fortune inventing a pen while the Soviets just used pencils. A private company actually developed the pressure fed pen."
+  },
+  {
+   "shot": "payoff",
+   "cap": "NASA bought it. So did the Soviets. The two sides in the space race agreed on the one thing that mattered at the time. A pen that worked.",
+   "say": "NASA bought it. So did the Soviets. The two sides in the space race agreed on the one thing that mattered at the time. A pen that worked."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Dukaan mein chhutta nahi. Toffee ready hai.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Uncle, toffee ki jagah chhutta?",
+    "Kal ki toffee aaj change mein chalegi?"
+   ],
+   "pick": 0,
+   "hold": 1.05
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Uncle, toffee ki jagah chhutta?",
+   "bubble": "Uncle, toffee ki jagah chhutta?"
+  },
+  {
+   "kind": "npc",
+   "who": "shop",
+   "say": "Beta, mere paas bhi chhutta nahi.",
+   "bubble": "Beta, mere paas bhi chhutta nahi.",
+   "meter": 0.92
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "TRY ANOTHER MOVE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Uncle, toffee ki jagah chhutta?",
+    "Kal ki toffee aaj change mein chalegi?"
+   ],
+   "pick": 1,
+   "hold": 1.12
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Kal ki toffee aaj change mein chalegi?",
+   "bubble": "Kal ki toffee aaj change mein chalegi?",
+   "mood": "happy"
+  },
+  {
+   "kind": "npc",
+   "who": "shop",
+   "say": "Woh toh tumne kha li hogi.",
+   "bubble": "Woh toh tumne kha li hogi.",
+   "mood": "happy",
+   "meter": 0.12
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level clear!",
+   "badge": "PAYMENT SOLVED",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "banner",
+   "text": "BONUS SCENE",
+   "who": "host",
+   "say": "Mummy ne exact change diya. Toffee waapas maangi.",
+   "hold_after": 0.15,
+   "y": 680
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO PLAYER TWO",
+   "hold": 2.0
+  }
+ ]
+}

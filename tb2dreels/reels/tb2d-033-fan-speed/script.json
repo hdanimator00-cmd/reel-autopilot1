@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Pankhe ki speed pe ghar ka budget atak gaya.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Paanch pe chala dein?",
+    "Teen pe rakhte hain. Main papers daba deta hoon."
+   ],
+   "pick": 0,
+   "hold": 1.05
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Paanch pe chala dein?",
+   "bubble": "Paanch pe chala dein?"
+  },
+  {
+   "kind": "npc",
+   "who": "dad",
+   "say": "Mere saare papers ud jaayenge.",
+   "bubble": "Mere saare papers ud jaayenge.",
+   "meter": 0.92
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "TRY ANOTHER MOVE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Paanch pe chala dein?",
+    "Teen pe rakhte hain. Main papers daba deta hoon."
+   ],
+   "pick": 1,
+   "hold": 1.12
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Teen pe rakhte hain. Main papers daba deta hoon.",
+   "bubble": "Teen pe rakhte hain. Main papers daba deta hoon.",
+   "mood": "happy"
+  },
+  {
+   "kind": "npc",
+   "who": "dad",
+   "say": "Chalo. Paperweight kahan hai?",
+   "bubble": "Chalo. Paperweight kahan hai?",
+   "mood": "happy",
+   "meter": 0.12
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level clear!",
+   "badge": "BOTH SIDES AGREE",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "banner",
+   "text": "BONUS SCENE",
+   "who": "host",
+   "say": "Paperweight remote nikla. Papa ne TV bhi chala diya.",
+   "hold_after": 0.15,
+   "y": 680
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO PLAYER TWO",
+   "hold": 2.0
+  }
+ ]
+}

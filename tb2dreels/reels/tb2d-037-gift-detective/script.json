@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Pehle gift mat hilana. Maine hila diya.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Awaaz se lag raha hai building set hai.",
+    "Card par likha hint padho."
+   ],
+   "pick": 0,
+   "hold": 1.05
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Awaaz se lag raha hai building set hai.",
+   "bubble": "Awaaz se lag raha hai building set hai."
+  },
+  {
+   "kind": "npc",
+   "who": "bro",
+   "say": "Phir itna halka kyun hai?",
+   "bubble": "Phir itna halka kyun hai?",
+   "meter": 0.92
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "TRY ANOTHER MOVE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Awaaz se lag raha hai building set hai.",
+    "Card par likha hint padho."
+   ],
+   "pick": 1,
+   "hold": 1.12
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Card par likha hint padho.",
+   "bubble": "Card par likha hint padho.",
+   "mood": "happy"
+  },
+  {
+   "kind": "npc",
+   "who": "bro",
+   "say": "Likha hai agla dabba kholo.",
+   "bubble": "Likha hai agla dabba kholo.",
+   "mood": "happy",
+   "meter": 0.12
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level clear!",
+   "badge": "GIFT FOUND",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "banner",
+   "text": "BONUS SCENE",
+   "who": "host",
+   "say": "Saat dabbon ke andar ek card tha. Building set tum dono milke chunna.",
+   "hold_after": 0.15,
+   "y": 680
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO PLAYER TWO",
+   "hold": 2.0
+  }
+ ]
+}

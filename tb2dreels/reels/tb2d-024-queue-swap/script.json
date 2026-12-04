@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Papa ne chhoti line chuni. Galti.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Is line mein sirf ek customer hai.",
+    "Hum apni list baant lete hain."
+   ],
+   "pick": 0,
+   "hold": 1.05
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Is line mein sirf ek customer hai.",
+   "bubble": "Is line mein sirf ek customer hai."
+  },
+  {
+   "kind": "npc",
+   "who": "dad",
+   "say": "Unke paas poore mahine ka ration hai.",
+   "bubble": "Unke paas poore mahine ka ration hai.",
+   "meter": 0.92
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "TRY ANOTHER MOVE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Is line mein sirf ek customer hai.",
+    "Hum apni list baant lete hain."
+   ],
+   "pick": 1,
+   "hold": 1.12
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Hum apni list baant lete hain.",
+   "bubble": "Hum apni list baant lete hain.",
+   "mood": "happy"
+  },
+  {
+   "kind": "npc",
+   "who": "dad",
+   "say": "Main doodh laata hoon. Tum bill dekho.",
+   "bubble": "Main doodh laata hoon. Tum bill dekho.",
+   "mood": "happy",
+   "meter": 0.12
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level clear!",
+   "badge": "CHECKOUT CLEAR",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "banner",
+   "text": "BONUS SCENE",
+   "who": "host",
+   "say": "Dono ne alag line mein ek hi doodh khareed liya.",
+   "hold_after": 0.15,
+   "y": 680
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO PLAYER TWO",
+   "hold": 2.0
+  }
+ ]
+}

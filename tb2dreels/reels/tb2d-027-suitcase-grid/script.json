@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Suitcase band. Zip abhi bhi khuli.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Papa, upar baith jao.",
+    "Jacket pehen leta hoon. Jagah banegi."
+   ],
+   "pick": 0,
+   "hold": 1.05
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Papa, upar baith jao.",
+   "bubble": "Papa, upar baith jao."
+  },
+  {
+   "kind": "npc",
+   "who": "dad",
+   "say": "Beta, usme sheeshe ki bottle hai.",
+   "bubble": "Beta, usme sheeshe ki bottle hai.",
+   "meter": 0.92
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "TRY ANOTHER MOVE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Papa, upar baith jao.",
+    "Jacket pehen leta hoon. Jagah banegi."
+   ],
+   "pick": 1,
+   "hold": 1.12
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Jacket pehen leta hoon. Jagah banegi.",
+   "bubble": "Jacket pehen leta hoon. Jagah banegi.",
+   "mood": "happy"
+  },
+  {
+   "kind": "npc",
+   "who": "dad",
+   "say": "Ab zip band. Bahar battis degree.",
+   "bubble": "Ab zip band. Bahar battis degree.",
+   "mood": "happy",
+   "meter": 0.12
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level clear!",
+   "badge": "BAG CLOSED",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "banner",
+   "text": "BONUS SCENE",
+   "who": "host",
+   "say": "Station tak jacket pehen ke gaya. Train mein Papa ne jacket maang li.",
+   "hold_after": 0.15,
+   "y": 680
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO PLAYER TWO",
+   "hold": 2.0
+  }
+ ]
+}

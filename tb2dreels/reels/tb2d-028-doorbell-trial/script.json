@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "kind": "quest",
+   "who": "host",
+   "say": "Doorbell baji. Sabne suna. Koi nahi utha.",
+   "emotion": "excited"
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Didi, tum darwaaze ke paas ho.",
+    "Jo pehle kholega, pehla momos uska."
+   ],
+   "pick": 0,
+   "hold": 1.05
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Didi, tum darwaaze ke paas ho.",
+   "bubble": "Didi, tum darwaaze ke paas ho."
+  },
+  {
+   "kind": "npc",
+   "who": "didi",
+   "say": "Aur tumne order kiya tha.",
+   "bubble": "Aur tumne order kiya tha.",
+   "meter": 0.92
+  },
+  {
+   "kind": "fail",
+   "who": "host",
+   "say": "Game over.",
+   "why": "TRY ANOTHER MOVE",
+   "hold_after": 0.2
+  },
+  {
+   "kind": "respawn",
+   "hold": 0.55
+  },
+  {
+   "kind": "choose",
+   "opts": [
+    "Didi, tum darwaaze ke paas ho.",
+    "Jo pehle kholega, pehla momos uska."
+   ],
+   "pick": 1,
+   "hold": 1.12
+  },
+  {
+   "kind": "you",
+   "who": "you",
+   "say": "Jo pehle kholega, pehla momos uska.",
+   "bubble": "Jo pehle kholega, pehla momos uska.",
+   "mood": "happy"
+  },
+  {
+   "kind": "npc",
+   "who": "didi",
+   "say": "Ruko, main pahunch gayi.",
+   "bubble": "Ruko, main pahunch gayi.",
+   "mood": "happy",
+   "meter": 0.12
+  },
+  {
+   "kind": "win",
+   "who": "host",
+   "say": "Level clear!",
+   "badge": "DELIVERY CAUGHT",
+   "emotion": "excited",
+   "hold_after": 0.35
+  },
+  {
+   "kind": "banner",
+   "text": "BONUS SCENE",
+   "who": "host",
+   "say": "Didi ne pehla momos liya. Phir bola chutney ke bina count nahi hota.",
+   "hold_after": 0.15,
+   "y": 680
+  },
+  {
+   "kind": "share",
+   "text": "SEND THIS TO PLAYER TWO",
+   "hold": 2.0
+  }
+ ]
+}

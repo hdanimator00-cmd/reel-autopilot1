@@ -1,0 +1,19 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "His new remote could undo anything.",
+   "say": "His new remote could undo anything."
+  },
+  {
+   "shot": "setup",
+   "cap": "He undid spilling his coffee. He undid sending a terrible email. Then he undid buying the remote.",
+   "say": "He undid spilling his coffee. He undid sending a terrible email. Then he undid buying the remote."
+  },
+  {
+   "shot": "payoff",
+   "cap": "The remote vanished. The coffee fell again. And his boss replied to the email with one word. Interesting.",
+   "say": "The remote vanished. The coffee fell again. And his boss replied to the email with one word. Interesting."
+  }
+ ]
+}

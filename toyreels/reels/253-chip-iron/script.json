@@ -1,0 +1,19 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "The crunch in your chip bag owes something to an iron.",
+   "say": "The crunch in your chip bag owes something to an iron."
+  },
+  {
+   "shot": "setup",
+   "cap": "Laura Scudder had workers turn wax paper into bags and seal them with a warm iron. Before that, chips were often scooped from barrels or cases.",
+   "say": "Laura Scudder had workers turn wax paper into bags and seal them with a warm iron. Before that, chips were often scooped from barrels or cases."
+  },
+  {
+   "shot": "payoff",
+   "cap": "The seal kept the chips fresher. The clever part of the snack was the part you threw away.",
+   "say": "The seal kept the chips fresher. The clever part of the snack was the part you threw away."
+  }
+ ]
+}

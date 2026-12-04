@@ -1,0 +1,19 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "He put a decoy cookie on the plate.",
+   "say": "He put a decoy cookie on the plate."
+  },
+  {
+   "shot": "setup",
+   "cap": "The real cookie was hidden in a box on the top shelf. He waited behind the door to catch his brother in the act.",
+   "say": "The real cookie was hidden in a box on the top shelf. He waited behind the door to catch his brother in the act."
+  },
+  {
+   "shot": "payoff",
+   "cap": "His brother walked straight to the box. The decoy was the box. Their mum had already eaten the cookie.",
+   "say": "His brother walked straight to the box. The decoy was the box. Their mum had already eaten the cookie."
+  }
+ ]
+}

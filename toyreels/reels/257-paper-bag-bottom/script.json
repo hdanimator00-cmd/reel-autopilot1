@@ -1,0 +1,19 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "A paper bag used to have a serious design problem.",
+   "say": "A paper bag used to have a serious design problem."
+  },
+  {
+   "shot": "setup",
+   "cap": "Margaret Knight designed a machine that folded and pasted paper into bags with a flat bottom. A flat bottom made the bag easier to stand up and fill.",
+   "say": "Margaret Knight designed a machine that folded and pasted paper into bags with a flat bottom. A flat bottom made the bag easier to stand up and fill."
+  },
+  {
+   "shot": "payoff",
+   "cap": "The clever invention was the machine that could make that shape again and again. Even the bag your lunch comes in needed an engineer.",
+   "say": "The clever invention was the machine that could make that shape again and again. Even the bag your lunch comes in needed an engineer."
+  }
+ ]
+}

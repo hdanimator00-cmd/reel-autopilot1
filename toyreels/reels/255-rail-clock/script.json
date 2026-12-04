@@ -1,0 +1,19 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "cap": "Train companies changed what time it was.",
+   "say": "Train companies changed what time it was."
+  },
+  {
+   "shot": "setup",
+   "cap": "Towns used their own local time. That was fine until railway schedules had to connect places where noon happened at different moments.",
+   "say": "Towns used their own local time. That was fine until railway schedules had to connect places where noon happened at different moments."
+  },
+  {
+   "shot": "payoff",
+   "cap": "Railroads switched to standard time zones in eighteen eighty three. The clocks had to agree before the timetables could.",
+   "say": "Railroads switched to standard time zones in eighteen eighty three. The clocks had to agree before the timetables could."
+  }
+ ]
+}
