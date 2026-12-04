@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "say": "The plates are already clean. Why is the dishwasher still heating them?",
+   "cap": "THE WASH IS OVER. WHY HEAT?",
+   "shot": "DRY CYCLE"
+  },
+  {
+   "say": "On some dishwashers, heated dry uses heat to help evaporate the water left on dishes.",
+   "cap": "HEAT IS DRYING THE DISHES",
+   "shot": "HEATED DRY"
+  },
+  {
+   "say": "If your model lets you turn heated dry off, you can skip that part of the energy use.",
+   "cap": "CHECK FOR A DRY SETTING",
+   "shot": "HEATED DRY OFF"
+  },
+  {
+   "say": "Look for the option in your manual. It can be separate from the wash cycle.",
+   "cap": "CHECK YOUR MODEL’S OPTIONS",
+   "shot": "WASH / DRY"
+  },
+  {
+   "say": "Send this to whoever loads the dishwasher. Follow Elite for what the buttons actually do.",
+   "cap": "FOLLOW ELITE",
+   "shot": "SHARE BEFORE THE NEXT LOAD"
+  }
+ ]
+}

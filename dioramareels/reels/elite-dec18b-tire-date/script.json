@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "say": "That tire looks new. Read its birthday before you decide.",
+   "cap": "THAT TIRE HAS A BIRTHDAY",
+   "shot": "2319"
+  },
+  {
+   "say": "Find the DOT tire identification number on the sidewall. Look at the last four digits.",
+   "cap": "FIND THE LAST FOUR DIGITS",
+   "shot": "DOT"
+  },
+  {
+   "say": "Twenty-three nineteen means week twenty-three of twenty nineteen.",
+   "cap": "23 = WEEK / 19 = YEAR",
+   "shot": "23  19"
+  },
+  {
+   "say": "Check both sidewalls if you can’t see the date code. Good-looking tread can still be on an older tire.",
+   "cap": "CHECK BOTH SIDEWALLS",
+   "shot": "AGE ≠ TREAD"
+  },
+  {
+   "say": "Send this to a driver. Follow Elite for labels you can actually use.",
+   "cap": "FOLLOW ELITE",
+   "shot": "SHARE WITH A DRIVER"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "shot": "b0",
+   "cap": "He added a gym day. But his coach erased two sets from Monday. Why?",
+   "say": "He added a gym day. But his coach erased two sets from Monday. Why?"
+  },
+  {
+   "shot": "b1",
+   "cap": "He moved two sets to Friday. The weekly total stayed the same.",
+   "say": "He moved two sets to Friday. The weekly total stayed the same."
+  },
+  {
+   "shot": "b2",
+   "cap": "In a review, training more often made little difference to muscle growth when weekly volume matched.",
+   "say": "In a review, training more often made little difference to muscle growth when weekly volume matched."
+  },
+  {
+   "shot": "b3",
+   "cap": "The extra day gives those sets somewhere to go when Monday is packed.",
+   "say": "The extra day gives those sets somewhere to go when Monday is packed."
+  },
+  {
+   "shot": "b4",
+   "cap": "Send this to the friend rearranging their split.",
+   "say": "Send this to the friend rearranging their split."
+  }
+ ]
+}

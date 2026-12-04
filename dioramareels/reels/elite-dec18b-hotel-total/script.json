@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "say": "Your hotel has a mandatory pool fee. Can they leave it out of the advertised price?",
+   "cap": "MANDATORY FEE. WHERE DOES IT GO?",
+   "shot": "HOTEL"
+  },
+  {
+   "say": "In the U.S., the FTC rule requires mandatory lodging fees in the advertised total.",
+   "cap": "MANDATORY FEES GO IN THE TOTAL",
+   "shot": "ROOM + REQUIRED FEE"
+  },
+  {
+   "say": "If the hotel charges everyone twenty dollars on a hundred-dollar room, compare a hundred and twenty.",
+   "cap": "100 + 20 = 120",
+   "shot": "BEFORE TAX"
+  },
+  {
+   "say": "Government taxes can be excluded upfront. Check the final amount before you pay.",
+   "cap": "CHECK THE FINAL PRICE",
+   "shot": "TAX MAY BE SEPARATE"
+  },
+  {
+   "say": "Send this to the trip planner. Follow Elite for what the price tag leaves out.",
+   "cap": "FOLLOW ELITE",
+   "shot": "SHARE BEFORE BOOKING"
+  }
+ ]
+}

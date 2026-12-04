@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "shot": "b0",
+   "cap": "He took ten seconds to curl once. Did he buy himself more muscle?",
+   "say": "He took ten seconds to curl once. Did he buy himself more muscle?"
+  },
+  {
+   "shot": "b1",
+   "cap": "That slow rep feels harder because the set keeps going.",
+   "say": "That slow rep feels harder because the set keeps going."
+  },
+  {
+   "shot": "b2",
+   "cap": "But a review found muscle growth across a wide range of rep speeds.",
+   "say": "But a review found muscle growth across a wide range of rep speeds."
+  },
+  {
+   "shot": "b3",
+   "cap": "Very slow reps didn’t show an advantage. Pick a pace where you can control the weight.",
+   "say": "Very slow reps didn’t show an advantage. Pick a pace where you can control the weight."
+  },
+  {
+   "shot": "b4",
+   "cap": "Send this to someone who counts every second.",
+   "say": "Send this to someone who counts every second."
+  }
+ ]
+}

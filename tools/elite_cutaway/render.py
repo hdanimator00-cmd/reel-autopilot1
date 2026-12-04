@@ -425,6 +425,9 @@ def run_one(ep,mode):
         preview(ep,folder,bounds,words)
         print(rid,'preview',round(bounds[-1],1),'s',flush=True)
         return
+    encode(ep,folder,bounds,words,rid)
+
+def encode(ep,folder,bounds,words,rid):
     destination=folder/(rid+'.mp4')
     cmd=['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','720x1280','-r','24',
          '-i','-','-i',str(folder/'voice.wav'),'-c:v','libx264','-threads','2','-preset','fast','-crf','18',

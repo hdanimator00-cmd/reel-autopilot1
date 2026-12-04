@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "say": "You jumped in the pool. Which number on that sunscreen just started a clock?",
+   "cap": "YOU JUST STARTED A CLOCK",
+   "shot": "POOL"
+  },
+  {
+   "say": "On a U.S. water-resistant sunscreen, look for forty or eighty minutes.",
+   "cap": "LOOK FOR 40 OR 80 MINUTES",
+   "shot": "40 / 80"
+  },
+  {
+   "say": "That number comes from a water resistance test. It’s separate from the SPF.",
+   "cap": "SPF AND MINUTES ARE DIFFERENT",
+   "shot": "SPF ≠ TIME"
+  },
+  {
+   "say": "Follow the bottle’s reapplication directions, including after towel drying.",
+   "cap": "CHECK WHEN TO REAPPLY",
+   "shot": "READ THE LABEL"
+  },
+  {
+   "say": "Send this to your pool friend. Follow Elite for more labels decoded.",
+   "cap": "FOLLOW ELITE",
+   "shot": "SHARE BEFORE THE POOL"
+  }
+ ]
+}

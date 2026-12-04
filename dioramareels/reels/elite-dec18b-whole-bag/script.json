@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "say": "The bag says one hundred fifty calories. Now show me the whole bag.",
+   "cap": "150 CALORIES. FOR HOW MUCH?",
+   "shot": "150"
+  },
+  {
+   "say": "Find servings per container. This example bag has two.",
+   "cap": "TWO SERVINGS IN THIS BAG",
+   "shot": "2 SERVINGS"
+  },
+  {
+   "say": "One-fifty per serving means three hundred if you finish both.",
+   "cap": "150 + 150 = 300",
+   "shot": "WHOLE BAG"
+  },
+  {
+   "say": "Some labels give a per-package column too. Read the column that matches what you ate.",
+   "cap": "CHECK WHICH COLUMN YOU’RE READING",
+   "shot": "PER SERVING / PER PACK"
+  },
+  {
+   "say": "Send this to a snack friend. Follow Elite for the fine print hiding in plain sight.",
+   "cap": "FOLLOW ELITE",
+   "shot": "SHARE WITH A SNACK FRIEND"
+  }
+ ]
+}

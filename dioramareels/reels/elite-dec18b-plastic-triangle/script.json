@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "say": "Flip over that plastic tub. The triangle looks like a promise. What does it actually say?",
+   "cap": "THAT TRIANGLE IS A CODE",
+   "shot": "5"
+  },
+  {
+   "say": "The number identifies the type of plastic. Number five is polypropylene.",
+   "cap": "5 IDENTIFIES THE PLASTIC",
+   "shot": "POLYPROPYLENE"
+  },
+  {
+   "say": "Whether the tub belongs in your bin depends on your local program.",
+   "cap": "YOUR LOCAL RULE DECIDES",
+   "shot": "CHECK LOCAL RULES"
+  },
+  {
+   "say": "Check the list for that kind of container, not just the number on the bottom.",
+   "cap": "LOOK UP THE CONTAINER",
+   "shot": "CHECK BOTH"
+  },
+  {
+   "say": "Send this to the person who sorts the bins. Follow Elite for what symbols really mean.",
+   "cap": "FOLLOW ELITE",
+   "shot": "SHARE WITH YOUR HOUSEHOLD"
+  }
+ ]
+}

@@ -486,7 +486,7 @@ window.MB = (k) => {
 // automatically) and every character animates. Cut keys:
 //   set: gym | party | bedroom | kitchen | park | stage | inside | city | lair | office | apartment   (default gym)
 //   pal: palette name (teal magenta violet alarm gold lime ocean sunset) -> recolours the stage's lights, neon and sky
-//   who: [[kind, pose, face?, x?, z?, ry?, hold?]...]  kinds: hero woman big skinny coach granny doctor kid billionaire ceo banker bodyguard you detective assistant ghost
+//   who: [[kind, pose, face?, x?, z?, ry?, hold?, height?]...]  kinds: hero woman big skinny coach granny doctor kid billionaire ceo banker bodyguard you detective assistant ghost
 //   cam: wide | mid | close | face | low | legs | top    move: orbit | push | pull | dolly | crane | shake | still
 //   organ: heart | brain | liver | lungs | stomach (spins + pulses on the stage)   heartChar: pose (run | panic | old | idle) [+ face]
 //   artery: [pinchFrom, pinchTo]   gauge: [from, to]   bars: [[label, value, colour]...]   line: true   donut: value   rings: true
@@ -512,9 +512,9 @@ window.MX = { reel: (spec) => STORY((k) => { const { T, PI } = k; const B = MB(k
     Object.values(pool).forEach((ch) => { ch.visible = false; }); stageThings().forEach((o) => { o.visible = false; });
     // characters
     let anchor = [0, 0, 0];
-    (c.who || []).forEach((w, i) => { const [kind, pose, face, x, z, ry, hold] = w; const ch = getChar(kind, i); if (ch.parent !== set) set.add(ch); ch.visible = true;
+    (c.who || []).forEach((w, i) => { const [kind, pose, face, x, z, ry, hold, height] = w; const ch = getChar(kind, i); if (ch.parent !== set) set.add(ch); ch.visible = true;
       const px = x == null ? (c.who.length > 1 ? (i - (c.who.length - 1) / 2) * 0.9 : 0) : x, pz = z == null ? (i ? -0.5 : 0.1) : z;
-      ch.position.set(px, pose === 'sleep' && setName === 'bedroom' ? 0.1 : 0, setName === 'bedroom' && pose === 'sleep' ? -1.9 : pz); ch.rotation.y = ry == null ? (i ? -0.3 : 0.15) : ry;
+      ch.position.set(px, height ?? (pose === 'sleep' && setName === 'bedroom' ? 0.1 : 0), setName === 'bedroom' && pose === 'sleep' ? -1.9 : pz); ch.rotation.y = ry == null ? (i ? -0.3 : 0.15) : ry;
       ch.pose(pose || 'idle', t + i * 0.7, null, face); ch.unglow(); ch.xray(i === 0 && c.xray ? c.xray * Math.min(1, u * 3) : 0); ch.hold('r', hold ? hp(kind + i, hold) : null); if (i === 0) anchor = [px, 0, ch.position.z]; });
     const lead = c.who && c.who.length ? getChar(c.who[0][0], 0) : null;
     // stage things

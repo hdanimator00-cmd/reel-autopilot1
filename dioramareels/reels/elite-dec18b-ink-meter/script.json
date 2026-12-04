@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "say": "You printed zero pages. So where did the ink go?",
+   "cap": "ZERO PAGES. WHERE’S THE INK?",
+   "shot": "0 PAGES"
+  },
+  {
+   "say": "An inkjet can use ink just to keep the printhead working.",
+   "cap": "INK CAN GO TO MAINTENANCE",
+   "shot": "MAINTENANCE"
+  },
+  {
+   "say": "The cartridge’s page count comes from a standardized test. Your printer has its own routine.",
+   "cap": "THE BOX SHOWS A TEST YIELD",
+   "shot": "ISO TEST"
+  },
+  {
+   "say": "Compare yields under the same test. Expect your own count to vary with what and how often you print.",
+   "cap": "COMPARE THE TEST YIELD",
+   "shot": "REAL USE VARIES"
+  },
+  {
+   "say": "Send this to whoever always buys the ink. Follow Elite for the details on the box.",
+   "cap": "FOLLOW ELITE",
+   "shot": "SHARE WITH THE INK BUYER"
+  }
+ ]
+}

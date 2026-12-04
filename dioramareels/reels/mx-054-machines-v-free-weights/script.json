@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "shot": "b0",
+   "cap": "Put the machine lifter under a barbell. Then put the barbell lifter on the machine.",
+   "say": "Put the machine lifter under a barbell. Then put the barbell lifter on the machine."
+  },
+  {
+   "shot": "b1",
+   "cap": "The winner can change with the test. Strength is partly practice on that movement.",
+   "say": "The winner can change with the test. Strength is partly practice on that movement."
+  },
+  {
+   "shot": "b2",
+   "cap": "A review found similar muscle growth, with strength gains favoring the equipment people trained on.",
+   "say": "A review found similar muscle growth, with strength gains favoring the equipment people trained on."
+  },
+  {
+   "shot": "b3",
+   "cap": "If there’s a lift you want to get better at, make room to practice it.",
+   "say": "If there’s a lift you want to get better at, make room to practice it."
+  },
+  {
+   "shot": "b4",
+   "cap": "Send this to the friend who refuses to touch a machine.",
+   "say": "Send this to the friend who refuses to touch a machine."
+  }
+ ]
+}

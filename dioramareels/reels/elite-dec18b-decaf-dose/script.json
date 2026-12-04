@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "say": "Your coffee says decaf. What would a caffeine test find?",
+   "cap": "WHAT’S STILL IN DECAF?",
+   "shot": "DECAF"
+  },
+  {
+   "say": "Decaf coffee still contains some caffeine. The amount varies.",
+   "cap": "DECAF CAN CONTAIN CAFFEINE",
+   "shot": "TRACE"
+  },
+  {
+   "say": "The FDA lists a typical range of two to fifteen milligrams in an eight-ounce cup.",
+   "cap": "2–15 MG IN 8 FL OZ",
+   "shot": "TYPICAL RANGE"
+  },
+  {
+   "say": "If you’re trying to avoid caffeine entirely, ask what’s in the drink.",
+   "cap": "CHECK WHAT’S IN THE CUP",
+   "shot": "DECAF ≠ ZERO"
+  },
+  {
+   "say": "Send this to the friend who orders decaf at dinner. Follow Elite for labels decoded.",
+   "cap": "FOLLOW ELITE",
+   "shot": "SHARE AFTER DINNER"
+  }
+ ]
+}
