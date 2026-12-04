@@ -1,0 +1,34 @@
+{
+ "lines": [
+  {
+   "shot": "b0",
+   "cap": "You set a thirty-second timer. Watch what happens to set two.",
+   "say": "You set a thirty-second timer. Watch what happens to set two."
+  },
+  {
+   "shot": "b1",
+   "cap": "The first set was smooth. This time the dumbbell stalls early.",
+   "say": "The first set was smooth. This time the dumbbell stalls early."
+  },
+  {
+   "shot": "b2",
+   "cap": "In one study, trained lifters resting three minutes had better strength gains than those resting one.",
+   "say": "In one study, trained lifters resting three minutes had better strength gains than those resting one."
+  },
+  {
+   "shot": "b3",
+   "cap": "More rest can help you bring more force to your next hard set.",
+   "say": "More rest can help you bring more force to your next hard set."
+  },
+  {
+   "shot": "b4",
+   "cap": "If your reps collapse and catching your breath is the limit, give yourself more time.",
+   "say": "If your reps collapse and catching your breath is the limit, give yourself more time."
+  },
+  {
+   "shot": "b5",
+   "cap": "Send this to the friend who sprints between the weights.",
+   "say": "Send this to the friend who sprints between the weights."
+  }
+ ]
+}

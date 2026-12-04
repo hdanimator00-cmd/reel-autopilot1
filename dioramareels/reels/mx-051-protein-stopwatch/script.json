@@ -1,0 +1,34 @@
+{
+ "lines": [
+  {
+   "shot": "b0",
+   "cap": "He finished his last rep and started a countdown to drink protein. Does he need to race?",
+   "say": "He finished his last rep and started a countdown to drink protein. Does he need to race?"
+  },
+  {
+   "shot": "b1",
+   "cap": "Protein helps build muscle, but the clock isn’t usually the biggest factor.",
+   "say": "Protein helps build muscle, but the clock isn’t usually the biggest factor."
+  },
+  {
+   "shot": "b2",
+   "cap": "In a review, hitting enough total protein explained much of the apparent timing benefit.",
+   "say": "In a review, hitting enough total protein explained much of the apparent timing benefit."
+  },
+  {
+   "shot": "b3",
+   "cap": "A meal before the gym and a meal after are different from training hungry all day.",
+   "say": "A meal before the gym and a meal after are different from training hungry all day."
+  },
+  {
+   "shot": "b4",
+   "cap": "Build a routine you can keep instead of racing out of the gym to shake a bottle.",
+   "say": "Build a routine you can keep instead of racing out of the gym to shake a bottle."
+  },
+  {
+   "shot": "b5",
+   "cap": "Send this to the friend who brings a stopwatch to the shaker.",
+   "say": "Send this to the friend who brings a stopwatch to the shaker."
+  }
+ ]
+}

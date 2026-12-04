@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "say": "You install antivirus so people can’t track you, right? Here’s what the FTC said this one did.",
+   "cap": "YOU INSTALLED IT FOR PRIVACY",
+   "shot": "BLOCK TRACKING"
+  },
+  {
+   "say": "Avast collected browsing data. Its own subsidiary, Jumpshot, sold it to other businesses.",
+   "cap": "THE HISTORY LEFT THE APP",
+   "shot": "AVAST → JUMPSHOT → BUYERS"
+  },
+  {
+   "say": "Avast agreed to pay sixteen and a half million dollars to settle.",
+   "cap": "THE FTC SETTLEMENT",
+   "shot": "$16.5 MILLION"
+  },
+  {
+   "say": "The order barred selling browsing data for advertising. Next time an app promises privacy, look at what it shares.",
+   "cap": "CHECK WHAT AN APP SHARES",
+   "shot": "AD DATA SALES BARRED"
+  },
+  {
+   "say": "Send this to someone who trusts every privacy badge. Follow Elite for where your data goes.",
+   "cap": "FOLLOW ELITE",
+   "shot": "SHARE WITH A FRIEND"
+  }
+ ]
+}

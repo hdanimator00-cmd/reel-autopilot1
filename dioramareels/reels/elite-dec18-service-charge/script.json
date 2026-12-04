@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "say": "Your dinner bill already added twenty percent. Then it asked for a tip.",
+   "cap": "20% ADDED. THEN A TIP BOX.",
+   "shot": "DINNER BILL"
+  },
+  {
+   "say": "Say dinner’s fifty bucks. That twenty percent service charge adds ten.",
+   "cap": "FIFTY PLUS TEN",
+   "shot": "$50 + $10"
+  },
+  {
+   "say": "Under U.S. federal labor law, a mandatory service charge isn’t a tip. A restaurant can distribute it as wages.",
+   "cap": "TWO DIFFERENT LINES",
+   "shot": "SERVICE CHARGE / TIP"
+  },
+  {
+   "say": "Before you add a tip, ask how this particular restaurant distributes the charge.",
+   "cap": "ASK WHERE THE CHARGE GOES",
+   "shot": "WHAT DOES IT COVER?"
+  },
+  {
+   "say": "Send this to the friend who always splits the bill. Follow Elite for what the receipt leaves out.",
+   "cap": "FOLLOW ELITE",
+   "shot": "SHARE WITH YOUR DINNER GROUP"
+  }
+ ]
+}

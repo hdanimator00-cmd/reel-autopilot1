@@ -1,0 +1,34 @@
+{
+ "lines": [
+  {
+   "shot": "b0",
+   "cap": "Your squat is stuck. Look at what you do before the squat.",
+   "say": "Your squat is stuck. Look at what you do before the squat."
+  },
+  {
+   "shot": "b1",
+   "cap": "He took three hard exercises to the limit before getting to the rack.",
+   "say": "He took three hard exercises to the limit before getting to the rack."
+  },
+  {
+   "shot": "b2",
+   "cap": "In a review, strength generally improved more in exercises performed first.",
+   "say": "In a review, strength generally improved more in exercises performed first."
+  },
+  {
+   "shot": "b3",
+   "cap": "So if the squat is your priority, practice it while you’re fresh.",
+   "say": "So if the squat is your priority, practice it while you’re fresh."
+  },
+  {
+   "shot": "b4",
+   "cap": "If another lift matters more, that lift can take the first slot instead.",
+   "say": "If another lift matters more, that lift can take the first slot instead."
+  },
+  {
+   "shot": "b5",
+   "cap": "Send this to the friend who saves their hardest lift for last.",
+   "say": "Send this to the friend who saves their hardest lift for last."
+  }
+ ]
+}

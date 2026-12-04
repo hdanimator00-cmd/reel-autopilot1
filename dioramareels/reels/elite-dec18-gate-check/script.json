@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "say": "They just tagged your carry-on at the gate. Wait. Open it again.",
+   "cap": "THEY JUST TAGGED YOUR BAG",
+   "shot": "GATE CHECK"
+  },
+  {
+   "say": "Your power bank was fine while that bag was coming into the cabin with you.",
+   "cap": "YOUR POWER BANK WAS INSIDE",
+   "shot": "CABIN BAG"
+  },
+  {
+   "say": "Now your bag’s headed to the hold. The power bank has to stay with you in the cabin.",
+   "cap": "TAKE THE POWER BANK OUT",
+   "shot": "BAG ↓   POWER BANK ↑"
+  },
+  {
+   "say": "Same goes for spare lithium batteries. Tell the gate agent if you need a second to take them out.",
+   "cap": "KEEP SPARE LITHIUM BATTERIES WITH YOU",
+   "shot": "KEEP IN CABIN"
+  },
+  {
+   "say": "Send this to the friend who packs a power bank. Follow Elite for more everyday surprises.",
+   "cap": "FOLLOW ELITE",
+   "shot": "SHARE BEFORE THEY FLY"
+  }
+ ]
+}

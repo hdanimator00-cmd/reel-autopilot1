@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "say": "One egg sinks. One floats. Which one would you throw away?",
+   "cap": "WHICH EGG WOULD YOU TOSS?",
+   "shot": "SINK / FLOAT"
+  },
+  {
+   "say": "Look inside the one at the surface. There’s a pocket of air near the end.",
+   "cap": "LOOK INSIDE THE FLOATER",
+   "shot": "AIR CELL"
+  },
+  {
+   "say": "That pocket can get bigger as the egg ages. Eventually it can lift the egg in water.",
+   "cap": "A BIGGER POCKET LIFTS THE EGG",
+   "shot": "MORE AIR"
+  },
+  {
+   "say": "The water tells you it floats. It can’t tell you if the egg is safe to eat.",
+   "cap": "FLOATING ISN’T A SAFETY TEST",
+   "shot": "BUOYANCY ≠ SAFETY"
+  },
+  {
+   "say": "Send this to your kitchen scientist. Follow Elite for the tests that fool us.",
+   "cap": "FOLLOW ELITE",
+   "shot": "CHECK THE TEST"
+  }
+ ]
+}

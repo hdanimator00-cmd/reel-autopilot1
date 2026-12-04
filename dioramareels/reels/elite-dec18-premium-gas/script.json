@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "say": "You pressed the expensive button. What did your engine get for it?",
+   "cap": "YOU PRESSED PREMIUM",
+   "shot": "REGULAR / PREMIUM"
+  },
+  {
+   "say": "Premium means higher octane. It resists premature combustion better.",
+   "cap": "MORE OCTANE",
+   "shot": "KNOCK RESISTANCE"
+  },
+  {
+   "say": "AAA tested cars designed for regular. Premium made no significant improvement in power or fuel economy.",
+   "cap": "AAA TEST / CARS MADE FOR REGULAR",
+   "shot": "NO SIGNIFICANT BENEFIT"
+  },
+  {
+   "say": "Check the owner’s manual. If your car requires premium, that’s a different story.",
+   "cap": "CHECK WHAT YOUR ENGINE REQUIRES",
+   "shot": "OWNER’S MANUAL"
+  },
+  {
+   "say": "Send this to a friend who always buys premium. Follow Elite for details worth knowing.",
+   "cap": "FOLLOW ELITE",
+   "shot": "SHARE WITH A DRIVER"
+  }
+ ]
+}

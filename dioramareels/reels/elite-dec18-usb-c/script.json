@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "say": "Both of these cables fit. One can move your files a lot faster.",
+   "cap": "SAME PLUG. DIFFERENT SPEED.",
+   "shot": "USB-C"
+  },
+  {
+   "say": "USB-C describes the shape of the connector. Different cables can support different speeds.",
+   "cap": "THE PLUG TELLS YOU THE SHAPE",
+   "shot": "SPEED IS SEPARATE"
+  },
+  {
+   "say": "Telling them apart? Look for the data rate in gigabits per second.",
+   "cap": "LOOK FOR Gbps",
+   "shot": "Gbps = DATA SPEED"
+  },
+  {
+   "say": "Watts tell you about power. And the devices at both ends need to support the speed too.",
+   "cap": "WATTS ARE FOR POWER",
+   "shot": "CABLE + BOTH DEVICES"
+  },
+  {
+   "say": "Send this to someone whose cables all look the same. Follow Elite for the details that matter.",
+   "cap": "FOLLOW ELITE",
+   "shot": "SHARE WITH A CABLE HOARDER"
+  }
+ ]
+}

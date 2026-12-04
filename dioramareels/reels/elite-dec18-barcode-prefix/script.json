@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "say": "Can you tell where this box was made from its barcode?",
+   "cap": "CAN YOU TELL FROM THE BARCODE?",
+   "shot": "BARCODE"
+  },
+  {
+   "say": "People point to the first three digits. That prefix shows who allocated the barcode number.",
+   "cap": "THE FIRST DIGITS",
+   "shot": "PREFIX"
+  },
+  {
+   "say": "The product could still have been made somewhere else.",
+   "cap": "THE FACTORY CAN BE ELSEWHERE",
+   "shot": "FACTORY"
+  },
+  {
+   "say": "Flip the box. The country of origin is the label you actually want.",
+   "cap": "LOOK FOR THE ORIGIN LABEL",
+   "shot": "MADE IN…"
+  },
+  {
+   "say": "Send this to someone who reads barcodes. Follow Elite for the details you usually miss.",
+   "cap": "FOLLOW ELITE",
+   "shot": "CHECK THE LABEL"
+  }
+ ]
+}

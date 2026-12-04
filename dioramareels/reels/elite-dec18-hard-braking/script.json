@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "say": "You hit the brakes. Your car logged it. Who else could see it?",
+   "cap": "YOU HIT THE BRAKES",
+   "shot": "HARD BRAKE"
+  },
+  {
+   "say": "The FTC says GM’s Smart Driver recorded hard braking, speeding, and even late-night drives.",
+   "cap": "THE DRIVE BECAME A RECORD",
+   "shot": "DRIVING EVENT"
+  },
+  {
+   "say": "The data went to reporting companies. Insurers could use those reports when setting rates.",
+   "cap": "CAR → REPORT → INSURER",
+   "shot": "DRIVING REPORT"
+  },
+  {
+   "say": "A settlement bars GM from sharing covered data with those agencies for five years. Check what your car shares.",
+   "cap": "CHECK YOUR CAR’S SHARING SETTINGS",
+   "shot": "GM / 5-YEAR BAN"
+  },
+  {
+   "say": "Send this to someone who drives. Follow Elite for what happens after you tap yes.",
+   "cap": "FOLLOW ELITE",
+   "shot": "SHARE WITH A DRIVER"
+  }
+ ]
+}

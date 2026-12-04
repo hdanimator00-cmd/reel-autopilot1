@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "say": "You left shoes in your cart. That could help decide what offer you see next.",
+   "cap": "YOU LEFT THE SHOES BEHIND",
+   "shot": "CART LEFT OPEN"
+  },
+  {
+   "say": "FTC staff found that pricing tools can use the products shoppers leave unbought.",
+   "cap": "THE CART BECAME A SIGNAL",
+   "shot": "ITEM LEFT UNBOUGHT"
+  },
+  {
+   "say": "That can help tailor what prices or discounts people see.",
+   "cap": "SAME SHOES. DIFFERENT OFFERS.",
+   "shot": "10% OFF / 20% OFF"
+  },
+  {
+   "say": "The discount is the headline. Compare the final total before you buy.",
+   "cap": "COMPARE THE TOTAL",
+   "shot": "$90 / $80"
+  },
+  {
+   "say": "Send this to the friend with a full cart. Follow Elite for what happens behind checkout.",
+   "cap": "FOLLOW ELITE",
+   "shot": "SHARE WITH A SHOPPER"
+  }
+ ]
+}

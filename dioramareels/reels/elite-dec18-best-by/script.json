@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "say": "Before you throw out that pantry food, read the words above the date.",
+   "cap": "DON’T READ JUST THE DATE",
+   "shot": "BEST IF USED BY"
+  },
+  {
+   "say": "Best if used by tells you when the maker expects the food to be at its best quality.",
+   "cap": "WHAT THAT LABEL MEASURES",
+   "shot": "EXPECTED QUALITY"
+  },
+  {
+   "say": "It doesn’t establish whether food is safe. How you stored it matters too.",
+   "cap": "THE DATE ALONE CAN’T TELL YOU",
+   "shot": "STORAGE MATTERS"
+  },
+  {
+   "say": "Infant formula is different. Follow its use-by date and always follow storage instructions.",
+   "cap": "INFANT FORMULA IS DIFFERENT",
+   "shot": "FOLLOW THE USE-BY DATE"
+  },
+  {
+   "say": "Send this to the friend who cleans out the pantry. Follow Elite for the words that change things.",
+   "cap": "FOLLOW ELITE",
+   "shot": "SHARE WITH YOUR HOUSEHOLD"
+  }
+ ]
+}

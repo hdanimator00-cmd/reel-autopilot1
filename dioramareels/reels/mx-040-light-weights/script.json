@@ -1,0 +1,34 @@
+{
+ "lines": [
+  {
+   "shot": "b0",
+   "cap": "Two lifters. One uses half the weight. Can they both grow?",
+   "say": "Two lifters. One uses half the weight. Can they both grow?"
+  },
+  {
+   "shot": "b1",
+   "cap": "The heavier set ends sooner because each rep asks for more force.",
+   "say": "The heavier set ends sooner because each rep asks for more force."
+  },
+  {
+   "shot": "b2",
+   "cap": "A lighter set can also build muscle when it’s challenging enough.",
+   "say": "A lighter set can also build muscle when it’s challenging enough."
+  },
+  {
+   "shot": "b3",
+   "cap": "There’s a catch. Heavier practice generally develops maximal strength better.",
+   "say": "There’s a catch. Heavier practice generally develops maximal strength better."
+  },
+  {
+   "shot": "b4",
+   "cap": "Pick what matches the goal. The dumbbell number alone doesn’t tell the whole story.",
+   "say": "Pick what matches the goal. The dumbbell number alone doesn’t tell the whole story."
+  },
+  {
+   "shot": "b5",
+   "cap": "Send this to someone who thinks light weights don’t count.",
+   "say": "Send this to someone who thinks light weights don’t count."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "lines": [
+  {
+   "say": "You switched on noise cancellation at a concert. Is your hearing protected?",
+   "cap": "IT SOUNDS QUIETER. NOW WHAT?",
+   "shot": "NOISE CANCELING ON"
+  },
+  {
+   "say": "It can make the room sound quieter. That alone isn’t a hearing-protection rating.",
+   "cap": "QUIETER ISN’T A RATING",
+   "shot": "SOUND FEELS LOWER"
+  },
+  {
+   "say": "For loud noise, check for hearing protection labeled with a noise reduction rating.",
+   "cap": "LOOK FOR A NOISE REDUCTION RATING",
+   "shot": "NRR"
+  },
+  {
+   "say": "Earplugs made for concerts are designed to reduce the sound reaching your ears.",
+   "cap": "USE HEARING PROTECTION",
+   "shot": "CONCERT EARPLUGS"
+  },
+  {
+   "say": "Send this to a concert friend. Follow Elite for the difference the label makes.",
+   "cap": "FOLLOW ELITE",
+   "shot": "SHARE BEFORE THE SHOW"
+  }
+ ]
+}
