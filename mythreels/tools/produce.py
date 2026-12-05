@@ -30,6 +30,8 @@ cmd = [sys.executable, os.path.join(ROOT, 'tools', 'render_reel.py'), page, mp4,
 if not a.no_voice:
     cmd += ['--voice', voice]
     subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'eleven_audio.py'), reel, out], check=True)
+    if meta.get('bed') == 'tanpura':  # Ek Chaupai Roz v2: a soft tanpura drone, no API
+        subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'tanpura.py'), out, str(json.load(open(os.path.join(reel, 'timing.json'))).get('end') or 60)], check=True)
     if os.path.exists(os.path.join(out, 'music.mp3')):
         cmd += ['--music', os.path.join(out, 'music.mp3'), '--music-gain', str(json.load(open(os.path.join(out, 'music.json')))['gain'])]
     if os.path.exists(os.path.join(out, 'sfx_bed.wav')):

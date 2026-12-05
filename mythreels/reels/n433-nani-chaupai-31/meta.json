@@ -1,0 +1,35 @@
+{
+ "title": "सीता माँ का सबसे बड़ा वरदान | हनुमान चालीसा, भाग 33",
+ "caption": "अष्ट सिद्धि नौ निधि के दाता।\nअस बर दीन जानकी माता॥\n\nअर्थ: आप आठ सिद्धियाँ और नौ निधियाँ देने वाले हैं, यह वरदान आपको माता जानकी ने दिया।\n\nनानी से सुनिए इस चौपाई की कथा। भाग 33/43",
+ "hashtags": [
+  "ashtasiddhi",
+  "navnidhi",
+  "sitamata",
+  "hanumanchalisa",
+  "hanuman",
+  "jaishreeram",
+  "bajrangbali",
+  "nani",
+  "chalisa",
+  "bhakti",
+  "ramayan",
+  "hindi"
+ ],
+ "first_comment": "जय श्री राम 🚩",
+ "cover_t": 1.2,
+ "series": "पूरी हनुमान चालीसा · नानी की कहानी",
+ "part": 33,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js",
+  "kit/nani.js"
+ ],
+ "sources": [
+  "Hanuman Chalisa by Goswami Tulsidas, chaupai 31 (public domain text)",
+  "Meaning as in Gita Press, Gorakhpur: Shri Hanuman Chalisa with Hindi meaning"
+ ],
+ "standalone": true,
+ "format": "nani-chalisa-v2",
+ "bed": "tanpura"
+}

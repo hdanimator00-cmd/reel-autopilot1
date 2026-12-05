@@ -1,0 +1,34 @@
+{
+ "title": "तुलसीदास जी की पीड़ा कैसे गई? | हनुमान चालीसा, भाग 27",
+ "caption": "नासै रोग हरै सब पीरा।\nजपत निरंतर हनुमत बीरा॥\n\nअर्थ: रोग नष्ट होते हैं और सारी पीड़ा दूर होती है, जब वीर हनुमान जी का निरंतर जप किया जाता है।\n\nनानी से सुनिए इस चौपाई की कथा। भाग 27/43",
+ "hashtags": [
+  "tulsidas",
+  "hanumanbahuk",
+  "hanumanchalisa",
+  "hanuman",
+  "jaishreeram",
+  "bajrangbali",
+  "nani",
+  "chalisa",
+  "bhakti",
+  "ramayan",
+  "hindi"
+ ],
+ "first_comment": "जय श्री राम 🚩",
+ "cover_t": 1.2,
+ "series": "पूरी हनुमान चालीसा · नानी की कहानी",
+ "part": 27,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js",
+  "kit/nani.js"
+ ],
+ "sources": [
+  "Hanuman Chalisa by Goswami Tulsidas, chaupai 25 (public domain text)",
+  "Meaning as in Gita Press, Gorakhpur: Shri Hanuman Chalisa with Hindi meaning"
+ ],
+ "standalone": true,
+ "format": "nani-chalisa-v2",
+ "bed": "tanpura"
+}

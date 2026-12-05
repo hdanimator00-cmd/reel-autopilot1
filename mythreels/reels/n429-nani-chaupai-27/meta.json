@@ -1,0 +1,34 @@
+{
+ "title": "राजा होकर भी तपस्वी क्यों? | हनुमान चालीसा, भाग 29",
+ "caption": "सब पर राम तपस्वी राजा।\nतिन के काज सकल तुम साजा॥\n\nअर्थ: तपस्वी राजा श्री राम सबसे श्रेष्ठ हैं, उनके सब काम आपने ही सँवारे।\n\nनानी से सुनिए इस चौपाई की कथा। भाग 29/43",
+ "hashtags": [
+  "ramrajya",
+  "seva",
+  "hanumanchalisa",
+  "hanuman",
+  "jaishreeram",
+  "bajrangbali",
+  "nani",
+  "chalisa",
+  "bhakti",
+  "ramayan",
+  "hindi"
+ ],
+ "first_comment": "जय श्री राम 🚩",
+ "cover_t": 1.2,
+ "series": "पूरी हनुमान चालीसा · नानी की कहानी",
+ "part": 29,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js",
+  "kit/nani.js"
+ ],
+ "sources": [
+  "Hanuman Chalisa by Goswami Tulsidas, chaupai 27 (public domain text)",
+  "Meaning as in Gita Press, Gorakhpur: Shri Hanuman Chalisa with Hindi meaning"
+ ],
+ "standalone": true,
+ "format": "nani-chalisa-v2",
+ "bed": "tanpura"
+}

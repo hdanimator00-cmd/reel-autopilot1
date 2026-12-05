@@ -1,0 +1,34 @@
+{
+ "title": "एक हुंकार और तीनों लोक काँपे | हनुमान चालीसा, भाग 25",
+ "caption": "आपन तेज सम्हारो आपै।\nतीनों लोक हाँक तें काँपै॥\n\nअर्थ: अपने तेज को आप ही सँभाल सकते हैं। आपकी एक हाँक से तीनों लोक काँप उठते हैं।\n\nनानी से सुनिए इस चौपाई की कथा। भाग 25/43",
+ "hashtags": [
+  "shakti",
+  "hunkar",
+  "hanumanchalisa",
+  "hanuman",
+  "jaishreeram",
+  "bajrangbali",
+  "nani",
+  "chalisa",
+  "bhakti",
+  "ramayan",
+  "hindi"
+ ],
+ "first_comment": "जय श्री राम 🚩",
+ "cover_t": 1.2,
+ "series": "पूरी हनुमान चालीसा · नानी की कहानी",
+ "part": 25,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js",
+  "kit/nani.js"
+ ],
+ "sources": [
+  "Hanuman Chalisa by Goswami Tulsidas, chaupai 23 (public domain text)",
+  "Meaning as in Gita Press, Gorakhpur: Shri Hanuman Chalisa with Hindi meaning"
+ ],
+ "standalone": true,
+ "format": "nani-chalisa-v2",
+ "bed": "tanpura"
+}

@@ -1,0 +1,34 @@
+{
+ "title": "सीता माँ का संकट कैसे कटा? | हनुमान चालीसा, भाग 28",
+ "caption": "संकट तें हनुमान छुड़ावै।\nमन क्रम बचन ध्यान जो लावै॥\n\nअर्थ: हनुमान जी संकटों से छुड़ा देते हैं, जो मन, कर्म और वचन से उनका ध्यान करता है।\n\nनानी से सुनिए इस चौपाई की कथा। भाग 28/43",
+ "hashtags": [
+  "sankatmochan",
+  "ashokvatika",
+  "hanumanchalisa",
+  "hanuman",
+  "jaishreeram",
+  "bajrangbali",
+  "nani",
+  "chalisa",
+  "bhakti",
+  "ramayan",
+  "hindi"
+ ],
+ "first_comment": "जय श्री राम 🚩",
+ "cover_t": 1.2,
+ "series": "पूरी हनुमान चालीसा · नानी की कहानी",
+ "part": 28,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js",
+  "kit/nani.js"
+ ],
+ "sources": [
+  "Hanuman Chalisa by Goswami Tulsidas, chaupai 26 (public domain text)",
+  "Meaning as in Gita Press, Gorakhpur: Shri Hanuman Chalisa with Hindi meaning"
+ ],
+ "standalone": true,
+ "format": "nani-chalisa-v2",
+ "bed": "tanpura"
+}

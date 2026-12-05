@@ -15,6 +15,8 @@ a = ap.parse_args()
 work = tempfile.mkdtemp(); frames = os.path.join(work, 'frames'); os.makedirs(frames)
 HTML = '<!doctype html><html><head><meta charset="utf-8"></head><body>' + open(a.page).read() + '</body></html>'
 
+GPU = ['--use-angle=d3d11', '--enable-gpu-rasterization', '--ignore-gpu-blocklist', '--enable-accelerated-2d-canvas']  # render on the GPU (as cinema/engine/render.py)
+
 async def page(b):
     pg = await b.new_page(viewport={'width': 720, 'height': 1280})
     pg.on('pageerror', lambda e: print('page error:', e))
@@ -31,7 +33,7 @@ async def worker(b, idx):
 
 async def main():
     async with async_playwright() as p:
-        b = await p.chromium.launch(); pg = await page(b)
+        b = await p.chromium.launch(args=GPU); pg = await page(b)
         dur = await pg.evaluate('DURATION'); n = math.ceil(dur * a.fps); print(f'duration {dur}s, {n} frames')
         r = await pg.evaluate('''async()=>{const s=await SOUND.renderOffline(window.scoreSound, DURATION, 48000, {voiceover:true});
           const u=new Uint8Array(s.inter.buffer);let bin='';for(let i=0;i<u.length;i+=32768)bin+=String.fromCharCode.apply(null,u.subarray(i,i+32768));return {b:btoa(bin),peak:s.peak}}''')
@@ -45,7 +47,10 @@ async def main():
 dur = asyncio.run(main())
 ff = lambda *args: subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', *args], check=True)
 video = os.path.join(work, 'video.mp4'); fx = os.path.join(work, 'fx.wav'); mix = os.path.join(work, 'mix.wav')
-ff('-framerate', str(a.fps), '-i', os.path.join(frames, 'f%05d.png'), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', str(a.crf), '-pix_fmt', 'yuv420p', video)
+try:  # NVENC on the GPU; libx264 if there is none
+    ff('-framerate', str(a.fps), '-i', os.path.join(frames, 'f%05d.png'), '-c:v', 'h264_nvenc', '-preset', 'p5', '-rc', 'vbr', '-cq', str(a.crf), '-b:v', '0', '-pix_fmt', 'yuv420p', video)
+except subprocess.CalledProcessError:
+    ff('-framerate', str(a.fps), '-i', os.path.join(frames, 'f%05d.png'), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', str(a.crf), '-pix_fmt', 'yuv420p', video)
 SR = 48000
 if a.voice:
     # inputs: 0 voice, 1 rendered effects, then the optional ElevenLabs music (looped / trimmed to the reel) and sfx bed
