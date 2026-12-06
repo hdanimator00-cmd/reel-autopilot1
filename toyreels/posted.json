@@ -1471,5 +1471,18 @@
    "media_id": "17891360715485767",
    "posted_at": "2026-12-06T03:11:09+00:00"
   }
+ },
+ "249-lightning-launch": {
+  "slot": "2026-12-06T07:00Z",
+  "youtube": {
+   "id": "IkDMoi_ODPc",
+   "url": "https://youtu.be/IkDMoi_ODPc",
+   "publish_utc": "now",
+   "title": "Lightning hit this rocket. Twice #shorts"
+  },
+  "instagram": {
+   "media_id": "17915163486664359",
+   "posted_at": "2026-12-06T07:10:22+00:00"
+  }
  }
 }
