@@ -1050,5 +1050,18 @@
    "media_id": "18488200147113464",
    "posted_at": "2026-12-05T18:09:31+00:00"
   }
+ },
+ "mx-041-failure-every-set": {
+  "slot": "2026-12-06T12:00Z",
+  "youtube": {
+   "id": "385bu_1BR68",
+   "url": "https://youtu.be/385bu_1BR68",
+   "publish_utc": "now",
+   "title": "Do you need to fail every set? #shorts"
+  },
+  "instagram": {
+   "media_id": "18089698181535303",
+   "posted_at": "2026-12-06T12:10:15+00:00"
+  }
  }
 }
