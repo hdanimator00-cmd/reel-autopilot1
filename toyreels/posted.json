@@ -1484,5 +1484,18 @@
    "media_id": "17915163486664359",
    "posted_at": "2026-12-06T07:10:22+00:00"
   }
+ },
+ "250-golden-record": {
+  "slot": "2026-12-07T03:00Z",
+  "youtube": {
+   "id": "4STFZM1xg5I",
+   "url": "https://youtu.be/4STFZM1xg5I",
+   "publish_utc": "now",
+   "title": "There is a record player manual on a spacecraft #shorts"
+  },
+  "instagram": {
+   "media_id": "18035330984681202",
+   "posted_at": "2026-12-07T03:10:32+00:00"
+  }
  }
 }
