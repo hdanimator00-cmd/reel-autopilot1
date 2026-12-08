@@ -322,5 +322,18 @@
    "media_id": "18032566019947895",
    "posted_at": "2026-12-08T03:10:57+00:00"
   }
+ },
+ "122-dead-channel": {
+  "slot": "2026-12-08T15:00Z",
+  "youtube": {
+   "id": "U6tumQ35tjs",
+   "url": "https://youtu.be/U6tumQ35tjs",
+   "publish_utc": "now",
+   "title": "Channel Zero #shorts"
+  },
+  "instagram": {
+   "media_id": "17959262211312660",
+   "posted_at": "2026-12-08T15:13:08+00:00"
+  }
  }
 }
