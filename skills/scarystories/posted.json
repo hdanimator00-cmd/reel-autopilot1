@@ -335,5 +335,18 @@
    "media_id": "17959262211312660",
    "posted_at": "2026-12-08T15:13:08+00:00"
   }
+ },
+ "123-last-seat": {
+  "slot": "2026-12-09T15:00Z",
+  "youtube": {
+   "id": "_StxCYmX584",
+   "url": "https://youtu.be/_StxCYmX584",
+   "publish_utc": "now",
+   "title": "The Last Seat #shorts"
+  },
+  "instagram": {
+   "media_id": "18140938702732614",
+   "posted_at": "2026-12-09T15:11:17+00:00"
+  }
  }
 }
