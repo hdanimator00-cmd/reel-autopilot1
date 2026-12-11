@@ -361,5 +361,18 @@
    "media_id": "17905806630609798",
    "posted_at": "2026-12-10T15:11:25+00:00"
   }
+ },
+ "125-nursery-clock": {
+  "slot": "2026-12-11T15:00Z",
+  "youtube": {
+   "id": "7HfSCbFGKhI",
+   "url": "https://youtu.be/7HfSCbFGKhI",
+   "publish_utc": "now",
+   "title": "The Nursery Clock #shorts"
+  },
+  "instagram": {
+   "media_id": "17921018337555112",
+   "posted_at": "2026-12-11T15:11:12+00:00"
+  }
  }
 }
