@@ -1,5 +1,5 @@
 {
- "note": "16 Dec 2026: one new reel per channel per IST day, with staggered target times. Every weekday uses the same channel-specific target. Date override preserves today's Chalisa evening slot if new media becomes available; the daily cap prevents duplicate posts.",
+ "note": "One new reel per channel per IST day, with staggered target times. Every weekday uses the same channel-specific target.",
  "riddles": {
   "Mon": [
    "06:12"
@@ -48,25 +48,25 @@
  },
  "chalisa": {
   "Mon": [
-   "06:37"
+   "06:13"
   ],
   "Tue": [
-   "06:37"
+   "06:13"
   ],
   "Wed": [
-   "06:37"
+   "06:13"
   ],
   "Thu": [
-   "06:37"
+   "06:13"
   ],
   "Fri": [
-   "06:37"
+   "06:13"
   ],
   "Sat": [
-   "06:37"
+   "06:13"
   ],
   "Sun": [
-   "06:37"
+   "06:13"
   ]
  },
  "thoughtbubble": {
@@ -161,11 +161,5 @@
    "17:47"
   ]
  },
- "date_overrides": {
-  "2026-12-16": {
-   "chalisa": [
-    "18:30"
-   ]
-  }
- }
+ "date_overrides": {}
 }
