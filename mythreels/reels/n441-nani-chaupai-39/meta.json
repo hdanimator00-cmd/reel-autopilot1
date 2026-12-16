@@ -1,0 +1,34 @@
+{
+ "title": "इस चौपाई में शिव जी क्यों? | हनुमान चालीसा, भाग 41",
+ "caption": "जो यह पढ़ै हनुमान चालीसा।\nहोय सिद्धि साखी गौरीसा॥\n\nसरल भावार्थ: जो हनुमान चालीसा का पाठ करता है, उसकी सिद्धि का साक्षी भगवान शिव को कहा गया है।\n\nनानी से सुनिए इस चौपाई। भाग 41/43",
+ "hashtags": [
+  "gaurisa",
+  "hanumanchalisa",
+  "hanuman",
+  "jaishreeram",
+  "bajrangbali",
+  "nani",
+  "chalisa",
+  "bhakti",
+  "ramayan",
+  "hindi"
+ ],
+ "first_comment": "जय श्री राम 🚩",
+ "cover_t": 1.2,
+ "series": "पूरी हनुमान चालीसा · नानी की कहानी",
+ "part": 41,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js",
+  "kit/nani.js"
+ ],
+ "sources": [
+  "Goswami Tulsidas, Hanuman Chalisa, chaupai 39 (public-domain text)",
+  "Traditional text: https://www.hindutemplealbany.org/wp-content/uploads/2016/08/Sri_Hanuman_Chalisa_Hindi.pdf",
+  "Original simple Hindi paraphrase for this episode."
+ ],
+ "standalone": true,
+ "format": "nani-chalisa-v2",
+ "bed": "tanpura"
+}

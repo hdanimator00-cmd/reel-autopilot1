@@ -1,0 +1,34 @@
+{
+ "title": "एकाग्र भक्ति का अर्थ | हनुमान चालीसा, भाग 37",
+ "caption": "और देवता चित्त न धरई।\nहनुमत सेइ सर्ब सुख करई॥\n\nसरल भावार्थ: भक्त एकाग्र होकर हनुमान जी में अपना मन लगाता है। हनुमान जी की सेवा से आत्मिक संतोष मिलता है।\n\nनानी से सुनिए इस चौपाई। भाग 37/43",
+ "hashtags": [
+  "ekagrata",
+  "hanumanchalisa",
+  "hanuman",
+  "jaishreeram",
+  "bajrangbali",
+  "nani",
+  "chalisa",
+  "bhakti",
+  "ramayan",
+  "hindi"
+ ],
+ "first_comment": "जय श्री राम 🚩",
+ "cover_t": 1.2,
+ "series": "पूरी हनुमान चालीसा · नानी की कहानी",
+ "part": 37,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js",
+  "kit/nani.js"
+ ],
+ "sources": [
+  "Goswami Tulsidas, Hanuman Chalisa, chaupai 35 (public-domain text)",
+  "Traditional text: https://www.hindutemplealbany.org/wp-content/uploads/2016/08/Sri_Hanuman_Chalisa_Hindi.pdf",
+  "Original simple Hindi paraphrase for this episode."
+ ],
+ "standalone": true,
+ "format": "nani-chalisa-v2",
+ "bed": "tanpura"
+}

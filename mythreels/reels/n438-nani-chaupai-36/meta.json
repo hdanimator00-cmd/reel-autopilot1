@@ -1,0 +1,34 @@
+{
+ "title": "जब संकट सामने आए | हनुमान चालीसा, भाग 38",
+ "caption": "संकट कटै मिटै सब पीरा।\nजो सुमिरै हनुमत बलबीरा॥\n\nसरल भावार्थ: हनुमान जी के स्मरण से संकट और पीड़ा से मुक्ति की प्रार्थना की जाती है। जो बलवान वीर हनुमान का स्मरण करता है, उसे साहस मिलता है।\n\nनानी से सुनिए इस चौपाई। भाग 38/43",
+ "hashtags": [
+  "sankatmochan",
+  "hanumanchalisa",
+  "hanuman",
+  "jaishreeram",
+  "bajrangbali",
+  "nani",
+  "chalisa",
+  "bhakti",
+  "ramayan",
+  "hindi"
+ ],
+ "first_comment": "जय श्री राम 🚩",
+ "cover_t": 1.2,
+ "series": "पूरी हनुमान चालीसा · नानी की कहानी",
+ "part": 38,
+ "potential": 9,
+ "libs": [
+  "kit/myth.js",
+  "kit/katha.js",
+  "kit/nani.js"
+ ],
+ "sources": [
+  "Goswami Tulsidas, Hanuman Chalisa, chaupai 36 (public-domain text)",
+  "Traditional text: https://www.hindutemplealbany.org/wp-content/uploads/2016/08/Sri_Hanuman_Chalisa_Hindi.pdf",
+  "Original simple Hindi paraphrase for this episode."
+ ],
+ "standalone": true,
+ "format": "nani-chalisa-v2",
+ "bed": "tanpura"
+}

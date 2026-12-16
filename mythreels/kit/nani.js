@@ -36,7 +36,7 @@
       ctx.save(); ctx.globalCompositeOperation = 'screen'; const d = ctx.createRadialGradient(360, 1150, 20, 360, 1150, 560); d.addColorStop(0, `rgba(255,170,60,${0.22 + 0.05 * Math.sin(t * 7)})`); d.addColorStop(1, 'rgba(255,170,60,0)'); ctx.fillStyle = d; ctx.fillRect(0, 0, W, H_); ctx.restore(); };
     const strip = (ctx, W, t) => { const a = Math.min(1, Math.max(0, (t - HE) * 3)); if (a <= 0) return; const on = lineOn(t);
       ctx.save(); ctx.globalAlpha = a; ctx.fillStyle = 'rgba(250,236,205,0.96)'; ctx.strokeStyle = '#7a1414'; ctx.lineWidth = 5; ctx.beginPath(); ctx.roundRect(56, 58, W - 112, 206, 18); ctx.fill(); ctx.stroke();
-      ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = '700 24px ' + DEVF; ctx.fillStyle = '#7a1414'; ctx.fillText('🚩 श्री हनुमान चालीसा · चौपाई ' + cfg.cno, W / 2, 88);
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = '700 24px ' + DEVF; ctx.fillStyle = '#7a1414'; ctx.fillText('🚩 श्री हनुमान चालीसा · ' + (cfg.label || ('चौपाई ' + cfg.cno)), W / 2, 88);
       [[cfg.l1 + '।', 1, 146], [cfg.l2 + '॥', 2, 214]].forEach(([s, n, y]) => { const hl = on === n || on === 3; let fs = hl ? 46 : 40; ctx.font = fs + 'px ' + YAT; const w = ctx.measureText(s).width; if (w > W - 150) { fs = Math.floor(fs * (W - 150) / w); ctx.font = fs + 'px ' + YAT; }
         if (hl && on !== 3) { ctx.shadowColor = '#ffb020'; ctx.shadowBlur = 18 + 8 * Math.sin(t * 5); } ctx.fillStyle = hl ? '#b8240f' : 'rgba(90,40,20,0.5)'; ctx.fillText(s, W / 2, y); ctx.shadowBlur = 0; });
       ctx.restore(); };
@@ -68,7 +68,7 @@
       const hgt = 74 + L.lines.length * 80 + 22 + M.lines.length * 46 + 30, y0 = 150;
       const bg = ctx.createLinearGradient(0, y0, 0, y0 + hgt); bg.addColorStop(0, 'rgba(120,14,10,0.94)'); bg.addColorStop(1, 'rgba(60,6,4,0.94)'); ctx.fillStyle = bg; ctx.strokeStyle = MYTH.GOLD; ctx.lineWidth = 5; ctx.beginPath(); ctx.roundRect(44, y0, W - 88, hgt, 26); ctx.fill(); ctx.stroke();
       ctx.strokeStyle = 'rgba(244,192,62,0.45)'; ctx.lineWidth = 2; ctx.beginPath(); ctx.roundRect(56, y0 + 12, W - 112, hgt - 24, 18); ctx.stroke();
-      ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = '700 25px ' + DEVF; ctx.fillStyle = '#ffd98a'; ctx.fillText('🚩 चौपाई ' + cfg.cno + ' · पंक्ति ' + n, W / 2, y0 + 40);
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = '700 25px ' + DEVF; ctx.fillStyle = '#ffd98a'; ctx.fillText('🚩 ' + (cfg.label || ('चौपाई ' + cfg.cno)) + ' · पंक्ति ' + n, W / 2, y0 + 40);
       ctx.textAlign = 'left'; ctx.font = FS + 'px ' + YAT; L.lines.forEach(([ln, lw], li) => { let x = W / 2 - lw / 2; const y = y0 + 106 + li * 80; ln.forEach(([w, i]) => { const on = tm[i] && t >= tm[i].t - 0.05, now = tm[i] && t >= tm[i].t - 0.05 && t <= tm[i].e + 0.1;
         ctx.lineWidth = 8; ctx.strokeStyle = 'rgba(30,4,2,0.9)'; ctx.strokeText(w, x, y); if (now) { ctx.shadowColor = '#ffb020'; ctx.shadowBlur = 26; } ctx.fillStyle = on ? '#ffd23f' : 'rgba(255,240,215,0.42)'; ctx.fillText(w, x, y); ctx.shadowBlur = 0; x += ctx.measureText(w).width + L.sp; }); });
       ctx.font = '600 33px ' + DEVF; const ma = Math.min(1, Math.max(0, (t - (tm[tm.length - 1] ? tm[tm.length - 1].e : a) + 0.4) / 0.35)); ctx.globalAlpha = k * (0.25 + 0.75 * ma);
