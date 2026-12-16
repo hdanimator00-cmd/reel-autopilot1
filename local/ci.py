@@ -54,10 +54,13 @@ def day_times(name, weekday):
     except (OSError, ValueError):
         plan = {}
     times = channel_times(name)
+    if name == 'dread':
+        with open(os.path.join(ROOT, TIMES[name][0]), encoding='utf-8') as f:
+            plan = json.load(f).get('days', plan)
     return [t for t in plan.get(weekday, times) if t in times]
 
 
-def due_now(name, before=30, after=20, now=None):
+def due_now(name, before=30, after=85, now=None):
     """A slot of this channel is between `after` minutes ago and `before` minutes from now (IST), on a day it posts at that slot."""
     import datetime as dt
     now = now or dt.datetime.now(_ist())
@@ -112,7 +115,8 @@ def skip_reason(name):
 
 
 def post(dry=False):
-    out, threads = {}, []
+    out, threads, results = {}, [], {}
+    env = run.read_env()
     for name in run.CHANNELS:
         if not dry:
             slot = due_now(name)
@@ -124,15 +128,25 @@ def post(dry=False):
                 print(f'{name}: {slot} slot skipped, {why}')
                 continue
             print(f'{name}: posting the {slot} IST slot')
+        if os.environ.get('GITHUB_ACTIONS') == 'true':
+            needed = set(run.CHANNELS[name].get('needs', []))
+            for _, _, mapping, _ in run.CHANNELS[name]['steps']:
+                needed.update(mapping.values())
+            missing = sorted(k for k in needed if not env.get(k))
+            if missing:
+                print(f'::error::{name}: missing repository secrets: {", ".join(missing)}')
+                results[name] = 1
+                continue
         path = os.path.join(ROOT, f'.ci-{name}.log')
         out[name] = path
 
         def job(name=name, path=path):
             with open(path, 'w', encoding='utf-8') as f:
-                if dry:
-                    run.run_channel(name, dry=True, out=f)
-                else:
-                    run.run_channel(name, out=f)
+                try:
+                    results[name] = run.run_channel(name, dry=dry, out=f)
+                except Exception as exc:
+                    print(f'{name}: {type(exc).__name__}', file=f)
+                    results[name] = 1
         t = threading.Thread(target=job)
         t.start()
         threads.append(t)
@@ -144,25 +158,33 @@ def post(dry=False):
         os.remove(path)
     if not dry:
         save_logs()
+    if any(results.values()):
+        sys.exit(1)
 
 
 def save_logs():
     """Commit the posted logs (only files already in the repo) and push them with the job token."""
     sh('git', 'config', 'user.name', 'reel-bot')
     sh('git', 'config', 'user.email', 'reel-bot@users.noreply.gitlab.com')
-    sh('git', 'add', '-u')
+    records = sorted({f for files in LOGS.values() for f in files} | {'couch_youtube_posted.json'})
+    sh('git', 'add', '--', *records)
     if sh('git', 'diff', '--cached', '--quiet', check=False).returncode == 0:
         print('nothing new to record')
         return
     sh('git', 'commit', '-q', '-m', 'Posted reels [skip ci]')
-    url = f"https://gitlab-ci-token:{os.environ['CI_JOB_TOKEN']}@{os.environ['CI_SERVER_HOST']}/{os.environ['CI_PROJECT_PATH']}.git"
-    branch = os.environ.get('CI_COMMIT_BRANCH') or os.environ.get('CI_DEFAULT_BRANCH', 'main')
+    if os.environ.get('GITHUB_ACTIONS') == 'true':
+        url = 'origin'
+        branch = os.environ.get('GITHUB_REF_NAME', 'main')
+    else:
+        url = f"https://gitlab-ci-token:{os.environ['CI_JOB_TOKEN']}@{os.environ['CI_SERVER_HOST']}/{os.environ['CI_PROJECT_PATH']}.git"
+        branch = os.environ.get('CI_COMMIT_BRANCH') or os.environ.get('CI_DEFAULT_BRANCH', 'main')
     for i in range(5):
-        sh('git', 'pull', '-q', '--rebase', url, branch, check=False)
+        if sh('git', 'pull', '-q', '--rebase', url, branch, check=False).returncode != 0:
+            sys.exit('could not rebase posted logs safely; reconcile the logs before retrying')
         if sh('git', 'push', '-q', url, f'HEAD:{branch}', check=False).returncode == 0:
             print('posted logs saved')
             return
-    sys.exit('could not save the posted logs (is "Allow Git push requests" on under Settings > CI/CD > Job token permissions?)')
+    sys.exit('could not save the posted logs; reconcile external posts before retrying')
 
 
 def refresh():
