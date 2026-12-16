@@ -176,6 +176,15 @@ def save_logs():
     if sh('git', 'diff', '--cached', '--quiet', check=False).returncode == 0:
         print('nothing new to record')
         return
+    # Keep the locally observed IDs before trying to rebase. Upload recovery files
+    # if a conflict happens, so successful external uploads are never forgotten.
+    import shutil
+    recovery = os.path.join(ROOT, '.posting-recovery')
+    for f in records:
+        source, dest = os.path.join(ROOT, f), os.path.join(recovery, f)
+        if os.path.isfile(source):
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            shutil.copy2(source, dest)
     sh('git', 'commit', '-q', '-m', 'Posted reels [skip ci]')
     if os.environ.get('GITHUB_ACTIONS') == 'true':
         url = 'origin'
@@ -184,8 +193,13 @@ def save_logs():
         url = f"https://gitlab-ci-token:{os.environ['CI_JOB_TOKEN']}@{os.environ['CI_SERVER_HOST']}/{os.environ['CI_PROJECT_PATH']}.git"
         branch = os.environ.get('CI_COMMIT_BRANCH') or os.environ.get('CI_DEFAULT_BRANCH', 'main')
     for i in range(5):
-        if sh('git', 'pull', '-q', '--rebase', url, branch, check=False).returncode != 0:
-            sys.exit('could not rebase posted logs safely; reconcile the logs before retrying')
+        result = sh('git', 'pull', '-q', '--rebase', url, branch, check=False)
+        if result.returncode != 0:
+            conflicts = sh('git', 'diff', '--name-only', '--diff-filter=U', check=False).stdout.strip()
+            if conflicts:
+                print('Conflicting posting records:', conflicts)
+            sh('git', 'rebase', '--abort', check=False)
+            sys.exit('could not rebase posted logs safely; preserved local posting records for reconciliation')
         if sh('git', 'push', '-q', url, f'HEAD:{branch}', check=False).returncode == 0:
             print('posted logs saved')
             return

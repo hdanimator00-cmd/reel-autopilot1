@@ -36,7 +36,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
+      # Scheduled events can queue on old SHAs. Always load the latest posting ledger
+      # after acquiring the workflow concurrency slot, never the event's old commit.
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Synchronize latest posting ledger
+        run: |
+          git fetch --no-tags origin main
+          git merge --ff-only origin/main
+          git log -1 --format='Posting from %h (%s)'
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -90,3 +100,23 @@ jobs:
           else
             python -X utf8 local/ci.py post
           fi
+
+      - name: Preserve posting records if a job fails
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: posting-recovery-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 7
+          if-no-files-found: warn
+          path: |
+            posted.json
+            couch_youtube_posted.json
+            dioramareels/instagram_posted.json
+            dioramareels/youtube_posted.json
+            ig_posted.json
+            mythreels/posted.json
+            mythreels/chalisa_posted.json
+            pulsereels/posted.json
+            toyreels/posted.json
+            skills/scarystories/posted.json
+            .posting-recovery/
