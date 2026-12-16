@@ -1,81 +1,81 @@
 {
- "note": "Which of each channel's IST slots post on which IST weekday (owner, 21 Nov 2026: some days 1 post, some days 2, by what suits each channel). local/ci.py only runs a channel at a slot listed for that day; a day not listed uses all the channel's times. Picked from Instagram median views by IST weekday and posting hour (tools/ig_stats.py, 21 Nov 2026). Every time here must also be in the channel's own schedule file. Moonlit Dread's plan lives in skills/scarystories/posting.json \"days\". 16 Dec 2026: Hindi channels' first daily slot is 06:00 IST, retaining the second slot on existing two-post days. Today's Chalisa evening slot remains due under date_overrides.",
+ "note": "Which of each channel's IST slots post on which IST weekday (owner, 21 Nov 2026: some days 1 post, some days 2, by what suits each channel). local/ci.py only runs a channel at a slot listed for that day; a day not listed uses all the channel's times. Picked from Instagram median views by IST weekday and posting hour (tools/ig_stats.py, 21 Nov 2026). Every time here must also be in the channel's own schedule file. Moonlit Dread's plan lives in skills/scarystories/posting.json \"days\". 16 Dec 2026: Hindi channels' first daily slots are staggered (Socho Zara 06:12, Lokvara 06:24, Hanuman Chalisa 06:37 IST), retaining the second slot on existing two-post days. Today's Chalisa evening slot remains due under date_overrides.",
  "riddles": {
   "Mon": [
-   "06:00"
+   "06:12"
   ],
   "Tue": [
-   "06:00"
+   "06:12"
   ],
   "Wed": [
-   "06:00",
+   "06:12",
    "20:30"
   ],
   "Thu": [
-   "06:00"
+   "06:12"
   ],
   "Fri": [
-   "06:00",
+   "06:12",
    "20:30"
   ],
   "Sat": [
-   "06:00"
+   "06:12"
   ],
   "Sun": [
-   "06:00",
+   "06:12",
    "20:30"
   ]
  },
  "myth": {
   "Mon": [
-   "06:00",
+   "06:24",
    "18:00"
   ],
   "Tue": [
-   "06:00",
+   "06:24",
    "18:00"
   ],
   "Wed": [
-   "06:00",
+   "06:24",
    "18:00"
   ],
   "Thu": [
-   "06:00"
+   "06:24"
   ],
   "Fri": [
-   "06:00"
+   "06:24"
   ],
   "Sat": [
-   "06:00",
+   "06:24",
    "18:00"
   ],
   "Sun": [
-   "06:00"
+   "06:24"
   ]
  },
  "chalisa": {
   "Mon": [
-   "06:00"
+   "06:37"
   ],
   "Tue": [
-   "06:00",
+   "06:37",
    "18:30"
   ],
   "Wed": [
-   "06:00"
+   "06:37"
   ],
   "Thu": [
-   "06:00"
+   "06:37"
   ],
   "Fri": [
-   "06:00"
+   "06:37"
   ],
   "Sat": [
-   "06:00",
+   "06:37",
    "18:30"
   ],
   "Sun": [
-   "06:00"
+   "06:37"
   ]
  },
  "thoughtbubble": {
