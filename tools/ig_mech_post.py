@@ -170,7 +170,7 @@ def yt_existing(tok, title):
         items = requests.get(g + 'playlistItems', params={'part': 'snippet', 'playlistId': up, 'maxResults': 50}, headers=h, timeout=60).json()['items']
     except Exception:
         return None
-    return next((i['snippet']['resourceId']['videoId'] for i in items if i['snippet']['title'].strip() == title.strip()), None)
+    return next((i['snippet']['resourceId']['videoId'] for i in items if yt.clean_yt_title(i['snippet']['title']) == yt.clean_yt_title(title)), None)
 
 
 def yt_post(tok, logkey, at):

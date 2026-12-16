@@ -45,9 +45,65 @@ def token():
     return r.json()['access_token']
 
 
+
+# YouTube-only metadata policy: preserve the original story and factual caveats.
+_GENERIC_YT_TAGS = {'shorts', 'reels', 'reel', 'viral', 'viralvideo', 'trending',
+                    'fyp', 'foryou', 'foryoupage', 'explore', 'explorepage',
+                    'facts', 'theory', 'hindi', 'english', 'video', 'animation'}
+def clean_yt_title(title):
+    title = ' '.join(str(title).split())
+    title = re.sub(r'(?:\s+#(?:shorts|reels|viral|trending))+$', '', title, flags=re.I).strip()
+    return title[:100].rstrip()
+
+def _unique_tags(values):
+    seen, result = set(), []
+    for value in values:
+        value = str(value).strip().lstrip('#').strip()
+        key = value.casefold()
+        if not value or key in seen or key in _GENERIC_YT_TAGS:
+            continue
+        seen.add(key)
+        result.append(value[:80])
+    return result
+
+def prepare_yt_metadata(title, desc, tags):
+    title = clean_yt_title(title)
+    desc = str(desc or '').replace('\\n', '\n').replace('\r\n', '\n')
+    body, hashtags = [], []
+    for line in desc.splitlines():
+        words = line.split()
+        if words and all(w.startswith('#') and len(w) > 1 for w in words):
+            hashtags.extend(words)
+            continue
+        body.append(line.rstrip())
+    # Strip standalone boilerplate, not actual story text or disclaimers.
+    cta = re.compile(r'^(?:like(?: and subscribe)?|subscribe|follow(?: us| for more)?|'
+                     r'share(?: this)?|tag (?:a|your) friend|comment (?:below|your answer)|'
+                     r'जय .{1,45} लिख(?:ें|िए)|.{1,60} को (?:भेजिए|टैग कीजिए))'
+                     r'\s*(?:[.!?…👇🙏❤️ ]*)$', re.I)
+    body = '\n'.join(line for line in body if not cta.fullmatch(line.strip())).strip()
+    body = re.sub(r'\n{3,}', '\n\n', body)
+    if not body:
+        body = title
+    corpus = re.sub(r'[\s_-]+', '', (title + ' ' + body).casefold())
+    def relevance(tag):
+        compact = re.sub(r'[\s_-]+', '', tag.casefold())
+        return int(bool(compact and compact in corpus))
+    candidates = _unique_tags(hashtags or tags)
+    candidates.sort(key=relevance, reverse=True)
+    selected = [t for t in candidates if not any(ch.isspace() for ch in t)][:3]
+    if selected:
+        body += '\n\n' + ' '.join('#' + t for t in selected)
+    keyword_tags = _unique_tags(tags)
+    keyword_tags.sort(key=relevance, reverse=True)
+    return title, body[:4900], keyword_tags[:5]
+
 def localized(series, rid, desc):
     """Translated titles and descriptions for a Short, from i18n/<series>.json ({rid: {lang: {title, caption}}}), as YouTube
     `localizations`. The description keeps the English hashtag block. None when the reel has no translations."""
+    # Optional translations; default to the original narration language.
+    if os.environ.get('YT_ENABLE_LOCALIZATIONS', '').lower() != 'true':
+        return None
     p = os.path.join(ROOT, 'i18n', series + '.json')
     e = json.load(open(p)).get(rid) if os.path.exists(p) else None
     if not e:
@@ -64,6 +120,7 @@ def localized(series, rid, desc):
 
 def upload(tok, mp4, title, desc, tags, publish_at, loc=None, lang='en', category=None, *, min_schedule_lead_minutes=20):
     import requests
+    title, desc, tags = prepare_yt_metadata(title, desc, tags)
     now = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
     status = {'selfDeclaredMadeForKids': False, 'embeddable': True}
     if publish_at > now + dt.timedelta(minutes=min_schedule_lead_minutes):
@@ -90,7 +147,18 @@ def upload(tok, mp4, title, desc, tags, publish_at, loc=None, lang='en', categor
         u = requests.put(r.headers['Location'], headers={'Content-Type': 'video/mp4', 'Content-Length': str(size)}, data=f, timeout=1800)
     if u.status_code not in (200, 201):
         raise RuntimeError(f'upload failed {u.status_code}: {u.text[:500]}')
-    return u.json()['id'], status
+    result = u.json()
+    # Record actual visibility if the API returns it; never retry a completed upload.
+    actual = result.get('status') or {}
+    if actual.get('privacyStatus'):
+        if actual['privacyStatus'] != status['privacyStatus']:
+            print('::warning::YouTube returned visibility ' + actual['privacyStatus'] + ', requested ' + status['privacyStatus'])
+        status['privacyStatus'] = actual['privacyStatus']
+        if 'publishAt' in actual:
+            status['publishAt'] = actual['publishAt']
+        elif actual['privacyStatus'] != 'private':
+            status.pop('publishAt', None)
+    return result['id'], status
 
 
 def existing(tok, title):
@@ -103,7 +171,7 @@ def existing(tok, title):
         items = requests.get(g + 'playlistItems', params={'part': 'snippet,status', 'playlistId': up, 'maxResults': 50}, headers=h, timeout=60).json()['items']
     except Exception:
         return None
-    return next(((i['snippet']['resourceId']['videoId'], i.get('status', {}).get('privacyStatus')) for i in items if i['snippet']['title'].strip() == title.strip()[:100]), None)
+    return next(((i['snippet']['resourceId']['videoId'], i.get('status', {}).get('privacyStatus')) for i in items if clean_yt_title(i['snippet']['title']) == clean_yt_title(title)), None)
 
 
 def make_public(tok, vid):
