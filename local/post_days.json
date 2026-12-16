@@ -1,5 +1,5 @@
 {
- "note": "Which of each channel's IST slots post on which IST weekday (owner, 21 Nov 2026: some days 1 post, some days 2, by what suits each channel). local/ci.py only runs a channel at a slot listed for that day; a day not listed uses all the channel's times. Picked from Instagram median views by IST weekday and posting hour (tools/ig_stats.py, 21 Nov 2026). Every time here must also be in the channel's own schedule file. Moonlit Dread's plan lives in skills/scarystories/posting.json \"days\". 16 Dec 2026: Hindi channels' first daily slots are staggered (Socho Zara 06:12, Lokvara 06:24, Hanuman Chalisa 06:37 IST), retaining the second slot on existing two-post days. Today's Chalisa evening slot remains due under date_overrides.",
+ "note": "16 Dec 2026: one new reel per channel per IST day, with staggered target times. Every weekday uses the same channel-specific target. Date override preserves today's Chalisa evening slot if new media becomes available; the daily cap prevents duplicate posts.",
  "riddles": {
   "Mon": [
    "06:12"
@@ -8,36 +8,30 @@
    "06:12"
   ],
   "Wed": [
-   "06:12",
-   "20:30"
+   "06:12"
   ],
   "Thu": [
    "06:12"
   ],
   "Fri": [
-   "06:12",
-   "20:30"
+   "06:12"
   ],
   "Sat": [
    "06:12"
   ],
   "Sun": [
-   "06:12",
-   "20:30"
+   "06:12"
   ]
  },
  "myth": {
   "Mon": [
-   "06:24",
-   "18:00"
+   "06:24"
   ],
   "Tue": [
-   "06:24",
-   "18:00"
+   "06:24"
   ],
   "Wed": [
-   "06:24",
-   "18:00"
+   "06:24"
   ],
   "Thu": [
    "06:24"
@@ -46,8 +40,7 @@
    "06:24"
   ],
   "Sat": [
-   "06:24",
-   "18:00"
+   "06:24"
   ],
   "Sun": [
    "06:24"
@@ -58,8 +51,7 @@
    "06:37"
   ],
   "Tue": [
-   "06:37",
-   "18:30"
+   "06:37"
   ],
   "Wed": [
    "06:37"
@@ -71,8 +63,7 @@
    "06:37"
   ],
   "Sat": [
-   "06:37",
-   "18:30"
+   "06:37"
   ],
   "Sun": [
    "06:37"
@@ -80,107 +71,94 @@
  },
  "thoughtbubble": {
   "Mon": [
-   "06:30"
+   "15:17"
   ],
   "Tue": [
-   "06:30"
+   "15:17"
   ],
   "Wed": [
-   "06:30"
+   "15:17"
   ],
   "Thu": [
-   "06:30",
-   "20:30"
+   "15:17"
   ],
   "Fri": [
-   "06:30",
-   "20:30"
+   "15:17"
   ],
   "Sat": [
-   "06:30",
-   "20:30"
+   "15:17"
   ],
   "Sun": [
-   "06:30"
+   "15:17"
   ]
  },
  "elite": {
   "Mon": [
-   "20:30"
+   "20:13"
   ],
   "Tue": [
-   "20:30"
+   "20:13"
   ],
   "Wed": [
-   "20:30"
+   "20:13"
   ],
   "Thu": [
-   "20:30"
+   "20:13"
   ],
   "Fri": [
-   "06:30",
-   "20:30"
+   "20:13"
   ],
   "Sat": [
-   "06:30",
-   "20:30"
+   "20:13"
   ],
   "Sun": [
-   "06:30",
-   "20:30"
+   "20:13"
   ]
  },
  "toy": {
   "Mon": [
-   "08:30",
-   "12:30"
+   "12:43"
   ],
   "Tue": [
-   "12:30"
+   "12:43"
   ],
   "Wed": [
-   "12:30"
+   "12:43"
   ],
   "Thu": [
-   "08:30",
-   "12:30"
+   "12:43"
   ],
   "Fri": [
-   "12:30"
+   "12:43"
   ],
   "Sat": [
-   "12:30"
+   "12:43"
   ],
   "Sun": [
-   "08:30",
-   "12:30"
+   "12:43"
   ]
  },
  "pulse": {
   "Mon": [
-   "23:30"
+   "17:47"
   ],
   "Tue": [
-   "17:30",
-   "23:30"
+   "17:47"
   ],
   "Wed": [
-   "17:30",
-   "23:30"
+   "17:47"
   ],
   "Thu": [
-   "23:30"
+   "17:47"
   ],
   "Fri": [
-   "23:30"
+   "17:47"
   ],
   "Sat": [
-   "17:30",
-   "23:30"
+   "17:47"
   ],
   "Sun": [
-   "17:30",
-   "23:30"
+   "17:47"
   ]
  },
  "date_overrides": {

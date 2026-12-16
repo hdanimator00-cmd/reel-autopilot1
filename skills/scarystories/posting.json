@@ -1,33 +1,29 @@
 {
  "note": "Moonlit Dread goes live on Instagram and YouTube together at night (owner, 21 Nov 2026: scary stories at night, some days 1 post, some 2; 23:30 was too late, people are asleep). 20:30 IST every day = India night, up before the 9-11 PM peak so the reel spreads through it. 08:30 IST only on Sat, Sun and Mon = 10 PM US East / 7 PM US West on Friday, Saturday and Sunday nights. Days are IST weekdays. Both times already have a GitLab 'post' schedule. tools/dread_post.py posts 'order' from 'start_at' on; add \"paused\": \"reason\" to stop.",
  "times_ist": [
-  "08:30",
-  "20:30"
+  "21:08"
  ],
  "days": {
   "Mon": [
-   "08:30",
-   "20:30"
+   "21:08"
   ],
   "Tue": [
-   "20:30"
+   "21:08"
   ],
   "Wed": [
-   "20:30"
+   "21:08"
   ],
   "Thu": [
-   "20:30"
+   "21:08"
   ],
   "Fri": [
-   "20:30"
+   "21:08"
   ],
   "Sat": [
-   "08:30",
-   "20:30"
+   "21:08"
   ],
   "Sun": [
-   "08:30",
-   "20:30"
+   "21:08"
   ]
  },
  "start_at": "2026-11-22T00:00Z",

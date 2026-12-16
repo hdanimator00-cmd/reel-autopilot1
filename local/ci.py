@@ -23,13 +23,13 @@ LOGS = {'riddles': ['posted.json'], 'elite': ['dioramareels/instagram_posted.jso
         'dread': ['skills/scarystories/posted.json']}
 
 
-# where each channel keeps its IST post times (owner, 20 Nov 2026: 2 posts a day on every channel)
+# where each channel keeps its IST post times (owner, 20 Nov 2026: one reel per day per channel)
 TIMES = {'riddles': ('config.json', ['instagram', 'post_times_ist']), 'elite': ('dioramareels/schedule.json', ['times_ist']),
          'thoughtbubble': ('povreels/schedule.json', ['times']), 'myth': ('mythreels/schedule.json', ['times_ist']),
          'chalisa': ('mythreels/chalisa_schedule.json', ['times_ist']), 'pulse': ('pulsereels/schedule.json', ['times_ist']),
          'toy': ('toyreels/posting.json', ['times_ist']),
          'dread': ('skills/scarystories/posting.json', ['times_ist'])}
-MAX_PER_DAY = 2
+MAX_PER_DAY = 1
 
 
 def _ist():
@@ -103,7 +103,7 @@ def post_times(name):
 
 
 def skip_reason(name):
-    """Why this channel must not post in this run (None = go): posted in the last 3 h, or already 2 today (IST)."""
+    """Why this channel must not post in this run (None = go): posted in the last 3 h, or already 1 today (IST)."""
     import datetime as dt
     now = dt.datetime.now(dt.timezone.utc)
     ts = [t for t in post_times(name) if t <= now]
