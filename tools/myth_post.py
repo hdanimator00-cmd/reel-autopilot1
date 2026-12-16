@@ -69,7 +69,25 @@ def texts(rid):
         title += ' #shorts'
     ig_cap = body + '\n\n' + ' '.join('#' + t for t in tags[:5])  # Instagram allows 5 hashtags
     yt_desc = body + '\n\n' + ' '.join('#' + t for t in tags) + ' #shorts'
-    return title, yt_desc, ['shorts'] + tags, ig_cap, body.split('\n')[0]
+    yt_tags = ['shorts'] + tags
+    if not _CH:  # Lokvara only; keep Instagram and Chalisa unchanged.
+        path = os.path.join(MYTH, 'youtube_metadata.json')
+        overrides = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {}
+        custom = overrides.get(rid) or meta.get('youtube')
+        if custom:
+            title = custom['title'].strip()
+            yt_desc = custom['description'].strip()
+            hashtags = list(dict.fromkeys(t.lstrip('#') for t in custom.get('hashtags', []) if t.strip()))
+            if hashtags:
+                yt_desc += '\n\n' + ' '.join('#' + t for t in hashtags[:3])
+            yt_tags = list(dict.fromkeys(custom.get('tags', [])))[:8]
+        else:
+            # Prefer specific topic tags; avoid generic platform and engagement terms.
+            generic = {'reels', 'shorts', 'facts', 'theory', 'animation', 'hindi', 'kahani'}
+            specific = [t for t in tags if t.lower() not in generic]
+            yt_desc = body + ('\n\n' + ' '.join('#' + t for t in specific[-3:]) if specific else '')
+            yt_tags = list(dict.fromkeys(specific))[:8]
+    return title, yt_desc, yt_tags, ig_cap, body.split('\n')[0]
 
 
 # ---------------------------------------------------------------- Instagram
@@ -124,7 +142,7 @@ def yt_post(tok, rid, title, desc, tags, at):
     evening_slot = not _CH and at.time() == dt.time(12, 30)
     yid, st = yt.upload(
         tok, os.path.join(d, rid + '.mp4'), title, desc, tags, at,
-        yt.localized('myth', rid, desc), lang='hi', category='24',
+        yt.localized('myth', rid, desc) if _CH else None, lang='hi', category='24',
         min_schedule_lead_minutes=0 if evening_slot else 20,
     )
     if os.path.exists(os.path.join(d, 'cover.jpg')):
