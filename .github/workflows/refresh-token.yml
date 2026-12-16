@@ -9,6 +9,7 @@ on:
 
 jobs:
   refresh:
+    if: ${{ false }} # Legacy GitHub job; use the all-channel workflow
     runs-on: ubuntu-latest
     steps:
       - name: Renew and store the token
