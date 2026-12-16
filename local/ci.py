@@ -46,11 +46,16 @@ def channel_times(name):
     return list(v)
 
 
-def day_times(name, weekday):
+def day_times(name, weekday, date=None):
     """The channel's slots on this IST weekday ('Mon'..'Sun'): local/post_days.json, else every slot (owner, 21 Nov 2026)."""
     import json
     try:
-        plan = json.load(open(os.path.join(HERE, 'post_days.json'), encoding='utf-8')).get(name, {})
+        config = json.load(open(os.path.join(HERE, 'post_days.json'), encoding='utf-8'))
+        plan = config.get(name, {})
+        if date:
+            override = config.get('date_overrides', {}).get(date.isoformat(), {}).get(name)
+            if override is not None:
+                return [t for t in override if t in channel_times(name)]
     except (OSError, ValueError):
         plan = {}
     times = channel_times(name)
@@ -66,7 +71,7 @@ def due_now(name, before=30, after=85, now=None):
     now = now or dt.datetime.now(_ist())
     for day in (-1, 0, 1):
         d = now + dt.timedelta(days=day)
-        for hhmm in day_times(name, d.strftime('%a')):
+        for hhmm in day_times(name, d.strftime('%a'), d.date()):
             h, m = map(int, hhmm.split(':'))
             s = d.replace(hour=h, minute=m, second=0, microsecond=0)
             if now - dt.timedelta(minutes=after) <= s <= now + dt.timedelta(minutes=before):

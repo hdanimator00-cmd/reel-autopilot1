@@ -1,10 +1,193 @@
 {
- "note": "Which of each channel's IST slots post on which IST weekday (owner, 21 Nov 2026: some days 1 post, some days 2, by what suits each channel). local/ci.py only runs a channel at a slot listed for that day; a day not listed uses all the channel's times. Picked from Instagram median views by IST weekday and posting hour (tools/ig_stats.py, 21 Nov 2026). Every time here must also be in the channel's own schedule file. Moonlit Dread's plan lives in skills/scarystories/posting.json \"days\".",
- "riddles": {"Mon": ["20:30"], "Tue": ["20:30"], "Wed": ["12:30", "20:30"], "Thu": ["20:30"], "Fri": ["12:30", "20:30"], "Sat": ["20:30"], "Sun": ["12:30", "20:30"]},
- "myth": {"Mon": ["12:30", "18:00"], "Tue": ["12:30", "18:00"], "Wed": ["12:30", "18:00"], "Thu": ["18:00"], "Fri": ["18:00"], "Sat": ["12:30", "18:00"], "Sun": ["18:00"]},
- "chalisa": {"Mon": ["18:30"], "Tue": ["06:30", "18:30"], "Wed": ["18:30"], "Thu": ["18:30"], "Fri": ["18:30"], "Sat": ["06:30", "18:30"], "Sun": ["18:30"]},
- "thoughtbubble": {"Mon": ["06:30"], "Tue": ["06:30"], "Wed": ["06:30"], "Thu": ["06:30", "20:30"], "Fri": ["06:30", "20:30"], "Sat": ["06:30", "20:30"], "Sun": ["06:30"]},
- "elite": {"Mon": ["20:30"], "Tue": ["20:30"], "Wed": ["20:30"], "Thu": ["20:30"], "Fri": ["06:30", "20:30"], "Sat": ["06:30", "20:30"], "Sun": ["06:30", "20:30"]},
- "toy": {"Mon": ["08:30", "12:30"], "Tue": ["12:30"], "Wed": ["12:30"], "Thu": ["08:30", "12:30"], "Fri": ["12:30"], "Sat": ["12:30"], "Sun": ["08:30", "12:30"]},
- "pulse": {"Mon": ["23:30"], "Tue": ["17:30", "23:30"], "Wed": ["17:30", "23:30"], "Thu": ["23:30"], "Fri": ["23:30"], "Sat": ["17:30", "23:30"], "Sun": ["17:30", "23:30"]}
+ "note": "Which of each channel's IST slots post on which IST weekday (owner, 21 Nov 2026: some days 1 post, some days 2, by what suits each channel). local/ci.py only runs a channel at a slot listed for that day; a day not listed uses all the channel's times. Picked from Instagram median views by IST weekday and posting hour (tools/ig_stats.py, 21 Nov 2026). Every time here must also be in the channel's own schedule file. Moonlit Dread's plan lives in skills/scarystories/posting.json \"days\". 16 Dec 2026: Hindi channels' first daily slot is 06:00 IST, retaining the second slot on existing two-post days. Today's Chalisa evening slot remains due under date_overrides.",
+ "riddles": {
+  "Mon": [
+   "06:00"
+  ],
+  "Tue": [
+   "06:00"
+  ],
+  "Wed": [
+   "06:00",
+   "20:30"
+  ],
+  "Thu": [
+   "06:00"
+  ],
+  "Fri": [
+   "06:00",
+   "20:30"
+  ],
+  "Sat": [
+   "06:00"
+  ],
+  "Sun": [
+   "06:00",
+   "20:30"
+  ]
+ },
+ "myth": {
+  "Mon": [
+   "06:00",
+   "18:00"
+  ],
+  "Tue": [
+   "06:00",
+   "18:00"
+  ],
+  "Wed": [
+   "06:00",
+   "18:00"
+  ],
+  "Thu": [
+   "06:00"
+  ],
+  "Fri": [
+   "06:00"
+  ],
+  "Sat": [
+   "06:00",
+   "18:00"
+  ],
+  "Sun": [
+   "06:00"
+  ]
+ },
+ "chalisa": {
+  "Mon": [
+   "06:00"
+  ],
+  "Tue": [
+   "06:00",
+   "18:30"
+  ],
+  "Wed": [
+   "06:00"
+  ],
+  "Thu": [
+   "06:00"
+  ],
+  "Fri": [
+   "06:00"
+  ],
+  "Sat": [
+   "06:00",
+   "18:30"
+  ],
+  "Sun": [
+   "06:00"
+  ]
+ },
+ "thoughtbubble": {
+  "Mon": [
+   "06:30"
+  ],
+  "Tue": [
+   "06:30"
+  ],
+  "Wed": [
+   "06:30"
+  ],
+  "Thu": [
+   "06:30",
+   "20:30"
+  ],
+  "Fri": [
+   "06:30",
+   "20:30"
+  ],
+  "Sat": [
+   "06:30",
+   "20:30"
+  ],
+  "Sun": [
+   "06:30"
+  ]
+ },
+ "elite": {
+  "Mon": [
+   "20:30"
+  ],
+  "Tue": [
+   "20:30"
+  ],
+  "Wed": [
+   "20:30"
+  ],
+  "Thu": [
+   "20:30"
+  ],
+  "Fri": [
+   "06:30",
+   "20:30"
+  ],
+  "Sat": [
+   "06:30",
+   "20:30"
+  ],
+  "Sun": [
+   "06:30",
+   "20:30"
+  ]
+ },
+ "toy": {
+  "Mon": [
+   "08:30",
+   "12:30"
+  ],
+  "Tue": [
+   "12:30"
+  ],
+  "Wed": [
+   "12:30"
+  ],
+  "Thu": [
+   "08:30",
+   "12:30"
+  ],
+  "Fri": [
+   "12:30"
+  ],
+  "Sat": [
+   "12:30"
+  ],
+  "Sun": [
+   "08:30",
+   "12:30"
+  ]
+ },
+ "pulse": {
+  "Mon": [
+   "23:30"
+  ],
+  "Tue": [
+   "17:30",
+   "23:30"
+  ],
+  "Wed": [
+   "17:30",
+   "23:30"
+  ],
+  "Thu": [
+   "23:30"
+  ],
+  "Fri": [
+   "23:30"
+  ],
+  "Sat": [
+   "17:30",
+   "23:30"
+  ],
+  "Sun": [
+   "17:30",
+   "23:30"
+  ]
+ },
+ "date_overrides": {
+  "2026-12-16": {
+   "chalisa": [
+    "18:30"
+   ]
+  }
+ }
 }
