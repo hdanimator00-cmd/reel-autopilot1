@@ -69,7 +69,7 @@ def voice(rid, dry=False):
         elif ln.get('say'):
             vid = cfg['cast'][ln['who']]
             spd = ln.get('speed', cfg.get('speeds', {}).get(ln['who'], cfg.get('speed', 1.0)))  # voice.json "speeds": {who: x} (Dadi slower, the child quicker)
-            name = hashlib.sha1(f"{vid}|{cfg.get('model_id')}|{ln['say']}|{ln.get('emotion', '')}|{spd}".encode()).hexdigest()[:16] + '.mp3'
+            name = hashlib.sha1(f"{vid}|{cfg.get('model_id')}|{ln['say']}|{ln.get('emotion', '')}|{spd}|{cfg.get('language', '')}".encode()).hexdigest()[:16] + '.mp3'
             mp3 = os.path.join(takes, name); keep.add(name)
             if not os.path.exists(mp3):
                 print('voicing:', ln['who'], ln['say'], flush=True)

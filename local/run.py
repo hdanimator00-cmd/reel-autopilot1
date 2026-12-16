@@ -141,7 +141,7 @@ def child_env(env, mapping, extra, dry):
         if env.get(key):
             e[name] = env[key]
     e.update(extra)
-    e.update(PYTHONUTF8='1', PYTHONIOENCODING='utf-8', GITHUB_REPOSITORY='scienome/reel-autopilot')
+    e.update(PYTHONUTF8='1', PYTHONIOENCODING='utf-8', GITHUB_REPOSITORY=os.environ.get('GITHUB_REPOSITORY', 'scienome/reel-autopilot'))
     if dry:
         e['LOCAL_DRY'] = '1'
     return e

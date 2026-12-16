@@ -3,14 +3,14 @@
   {
    "kind": "quest",
    "who": "host",
-   "say": "Remote ek. Film ke vote chaar.",
+   "say": "One remote. Four votes for movie night.",
    "emotion": "excited"
   },
   {
    "kind": "choose",
    "opts": [
-    "Sab apni pasand batao.",
-    "Trailer pe vote. Jo jeete woh lagao."
+    "Everyone, tell me what you want to watch.",
+    "Vote on the trailers. Winner gets to choose."
    ],
    "pick": 0,
    "hold": 1.05
@@ -18,14 +18,14 @@
   {
    "kind": "you",
    "who": "you",
-   "say": "Sab apni pasand batao.",
-   "bubble": "Sab apni pasand batao."
+   "say": "Everyone, tell me what you want to watch.",
+   "bubble": "Everyone, tell me what you want to watch."
   },
   {
    "kind": "npc",
    "who": "dad",
-   "say": "Chaar logon ne paanch filmein boli hain.",
-   "bubble": "Chaar logon ne paanch filmein boli hain.",
+   "say": "Four people suggested five movies.",
+   "bubble": "Four people suggested five movies.",
    "meter": 0.92
   },
   {
@@ -42,8 +42,8 @@
   {
    "kind": "choose",
    "opts": [
-    "Sab apni pasand batao.",
-    "Trailer pe vote. Jo jeete woh lagao."
+    "Everyone, tell me what you want to watch.",
+    "Vote on the trailers. Winner gets to choose."
    ],
    "pick": 1,
    "hold": 1.12
@@ -51,15 +51,15 @@
   {
    "kind": "you",
    "who": "you",
-   "say": "Trailer pe vote. Jo jeete woh lagao.",
-   "bubble": "Trailer pe vote. Jo jeete woh lagao.",
+   "say": "Vote on the trailers. Winner gets to choose.",
+   "bubble": "Vote on the trailers. Winner gets to choose.",
    "mood": "happy"
   },
   {
    "kind": "npc",
    "who": "dad",
-   "say": "Chalo. Pehle popcorn bana lo.",
-   "bubble": "Chalo. Pehle popcorn bana lo.",
+   "say": "Fine. Let’s make popcorn first.",
+   "bubble": "Fine. Let’s make popcorn first.",
    "mood": "happy",
    "meter": 0.12
   },
@@ -75,14 +75,14 @@
    "kind": "banner",
    "text": "BONUS SCENE",
    "who": "host",
-   "say": "Popcorn aaya, sab so gaye. Remote ne poori film dekhi.",
+   "say": "The popcorn arrived. Everyone fell asleep. The remote watched the entire movie.",
    "hold_after": 0.15,
    "y": 680
   },
   {
    "kind": "share",
    "text": "SEND THIS TO PLAYER TWO",
-   "hold": 2.0
+   "hold": 2
   }
  ]
 }

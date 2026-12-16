@@ -89,18 +89,33 @@ def pov_order():
     s = json.load(open(POV_SCHED))
     if s.get('paused'):
         print(f"::notice::POV reels are paused: {s['paused']}"); return []
-    return list(s.get('queue', []))
+    return [r for r in s.get('queue', []) if english_pov(r)]
 
 
 def item(kind, rid):
     """(log key, folder, release tag prefix) for a POV episode, a Dave reel or a mechanic Short."""
     if kind == 'pov':
         if rid.startswith('tb3d-'):  # new 3D toy Thought Bubble reels (13 Nov 2026): made in dioramareels/, Release diorama-<id>
-            return ('povreel-' + rid, os.path.join(ROOT, 'dioramareels', 'reels'), 'diorama-')
+            return ('povreel-' + rid, os.path.join(ROOT, 'dioramareels', 'reels'), 'diorama-en-')
         if rid.startswith('tb2d-'):  # 2D doodle "Life is a game" reels (21 Nov 2026): made in tb2dreels/ on the PC, media diorama-<id>
-            return ('povreel-' + rid, os.path.join(ROOT, 'tb2dreels', 'reels'), 'diorama-')
+            return ('povreel-' + rid, os.path.join(ROOT, 'tb2dreels', 'reels'), 'diorama-en-')
         return ('povreel-' + rid, POV, 'povreel-')
     return (rid, REELS, TAG) if kind == 'dave' else ('mechreel-' + rid, MECH, 'mechreel-')
+
+
+def english_pov(rid):
+    """Thought Bubble publishes only explicitly approved English sources and a fresh English render."""
+    if not rid.startswith(('tb2d-', 'tb3d-')):
+        return False
+    _, folder, _ = item('pov', rid)
+    try:
+        with open(os.path.join(folder, rid, 'meta.json'), encoding='utf-8') as fp:
+            meta = json.load(fp)
+        with open(os.path.join(folder, rid, 'voice.json'), encoding='utf-8') as fp:
+            voice = json.load(fp)
+        return meta.get('language') == 'en' and voice.get('language') == 'en'
+    except (OSError, ValueError):
+        return False
 
 
 def api(method, path, **data):
@@ -117,6 +132,15 @@ def video_url(rid, tag=TAG):
     """The Release asset URL, resolved past GitHub's redirect to the direct file link Instagram can fetch."""
     import requests
     url = f'https://github.com/{REPO}/releases/download/{tag}{rid}/{rid}.mp4'
+    if tag == 'diorama-en-':  # Fresh public GitHub releases, never the old GitLab/local Hindi cache.
+        import urllib.request, urllib.error
+        try:
+            with urllib.request.urlopen(url, timeout=60) as r:
+                return r.geturl(), r.status, r.headers.get('Content-Length')
+        except urllib.error.HTTPError as e:
+            return None, e.code, None
+        except OSError:
+            return None, 0, None
     r = requests.get(url, stream=True, timeout=60, allow_redirects=True)
     r.close()
     return (r.url if r.status_code == 200 else None), r.status_code, r.headers.get('content-length')
@@ -182,9 +206,20 @@ def yt_post(tok, logkey, at):
         print(f'::warning::{rid} is already on the YouTube channel (https://youtu.be/{old}); not uploading it again')
         return {'id': old, 'url': f'https://youtu.be/{old}', 'publish_utc': 'already there', 'title': title}
     d = tempfile.mkdtemp()
-    if not yt.release_assets(tag + rid, d):
+    if tag == 'diorama-en-':
+        import urllib.request
+        url, _, _ = video_url(rid, tag)
+        if not url:
+            raise RuntimeError(f'English render not ready for {rid}')
+        try:
+            with urllib.request.urlopen(url, timeout=300) as src, open(os.path.join(d, rid + '.mp4'), 'wb') as dest:
+                import shutil
+                shutil.copyfileobj(src, dest)
+        except OSError as exc:
+            raise RuntimeError(f'English render download failed for {rid}') from exc
+    elif not yt.release_assets(tag + rid, d):
         raise RuntimeError(f'could not download Release {tag}{rid}')
-    yid, st = yt.upload(tok, os.path.join(d, rid + '.mp4'), title, desc, tags, at.replace(tzinfo=None), yt.localized('pov', rid, desc) if kind == 'pov' else None, **(dict(lang='en', category='23') if kind == 'pov' else {}))  # Thought Bubble: Comedy (was Science & Tech)
+    yid, st = yt.upload(tok, os.path.join(d, rid + '.mp4'), title, desc, tags, at.replace(tzinfo=None), None, **(dict(lang='en', category='23') if kind == 'pov' else {}))  # Thought Bubble: Comedy (was Science & Tech)
     e = {'id': yid, 'url': f'https://youtu.be/{yid}', 'publish_utc': st.get('publishAt', 'now'), 'title': title}
     print(f'YouTube: https://youtu.be/{yid} ({st["privacyStatus"]}{", goes public " + st["publishAt"] if "publishAt" in st else ""})', flush=True)
     return e
@@ -254,8 +289,14 @@ def main():
     # (also anything posted on Instagram after the switch to this system, 28 Oct 14:30 UTC, by a run still on older code)
     half = [k for k, e in log.items() if (e.get('slot') or e.get('posted_at', '') >= '2026-10-28T14:30')
             and ('media_id' not in e or not on_youtube(k, log))]
+    held = [k for k in half if split(k)[0] != 'pov' or not english_pov(split(k)[1])]
+    if held:
+        print(f'::notice::Unfinished legacy or non-English posts held: {held}')
+    half = [k for k in half if k not in held]
     if a.id:
         kind, rid = split(a.id)
+        if kind != 'pov' or not english_pov(rid):
+            sys.exit('Thought Bubble only accepts approved English reels.')
         if not os.path.exists(os.path.join(item(kind, rid)[1], rid, 'meta.json')):
             sys.exit(f'{a.id} is not a POV episode, a Dave reel or a mechanic Short')
         slot = now
@@ -269,7 +310,7 @@ def main():
             # alternate: the kind that did not post last goes next
             last = max(((k, e.get('slot') or e.get('posted_at') or '') for k, e in log.items()), key=lambda kv: kv[1], default=(None, ''))[0]
             # the POV series comes first, in its schedule order; the old kinds only if no POV episode is ready
-            order = ['pov'] + (['mech', 'dave'] if last and not str(last).startswith('mechreel-') else ['dave', 'mech'])
+            order = ['pov']  # Never fall back to unrelated legacy reels on Thought Bubble.
             for kind in order:
                 ready = []
                 for r in (pov_order() if kind == 'pov' else dave_order() if kind == 'dave' else mech_order()):

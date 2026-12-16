@@ -4,7 +4,7 @@ TB2D({
  "level": 44,
  "mode": "STRATEGY",
  "quest": "CHOOSE FAMILY MOVIE",
- "hook": "Remote ek. Film ke vote chaar.",
+ "hook": "One remote. Four votes for movie night.",
  "meter": {
   "label": "PRESSURE",
   "start": 0.4

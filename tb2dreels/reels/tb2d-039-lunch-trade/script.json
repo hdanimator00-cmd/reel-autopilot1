@@ -3,14 +3,14 @@
   {
    "kind": "quest",
    "who": "host",
-   "say": "Lunch break. Sabko mera paratha chahiye.",
+   "say": "Lunch break. Everyone wants my flatbread.",
    "emotion": "excited"
   },
   {
    "kind": "choose",
    "opts": [
-    "Ek paratha ke badle do chips?",
-    "Theek hai. Achar ka swap alag hoga."
+    "One flatbread for two chips?",
+    "Deal. But the pickle is a separate trade."
    ],
    "pick": 0,
    "hold": 1.05
@@ -18,14 +18,14 @@
   {
    "kind": "you",
    "who": "you",
-   "say": "Ek paratha ke badle do chips?",
-   "bubble": "Ek paratha ke badle do chips?"
+   "say": "One flatbread for two chips?",
+   "bubble": "One flatbread for two chips?"
   },
   {
    "kind": "npc",
    "who": "bro",
-   "say": "Main saara packet de dunga. Achar bhi chahiye.",
-   "bubble": "Main saara packet de dunga. Achar bhi chahiye.",
+   "say": "I’ll give you the whole bag if you add some pickle.",
+   "bubble": "I’ll give you the whole bag if you add some pickle.",
    "meter": 0.92
   },
   {
@@ -42,8 +42,8 @@
   {
    "kind": "choose",
    "opts": [
-    "Ek paratha ke badle do chips?",
-    "Theek hai. Achar ka swap alag hoga."
+    "One flatbread for two chips?",
+    "Deal. But the pickle is a separate trade."
    ],
    "pick": 1,
    "hold": 1.12
@@ -51,15 +51,15 @@
   {
    "kind": "you",
    "who": "you",
-   "say": "Theek hai. Achar ka swap alag hoga.",
-   "bubble": "Theek hai. Achar ka swap alag hoga.",
+   "say": "Deal. But the pickle is a separate trade.",
+   "bubble": "Deal. But the pickle is a separate trade.",
    "mood": "happy"
   },
   {
    "kind": "npc",
    "who": "bro",
-   "say": "Mere paas aam ki candy hai. Deal?",
-   "bubble": "Mere paas aam ki candy hai. Deal?",
+   "say": "I’ve got mango candy. Deal?",
+   "bubble": "I’ve got mango candy. Deal?",
    "mood": "happy",
    "meter": 0.12
   },
@@ -75,14 +75,14 @@
    "kind": "banner",
    "text": "BONUS SCENE",
    "who": "host",
-   "say": "Ghar aaya toh mummy ne poocha. Lunch mein paratha kisne khaya? Maine bola poori class ne.",
+   "say": "At home, Mum asked who ate my lunch. I said the entire class.",
    "hold_after": 0.15,
    "y": 680
   },
   {
    "kind": "share",
    "text": "SEND THIS TO PLAYER TWO",
-   "hold": 2.0
+   "hold": 2
   }
  ]
 }

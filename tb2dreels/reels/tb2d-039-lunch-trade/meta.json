@@ -1,18 +1,19 @@
 {
- "title": "Level 45: lunch trade",
- "caption": "Lunch break. Sabko mera paratha chahiye.",
+ "title": "The school lunch trading game",
+ "caption": "Lunch break. Everyone wants my flatbread.",
  "hashtags": [
   "thoughtbubble",
-  "desi",
-  "lifeisagame",
-  "animation",
-  "comedy"
+  "school",
+  "lunchbreak",
+  "comedy",
+  "animation"
  ],
- "first_comment": "Tum kaunsa option choose karte?",
+ "first_comment": "Which option would you choose?",
  "format": "tb2d",
  "look": "doodle",
- "cover_t": 1.0,
+ "cover_t": 1,
  "sources": [
   "Original story (Thought Bubble: Life is a game)."
- ]
+ ],
+ "language": "en"
 }

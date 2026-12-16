@@ -4,7 +4,7 @@ TB2D({
  "level": 40,
  "mode": "RESOURCE MODE",
  "quest": "GET ONE WORKING PENCIL",
- "hook": "Exam shuru. Pencil ki nok gayi.",
+ "hook": "The exam just started. My pencil snapped.",
  "meter": {
   "label": "PRESSURE",
   "start": 0.4
@@ -32,7 +32,7 @@ TB2D({
   {
    "id": "teacher",
    "role": "boss",
-   "name": "MA'AM",
+   "name": "TEACHER",
    "x": 548,
    "turn": -1,
    "look": {

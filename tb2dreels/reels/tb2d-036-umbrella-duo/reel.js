@@ -4,7 +4,7 @@ TB2D({
  "level": 42,
  "mode": "ESCORT",
  "quest": "GET HOME DRY",
- "hook": "Baarish tez. Chhata ek.",
+ "hook": "Heavy rain. One umbrella.",
  "meter": {
   "label": "PRESSURE",
   "start": 0.4
@@ -32,7 +32,7 @@ TB2D({
   {
    "id": "didi",
    "role": "boss",
-   "name": "DIDI",
+   "name": "SIS",
    "x": 548,
    "turn": -1,
    "look": {

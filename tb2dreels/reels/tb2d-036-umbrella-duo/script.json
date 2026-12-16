@@ -3,14 +3,14 @@
   {
    "kind": "quest",
    "who": "host",
-   "say": "Baarish tez. Chhata ek.",
+   "say": "Heavy rain. One umbrella.",
    "emotion": "excited"
   },
   {
    "kind": "choose",
    "opts": [
-    "Chhata mere paas rakho. Main lamba hoon.",
-    "Bag beech mein. Hum dono paas chalte hain."
+    "Let me hold it. I’m taller.",
+    "Put the bag between us. Let’s walk closer."
    ],
    "pick": 0,
    "hold": 1.05
@@ -18,14 +18,14 @@
   {
    "kind": "you",
    "who": "you",
-   "say": "Chhata mere paas rakho. Main lamba hoon.",
-   "bubble": "Chhata mere paas rakho. Main lamba hoon."
+   "say": "Let me hold it. I’m taller.",
+   "bubble": "Let me hold it. I’m taller."
   },
   {
    "kind": "npc",
    "who": "didi",
-   "say": "Aur mera bag poora bheeg raha hai.",
-   "bubble": "Aur mera bag poora bheeg raha hai.",
+   "say": "And my bag is getting soaked.",
+   "bubble": "And my bag is getting soaked.",
    "meter": 0.92
   },
   {
@@ -42,8 +42,8 @@
   {
    "kind": "choose",
    "opts": [
-    "Chhata mere paas rakho. Main lamba hoon.",
-    "Bag beech mein. Hum dono paas chalte hain."
+    "Let me hold it. I’m taller.",
+    "Put the bag between us. Let’s walk closer."
    ],
    "pick": 1,
    "hold": 1.12
@@ -51,15 +51,15 @@
   {
    "kind": "you",
    "who": "you",
-   "say": "Bag beech mein. Hum dono paas chalte hain.",
-   "bubble": "Bag beech mein. Hum dono paas chalte hain.",
+   "say": "Put the bag between us. Let’s walk closer.",
+   "bubble": "Put the bag between us. Let’s walk closer.",
    "mood": "happy"
   },
   {
    "kind": "npc",
    "who": "didi",
-   "say": "Bas. Ab dono ka ek ek kandha geela.",
-   "bubble": "Bas. Ab dono ka ek ek kandha geela.",
+   "say": "Great. Now we each have one wet shoulder.",
+   "bubble": "Great. Now we each have one wet shoulder.",
    "mood": "happy",
    "meter": 0.12
   },
@@ -75,14 +75,14 @@
    "kind": "banner",
    "text": "BONUS SCENE",
    "who": "host",
-   "say": "Bag khola. Andar kapde pehle se geele the. Swimming se aaye the.",
+   "say": "We opened the bag. Our clothes were already wet from swimming.",
    "hold_after": 0.15,
    "y": 680
   },
   {
    "kind": "share",
    "text": "SEND THIS TO PLAYER TWO",
-   "hold": 2.0
+   "hold": 2
   }
  ]
 }

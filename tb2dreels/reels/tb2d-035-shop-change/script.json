@@ -3,14 +3,14 @@
   {
    "kind": "quest",
    "who": "host",
-   "say": "Dukaan mein chhutta nahi. Toffee ready hai.",
+   "say": "The shop has no change. Candy is on standby.",
    "emotion": "excited"
   },
   {
    "kind": "choose",
    "opts": [
-    "Uncle, toffee ki jagah chhutta?",
-    "Kal ki toffee aaj change mein chalegi?"
+    "Could I get coins instead of candy?",
+    "Can I use yesterday’s candy as change today?"
    ],
    "pick": 0,
    "hold": 1.05
@@ -18,14 +18,14 @@
   {
    "kind": "you",
    "who": "you",
-   "say": "Uncle, toffee ki jagah chhutta?",
-   "bubble": "Uncle, toffee ki jagah chhutta?"
+   "say": "Could I get coins instead of candy?",
+   "bubble": "Could I get coins instead of candy?"
   },
   {
    "kind": "npc",
    "who": "shop",
-   "say": "Beta, mere paas bhi chhutta nahi.",
-   "bubble": "Beta, mere paas bhi chhutta nahi.",
+   "say": "Sorry, I’m out of change too.",
+   "bubble": "Sorry, I’m out of change too.",
    "meter": 0.92
   },
   {
@@ -42,8 +42,8 @@
   {
    "kind": "choose",
    "opts": [
-    "Uncle, toffee ki jagah chhutta?",
-    "Kal ki toffee aaj change mein chalegi?"
+    "Could I get coins instead of candy?",
+    "Can I use yesterday’s candy as change today?"
    ],
    "pick": 1,
    "hold": 1.12
@@ -51,15 +51,15 @@
   {
    "kind": "you",
    "who": "you",
-   "say": "Kal ki toffee aaj change mein chalegi?",
-   "bubble": "Kal ki toffee aaj change mein chalegi?",
+   "say": "Can I use yesterday’s candy as change today?",
+   "bubble": "Can I use yesterday’s candy as change today?",
    "mood": "happy"
   },
   {
    "kind": "npc",
    "who": "shop",
-   "say": "Woh toh tumne kha li hogi.",
-   "bubble": "Woh toh tumne kha li hogi.",
+   "say": "You’ve probably eaten it already.",
+   "bubble": "You’ve probably eaten it already.",
    "mood": "happy",
    "meter": 0.12
   },
@@ -75,14 +75,14 @@
    "kind": "banner",
    "text": "BONUS SCENE",
    "who": "host",
-   "say": "Mummy ne exact change diya. Toffee waapas maangi.",
+   "say": "Mum paid the exact amount. Then she asked for the candy back.",
    "hold_after": 0.15,
    "y": 680
   },
   {
    "kind": "share",
    "text": "SEND THIS TO PLAYER TWO",
-   "hold": 2.0
+   "hold": 2
   }
  ]
 }

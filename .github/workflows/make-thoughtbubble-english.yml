@@ -1,0 +1,93 @@
+name: Render English Thought Bubble
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tb2dreels/reels/**/script.json'
+      - 'tb2dreels/reels/**/voice.json'
+      - 'dioramareels/reels/tb3d-*/voice.json'
+  workflow_dispatch:
+    inputs:
+      reels:
+        description: 'Space-separated approved English reel IDs (empty = all seven in the current batch)'
+        required: false
+        default: ''
+permissions:
+  contents: write
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.pick.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - id: pick
+        env:
+          REQUESTED: ${{ inputs.reels }}
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          python - <<'PY'
+          import json, os, pathlib, re, subprocess
+          ids = os.environ.get('REQUESTED', '').split()
+          if not ids and os.environ.get('EVENT') == 'push' and os.environ.get('BEFORE','').strip('0'):
+              paths = subprocess.check_output(['git','diff','--name-only',os.environ['BEFORE'],'HEAD'],text=True).splitlines()
+              ids = [p.split('/')[2] for p in paths if re.match(r'^(tb2dreels|dioramareels)/reels/tb[23]d-[^/]+/(script|voice|meta)\.json$',p)]
+          if not ids and os.environ.get('EVENT') == 'workflow_dispatch':
+              ids = ['tb2d-034-exam-pencil','tb2d-035-shop-change','tb2d-036-umbrella-duo','tb2d-037-gift-detective','tb2d-038-remote-team','tb2d-039-lunch-trade','tb3d-068-online-class']
+          approved = []
+          for rid in dict.fromkeys(ids):
+              if not re.fullmatch(r'tb[23]d-[a-zA-Z0-9-]+', rid):
+                  raise SystemExit('Invalid reel ID')
+              base = pathlib.Path('tb2dreels' if rid.startswith('tb2d-') else 'dioramareels') / 'reels' / rid
+              if all(json.loads((base / f).read_text(encoding='utf-8')).get('language') == 'en' for f in ['meta.json','voice.json']):
+                  approved.append(rid)
+          with open(os.environ['GITHUB_OUTPUT'],'a') as fp:
+              fp.write('ids=' + json.dumps(approved) + '\n')
+          print('Approved English reels:', approved)
+          PY
+  render:
+    needs: pick
+    if: needs.pick.outputs.ids != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 7
+      matrix:
+        reel: ${{ fromJSON(needs.pick.outputs.ids) }}
+    concurrency:
+      group: thoughtbubble-english-${{ matrix.reel }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install renderer
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q playwright requests numpy pillow
+          python -m playwright install --with-deps chromium
+      - name: Render English audio and video
+        env:
+          CARTESIA_API_KEY: ${{ secrets.CARTESIA_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          ID: ${{ matrix.reel }}
+        run: |
+          set -euo pipefail
+          if [[ "$ID" == tb2d-* ]]; then
+            python tools/tb2d_make.py "$ID" --workers 4
+          else
+            python tools/diorama_make.py "$ID"
+          fi
+          ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of csv=p=0 "out/$ID/$ID.mp4" | grep -q .
+          TAG="diorama-en-$ID"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "out/$ID/$ID.mp4" --clobber
+          else
+            gh release create "$TAG" "out/$ID/$ID.mp4" --title "Thought Bubble English: $ID" --notes "English source and English voice. Rendered only, not posted."
+          fi

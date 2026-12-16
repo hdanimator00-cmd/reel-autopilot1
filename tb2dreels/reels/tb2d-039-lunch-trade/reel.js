@@ -4,7 +4,7 @@ TB2D({
  "level": 45,
  "mode": "BARTER",
  "quest": "SWAP ONE LUNCH ITEM",
- "hook": "Lunch break. Sabko mera paratha chahiye.",
+ "hook": "Lunch break. Everyone wants my flatbread.",
  "meter": {
   "label": "PRESSURE",
   "start": 0.4

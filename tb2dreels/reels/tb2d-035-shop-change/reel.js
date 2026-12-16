@@ -4,7 +4,7 @@ TB2D({
  "level": 41,
  "mode": "TRADING",
  "quest": "PAY THE EXACT AMOUNT",
- "hook": "Dukaan mein chhutta nahi. Toffee ready hai.",
+ "hook": "The shop has no change. Candy is on standby.",
  "meter": {
   "label": "PRESSURE",
   "start": 0.4

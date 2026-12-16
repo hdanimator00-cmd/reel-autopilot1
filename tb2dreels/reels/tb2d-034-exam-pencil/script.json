@@ -3,14 +3,14 @@
   {
    "kind": "quest",
    "who": "host",
-   "say": "Exam shuru. Pencil ki nok gayi.",
+   "say": "The exam just started. My pencil snapped.",
    "emotion": "excited"
   },
   {
    "kind": "choose",
    "opts": [
-    "Maam, thoda time milega?",
-    "Maam, mere pouch mein spare hai."
+    "Ma’am, can I get a little more time?",
+    "Ma’am, I have a spare in my pencil case."
    ],
    "pick": 0,
    "hold": 1.05
@@ -18,14 +18,14 @@
   {
    "kind": "you",
    "who": "you",
-   "say": "Maam, thoda time milega?",
-   "bubble": "Maam, thoda time milega?"
+   "say": "Ma’am, can I get a little more time?",
+   "bubble": "Ma’am, can I get a little more time?"
   },
   {
    "kind": "npc",
    "who": "teacher",
-   "say": "Time milega. Pencil kaun dega?",
-   "bubble": "Time milega. Pencil kaun dega?",
+   "say": "Sure. Who’s going to give you a pencil?",
+   "bubble": "Sure. Who’s going to give you a pencil?",
    "meter": 0.92
   },
   {
@@ -42,8 +42,8 @@
   {
    "kind": "choose",
    "opts": [
-    "Maam, thoda time milega?",
-    "Maam, mere pouch mein spare hai."
+    "Ma’am, can I get a little more time?",
+    "Ma’am, I have a spare in my pencil case."
    ],
    "pick": 1,
    "hold": 1.12
@@ -51,15 +51,15 @@
   {
    "kind": "you",
    "who": "you",
-   "say": "Maam, mere pouch mein spare hai.",
-   "bubble": "Maam, mere pouch mein spare hai.",
+   "say": "Ma’am, I have a spare in my pencil case.",
+   "bubble": "Ma’am, I have a spare in my pencil case.",
    "mood": "happy"
   },
   {
    "kind": "npc",
    "who": "teacher",
-   "say": "Achha. Ab naam likho.",
-   "bubble": "Achha. Ab naam likho.",
+   "say": "Good. Now write your name.",
+   "bubble": "Good. Now write your name.",
    "mood": "happy",
    "meter": 0.12
   },
@@ -75,14 +75,14 @@
    "kind": "banner",
    "text": "BONUS SCENE",
    "who": "host",
-   "say": "Naam likha. Phir pata chala aaj exam hi nahi tha.",
+   "say": "I wrote my name. Turns out there wasn’t even an exam today.",
    "hold_after": 0.15,
    "y": 680
   },
   {
    "kind": "share",
    "text": "SEND THIS TO PLAYER TWO",
-   "hold": 2.0
+   "hold": 2
   }
  ]
 }

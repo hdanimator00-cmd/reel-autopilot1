@@ -30,7 +30,7 @@ def tts(text, cfg, path, emotion=None):
     if cfg.get('provider') == 'cartesia':  # a reel's voice.json can pick Cartesia: {"provider": "cartesia", "voice_id", "model_id"}
         import tempfile, cartesia_tts
         with tempfile.TemporaryDirectory() as d:
-            wav = cartesia_tts.tts(text, os.path.join(d, 'take.wav'), voice=cfg['voice_id'], emotion=emotion)
+            wav = cartesia_tts.tts(text, os.path.join(d, 'take.wav'), voice=cfg['voice_id'], emotion=emotion, language=cfg.get('language'))
             subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', wav, '-b:a', '128k', path], check=True)
         level(path)
         return

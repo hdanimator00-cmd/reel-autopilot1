@@ -1,18 +1,19 @@
 {
- "title": "Level 43: gift detective",
- "caption": "Pehle gift mat hilana. Maine hila diya.",
+ "title": "The gift inside seven boxes",
+ "caption": "I was told not to shake the gift. I shook it.",
  "hashtags": [
   "thoughtbubble",
-  "desi",
-  "lifeisagame",
-  "animation",
-  "comedy"
+  "gift",
+  "siblings",
+  "comedy",
+  "animation"
  ],
- "first_comment": "Tum kaunsa option choose karte?",
+ "first_comment": "Which option would you choose?",
  "format": "tb2d",
  "look": "doodle",
- "cover_t": 1.0,
+ "cover_t": 1,
  "sources": [
   "Original story (Thought Bubble: Life is a game)."
- ]
+ ],
+ "language": "en"
 }

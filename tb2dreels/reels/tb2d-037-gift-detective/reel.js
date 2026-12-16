@@ -4,7 +4,7 @@ TB2D({
  "level": 43,
  "mode": "MYSTERY",
  "quest": "GUESS THE GIFT",
- "hook": "Pehle gift mat hilana. Maine hila diya.",
+ "hook": "I was told not to shake the gift. I shook it.",
  "meter": {
   "label": "PRESSURE",
   "start": 0.4

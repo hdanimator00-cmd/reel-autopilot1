@@ -3,14 +3,14 @@
   {
    "kind": "quest",
    "who": "host",
-   "say": "Pehle gift mat hilana. Maine hila diya.",
+   "say": "I was told not to shake the gift. I shook it.",
    "emotion": "excited"
   },
   {
    "kind": "choose",
    "opts": [
-    "Awaaz se lag raha hai building set hai.",
-    "Card par likha hint padho."
+    "It sounds like a building set.",
+    "Read the clue on the card."
    ],
    "pick": 0,
    "hold": 1.05
@@ -18,14 +18,14 @@
   {
    "kind": "you",
    "who": "you",
-   "say": "Awaaz se lag raha hai building set hai.",
-   "bubble": "Awaaz se lag raha hai building set hai."
+   "say": "It sounds like a building set.",
+   "bubble": "It sounds like a building set."
   },
   {
    "kind": "npc",
    "who": "bro",
-   "say": "Phir itna halka kyun hai?",
-   "bubble": "Phir itna halka kyun hai?",
+   "say": "Then why is it so light?",
+   "bubble": "Then why is it so light?",
    "meter": 0.92
   },
   {
@@ -42,8 +42,8 @@
   {
    "kind": "choose",
    "opts": [
-    "Awaaz se lag raha hai building set hai.",
-    "Card par likha hint padho."
+    "It sounds like a building set.",
+    "Read the clue on the card."
    ],
    "pick": 1,
    "hold": 1.12
@@ -51,15 +51,15 @@
   {
    "kind": "you",
    "who": "you",
-   "say": "Card par likha hint padho.",
-   "bubble": "Card par likha hint padho.",
+   "say": "Read the clue on the card.",
+   "bubble": "Read the clue on the card.",
    "mood": "happy"
   },
   {
    "kind": "npc",
    "who": "bro",
-   "say": "Likha hai agla dabba kholo.",
-   "bubble": "Likha hai agla dabba kholo.",
+   "say": "It says to open the next box.",
+   "bubble": "It says to open the next box.",
    "mood": "happy",
    "meter": 0.12
   },
@@ -75,14 +75,14 @@
    "kind": "banner",
    "text": "BONUS SCENE",
    "who": "host",
-   "say": "Saat dabbon ke andar ek card tha. Building set tum dono milke chunna.",
+   "say": "Seven boxes later, we found a card. We get to choose the building set together.",
    "hold_after": 0.15,
    "y": 680
   },
   {
    "kind": "share",
    "text": "SEND THIS TO PLAYER TWO",
-   "hold": 2.0
+   "hold": 2
   }
  ]
 }
