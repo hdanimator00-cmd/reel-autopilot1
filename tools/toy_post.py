@@ -205,7 +205,8 @@ def main():
         slot = None
     else:
         used = {e.get('slot') for e in log.values()}
-        due = [s for s in slots_around(t, conf) if t - dt.timedelta(hours=3) <= s <= t + dt.timedelta(minutes=255)
+        due = [s for s in slots_around(t, conf) if (t - dt.timedelta(hours=3) <= s <= t + dt.timedelta(minutes=255)
+                or (s <= t and (s + dt.timedelta(hours=5, minutes=30)).date() == (t + dt.timedelta(hours=5, minutes=30)).date()))
                and s.strftime('%Y-%m-%dT%H:%MZ') not in used]
         slot = due[0] if due else None
         if not slot and not half:

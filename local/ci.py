@@ -76,6 +76,13 @@ def due_now(name, before=30, after=85, now=None):
             s = d.replace(hour=h, minute=m, second=0, microsecond=0)
             if now - dt.timedelta(minutes=after) <= s <= now + dt.timedelta(minutes=before):
                 return hhmm
+    # Delayed runners may miss the narrow window. For the sequential Chalisa
+    # and Brick Toys queues, recover today's overdue slot, never yesterday's.
+    if name in ('chalisa', 'toy'):
+        for hhmm in reversed(sorted(day_times(name, now.strftime('%a'), now.date()))):
+            h, m = map(int, hhmm.split(':'))
+            if now >= now.replace(hour=h, minute=m, second=0, microsecond=0):
+                return hhmm
     return None
 
 

@@ -72,9 +72,13 @@ def main():
     longs = []
 
     # CouchSarcasm: rendered into out/ on main
-    for f in sorted(os.listdir(os.path.join(ROOT, 'out'))):
+    out_dir = os.path.join(ROOT, 'out')
+    if not os.path.isdir(out_dir):
+        # The imported repository stores media externally; preserve any existing copies.
+        out_dir = os.path.join(vids, 'couch-sarcasm')
+    for f in sorted(os.listdir(out_dir) if os.path.isdir(out_dir) else []):
         if not f.endswith('.mp4'): continue
-        rid = f[:-4]; src = os.path.join(ROOT, 'out', f)
+        rid = f[:-4]; src = os.path.join(out_dir, f)
         put(os.path.join(vids, 'couch-sarcasm', f), src_path=src, size=os.path.getsize(src))
         rows['couch-sarcasm'].append((rid, title('reels', rid), 'Posted on Instagram' if rid in couch_posted else 'Skipped (older kind, never posted)' if rid in couch_skipped else 'Waiting to post'))
 

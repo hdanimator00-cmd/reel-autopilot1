@@ -119,7 +119,11 @@ def request(self, method, url, *a, **kw):
         return _file_resp(method, url, url[len(LOCAL):], kw.get('allow_redirects', True), kw.get('stream'))
     m = REL.match(url)
     if m:
-        return _file_resp(method, url, os.path.join(MEDIA, m.group(1), m.group(2)), kw.get('allow_redirects', True), kw.get('stream'))
+        path = os.path.join(MEDIA, m.group(1), m.group(2))
+        if os.path.isfile(path) or remote_has(path):
+            return _file_resp(method, url, path, kw.get('allow_redirects', True), kw.get('stream'))
+        # New renders live in the public GitHub repository, not the old GitLab index.
+        return _orig(self, method, url, *a, **kw)
     m = RAW.match(url)
     if m:
         return _file_resp(method, url, os.path.join(ROOT, *m.group(1).split('/')), kw.get('allow_redirects', True), kw.get('stream'))
@@ -127,6 +131,8 @@ def request(self, method, url, *a, **kw):
     if m:
         d = os.path.join(MEDIA, m.group(1))
         if not os.path.isdir(d):
+            if m.group(1) not in _index():
+                return _orig(self, method, url, *a, **kw)
             return _resp(url, 404, b'{"message":"Not Found"}', 'application/json')
         t = dt.datetime.fromtimestamp(max([os.path.getmtime(d)] + [os.path.getmtime(os.path.join(d, f)) for f in os.listdir(d)]), dt.timezone.utc)
         return _resp(url, 200, json.dumps({'tag_name': m.group(1), 'published_at': t.strftime('%Y-%m-%dT%H:%M:%SZ')}).encode(), 'application/json')
@@ -157,6 +163,26 @@ def run(args, *a, **kw):
         names |= set(_index().get(tag, {}))
         files = [f for f in sorted(names) if fnmatch.fnmatch(f, pat) and not f.endswith('.part') and ensure(os.path.join(src, f))]
         os.makedirs(dest, exist_ok=True)
+        if not files:
+            # Public GitHub release assets can be downloaded without a personal token.
+            repo = os.environ['GITHUB_REPOSITORY']
+            api = f'https://api.github.com/repos/{repo}/releases/tags/{tag}'
+            response = _orig(requests.Session(), 'GET', api, timeout=60)
+            if response.ok:
+                for asset in response.json().get('assets', []):
+                    name = asset['name']
+                    if os.path.basename(name) != name or not fnmatch.fnmatch(name, pat):
+                        continue
+                    target = os.path.join(dest, name)
+                    with _orig(requests.Session(), 'GET', asset['browser_download_url'], stream=True, timeout=600) as r:
+                        r.raise_for_status()
+                        with open(target + '.part', 'wb') as output:
+                            for chunk in r.iter_content(1 << 20):
+                                output.write(chunk)
+                    os.replace(target + '.part', target)
+                    files.append(name)
+                if files:
+                    return subprocess.CompletedProcess(args, 0, '', '')
         for f in files:
             shutil.copy2(os.path.join(src, f), os.path.join(dest, f))
         cp = subprocess.CompletedProcess(args, 0 if files else 1, '', '' if files else f'no local media for {tag}')
