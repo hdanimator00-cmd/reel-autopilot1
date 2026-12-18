@@ -2,8 +2,23 @@
  "account": "TOY",
  "username": "toyboxtheory",
  "followers": 22,
- "fetched": "2026-12-17T03:18:38.116578Z",
+ "fetched": "2026-12-18T03:21:18.584521Z",
  "reels": [
+  {
+   "id": "18227319229358087",
+   "timestamp": "2026-12-17T07:46:02+0000",
+   "like_count": 3,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhCrDbvTk6X/",
+   "caption": "The museum bought a can of invisible paint. Then the curator hung the receipt. It was the ",
+   "views": 351,
+   "reach": 252,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 4,
+   "ig_reels_avg_watch_time": 9312,
+   "ig_reels_video_view_total_time": 2328145
+  },
   {
    "id": "17916431460597145",
    "timestamp": "2026-12-16T07:53:34+0000",
@@ -446,13 +461,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgEz_-0AoSu/",
    "caption": "Kami-Shirataki in Hokkaido had basically one regular passenger. The railway kept it runnin",
-   "views": 1585,
-   "reach": 1409,
+   "views": 1586,
+   "reach": 1410,
    "saved": 1,
    "shares": 0,
    "total_interactions": 47,
-   "ig_reels_avg_watch_time": 11965,
-   "ig_reels_video_view_total_time": 16619823
+   "ig_reels_avg_watch_time": 11966,
+   "ig_reels_video_view_total_time": 16634040
   },
   {
    "id": "18111661148298025",
@@ -1031,13 +1046,13 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfiR9eFCbzf/",
    "caption": "Why do you always sleep through your alarm? Let's fix that 🔧\nWait for the last step 💀\nWhic",
-   "views": 2004,
-   "reach": 1668,
+   "views": 2006,
+   "reach": 1669,
    "saved": 0,
    "shares": 0,
    "total_interactions": 47,
-   "ig_reels_avg_watch_time": 21951,
-   "ig_reels_video_view_total_time": 36395920
+   "ig_reels_avg_watch_time": 21938,
+   "ig_reels_video_view_total_time": 36396646
   },
   {
    "id": "18040142975655028",

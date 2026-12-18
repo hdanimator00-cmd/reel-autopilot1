@@ -1,38 +1,53 @@
 {
  "account": "MYTH",
  "username": "lokvara",
- "followers": 222,
- "fetched": "2026-12-17T03:20:07.371643Z",
+ "followers": 223,
+ "fetched": "2026-12-18T03:22:53.904898Z",
  "reels": [
+  {
+   "id": "18088013840711316",
+   "timestamp": "2026-12-18T01:27:10+0000",
+   "like_count": 51,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhEkfh4Oyh4/",
+   "caption": "उस दोस्त को भेजिए जो कभी आपका साथ नहीं छोड़ता 🐕❤️\n\n#hindumythology #sanatandharma #theory ",
+   "views": 679,
+   "reach": 1198,
+   "saved": 2,
+   "shares": 3,
+   "total_interactions": 57,
+   "ig_reels_avg_watch_time": 12725,
+   "ig_reels_video_view_total_time": 6986203
+  },
   {
    "id": "18117462929580677",
    "timestamp": "2026-12-17T01:27:10+0000",
-   "like_count": 2,
+   "like_count": 6,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhB_sunIcVU/",
    "caption": "उस इंसान को भेजिए जो चुपचाप सबकी मदद करता है 🌊🙏\n\n#hindumythology #sanatandharma #theory #m",
-   "views": 227,
-   "reach": 195,
-   "saved": 0,
+   "views": 321,
+   "reach": 273,
+   "saved": 1,
    "shares": 0,
-   "total_interactions": 3,
-   "ig_reels_avg_watch_time": 8907,
-   "ig_reels_video_view_total_time": 1754736
+   "total_interactions": 8,
+   "ig_reels_avg_watch_time": 8974,
+   "ig_reels_video_view_total_time": 2431989
   },
   {
    "id": "18230640349340734",
    "timestamp": "2026-12-16T07:53:32+0000",
-   "like_count": 44,
+   "like_count": 45,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhAHHo7Rage/",
    "caption": "जिसकी याद किसी पुराने गाने से आ जाती है, उसे भेजिए 🎶💙\n\n#hindumythology #sanatandharma #the",
-   "views": 1235,
-   "reach": 1053,
+   "views": 1246,
+   "reach": 1061,
    "saved": 1,
    "shares": 0,
-   "total_interactions": 46,
-   "ig_reels_avg_watch_time": 9492,
-   "ig_reels_video_view_total_time": 10223589
+   "total_interactions": 47,
+   "ig_reels_avg_watch_time": 9495,
+   "ig_reels_video_view_total_time": 10292804
   },
   {
    "id": "18127103980942442",
@@ -56,13 +71,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/Dg2ROIZhlyV/",
    "caption": "काशी खंड की मान्यता: शिव ने काशी को कभी नहीं छोड़ा, और प्रलय में उसे त्रिशूल पर उठा लेते ह",
-   "views": 418,
-   "reach": 385,
+   "views": 419,
+   "reach": 386,
    "saved": 0,
    "shares": 0,
    "total_interactions": 8,
-   "ig_reels_avg_watch_time": 7562,
-   "ig_reels_video_view_total_time": 2888810
+   "ig_reels_avg_watch_time": 7548,
+   "ig_reels_video_view_total_time": 2891226
   },
   {
    "id": "18101651333544080",
@@ -101,13 +116,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgxH7DVT-3K/",
    "caption": "बारह ज्योतिर्लिंगों में अकेले दक्षिणमुखी, मृत्यु की दिशा में बैठे काल के भी काल। 🔱\nजय महाक",
-   "views": 1274,
+   "views": 1275,
    "reach": 1105,
    "saved": 5,
    "shares": 5,
    "total_interactions": 83,
-   "ig_reels_avg_watch_time": 12418,
-   "ig_reels_video_view_total_time": 13685230
+   "ig_reels_avg_watch_time": 12408,
+   "ig_reels_video_view_total_time": 13686776
   },
   {
    "id": "18119333711014131",
@@ -161,13 +176,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgrbzRmtbtu/",
    "caption": "विवाह के लिए कुबेर से कर्ज़, और भक्तों का चढ़ावा उसकी किस्त। मान्यता तिरुपति की। 🙏💰\nगोविंद",
-   "views": 3123,
-   "reach": 2411,
+   "views": 3127,
+   "reach": 2418,
    "saved": 8,
    "shares": 5,
    "total_interactions": 84,
-   "ig_reels_avg_watch_time": 16158,
-   "ig_reels_video_view_total_time": 40120334
+   "ig_reels_avg_watch_time": 16151,
+   "ig_reels_video_view_total_time": 40168237
   },
   {
    "id": "18112572355956347",
@@ -221,13 +236,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgkPpVVydSI/",
    "caption": "जिस रेखा को हम सब जानते हैं, वो वाल्मीकि रामायण में नहीं है। फिर आई कहाँ से? 😱\nक्या आप ये ",
-   "views": 1140,
+   "views": 1141,
    "reach": 982,
    "saved": 0,
    "shares": 0,
    "total_interactions": 19,
-   "ig_reels_avg_watch_time": 10024,
-   "ig_reels_video_view_total_time": 9903804
+   "ig_reels_avg_watch_time": 10036,
+   "ig_reels_video_view_total_time": 9926500
   },
   {
    "id": "18140876119642591",
@@ -277,7 +292,7 @@
   {
    "id": "18132757228884772",
    "timestamp": "2026-12-01T07:10:27+0000",
-   "like_count": 41,
+   "like_count": 40,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgZaRIfPhCD/",
    "caption": "शिलाद ऋषि का बेटा, जिसकी उम्र बहुत छोटी लिखी थी। शिव की भक्ति से वो अमर हुआ, और नंदी बनकर ",
@@ -285,7 +300,7 @@
    "reach": 1090,
    "saved": 2,
    "shares": 2,
-   "total_interactions": 47,
+   "total_interactions": 46,
    "ig_reels_avg_watch_time": 7844,
    "ig_reels_video_view_total_time": 8535118
   },
@@ -536,13 +551,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/Df9Jo-Lk8M5/",
    "caption": "शुक्राचार्य की मृतसंजीवनी विद्या, और उसे सीखने आया देवगुरु का बेटा कच। 🔥\nक्या कच बच पाएगा?",
-   "views": 1658,
+   "views": 1659,
    "reach": 1456,
    "saved": 0,
    "shares": 1,
    "total_interactions": 26,
-   "ig_reels_avg_watch_time": 13444,
-   "ig_reels_video_view_total_time": 19333589
+   "ig_reels_avg_watch_time": 13436,
+   "ig_reels_video_view_total_time": 19334712
   },
   {
    "id": "18080125718759695",
@@ -592,7 +607,7 @@
   {
    "id": "18109743596309860",
    "timestamp": "2026-11-18T01:00:01+0000",
-   "like_count": 49,
+   "like_count": 48,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/Df270dIAuzQ/",
    "caption": "नींद से उठते ही कुंभकर्ण ने रावण से कहा, आपने गलती की। फिर भी वो रणभूमि में गया। ⚔️\nआपकी न",
@@ -600,7 +615,7 @@
    "reach": 1985,
    "saved": 2,
    "shares": 0,
-   "total_interactions": 52,
+   "total_interactions": 51,
    "ig_reels_avg_watch_time": 14087,
    "ig_reels_video_view_total_time": 27795335
   },
@@ -1012,7 +1027,7 @@
   {
    "id": "17889570606491709",
    "timestamp": "2026-11-11T15:30:00+0000",
-   "like_count": 63,
+   "like_count": 62,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfmipZvjMHD/",
    "caption": "वचन निभाया, और जो शक्ति बचाई थी वो भी चली गई। ⚔️\nक्या मैंने सही किया? 👇\n\n#karna #mahabhara",
@@ -1020,7 +1035,7 @@
    "reach": 2875,
    "saved": 2,
    "shares": 2,
-   "total_interactions": 68,
+   "total_interactions": 67,
    "ig_reels_avg_watch_time": 12171,
    "ig_reels_video_view_total_time": 36077194
   },
@@ -1312,7 +1327,7 @@
   {
    "id": "17965077246239653",
    "timestamp": "2026-11-07T15:30:01+0000",
-   "like_count": 139,
+   "like_count": 138,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfcPryInAit/",
    "caption": "उस सभा में मैंने जो कहा, वो मेरा सबसे बड़ा पाप था। 😔\nक्या एक पाप सारे पुण्य मिटा देता है? ",
@@ -1320,7 +1335,7 @@
    "reach": 7117,
    "saved": 13,
    "shares": 7,
-   "total_interactions": 161,
+   "total_interactions": 160,
    "ig_reels_avg_watch_time": 11010,
    "ig_reels_video_view_total_time": 77988803
   },
@@ -1361,13 +1376,13 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfalXl8j-_g/",
    "caption": "शूर्पणखा के पति को किसने मारा था? खुद रावण ने 😱\nफिर उसे दंडक वन भेजा... जहाँ मिले राम और ल",
-   "views": 63398,
-   "reach": 50517,
+   "views": 63402,
+   "reach": 50616,
    "saved": 99,
    "shares": 29,
    "total_interactions": 529,
    "ig_reels_avg_watch_time": 19257,
-   "ig_reels_video_view_total_time": 974445163
+   "ig_reels_video_view_total_time": 974508646
   },
   {
    "id": "18182930473438800",
@@ -1867,17 +1882,17 @@
   {
    "id": "18020712251956736",
    "timestamp": "2026-10-31T01:45:21+0000",
-   "like_count": 2273,
+   "like_count": 2272,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfJAcUyJBaS/",
    "caption": "रावण ने शनिदेव को बंदी क्यों बनाया था? 😱🔱\n\nजिस रावण से देवता भी भय खाते थे, उसने शनिदेव को",
-   "views": 72717,
+   "views": 72718,
    "reach": 62782,
    "saved": 128,
    "shares": 121,
-   "total_interactions": 2552,
+   "total_interactions": 2551,
    "ig_reels_avg_watch_time": 24753,
-   "ig_reels_video_view_total_time": 1583334907
+   "ig_reels_video_view_total_time": 1583338143
   },
   {
    "id": "18082119977529491",

@@ -2,8 +2,23 @@
  "account": "GG",
  "username": "thoughtbubble.pov",
  "followers": 16,
- "fetched": "2026-12-17T03:19:24.802226Z",
+ "fetched": "2026-12-18T03:22:16.573970Z",
  "reels": [
+  {
+   "id": "18132947242880314",
+   "timestamp": "2026-12-17T10:20:48+0000",
+   "like_count": 5,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhC8w86OVgf/",
+   "caption": "The exam just started. My pencil snapped.\n\n#thoughtbubble #school #exam #comedy #animation",
+   "views": 1524,
+   "reach": 1081,
+   "saved": 0,
+   "shares": 1,
+   "total_interactions": 7,
+   "ig_reels_avg_watch_time": 14014,
+   "ig_reels_video_view_total_time": 15289350
+  },
   {
    "id": "18080331647475615",
    "timestamp": "2026-12-16T10:26:30+0000",
@@ -11,13 +26,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhAYpBnpEem/",
    "caption": "Family photo. Kisi ki aankh band hai.\n\n#thoughtbubble #desi #lifeisagame #animation #comed",
-   "views": 213,
-   "reach": 173,
+   "views": 218,
+   "reach": 176,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 9520,
-   "ig_reels_video_view_total_time": 1637442
+   "ig_reels_avg_watch_time": 9788,
+   "ig_reels_video_view_total_time": 1712907
   },
   {
    "id": "18355063651283999",
@@ -1012,7 +1027,7 @@
   {
    "id": "18098673734663195",
    "timestamp": "2026-11-08T19:30:01+0000",
-   "like_count": 97,
+   "like_count": 96,
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DffJSdRlKT7/",
    "caption": "She was there before your first phone. Before your first heartbreak. 🐱\nHow old is YOUR pet",
@@ -1020,7 +1035,7 @@
    "reach": 1073,
    "saved": 4,
    "shares": 1,
-   "total_interactions": 104,
+   "total_interactions": 103,
    "ig_reels_avg_watch_time": 18118,
    "ig_reels_video_view_total_time": 19749132
   },
