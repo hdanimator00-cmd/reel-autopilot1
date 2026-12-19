@@ -2,8 +2,23 @@
  "account": "TOY",
  "username": "toyboxtheory",
  "followers": 22,
- "fetched": "2026-12-18T03:21:18.584521Z",
+ "fetched": "2026-12-19T03:15:34.116340Z",
  "reels": [
+  {
+   "id": "18114449753629183",
+   "timestamp": "2026-12-18T07:48:43+0000",
+   "like_count": 5,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhFQJ5wBrXX/",
+   "caption": "His welcome mat took its job too seriously. One day he got locked outside. The mat said ma",
+   "views": 211,
+   "reach": 154,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 6,
+   "ig_reels_avg_watch_time": 8514,
+   "ig_reels_video_view_total_time": 1345245
+  },
   {
    "id": "18227319229358087",
    "timestamp": "2026-12-17T07:46:02+0000",
@@ -11,13 +26,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhCrDbvTk6X/",
    "caption": "The museum bought a can of invisible paint. Then the curator hung the receipt. It was the ",
-   "views": 351,
-   "reach": 252,
+   "views": 355,
+   "reach": 253,
    "saved": 0,
    "shares": 0,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 9312,
-   "ig_reels_video_view_total_time": 2328145
+   "ig_reels_avg_watch_time": 9299,
+   "ig_reels_video_view_total_time": 2334242
   },
   {
    "id": "17916431460597145",
@@ -116,13 +131,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgwJ5Usz4hs/",
    "caption": "A prickly weed inspired a fastener. He turned that hitchhiker into a reusable fastener. Th",
-   "views": 193,
-   "reach": 163,
+   "views": 195,
+   "reach": 164,
    "saved": 0,
    "shares": 0,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 6225,
-   "ig_reels_video_view_total_time": 1014688
+   "ig_reels_avg_watch_time": 6201,
+   "ig_reels_video_view_total_time": 1017041
   },
   {
    "id": "18118823129128847",
@@ -147,7 +162,7 @@
    "permalink": "https://www.instagram.com/reel/DgrbzglKo-H/",
    "caption": "The first traffic light was built before cars took over. Then the gas signal exploded. The",
    "views": 203,
-   "reach": 173,
+   "reach": 174,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
@@ -461,13 +476,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgEz_-0AoSu/",
    "caption": "Kami-Shirataki in Hokkaido had basically one regular passenger. The railway kept it runnin",
-   "views": 1586,
-   "reach": 1410,
+   "views": 1587,
+   "reach": 1411,
    "saved": 1,
    "shares": 0,
    "total_interactions": 47,
-   "ig_reels_avg_watch_time": 11966,
-   "ig_reels_video_view_total_time": 16634040
+   "ig_reels_avg_watch_time": 11958,
+   "ig_reels_video_view_total_time": 16634333
   },
   {
    "id": "18111661148298025",
@@ -607,7 +622,7 @@
   {
    "id": "18010634411791891",
    "timestamp": "2026-11-18T07:00:01+0000",
-   "like_count": 27,
+   "like_count": 26,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/Df3pHapjWxx/",
    "caption": "Dashrath Manjhi's wife was hurt crossing a hill, and the hospital was too far. So he spent",
@@ -615,7 +630,7 @@
    "reach": 1086,
    "saved": 2,
    "shares": 0,
-   "total_interactions": 30,
+   "total_interactions": 29,
    "ig_reels_avg_watch_time": 8216,
    "ig_reels_video_view_total_time": 9021749
   },

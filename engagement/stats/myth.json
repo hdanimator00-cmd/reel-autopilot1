@@ -2,22 +2,37 @@
  "account": "MYTH",
  "username": "lokvara",
  "followers": 223,
- "fetched": "2026-12-18T03:22:53.904898Z",
+ "fetched": "2026-12-19T03:16:49.201792Z",
  "reels": [
+  {
+   "id": "18124766005987870",
+   "timestamp": "2026-12-19T01:26:11+0000",
+   "like_count": 0,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhHJLGKu76R/",
+   "caption": "अपनी माँ को भेजिए, और लिखिए \"आप ही वो पात्र हो\" ❤️🍲\n\n#hindumythology #sanatandharma #theor",
+   "views": 196,
+   "reach": 141,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 11597,
+   "ig_reels_video_view_total_time": 1588867
+  },
   {
    "id": "18088013840711316",
    "timestamp": "2026-12-18T01:27:10+0000",
-   "like_count": 51,
+   "like_count": 54,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhEkfh4Oyh4/",
    "caption": "उस दोस्त को भेजिए जो कभी आपका साथ नहीं छोड़ता 🐕❤️\n\n#hindumythology #sanatandharma #theory ",
-   "views": 679,
-   "reach": 1198,
-   "saved": 2,
+   "views": 770,
+   "reach": 1277,
+   "saved": 1,
    "shares": 3,
-   "total_interactions": 57,
-   "ig_reels_avg_watch_time": 12725,
-   "ig_reels_video_view_total_time": 6986203
+   "total_interactions": 59,
+   "ig_reels_avg_watch_time": 12359,
+   "ig_reels_video_view_total_time": 7799135
   },
   {
    "id": "18117462929580677",
@@ -26,28 +41,28 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhB_sunIcVU/",
    "caption": "उस इंसान को भेजिए जो चुपचाप सबकी मदद करता है 🌊🙏\n\n#hindumythology #sanatandharma #theory #m",
-   "views": 321,
-   "reach": 273,
+   "views": 325,
+   "reach": 275,
    "saved": 1,
    "shares": 0,
    "total_interactions": 8,
-   "ig_reels_avg_watch_time": 8974,
-   "ig_reels_video_view_total_time": 2431989
+   "ig_reels_avg_watch_time": 8895,
+   "ig_reels_video_view_total_time": 2437392
   },
   {
    "id": "18230640349340734",
    "timestamp": "2026-12-16T07:53:32+0000",
-   "like_count": 45,
+   "like_count": 44,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhAHHo7Rage/",
    "caption": "जिसकी याद किसी पुराने गाने से आ जाती है, उसे भेजिए 🎶💙\n\n#hindumythology #sanatandharma #the",
-   "views": 1246,
-   "reach": 1061,
+   "views": 1248,
+   "reach": 1068,
    "saved": 1,
    "shares": 0,
-   "total_interactions": 47,
-   "ig_reels_avg_watch_time": 9495,
-   "ig_reels_video_view_total_time": 10292804
+   "total_interactions": 46,
+   "ig_reels_avg_watch_time": 9482,
+   "ig_reels_video_view_total_time": 10298043
   },
   {
    "id": "18127103980942442",
@@ -87,7 +102,7 @@
    "permalink": "https://www.instagram.com/reel/Dg1u69MB5FK/",
    "caption": "सब देवताओं के साथ पशु-पक्षी, पर कुबेर नरवाहन कहलाते हैं। धन के बारे में एक गहरी सीख। 💰\nपैस",
    "views": 1278,
-   "reach": 1098,
+   "reach": 1100,
    "saved": 2,
    "shares": 3,
    "total_interactions": 42,
@@ -116,7 +131,7 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgxH7DVT-3K/",
    "caption": "बारह ज्योतिर्लिंगों में अकेले दक्षिणमुखी, मृत्यु की दिशा में बैठे काल के भी काल। 🔱\nजय महाक",
-   "views": 1275,
+   "views": 1276,
    "reach": 1105,
    "saved": 5,
    "shares": 5,
@@ -176,13 +191,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgrbzRmtbtu/",
    "caption": "विवाह के लिए कुबेर से कर्ज़, और भक्तों का चढ़ावा उसकी किस्त। मान्यता तिरुपति की। 🙏💰\nगोविंद",
-   "views": 3127,
+   "views": 3130,
    "reach": 2418,
    "saved": 8,
    "shares": 5,
    "total_interactions": 84,
-   "ig_reels_avg_watch_time": 16151,
-   "ig_reels_video_view_total_time": 40168237
+   "ig_reels_avg_watch_time": 16138,
+   "ig_reels_video_view_total_time": 40185473
   },
   {
    "id": "18112572355956347",
@@ -251,13 +266,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgjtXPcpY7F/",
    "caption": "सच की वजह से रथ धरती से ऊपर... और एक आधे सच ने उसे नीचे ला दिया। 🛞\nक्या युधिष्ठिर ने सही क",
-   "views": 2235,
-   "reach": 1761,
+   "views": 2237,
+   "reach": 1762,
    "saved": 0,
    "shares": 0,
    "total_interactions": 34,
-   "ig_reels_avg_watch_time": 16553,
-   "ig_reels_video_view_total_time": 29381828
+   "ig_reels_avg_watch_time": 16545,
+   "ig_reels_video_view_total_time": 29385507
   },
   {
    "id": "18025706018954885",
@@ -281,13 +296,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgaRMm3JmJs/",
    "caption": "पांडवों से छिपने के लिए शिव ने बैल का रूप लिया, और भीम के हाथ आई बस उसकी पीठ। 🏔️🔱\nकेदारनाथ",
-   "views": 1576,
+   "views": 1577,
    "reach": 1288,
    "saved": 1,
    "shares": 3,
    "total_interactions": 50,
-   "ig_reels_avg_watch_time": 12646,
-   "ig_reels_video_view_total_time": 16275601
+   "ig_reels_avg_watch_time": 12638,
+   "ig_reels_video_view_total_time": 16278296
   },
   {
    "id": "18132757228884772",
@@ -386,13 +401,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgP96wOBnME/",
    "caption": "बलराम जी ने यमुना जी को बुलाया, वो नहीं आईं, तो हल से खींच लाए।\nभागवत की यह कथा बताती है क",
-   "views": 1483,
-   "reach": 1333,
+   "views": 1485,
+   "reach": 1335,
    "saved": 1,
    "shares": 0,
    "total_interactions": 32,
-   "ig_reels_avg_watch_time": 11850,
-   "ig_reels_video_view_total_time": 15832102
+   "ig_reels_avg_watch_time": 11875,
+   "ig_reels_video_view_total_time": 15877389
   },
   {
    "id": "18230320798335730",
@@ -442,7 +457,7 @@
   {
    "id": "18134272144848837",
    "timestamp": "2026-11-24T07:11:58+0000",
-   "like_count": 20,
+   "like_count": 19,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgHY4H3gve8/",
    "caption": "त्रिपुर बनाए, पांडवों की मयसभा बनाई, और मंदोदरी के पिता भी यही थे। मय दानव की कहानी।\nयह सी",
@@ -450,7 +465,7 @@
    "reach": 1328,
    "saved": 2,
    "shares": 0,
-   "total_interactions": 23,
+   "total_interactions": 22,
    "ig_reels_avg_watch_time": 14053,
    "ig_reels_video_view_total_time": 18718672
   },
@@ -712,7 +727,7 @@
   {
    "id": "17890261476485266",
    "timestamp": "2026-11-15T17:30:01+0000",
-   "like_count": 139,
+   "like_count": 138,
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfxHKtzFASZ/",
    "caption": "हनुमान जी बंधे खड़े थे, रावण ने मौत का आदेश दे दिया था... फिर एक नियम बीच में आ गया। 🔥\nक्य",
@@ -720,7 +735,7 @@
    "reach": 8980,
    "saved": 4,
    "shares": 3,
-   "total_interactions": 148,
+   "total_interactions": 147,
    "ig_reels_avg_watch_time": 19066,
    "ig_reels_video_view_total_time": 170796162
   },
@@ -761,13 +776,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/Dfv1hppCPRV/",
    "caption": "एक ही पिता, ऋषि कश्यप। एक माँ के बेटे देवता बने, दूसरी के असुर। 🔱\nक्या आप ये जानते थे? 👇\n\n",
-   "views": 7619,
+   "views": 7620,
    "reach": 6500,
    "saved": 16,
    "shares": 8,
    "total_interactions": 151,
-   "ig_reels_avg_watch_time": 19148,
-   "ig_reels_video_view_total_time": 125076743
+   "ig_reels_avg_watch_time": 19146,
+   "ig_reels_video_view_total_time": 125081572
   },
   {
    "id": "17997871968013992",
@@ -1376,13 +1391,13 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfalXl8j-_g/",
    "caption": "शूर्पणखा के पति को किसने मारा था? खुद रावण ने 😱\nफिर उसे दंडक वन भेजा... जहाँ मिले राम और ल",
-   "views": 63402,
+   "views": 63411,
    "reach": 50616,
    "saved": 99,
    "shares": 29,
    "total_interactions": 529,
-   "ig_reels_avg_watch_time": 19257,
-   "ig_reels_video_view_total_time": 974508646
+   "ig_reels_avg_watch_time": 19255,
+   "ig_reels_video_view_total_time": 974566223
   },
   {
    "id": "18182930473438800",
@@ -1541,13 +1556,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfVnPLNiHM6/",
    "caption": "बूढ़े राजा भगदत्त ने अर्जुन पर वैष्णवास्त्र चलाया 😱\nतब श्री कृष्ण ने उसे अपनी छाती पर झेल ",
-   "views": 2134,
-   "reach": 1875,
+   "views": 2135,
+   "reach": 1877,
    "saved": 4,
    "shares": 0,
    "total_interactions": 48,
-   "ig_reels_avg_watch_time": 21339,
-   "ig_reels_video_view_total_time": 39777362
+   "ig_reels_avg_watch_time": 21329,
+   "ig_reels_video_view_total_time": 39778702
   },
   {
    "id": "18401205151165216",
@@ -1882,7 +1897,7 @@
   {
    "id": "18020712251956736",
    "timestamp": "2026-10-31T01:45:21+0000",
-   "like_count": 2272,
+   "like_count": 2271,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfJAcUyJBaS/",
    "caption": "रावण ने शनिदेव को बंदी क्यों बनाया था? 😱🔱\n\nजिस रावण से देवता भी भय खाते थे, उसने शनिदेव को",
@@ -1890,7 +1905,7 @@
    "reach": 62782,
    "saved": 128,
    "shares": 121,
-   "total_interactions": 2551,
+   "total_interactions": 2550,
    "ig_reels_avg_watch_time": 24753,
    "ig_reels_video_view_total_time": 1583338143
   },

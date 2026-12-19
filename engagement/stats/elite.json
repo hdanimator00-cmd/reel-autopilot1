@@ -2,8 +2,23 @@
  "account": "ELITE",
  "username": "elitesendgame",
  "followers": 11,
- "fetched": "2026-12-18T03:20:34.832909Z",
+ "fetched": "2026-12-19T03:15:02.496559Z",
  "reels": [
+  {
+   "id": "18408872290200701",
+   "timestamp": "2026-12-18T14:43:01+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhF-piah-o0/",
+   "caption": "That tire looks new. Read its birthday before you decide. Check both sidewalls if you can’",
+   "views": 111,
+   "reach": 104,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5394,
+   "ig_reels_video_view_total_time": 560999
+  },
   {
    "id": "18083558069739749",
    "timestamp": "2026-12-17T14:43:01+0000",
@@ -11,13 +26,13 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DhDaBuGN-Or/",
    "caption": "You printed zero pages. So where did the ink go? Compare yields under the same test. Expec",
-   "views": 15,
-   "reach": 10,
+   "views": 177,
+   "reach": 145,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 7544,
-   "ig_reels_video_view_total_time": 75448
+   "ig_reels_avg_watch_time": 10250,
+   "ig_reels_video_view_total_time": 1496570
   },
   {
    "id": "18122422247060972",
@@ -581,13 +596,13 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/Dfxs_I1DEWb/",
    "caption": "Bohemian Grove is real. So is the owl. 🦉\nCount the hidden owls 👀 and comment your number.\n",
-   "views": 1844,
-   "reach": 1588,
+   "views": 1850,
+   "reach": 1594,
    "saved": 8,
    "shares": 9,
    "total_interactions": 78,
-   "ig_reels_avg_watch_time": 31610,
-   "ig_reels_video_view_total_time": 49818356
+   "ig_reels_avg_watch_time": 31602,
+   "ig_reels_video_view_total_time": 49964082
   },
   {
    "id": "18133022368769748",
