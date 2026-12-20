@@ -2,22 +2,37 @@
  "account": "TOY",
  "username": "toyboxtheory",
  "followers": 22,
- "fetched": "2026-12-19T03:15:34.116340Z",
+ "fetched": "2026-12-20T03:15:13.494871Z",
  "reels": [
+  {
+   "id": "18118341407610279",
+   "timestamp": "2026-12-19T07:34:55+0000",
+   "like_count": 2,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhHzX9nKfTx/",
+   "caption": "His alarm clock offered him five extra minutes. He had forgotten to read the terms. The mi",
+   "views": 761,
+   "reach": 569,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 8682,
+   "ig_reels_video_view_total_time": 5018455
+  },
   {
    "id": "18114449753629183",
    "timestamp": "2026-12-18T07:48:43+0000",
-   "like_count": 5,
+   "like_count": 6,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhFQJ5wBrXX/",
    "caption": "His welcome mat took its job too seriously. One day he got locked outside. The mat said ma",
-   "views": 211,
-   "reach": 154,
+   "views": 218,
+   "reach": 158,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 6,
-   "ig_reels_avg_watch_time": 8514,
-   "ig_reels_video_view_total_time": 1345245
+   "total_interactions": 7,
+   "ig_reels_avg_watch_time": 8556,
+   "ig_reels_video_view_total_time": 1394695
   },
   {
    "id": "18227319229358087",
@@ -1087,7 +1102,7 @@
   {
    "id": "17961583107011905",
    "timestamp": "2026-11-09T15:00:01+0000",
-   "like_count": 43,
+   "like_count": 42,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfhQFT4IZdz/",
    "caption": "Why do shopping bags always rip halfway home? Let's fix that 🛒\nWait for the last step 💀\nWh",
@@ -1095,7 +1110,7 @@
    "reach": 2296,
    "saved": 1,
    "shares": 2,
-   "total_interactions": 47,
+   "total_interactions": 46,
    "ig_reels_avg_watch_time": 16852,
    "ig_reels_video_view_total_time": 38103702
   },

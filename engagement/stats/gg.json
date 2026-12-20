@@ -1,9 +1,24 @@
 {
  "account": "GG",
  "username": "thoughtbubble.pov",
- "followers": 15,
- "fetched": "2026-12-19T03:16:11.749417Z",
+ "followers": 16,
+ "fetched": "2026-12-20T03:16:24.908371Z",
  "reels": [
+  {
+   "id": "18364941583222635",
+   "timestamp": "2026-12-19T10:09:41+0000",
+   "like_count": 2,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhIFC2Ch6i4/",
+   "caption": "Heavy rain. One umbrella.\n\n#thoughtbubble #rainyday #siblings #comedy #animation",
+   "views": 1458,
+   "reach": 1029,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 13420,
+   "ig_reels_video_view_total_time": 14225598
+  },
   {
    "id": "18028545200948477",
    "timestamp": "2026-12-18T10:20:59+0000",
@@ -11,13 +26,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhFhnY7OKQE/",
    "caption": "The shop has no change. Candy is on standby.\n\n#thoughtbubble #shopping #familycomedy #come",
-   "views": 1341,
-   "reach": 995,
+   "views": 1345,
+   "reach": 996,
    "saved": 1,
    "shares": 0,
    "total_interactions": 13,
-   "ig_reels_avg_watch_time": 13521,
-   "ig_reels_video_view_total_time": 13440828
+   "ig_reels_avg_watch_time": 13505,
+   "ig_reels_video_view_total_time": 13465223
   },
   {
    "id": "18132947242880314",
@@ -671,13 +686,13 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfxtKnPxRAZ/",
    "caption": "Level 1 spice. Level 1000 alien 🌶️👽\nTag who can't handle spice 👇\n\nFollow for a new one eve",
-   "views": 1403,
+   "views": 1405,
    "reach": 1198,
    "saved": 0,
    "shares": 0,
    "total_interactions": 21,
-   "ig_reels_avg_watch_time": 12954,
-   "ig_reels_video_view_total_time": 15868972
+   "ig_reels_avg_watch_time": 12946,
+   "ig_reels_video_view_total_time": 15872342
   },
   {
    "id": "18124039217072206",
@@ -776,13 +791,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfuFoYOv69r/",
    "caption": "Three hours. Zero minutes of the movie watched 🍿\nTag who you'd go with 👇\n\nFollow for a new",
-   "views": 1271,
-   "reach": 1051,
+   "views": 1272,
+   "reach": 1053,
    "saved": 1,
    "shares": 5,
    "total_interactions": 46,
-   "ig_reels_avg_watch_time": 16529,
-   "ig_reels_video_view_total_time": 17703587
+   "ig_reels_avg_watch_time": 16525,
+   "ig_reels_video_view_total_time": 17715324
   },
   {
    "id": "18111501931917611",
@@ -971,13 +986,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/Dfj0kJYzMQj/",
    "caption": "Four hundred Oscar speeches. One big date. 🪞\nWhat do YOU say to your mirror? 👇\n\n#mirror #s",
-   "views": 1203,
-   "reach": 1014,
+   "views": 1204,
+   "reach": 1016,
    "saved": 0,
    "shares": 0,
    "total_interactions": 25,
-   "ig_reels_avg_watch_time": 11575,
-   "ig_reels_video_view_total_time": 11610625
+   "ig_reels_avg_watch_time": 11564,
+   "ig_reels_video_view_total_time": 11610709
   },
   {
    "id": "18120730237957524",
@@ -1196,13 +1211,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfW8hZvCu7o/",
    "caption": "Four thousand miles on the wheel. Still in the cage. 🐹\nThen the door opened... 👇\n\n#hamster",
-   "views": 1514,
-   "reach": 1297,
+   "views": 1520,
+   "reach": 1299,
    "saved": 0,
    "shares": 0,
    "total_interactions": 23,
-   "ig_reels_avg_watch_time": 12169,
-   "ig_reels_video_view_total_time": 15588963
+   "ig_reels_avg_watch_time": 12120,
+   "ig_reels_video_view_total_time": 15599304
   },
   {
    "id": "17977451061156130",
@@ -1462,7 +1477,7 @@
   {
    "id": "18118731496805156",
    "timestamp": "2026-10-30T15:00:01+0000",
-   "like_count": 72,
+   "like_count": 71,
    "comments_count": 8,
    "permalink": "https://www.instagram.com/reel/DfHdtsPlTlX/",
    "caption": "Day 1: your cat plans which part of you to eat first. 🐱\nThen the worst day of your life...",
@@ -1470,7 +1485,7 @@
    "reach": 1967,
    "saved": 0,
    "shares": 1,
-   "total_interactions": 81,
+   "total_interactions": 80,
    "ig_reels_avg_watch_time": 19962,
    "ig_reels_video_view_total_time": 39225355
   },
