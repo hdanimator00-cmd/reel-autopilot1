@@ -2,8 +2,23 @@
  "account": "ELITE",
  "username": "elitesendgame",
  "followers": 11,
- "fetched": "2026-12-20T03:14:10.608535Z",
+ "fetched": "2026-12-21T03:25:35.879069Z",
  "reels": [
+  {
+   "id": "18445801762176955",
+   "timestamp": "2026-12-20T14:43:01+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhLIZg3IS6k/",
+   "caption": "Your hotel has a mandatory pool fee. Can they leave it out of the advertised price? Govern",
+   "views": 118,
+   "reach": 108,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 7356,
+   "ig_reels_video_view_total_time": 801821
+  },
   {
    "id": "18133435565340479",
    "timestamp": "2026-12-19T14:43:01+0000",
@@ -11,13 +26,13 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DhIhfeaTl_U/",
    "caption": "You jumped in the pool. Which number on that sunscreen just started a clock? Follow the bo",
-   "views": 114,
-   "reach": 106,
+   "views": 118,
+   "reach": 112,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 7185,
-   "ig_reels_video_view_total_time": 761671
+   "ig_reels_avg_watch_time": 7059,
+   "ig_reels_video_view_total_time": 776570
   },
   {
    "id": "18408872290200701",

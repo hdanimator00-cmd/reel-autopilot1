@@ -2,8 +2,23 @@
  "account": "GG",
  "username": "thoughtbubble.pov",
  "followers": 16,
- "fetched": "2026-12-20T03:16:24.908371Z",
+ "fetched": "2026-12-21T03:26:37.326360Z",
  "reels": [
+  {
+   "id": "18142190056709161",
+   "timestamp": "2026-12-20T10:07:35+0000",
+   "like_count": 2,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhKprMABVLa/",
+   "caption": "I was told not to shake the gift. I shook it.\n\n#thoughtbubble #gift #siblings #comedy #ani",
+   "views": 221,
+   "reach": 172,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 11732,
+   "ig_reels_video_view_total_time": 2041509
+  },
   {
    "id": "18364941583222635",
    "timestamp": "2026-12-19T10:09:41+0000",
@@ -11,13 +26,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhIFC2Ch6i4/",
    "caption": "Heavy rain. One umbrella.\n\n#thoughtbubble #rainyday #siblings #comedy #animation",
-   "views": 1458,
-   "reach": 1029,
+   "views": 1495,
+   "reach": 1061,
    "saved": 0,
    "shares": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 13420,
-   "ig_reels_video_view_total_time": 14225598
+   "ig_reels_avg_watch_time": 13353,
+   "ig_reels_video_view_total_time": 14555662
   },
   {
    "id": "18028545200948477",
@@ -1211,13 +1226,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfW8hZvCu7o/",
    "caption": "Four thousand miles on the wheel. Still in the cage. 🐹\nThen the door opened... 👇\n\n#hamster",
-   "views": 1520,
+   "views": 1521,
    "reach": 1299,
    "saved": 0,
    "shares": 0,
    "total_interactions": 23,
-   "ig_reels_avg_watch_time": 12120,
-   "ig_reels_video_view_total_time": 15599304
+   "ig_reels_avg_watch_time": 12111,
+   "ig_reels_video_view_total_time": 15599843
   },
   {
    "id": "17977451061156130",
@@ -1436,13 +1451,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfKB9aMgR-3/",
    "caption": "The puppies were screaming 'pick me'. The old dog didn't even stand up. 🐶\nThree weeks late",
-   "views": 1501,
-   "reach": 1181,
+   "views": 1502,
+   "reach": 1182,
    "saved": 1,
    "shares": 0,
    "total_interactions": 50,
-   "ig_reels_avg_watch_time": 18052,
-   "ig_reels_video_view_total_time": 21049509
+   "ig_reels_avg_watch_time": 18037,
+   "ig_reels_video_view_total_time": 21050128
   },
   {
    "id": "18072722462764693",

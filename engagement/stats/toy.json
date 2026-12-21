@@ -2,8 +2,23 @@
  "account": "TOY",
  "username": "toyboxtheory",
  "followers": 22,
- "fetched": "2026-12-20T03:15:13.494871Z",
+ "fetched": "2026-12-21T03:26:04.525996Z",
  "reels": [
+  {
+   "id": "18123161725794789",
+   "timestamp": "2026-12-20T07:37:44+0000",
+   "like_count": 14,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhKYfIYshH1/",
+   "caption": "He put a decoy cookie on the plate. His brother walked straight to the box. The decoy was ",
+   "views": 1482,
+   "reach": 1043,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 16,
+   "ig_reels_avg_watch_time": 10314,
+   "ig_reels_video_view_total_time": 11366754
+  },
   {
    "id": "18118341407610279",
    "timestamp": "2026-12-19T07:34:55+0000",
@@ -11,13 +26,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhHzX9nKfTx/",
    "caption": "His alarm clock offered him five extra minutes. He had forgotten to read the terms. The mi",
-   "views": 761,
-   "reach": 569,
+   "views": 797,
+   "reach": 599,
    "saved": 0,
    "shares": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 8682,
-   "ig_reels_video_view_total_time": 5018455
+   "ig_reels_avg_watch_time": 8685,
+   "ig_reels_video_view_total_time": 5272366
   },
   {
    "id": "18114449753629183",
@@ -807,7 +822,7 @@
    "permalink": "https://www.instagram.com/reel/DfvgMzogdNe/",
    "caption": "Not a joke. Uranus really stinks, and astronomers proved it 🪐🥚\nShare this with someone who",
    "views": 1682,
-   "reach": 1465,
+   "reach": 1466,
    "saved": 1,
    "shares": 8,
    "total_interactions": 48,

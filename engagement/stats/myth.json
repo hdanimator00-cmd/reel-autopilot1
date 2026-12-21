@@ -2,22 +2,37 @@
  "account": "MYTH",
  "username": "lokvara",
  "followers": 223,
- "fetched": "2026-12-20T03:17:37.398028Z",
+ "fetched": "2026-12-21T03:27:08.488742Z",
  "reels": [
+  {
+   "id": "18103010456465078",
+   "timestamp": "2026-12-21T00:54:01+0000",
+   "like_count": 24,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhMNEnbxhKJ/",
+   "caption": "पिता की मृत्यु और माँ के इक्कीस आघात। परशुराम का सबसे बड़ा प्रण। ⚔️\nक्या परशुराम का क्रोध ",
+   "views": 1231,
+   "reach": 1028,
+   "saved": 1,
+   "shares": 1,
+   "total_interactions": 27,
+   "ig_reels_avg_watch_time": 13785,
+   "ig_reels_video_view_total_time": 14350626
+  },
   {
    "id": "18086119787422897",
    "timestamp": "2026-12-20T01:22:08+0000",
-   "like_count": 2,
+   "like_count": 3,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhJtgQ_pb66/",
    "caption": "जिसे गीता की कोई लाइन याद है, उसे भेजिए 📺🙏\n\n#hindumythology #sanatandharma #theory #mythol",
-   "views": 270,
-   "reach": 206,
+   "views": 493,
+   "reach": 412,
    "saved": 1,
    "shares": 0,
-   "total_interactions": 4,
-   "ig_reels_avg_watch_time": 10929,
-   "ig_reels_video_view_total_time": 2207815
+   "total_interactions": 5,
+   "ig_reels_avg_watch_time": 10293,
+   "ig_reels_video_view_total_time": 4189271
   },
   {
    "id": "18124766005987870",
@@ -26,13 +41,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhHJLGKu76R/",
    "caption": "अपनी माँ को भेजिए, और लिखिए \"आप ही वो पात्र हो\" ❤️🍲\n\n#hindumythology #sanatandharma #theor",
-   "views": 1506,
-   "reach": 1241,
+   "views": 1518,
+   "reach": 1252,
    "saved": 5,
    "shares": 0,
    "total_interactions": 26,
-   "ig_reels_avg_watch_time": 12243,
-   "ig_reels_video_view_total_time": 14899832
+   "ig_reels_avg_watch_time": 12199,
+   "ig_reels_video_view_total_time": 14944954
   },
   {
    "id": "18088013840711316",
@@ -41,13 +56,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhEkfh4Oyh4/",
    "caption": "उस दोस्त को भेजिए जो कभी आपका साथ नहीं छोड़ता 🐕❤️\n\n#hindumythology #sanatandharma #theory ",
-   "views": 772,
-   "reach": 1277,
+   "views": 775,
+   "reach": 1279,
    "saved": 1,
    "shares": 3,
    "total_interactions": 59,
-   "ig_reels_avg_watch_time": 12327,
-   "ig_reels_video_view_total_time": 7803550
+   "ig_reels_avg_watch_time": 12296,
+   "ig_reels_video_view_total_time": 7820594
   },
   {
    "id": "18117462929580677",
@@ -56,13 +71,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhB_sunIcVU/",
    "caption": "उस इंसान को भेजिए जो चुपचाप सबकी मदद करता है 🌊🙏\n\n#hindumythology #sanatandharma #theory #m",
-   "views": 327,
-   "reach": 278,
+   "views": 330,
+   "reach": 281,
    "saved": 1,
    "shares": 0,
    "total_interactions": 8,
-   "ig_reels_avg_watch_time": 8831,
-   "ig_reels_video_view_total_time": 2446321
+   "ig_reels_avg_watch_time": 8776,
+   "ig_reels_video_view_total_time": 2457457
   },
   {
    "id": "18230640349340734",
@@ -206,13 +221,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgrbzRmtbtu/",
    "caption": "विवाह के लिए कुबेर से कर्ज़, और भक्तों का चढ़ावा उसकी किस्त। मान्यता तिरुपति की। 🙏💰\nगोविंद",
-   "views": 3131,
+   "views": 3132,
    "reach": 2418,
    "saved": 8,
    "shares": 5,
    "total_interactions": 83,
-   "ig_reels_avg_watch_time": 16133,
-   "ig_reels_video_view_total_time": 40189239
+   "ig_reels_avg_watch_time": 16127,
+   "ig_reels_video_view_total_time": 40189832
   },
   {
    "id": "18112572355956347",
@@ -397,7 +412,7 @@
   {
    "id": "18140231836656287",
    "timestamp": "2026-11-28T07:10:18+0000",
-   "like_count": 58,
+   "like_count": 57,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgRr4RsvnaK/",
    "caption": "तांडव के बाद डमरू से चौदह नाद निकले।\nमान्यता है कि इन्हीं से माहेश्वर सूत्र बने, जिन पर सं",
@@ -405,7 +420,7 @@
    "reach": 1209,
    "saved": 7,
    "shares": 1,
-   "total_interactions": 67,
+   "total_interactions": 66,
    "ig_reels_avg_watch_time": 15319,
    "ig_reels_video_view_total_time": 18628956
   },
@@ -656,13 +671,13 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/Df12FTkD_pf/",
    "caption": "जिसने कभी किसी भूखे कुत्ते को रोटी दी है, उसे ये ज़रूर भेजिए 🐕🙏\n\n#hindumythology #sanatand",
-   "views": 8218,
+   "views": 8219,
    "reach": 6240,
    "saved": 23,
    "shares": 11,
    "total_interactions": 253,
-   "ig_reels_avg_watch_time": 13628,
-   "ig_reels_video_view_total_time": 85766927
+   "ig_reels_avg_watch_time": 13627,
+   "ig_reels_video_view_total_time": 85769539
   },
   {
    "id": "18096953462695290",
@@ -1406,13 +1421,13 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfalXl8j-_g/",
    "caption": "शूर्पणखा के पति को किसने मारा था? खुद रावण ने 😱\nफिर उसे दंडक वन भेजा... जहाँ मिले राम और ल",
-   "views": 63414,
+   "views": 63417,
    "reach": 50616,
    "saved": 99,
    "shares": 29,
    "total_interactions": 529,
-   "ig_reels_avg_watch_time": 19255,
-   "ig_reels_video_view_total_time": 974600137
+   "ig_reels_avg_watch_time": 19254,
+   "ig_reels_video_view_total_time": 974610729
   },
   {
    "id": "18182930473438800",
@@ -1421,13 +1436,13 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfZ76-wAgqe/",
    "caption": "कर्ण के सारथी राजा शल्य असल में पांडवों के मामा थे 😱\nदुर्योधन की चाल में फँसे, पर युधिष्ठि",
-   "views": 20795,
+   "views": 20796,
    "reach": 17393,
    "saved": 20,
    "shares": 5,
    "total_interactions": 386,
-   "ig_reels_avg_watch_time": 20416,
-   "ig_reels_video_view_total_time": 354284638
+   "ig_reels_avg_watch_time": 20415,
+   "ig_reels_video_view_total_time": 354285505
   },
   {
    "id": "18111329795212468",
@@ -1777,7 +1792,7 @@
   {
    "id": "18110677400230460",
    "timestamp": "2026-11-02T06:00:01+0000",
-   "like_count": 79,
+   "like_count": 78,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfOcnb5k6qt/",
    "caption": "पिछले जन्म में सीता थीं वेदवती 🔥\nरावण के अपमान के बाद उन्होंने आग में कूदकर ये श्राप दिया.",
@@ -1785,7 +1800,7 @@
    "reach": 2155,
    "saved": 7,
    "shares": 4,
-   "total_interactions": 92,
+   "total_interactions": 91,
    "ig_reels_avg_watch_time": 12768,
    "ig_reels_video_view_total_time": 27772320
   },
@@ -1912,17 +1927,17 @@
   {
    "id": "18020712251956736",
    "timestamp": "2026-10-31T01:45:21+0000",
-   "like_count": 2271,
+   "like_count": 2270,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfJAcUyJBaS/",
    "caption": "रावण ने शनिदेव को बंदी क्यों बनाया था? 😱🔱\n\nजिस रावण से देवता भी भय खाते थे, उसने शनिदेव को",
-   "views": 72718,
+   "views": 72719,
    "reach": 62782,
    "saved": 128,
    "shares": 121,
-   "total_interactions": 2550,
+   "total_interactions": 2549,
    "ig_reels_avg_watch_time": 24753,
-   "ig_reels_video_view_total_time": 1583338143
+   "ig_reels_video_view_total_time": 1583338164
   },
   {
    "id": "18082119977529491",
