@@ -1,9 +1,24 @@
 {
  "account": "GG",
  "username": "thoughtbubble.pov",
- "followers": 16,
- "fetched": "2026-12-21T03:26:37.326360Z",
+ "followers": 15,
+ "fetched": "2026-12-22T03:26:27.191358Z",
  "reels": [
+  {
+   "id": "18171810304468316",
+   "timestamp": "2026-12-21T10:27:09+0000",
+   "like_count": 0,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhNQq1Dhg1I/",
+   "caption": "One remote. Four votes for movie night.\n\n#thoughtbubble #movienight #familycomedy #comedy ",
+   "views": 167,
+   "reach": 131,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 11570,
+   "ig_reels_video_view_total_time": 1492644
+  },
   {
    "id": "18142190056709161",
    "timestamp": "2026-12-20T10:07:35+0000",
@@ -11,13 +26,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhKprMABVLa/",
    "caption": "I was told not to shake the gift. I shook it.\n\n#thoughtbubble #gift #siblings #comedy #ani",
-   "views": 221,
-   "reach": 172,
+   "views": 224,
+   "reach": 175,
    "saved": 0,
    "shares": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 11732,
-   "ig_reels_video_view_total_time": 2041509
+   "ig_reels_avg_watch_time": 11718,
+   "ig_reels_video_view_total_time": 2074118
   },
   {
    "id": "18364941583222635",
@@ -26,13 +41,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhIFC2Ch6i4/",
    "caption": "Heavy rain. One umbrella.\n\n#thoughtbubble #rainyday #siblings #comedy #animation",
-   "views": 1495,
-   "reach": 1061,
+   "views": 1496,
+   "reach": 1064,
    "saved": 0,
    "shares": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 13353,
-   "ig_reels_video_view_total_time": 14555662
+   "ig_reels_avg_watch_time": 13342,
+   "ig_reels_video_view_total_time": 14556875
   },
   {
    "id": "18028545200948477",
@@ -57,7 +72,7 @@
    "permalink": "https://www.instagram.com/reel/DhC8w86OVgf/",
    "caption": "The exam just started. My pencil snapped.\n\n#thoughtbubble #school #exam #comedy #animation",
    "views": 1528,
-   "reach": 1088,
+   "reach": 1090,
    "saved": 0,
    "shares": 1,
    "total_interactions": 7,
@@ -1612,7 +1627,7 @@
   {
    "id": "17909158377329515",
    "timestamp": "2026-10-28T03:19:18+0000",
-   "like_count": 27,
+   "like_count": 26,
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfBcyGNjMnk/",
    "caption": "Four bolts. Zero bolts. One very breezy flight. ✈️\nCabin pressure pushes outward on every ",
@@ -1620,7 +1635,7 @@
    "reach": 1365,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 31,
+   "total_interactions": 30,
    "ig_reels_avg_watch_time": 19862,
    "ig_reels_video_view_total_time": 26734834
   },

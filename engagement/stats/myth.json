@@ -2,8 +2,23 @@
  "account": "MYTH",
  "username": "lokvara",
  "followers": 223,
- "fetched": "2026-12-21T03:27:08.488742Z",
+ "fetched": "2026-12-22T03:27:29.249330Z",
  "reels": [
+  {
+   "id": "18660457981029443",
+   "timestamp": "2026-12-22T00:54:01+0000",
+   "like_count": 25,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhOwt6NhMDT/",
+   "caption": "परशुराम बनाम भीष्म। तेईस दिन, और कोई नहीं हारा। ⚔️\nगुरु या शिष्य, किसका प्रण बड़ा? 👇\n\n#par",
+   "views": 1401,
+   "reach": 1207,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 27,
+   "ig_reels_avg_watch_time": 13909,
+   "ig_reels_video_view_total_time": 16886564
+  },
   {
    "id": "18103010456465078",
    "timestamp": "2026-12-21T00:54:01+0000",
@@ -11,13 +26,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhMNEnbxhKJ/",
    "caption": "पिता की मृत्यु और माँ के इक्कीस आघात। परशुराम का सबसे बड़ा प्रण। ⚔️\nक्या परशुराम का क्रोध ",
-   "views": 1231,
-   "reach": 1028,
+   "views": 1332,
+   "reach": 1134,
    "saved": 1,
    "shares": 1,
    "total_interactions": 27,
-   "ig_reels_avg_watch_time": 13785,
-   "ig_reels_video_view_total_time": 14350626
+   "ig_reels_avg_watch_time": 13472,
+   "ig_reels_video_view_total_time": 15291817
   },
   {
    "id": "18086119787422897",
@@ -26,13 +41,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhJtgQ_pb66/",
    "caption": "जिसे गीता की कोई लाइन याद है, उसे भेजिए 📺🙏\n\n#hindumythology #sanatandharma #theory #mythol",
-   "views": 493,
-   "reach": 412,
+   "views": 502,
+   "reach": 419,
    "saved": 1,
    "shares": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 10293,
-   "ig_reels_video_view_total_time": 4189271
+   "ig_reels_avg_watch_time": 10267,
+   "ig_reels_video_view_total_time": 4240324
   },
   {
    "id": "18124766005987870",
@@ -41,13 +56,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhHJLGKu76R/",
    "caption": "अपनी माँ को भेजिए, और लिखिए \"आप ही वो पात्र हो\" ❤️🍲\n\n#hindumythology #sanatandharma #theor",
-   "views": 1518,
-   "reach": 1252,
+   "views": 1522,
+   "reach": 1254,
    "saved": 5,
    "shares": 0,
    "total_interactions": 26,
-   "ig_reels_avg_watch_time": 12199,
-   "ig_reels_video_view_total_time": 14944954
+   "ig_reels_avg_watch_time": 12194,
+   "ig_reels_video_view_total_time": 14975175
   },
   {
    "id": "18088013840711316",
@@ -56,13 +71,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhEkfh4Oyh4/",
    "caption": "उस दोस्त को भेजिए जो कभी आपका साथ नहीं छोड़ता 🐕❤️\n\n#hindumythology #sanatandharma #theory ",
-   "views": 775,
-   "reach": 1279,
+   "views": 777,
+   "reach": 1280,
    "saved": 1,
    "shares": 3,
    "total_interactions": 59,
-   "ig_reels_avg_watch_time": 12296,
-   "ig_reels_video_view_total_time": 7820594
+   "ig_reels_avg_watch_time": 12306,
+   "ig_reels_video_view_total_time": 7839308
   },
   {
    "id": "18117462929580677",
@@ -71,13 +86,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhB_sunIcVU/",
    "caption": "उस इंसान को भेजिए जो चुपचाप सबकी मदद करता है 🌊🙏\n\n#hindumythology #sanatandharma #theory #m",
-   "views": 330,
-   "reach": 281,
+   "views": 333,
+   "reach": 283,
    "saved": 1,
    "shares": 0,
    "total_interactions": 8,
-   "ig_reels_avg_watch_time": 8776,
-   "ig_reels_video_view_total_time": 2457457
+   "ig_reels_avg_watch_time": 8780,
+   "ig_reels_video_view_total_time": 2476093
   },
   {
    "id": "18230640349340734",
@@ -86,13 +101,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhAHHo7Rage/",
    "caption": "जिसकी याद किसी पुराने गाने से आ जाती है, उसे भेजिए 🎶💙\n\n#hindumythology #sanatandharma #the",
-   "views": 1248,
+   "views": 1249,
    "reach": 1068,
    "saved": 1,
    "shares": 0,
    "total_interactions": 46,
-   "ig_reels_avg_watch_time": 9482,
-   "ig_reels_video_view_total_time": 10298043
+   "ig_reels_avg_watch_time": 9490,
+   "ig_reels_video_view_total_time": 10316561
   },
   {
    "id": "18127103980942442",
@@ -101,18 +116,18 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/Dg42IJ1tqkW/",
    "caption": "माता-पिता की सेवा में लगे पुंडलिक ने भगवान को ईंट दी, और भगवान आज तक उसी पर खड़े हैं। 🧱🙏\nज",
-   "views": 1256,
-   "reach": 1114,
+   "views": 1257,
+   "reach": 1115,
    "saved": 4,
    "shares": 9,
    "total_interactions": 53,
-   "ig_reels_avg_watch_time": 10130,
-   "ig_reels_video_view_total_time": 11274700
+   "ig_reels_avg_watch_time": 10121,
+   "ig_reels_video_view_total_time": 11275512
   },
   {
    "id": "18042957500650414",
    "timestamp": "2026-12-12T12:30:01+0000",
-   "like_count": 7,
+   "like_count": 6,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/Dg2ROIZhlyV/",
    "caption": "काशी खंड की मान्यता: शिव ने काशी को कभी नहीं छोड़ा, और प्रलय में उसे त्रिशूल पर उठा लेते ह",
@@ -120,7 +135,7 @@
    "reach": 386,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 8,
+   "total_interactions": 7,
    "ig_reels_avg_watch_time": 7548,
    "ig_reels_video_view_total_time": 2891226
   },
@@ -142,7 +157,7 @@
   {
    "id": "18101284130404311",
    "timestamp": "2026-12-11T12:30:01+0000",
-   "like_count": 55,
+   "like_count": 54,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgzsqnYBnuz/",
    "caption": "सात दिन गोवर्धन उठाए भूखे खड़े रहे कान्हा, और माँ यशोदा ने गिना: दिन के आठ भोग, सात दिन। 🍲",
@@ -150,7 +165,7 @@
    "reach": 1175,
    "saved": 0,
    "shares": 1,
-   "total_interactions": 57,
+   "total_interactions": 56,
    "ig_reels_avg_watch_time": 14436,
    "ig_reels_video_view_total_time": 16933812
   },
@@ -266,13 +281,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/Dgm0iTUh8Bz/",
    "caption": "एक लोककथा के अनुसार, धृतराष्ट्र के दुख की जड़ पिछले जन्म का एक पाप था। 👁️\nक्या आप कर्म के ",
-   "views": 2804,
-   "reach": 2161,
+   "views": 2805,
+   "reach": 2164,
    "saved": 4,
    "shares": 3,
    "total_interactions": 71,
-   "ig_reels_avg_watch_time": 17552,
-   "ig_reels_video_view_total_time": 39386886
+   "ig_reels_avg_watch_time": 17545,
+   "ig_reels_video_view_total_time": 39389714
   },
   {
    "id": "18018017495988995",
@@ -671,13 +686,13 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/Df12FTkD_pf/",
    "caption": "जिसने कभी किसी भूखे कुत्ते को रोटी दी है, उसे ये ज़रूर भेजिए 🐕🙏\n\n#hindumythology #sanatand",
-   "views": 8219,
+   "views": 8220,
    "reach": 6240,
    "saved": 23,
    "shares": 11,
    "total_interactions": 253,
-   "ig_reels_avg_watch_time": 13627,
-   "ig_reels_video_view_total_time": 85769539
+   "ig_reels_avg_watch_time": 13625,
+   "ig_reels_video_view_total_time": 85775108
   },
   {
    "id": "18096953462695290",
@@ -732,7 +747,7 @@
    "permalink": "https://www.instagram.com/reel/DfycDwpjjmS/",
    "caption": "स्यमंतक मणि गायब, प्रसेन लापता, और पूरी द्वारका ने कृष्ण पर शक किया। 💎\nआगे क्या हुआ? 👇\n\n#s",
    "views": 1941,
-   "reach": 1763,
+   "reach": 1765,
    "saved": 2,
    "shares": 0,
    "total_interactions": 36,
@@ -806,18 +821,18 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/Dfv1hppCPRV/",
    "caption": "एक ही पिता, ऋषि कश्यप। एक माँ के बेटे देवता बने, दूसरी के असुर। 🔱\nक्या आप ये जानते थे? 👇\n\n",
-   "views": 7621,
-   "reach": 6500,
+   "views": 7622,
+   "reach": 6501,
    "saved": 16,
    "shares": 8,
    "total_interactions": 151,
-   "ig_reels_avg_watch_time": 19145,
-   "ig_reels_video_view_total_time": 125095518
+   "ig_reels_avg_watch_time": 19149,
+   "ig_reels_video_view_total_time": 125141941
   },
   {
    "id": "17997871968013992",
    "timestamp": "2026-11-15T01:00:01+0000",
-   "like_count": 71,
+   "like_count": 70,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfvLb6ED2xy/",
    "caption": "माता सीता का सिंदूर और हनुमान जी की अटूट भक्ति 🧡\nकहते हैं, तभी से उन्हें सिंदूर चढ़ाया जात",
@@ -825,7 +840,7 @@
    "reach": 1478,
    "saved": 1,
    "shares": 0,
-   "total_interactions": 73,
+   "total_interactions": 72,
    "ig_reels_avg_watch_time": 13845,
    "ig_reels_video_view_total_time": 20242604
   },
@@ -1222,7 +1237,7 @@
   {
    "id": "18137462533663114",
    "timestamp": "2026-11-09T15:30:01+0000",
-   "like_count": 175,
+   "like_count": 174,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfhZYnaDav6/",
    "caption": "सिंहासन मेरे सामने था, और मैंने मना कर दिया। 😢\nआप क्या चुनते? 👇\n\n#karna #mahabharat #surya",
@@ -1230,7 +1245,7 @@
    "reach": 6092,
    "saved": 10,
    "shares": 5,
-   "total_interactions": 191,
+   "total_interactions": 190,
    "ig_reels_avg_watch_time": 14188,
    "ig_reels_video_view_total_time": 85927297
   },
@@ -1406,13 +1421,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfbOkFGgnEx/",
    "caption": "कैलाश पर महादेव और माता पार्वती का खेल 🎲 कहते हैं दिवाली पर ताश की परंपरा यहीं से आई...\nपर",
-   "views": 3406,
+   "views": 3407,
    "reach": 2959,
-   "saved": 8,
+   "saved": 7,
    "shares": 20,
-   "total_interactions": 77,
-   "ig_reels_avg_watch_time": 14198,
-   "ig_reels_video_view_total_time": 42240347
+   "total_interactions": 76,
+   "ig_reels_avg_watch_time": 14194,
+   "ig_reels_video_view_total_time": 42243236
   },
   {
    "id": "17997849672047035",
@@ -1421,13 +1436,13 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfalXl8j-_g/",
    "caption": "शूर्पणखा के पति को किसने मारा था? खुद रावण ने 😱\nफिर उसे दंडक वन भेजा... जहाँ मिले राम और ल",
-   "views": 63417,
+   "views": 63418,
    "reach": 50616,
    "saved": 99,
    "shares": 29,
    "total_interactions": 529,
    "ig_reels_avg_watch_time": 19254,
-   "ig_reels_video_view_total_time": 974610729
+   "ig_reels_video_view_total_time": 974621832
   },
   {
    "id": "18182930473438800",
@@ -1436,13 +1451,13 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfZ76-wAgqe/",
    "caption": "कर्ण के सारथी राजा शल्य असल में पांडवों के मामा थे 😱\nदुर्योधन की चाल में फँसे, पर युधिष्ठि",
-   "views": 20796,
+   "views": 20797,
    "reach": 17393,
    "saved": 20,
    "shares": 5,
    "total_interactions": 386,
-   "ig_reels_avg_watch_time": 20415,
-   "ig_reels_video_view_total_time": 354285505
+   "ig_reels_avg_watch_time": 20414,
+   "ig_reels_video_view_total_time": 354286153
   },
   {
    "id": "18111329795212468",
@@ -1556,13 +1571,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfWvZy3grfV/",
    "caption": "नरकासुर को वरदान था: सिर्फ़ माँ के हाथों मरेगा 🔥 फिर कृष्ण सत्यभामा को युद्ध में क्यों ले ",
-   "views": 1601,
+   "views": 1602,
    "reach": 1378,
    "saved": 2,
    "shares": 2,
    "total_interactions": 38,
-   "ig_reels_avg_watch_time": 15362,
-   "ig_reels_video_view_total_time": 21108521
+   "ig_reels_avg_watch_time": 15353,
+   "ig_reels_video_view_total_time": 21110947
   },
   {
    "id": "17954815659337221",
@@ -1736,13 +1751,13 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfQdFLxDKZ-/",
    "caption": "द्रौपदी के अपमान पर पूरी सभा चुप थी... सिर्फ़ विकर्ण ने आवाज़ उठाई ✊\nऔर युद्ध में उसकी मौत",
-   "views": 19059,
+   "views": 19060,
    "reach": 15381,
    "saved": 29,
    "shares": 3,
    "total_interactions": 307,
-   "ig_reels_avg_watch_time": 21570,
-   "ig_reels_video_view_total_time": 336261848
+   "ig_reels_avg_watch_time": 21569,
+   "ig_reels_video_view_total_time": 336265155
   },
   {
    "id": "18359644540169723",

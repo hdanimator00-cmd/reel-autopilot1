@@ -2,8 +2,23 @@
  "account": "TOY",
  "username": "toyboxtheory",
  "followers": 22,
- "fetched": "2026-12-21T03:26:04.525996Z",
+ "fetched": "2026-12-22T03:25:23.735357Z",
  "reels": [
+  {
+   "id": "18128933953932170",
+   "timestamp": "2026-12-21T07:13:01+0000",
+   "like_count": 26,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhM35SeNur8/",
+   "caption": "He won an award for never taking a day off. Inside the trophy was a tiny clock. It told hi",
+   "views": 1975,
+   "reach": 1271,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 28,
+   "ig_reels_avg_watch_time": 11843,
+   "ig_reels_video_view_total_time": 15313463
+  },
   {
    "id": "18123161725794789",
    "timestamp": "2026-12-20T07:37:44+0000",
@@ -1087,7 +1102,7 @@
   {
    "id": "18127433452928589",
    "timestamp": "2026-11-10T00:30:01+0000",
-   "like_count": 44,
+   "like_count": 43,
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfiR9eFCbzf/",
    "caption": "Why do you always sleep through your alarm? Let's fix that 🔧\nWait for the last step 💀\nWhic",
@@ -1095,7 +1110,7 @@
    "reach": 1669,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 47,
+   "total_interactions": 46,
    "ig_reels_avg_watch_time": 21938,
    "ig_reels_video_view_total_time": 36396646
   },

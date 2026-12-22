@@ -2,8 +2,23 @@
  "account": "ELITE",
  "username": "elitesendgame",
  "followers": 11,
- "fetched": "2026-12-21T03:25:35.879069Z",
+ "fetched": "2026-12-22T03:24:22.218908Z",
  "reels": [
+  {
+   "id": "17969268219252676",
+   "timestamp": "2026-12-21T14:43:01+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhNtbQIhy9f/",
+   "caption": "Your coffee says decaf. What would a caffeine test find? If you’re trying to avoid caffein",
+   "views": 167,
+   "reach": 145,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 8530,
+   "ig_reels_video_view_total_time": 1245516
+  },
   {
    "id": "18445801762176955",
    "timestamp": "2026-12-20T14:43:01+0000",
@@ -12,12 +27,12 @@
    "permalink": "https://www.instagram.com/reel/DhLIZg3IS6k/",
    "caption": "Your hotel has a mandatory pool fee. Can they leave it out of the advertised price? Govern",
    "views": 118,
-   "reach": 108,
+   "reach": 109,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 7356,
-   "ig_reels_video_view_total_time": 801821
+   "ig_reels_avg_watch_time": 7311,
+   "ig_reels_video_view_total_time": 804225
   },
   {
    "id": "18133435565340479",
@@ -252,7 +267,7 @@
    "permalink": "https://www.instagram.com/reel/DgjETojhE5I/",
    "caption": "The East India Company: shareholders, an army, and most of India 💀\nTag the friend who'd in",
    "views": 1198,
-   "reach": 1062,
+   "reach": 1064,
    "saved": 4,
    "shares": 0,
    "total_interactions": 23,
@@ -266,13 +281,13 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/Dgh_qSHIu3J/",
    "caption": "Pablo Escobar's money problems were not normal money problems 💸\nTag the friend whose walle",
-   "views": 1443,
+   "views": 1444,
    "reach": 1202,
    "saved": 0,
    "shares": 19,
    "total_interactions": 62,
-   "ig_reels_avg_watch_time": 22184,
-   "ig_reels_video_view_total_time": 27064570
+   "ig_reels_avg_watch_time": 22169,
+   "ig_reels_video_view_total_time": 27069414
   },
   {
    "id": "17872792233661341",
