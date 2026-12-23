@@ -65,8 +65,10 @@ def texts(rid):
     tags = [t.lstrip('#') for t in meta.get('hashtags', [])]
     body = meta['caption'].strip()
     title = meta['title'].strip().split(' | ')[0].strip()  # YouTube: no series name or भाग N, every Short stands alone (owner, 15 Nov 2026)
-    if _CH == 'chalisa' and 'हनुमान चालीसा' not in title:
-        title += ' | हनुमान चालीसा'
+    if _CH == 'chalisa':
+        label = meta.get('title_label', 'हनुमान चालीसा')  # reels on Ramcharitmanas verses name their own source
+        if label and label not in title:
+            title += ' | ' + label
     if len(title) + 8 <= 100:
         title += ' #shorts'
     ig_cap = body + '\n\n' + ' '.join('#' + t for t in tags[:5])  # Instagram allows 5 hashtags
