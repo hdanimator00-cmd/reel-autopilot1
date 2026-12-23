@@ -2,8 +2,23 @@
  "account": "GG",
  "username": "thoughtbubble.pov",
  "followers": 15,
- "fetched": "2026-12-22T03:26:27.191358Z",
+ "fetched": "2026-12-23T03:23:28.109448Z",
  "reels": [
+  {
+   "id": "18090442544574113",
+   "timestamp": "2026-12-22T10:24:11+0000",
+   "like_count": 0,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhP1FmSBNyn/",
+   "caption": "Lunch break. Everyone wants my flatbread.\n\n#thoughtbubble #school #lunchbreak #comedy #ani",
+   "views": 347,
+   "reach": 260,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 14842,
+   "ig_reels_video_view_total_time": 3844119
+  },
   {
    "id": "18171810304468316",
    "timestamp": "2026-12-21T10:27:09+0000",
@@ -11,13 +26,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhNQq1Dhg1I/",
    "caption": "One remote. Four votes for movie night.\n\n#thoughtbubble #movienight #familycomedy #comedy ",
-   "views": 167,
-   "reach": 131,
+   "views": 168,
+   "reach": 132,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 11570,
-   "ig_reels_video_view_total_time": 1492644
+   "ig_reels_avg_watch_time": 11563,
+   "ig_reels_video_view_total_time": 1503247
   },
   {
    "id": "18142190056709161",

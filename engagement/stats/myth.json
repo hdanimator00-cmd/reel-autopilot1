@@ -1,23 +1,38 @@
 {
  "account": "MYTH",
  "username": "lokvara",
- "followers": 223,
- "fetched": "2026-12-22T03:27:29.249330Z",
+ "followers": 221,
+ "fetched": "2026-12-23T03:23:58.901412Z",
  "reels": [
+  {
+   "id": "18097156988216771",
+   "timestamp": "2026-12-23T01:32:24+0000",
+   "like_count": 3,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhRdEOBgevS/",
+   "caption": "परशुराम और श्री राम, एक ही विष्णु के दो अवतार, आमने सामने। 🙏\nपरशुराम की गाथा यहीं समाप्त। ",
+   "views": 225,
+   "reach": 192,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 4,
+   "ig_reels_avg_watch_time": 11989,
+   "ig_reels_video_view_total_time": 2325936
+  },
   {
    "id": "18660457981029443",
    "timestamp": "2026-12-22T00:54:01+0000",
-   "like_count": 25,
+   "like_count": 26,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhOwt6NhMDT/",
    "caption": "परशुराम बनाम भीष्म। तेईस दिन, और कोई नहीं हारा। ⚔️\nगुरु या शिष्य, किसका प्रण बड़ा? 👇\n\n#par",
-   "views": 1401,
-   "reach": 1207,
+   "views": 1498,
+   "reach": 1307,
    "saved": 1,
    "shares": 0,
-   "total_interactions": 27,
-   "ig_reels_avg_watch_time": 13909,
-   "ig_reels_video_view_total_time": 16886564
+   "total_interactions": 28,
+   "ig_reels_avg_watch_time": 13749,
+   "ig_reels_video_view_total_time": 18012245
   },
   {
    "id": "18103010456465078",
@@ -26,13 +41,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhMNEnbxhKJ/",
    "caption": "पिता की मृत्यु और माँ के इक्कीस आघात। परशुराम का सबसे बड़ा प्रण। ⚔️\nक्या परशुराम का क्रोध ",
-   "views": 1332,
-   "reach": 1134,
+   "views": 1335,
+   "reach": 1138,
    "saved": 1,
    "shares": 1,
    "total_interactions": 27,
-   "ig_reels_avg_watch_time": 13472,
-   "ig_reels_video_view_total_time": 15291817
+   "ig_reels_avg_watch_time": 13444,
+   "ig_reels_video_view_total_time": 15300265
   },
   {
    "id": "18086119787422897",
@@ -41,13 +56,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhJtgQ_pb66/",
    "caption": "जिसे गीता की कोई लाइन याद है, उसे भेजिए 📺🙏\n\n#hindumythology #sanatandharma #theory #mythol",
-   "views": 502,
-   "reach": 419,
+   "views": 503,
+   "reach": 420,
    "saved": 1,
    "shares": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 10267,
-   "ig_reels_video_view_total_time": 4240324
+   "ig_reels_avg_watch_time": 10253,
+   "ig_reels_video_view_total_time": 4245045
   },
   {
    "id": "18124766005987870",
@@ -56,13 +71,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhHJLGKu76R/",
    "caption": "अपनी माँ को भेजिए, और लिखिए \"आप ही वो पात्र हो\" ❤️🍲\n\n#hindumythology #sanatandharma #theor",
-   "views": 1522,
-   "reach": 1254,
+   "views": 1523,
+   "reach": 1255,
    "saved": 5,
    "shares": 0,
    "total_interactions": 26,
-   "ig_reels_avg_watch_time": 12194,
-   "ig_reels_video_view_total_time": 14975175
+   "ig_reels_avg_watch_time": 12187,
+   "ig_reels_video_view_total_time": 14977971
   },
   {
    "id": "18088013840711316",
@@ -116,13 +131,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/Dg42IJ1tqkW/",
    "caption": "माता-पिता की सेवा में लगे पुंडलिक ने भगवान को ईंट दी, और भगवान आज तक उसी पर खड़े हैं। 🧱🙏\nज",
-   "views": 1257,
+   "views": 1258,
    "reach": 1115,
    "saved": 4,
    "shares": 9,
    "total_interactions": 53,
-   "ig_reels_avg_watch_time": 10121,
-   "ig_reels_video_view_total_time": 11275512
+   "ig_reels_avg_watch_time": 10113,
+   "ig_reels_video_view_total_time": 11276417
   },
   {
    "id": "18042957500650414",
@@ -701,13 +716,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/Dfzsc63HDlO/",
    "caption": "माँ की एक नज़र से पूरा शरीर वज्र... पर एक जगह कमज़ोर रह गई। 💪\nये कथा पहले सुनी थी? 👇\n\n#mah",
-   "views": 4049,
+   "views": 4050,
    "reach": 3527,
    "saved": 4,
    "shares": 1,
    "total_interactions": 56,
-   "ig_reels_avg_watch_time": 18497,
-   "ig_reels_video_view_total_time": 66664400
+   "ig_reels_avg_watch_time": 18493,
+   "ig_reels_video_view_total_time": 66668621
   },
   {
    "id": "17920662198522089",
@@ -885,7 +900,7 @@
    "reach": 1499,
    "saved": 2,
    "shares": 0,
-   "total_interactions": 50,
+   "total_interactions": 49,
    "ig_reels_avg_watch_time": 12942,
    "ig_reels_video_view_total_time": 19181485
   },
@@ -1016,13 +1031,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfpHpmQgXJO/",
    "caption": "मैं हारा नहीं। मुझे मारा गया। 💔\nकर्ण की गाथा यहीं समाप्त। आपको सबसे ज़्यादा क्या याद रहेगा",
-   "views": 1968,
+   "views": 1970,
    "reach": 1652,
    "saved": 1,
    "shares": 0,
    "total_interactions": 42,
-   "ig_reels_avg_watch_time": 12276,
-   "ig_reels_video_view_total_time": 20550262
+   "ig_reels_avg_watch_time": 12270,
+   "ig_reels_video_view_total_time": 20552648
   },
   {
    "id": "17957817552032651",
@@ -1436,13 +1451,13 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfalXl8j-_g/",
    "caption": "शूर्पणखा के पति को किसने मारा था? खुद रावण ने 😱\nफिर उसे दंडक वन भेजा... जहाँ मिले राम और ल",
-   "views": 63418,
+   "views": 63419,
    "reach": 50616,
    "saved": 99,
    "shares": 29,
    "total_interactions": 529,
-   "ig_reels_avg_watch_time": 19254,
-   "ig_reels_video_view_total_time": 974621832
+   "ig_reels_avg_watch_time": 19253,
+   "ig_reels_video_view_total_time": 974624956
   },
   {
    "id": "18182930473438800",
@@ -1751,13 +1766,13 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfQdFLxDKZ-/",
    "caption": "द्रौपदी के अपमान पर पूरी सभा चुप थी... सिर्फ़ विकर्ण ने आवाज़ उठाई ✊\nऔर युद्ध में उसकी मौत",
-   "views": 19060,
+   "views": 19061,
    "reach": 15381,
    "saved": 29,
    "shares": 3,
    "total_interactions": 307,
-   "ig_reels_avg_watch_time": 21569,
-   "ig_reels_video_view_total_time": 336265155
+   "ig_reels_avg_watch_time": 21567,
+   "ig_reels_video_view_total_time": 336266109
   },
   {
    "id": "18359644540169723",
@@ -1837,7 +1852,7 @@
   {
    "id": "17926432713438820",
    "timestamp": "2026-11-01T17:30:01+0000",
-   "like_count": 41,
+   "like_count": 40,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfNDy0_gfQ1/",
    "caption": "रावण ने नंदीश्वर के वानर जैसे मुख का मज़ाक उड़ाया 😂\nऔर फिर मिला वो श्राप, जिसने लंका का अं",
@@ -1845,7 +1860,7 @@
    "reach": 1698,
    "saved": 2,
    "shares": 3,
-   "total_interactions": 47,
+   "total_interactions": 46,
    "ig_reels_avg_watch_time": 13417,
    "ig_reels_video_view_total_time": 22796030
   },

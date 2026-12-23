@@ -2,8 +2,23 @@
  "account": "ELITE",
  "username": "elitesendgame",
  "followers": 11,
- "fetched": "2026-12-22T03:24:22.218908Z",
+ "fetched": "2026-12-23T03:22:12.653895Z",
  "reels": [
+  {
+   "id": "17974126083208567",
+   "timestamp": "2026-12-22T14:43:01+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhQSIioOFhw/",
+   "caption": "The bag says one hundred fifty calories. Now show me the whole bag. Some labels give a per",
+   "views": 34,
+   "reach": 24,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4918,
+   "ig_reels_video_view_total_time": 137729
+  },
   {
    "id": "17969268219252676",
    "timestamp": "2026-12-21T14:43:01+0000",
@@ -11,13 +26,13 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DhNtbQIhy9f/",
    "caption": "Your coffee says decaf. What would a caffeine test find? If you’re trying to avoid caffein",
-   "views": 167,
+   "views": 168,
    "reach": 145,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 8530,
-   "ig_reels_video_view_total_time": 1245516
+   "ig_reels_avg_watch_time": 8477,
+   "ig_reels_video_view_total_time": 1246160
   },
   {
    "id": "18445801762176955",
@@ -311,13 +326,13 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/Dgc2CN4B_iB/",
    "caption": "A painted-over picture from a small auction turned out to be a Leonardo da Vinci. Experts ",
-   "views": 129,
-   "reach": 121,
+   "views": 130,
+   "reach": 122,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 9927,
-   "ig_reels_video_view_total_time": 1191356
+   "ig_reels_avg_watch_time": 9880,
+   "ig_reels_video_view_total_time": 1195513
   },
   {
    "id": "18143652157544227",

@@ -2,8 +2,23 @@
  "account": "TOY",
  "username": "toyboxtheory",
  "followers": 22,
- "fetched": "2026-12-22T03:25:23.735357Z",
+ "fetched": "2026-12-23T03:22:48.078436Z",
  "reels": [
+  {
+   "id": "17981603196179091",
+   "timestamp": "2026-12-22T07:52:26+0000",
+   "like_count": 12,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhPjzEoB5OS/",
+   "caption": "The builder used every brick except one. His daughter put it under the table leg. The buil",
+   "views": 753,
+   "reach": 600,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 13,
+   "ig_reels_avg_watch_time": 8823,
+   "ig_reels_video_view_total_time": 5311916
+  },
   {
    "id": "18128933953932170",
    "timestamp": "2026-12-21T07:13:01+0000",
@@ -11,13 +26,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhM35SeNur8/",
    "caption": "He won an award for never taking a day off. Inside the trophy was a tiny clock. It told hi",
-   "views": 1975,
-   "reach": 1271,
+   "views": 1980,
+   "reach": 1275,
    "saved": 0,
    "shares": 0,
    "total_interactions": 28,
-   "ig_reels_avg_watch_time": 11843,
-   "ig_reels_video_view_total_time": 15313463
+   "ig_reels_avg_watch_time": 11800,
+   "ig_reels_video_view_total_time": 15316995
   },
   {
    "id": "18123161725794789",
@@ -942,7 +957,7 @@
    "permalink": "https://www.instagram.com/reel/DfsC3C2ieWH/",
    "caption": "The most expensive pizzas in history 🍕💸\nTag someone who'd still eat them 👇\n\nFollow for a n",
    "views": 592,
-   "reach": 505,
+   "reach": 506,
    "saved": 0,
    "shares": 0,
    "total_interactions": 13,
