@@ -2,22 +2,22 @@
  "account": "MYTH",
  "username": "lokvara",
  "followers": 221,
- "fetched": "2026-12-23T03:23:58.901412Z",
+ "fetched": "2026-12-24T03:28:08.850112Z",
  "reels": [
   {
    "id": "18097156988216771",
    "timestamp": "2026-12-23T01:32:24+0000",
-   "like_count": 3,
+   "like_count": 20,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhRdEOBgevS/",
    "caption": "परशुराम और श्री राम, एक ही विष्णु के दो अवतार, आमने सामने। 🙏\nपरशुराम की गाथा यहीं समाप्त। ",
-   "views": 225,
-   "reach": 192,
-   "saved": 0,
+   "views": 1071,
+   "reach": 955,
+   "saved": 1,
    "shares": 0,
-   "total_interactions": 4,
-   "ig_reels_avg_watch_time": 11989,
-   "ig_reels_video_view_total_time": 2325936
+   "total_interactions": 24,
+   "ig_reels_avg_watch_time": 12051,
+   "ig_reels_video_view_total_time": 11606010
   },
   {
    "id": "18660457981029443",
@@ -26,13 +26,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhOwt6NhMDT/",
    "caption": "परशुराम बनाम भीष्म। तेईस दिन, और कोई नहीं हारा। ⚔️\nगुरु या शिष्य, किसका प्रण बड़ा? 👇\n\n#par",
-   "views": 1498,
-   "reach": 1307,
+   "views": 1500,
+   "reach": 1309,
    "saved": 1,
    "shares": 0,
    "total_interactions": 28,
-   "ig_reels_avg_watch_time": 13749,
-   "ig_reels_video_view_total_time": 18012245
+   "ig_reels_avg_watch_time": 13733,
+   "ig_reels_video_view_total_time": 18018757
   },
   {
    "id": "18103010456465078",
@@ -41,13 +41,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhMNEnbxhKJ/",
    "caption": "पिता की मृत्यु और माँ के इक्कीस आघात। परशुराम का सबसे बड़ा प्रण। ⚔️\nक्या परशुराम का क्रोध ",
-   "views": 1335,
-   "reach": 1138,
+   "views": 1336,
+   "reach": 1140,
    "saved": 1,
    "shares": 1,
    "total_interactions": 27,
-   "ig_reels_avg_watch_time": 13444,
-   "ig_reels_video_view_total_time": 15300265
+   "ig_reels_avg_watch_time": 13424,
+   "ig_reels_video_view_total_time": 15303719
   },
   {
    "id": "18086119787422897",
@@ -71,13 +71,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhHJLGKu76R/",
    "caption": "अपनी माँ को भेजिए, और लिखिए \"आप ही वो पात्र हो\" ❤️🍲\n\n#hindumythology #sanatandharma #theor",
-   "views": 1523,
-   "reach": 1255,
+   "views": 1525,
+   "reach": 1257,
    "saved": 5,
    "shares": 0,
    "total_interactions": 26,
-   "ig_reels_avg_watch_time": 12187,
-   "ig_reels_video_view_total_time": 14977971
+   "ig_reels_avg_watch_time": 12168,
+   "ig_reels_video_view_total_time": 14979373
   },
   {
    "id": "18088013840711316",
@@ -86,13 +86,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhEkfh4Oyh4/",
    "caption": "उस दोस्त को भेजिए जो कभी आपका साथ नहीं छोड़ता 🐕❤️\n\n#hindumythology #sanatandharma #theory ",
-   "views": 777,
-   "reach": 1280,
+   "views": 779,
+   "reach": 1282,
    "saved": 1,
    "shares": 3,
    "total_interactions": 59,
-   "ig_reels_avg_watch_time": 12306,
-   "ig_reels_video_view_total_time": 7839308
+   "ig_reels_avg_watch_time": 12288,
+   "ig_reels_video_view_total_time": 7839904
   },
   {
    "id": "18117462929580677",
@@ -251,13 +251,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgrbzRmtbtu/",
    "caption": "विवाह के लिए कुबेर से कर्ज़, और भक्तों का चढ़ावा उसकी किस्त। मान्यता तिरुपति की। 🙏💰\nगोविंद",
-   "views": 3132,
+   "views": 3133,
    "reach": 2418,
    "saved": 8,
    "shares": 5,
    "total_interactions": 83,
-   "ig_reels_avg_watch_time": 16127,
-   "ig_reels_video_view_total_time": 40189832
+   "ig_reels_avg_watch_time": 16121,
+   "ig_reels_video_view_total_time": 40191293
   },
   {
    "id": "18112572355956347",
@@ -266,13 +266,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgpZW2yxcaE/",
    "caption": "समुद्र मंथन से निकला चार दाँतों वाला ऐरावत, इंद्र का वाहन। 🐘\nमंथन के 14 रत्न कौन-कौन से थे",
-   "views": 1201,
-   "reach": 1058,
+   "views": 1202,
+   "reach": 1059,
    "saved": 0,
    "shares": 0,
    "total_interactions": 10,
-   "ig_reels_avg_watch_time": 12731,
-   "ig_reels_video_view_total_time": 13470207
+   "ig_reels_avg_watch_time": 12720,
+   "ig_reels_video_view_total_time": 13470926
   },
   {
    "id": "18105453062548148",
@@ -427,7 +427,7 @@
   {
    "id": "18355268710283374",
    "timestamp": "2026-11-28T15:09:15+0000",
-   "like_count": 18,
+   "like_count": 17,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgSiq76Mu6s/",
    "caption": "हर तस्वीर में माँ काली की जीभ बाहर है और पैरों के नीचे शिव।\nइसकी कथा रक्तबीज से शुरू होती ",
@@ -435,7 +435,7 @@
    "reach": 552,
    "saved": 0,
    "shares": 1,
-   "total_interactions": 20,
+   "total_interactions": 19,
    "ig_reels_avg_watch_time": 7496,
    "ig_reels_video_view_total_time": 4235330
   },
@@ -802,7 +802,7 @@
   {
    "id": "18015988472759113",
    "timestamp": "2026-11-15T15:30:01+0000",
-   "like_count": 46,
+   "like_count": 45,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/Dfw2DCHHIoG/",
    "caption": "सहस्रार्जुन ने कामधेनु छीनी, और परशुराम का फरसा उठा। 🪓\nरावण को हराने वाला राजा भी हार गया।",
@@ -810,7 +810,7 @@
    "reach": 1615,
    "saved": 3,
    "shares": 5,
-   "total_interactions": 55,
+   "total_interactions": 54,
    "ig_reels_avg_watch_time": 11676,
    "ig_reels_video_view_total_time": 19243350
   },
@@ -1451,18 +1451,18 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfalXl8j-_g/",
    "caption": "शूर्पणखा के पति को किसने मारा था? खुद रावण ने 😱\nफिर उसे दंडक वन भेजा... जहाँ मिले राम और ल",
-   "views": 63419,
+   "views": 63420,
    "reach": 50616,
    "saved": 99,
    "shares": 29,
    "total_interactions": 529,
    "ig_reels_avg_watch_time": 19253,
-   "ig_reels_video_view_total_time": 974624956
+   "ig_reels_video_view_total_time": 974637676
   },
   {
    "id": "18182930473438800",
    "timestamp": "2026-11-06T17:00:01+0000",
-   "like_count": 355,
+   "like_count": 354,
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfZ76-wAgqe/",
    "caption": "कर्ण के सारथी राजा शल्य असल में पांडवों के मामा थे 😱\nदुर्योधन की चाल में फँसे, पर युधिष्ठि",
@@ -1470,7 +1470,7 @@
    "reach": 17393,
    "saved": 20,
    "shares": 5,
-   "total_interactions": 386,
+   "total_interactions": 385,
    "ig_reels_avg_watch_time": 20414,
    "ig_reels_video_view_total_time": 354286153
   },
@@ -1766,13 +1766,13 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfQdFLxDKZ-/",
    "caption": "द्रौपदी के अपमान पर पूरी सभा चुप थी... सिर्फ़ विकर्ण ने आवाज़ उठाई ✊\nऔर युद्ध में उसकी मौत",
-   "views": 19061,
+   "views": 19062,
    "reach": 15381,
    "saved": 29,
    "shares": 3,
    "total_interactions": 307,
-   "ig_reels_avg_watch_time": 21567,
-   "ig_reels_video_view_total_time": 336266109
+   "ig_reels_avg_watch_time": 21566,
+   "ig_reels_video_view_total_time": 336268780
   },
   {
    "id": "18359644540169723",
@@ -1807,7 +1807,7 @@
   {
    "id": "17951995641342411",
    "timestamp": "2026-11-02T12:30:01+0000",
-   "like_count": 76,
+   "like_count": 75,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfO_Wu2D42S/",
    "caption": "धृतराष्ट्र का एक पुत्र युद्ध से ठीक पहले पांडवों की तरफ़ चला गया 😱\nऔर 18 दिन बाद... सिर्फ़",
@@ -1815,7 +1815,7 @@
    "reach": 2431,
    "saved": 6,
    "shares": 3,
-   "total_interactions": 87,
+   "total_interactions": 86,
    "ig_reels_avg_watch_time": 14009,
    "ig_reels_video_view_total_time": 34042348
   },

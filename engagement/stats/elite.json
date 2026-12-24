@@ -1,9 +1,24 @@
 {
  "account": "ELITE",
  "username": "elitesendgame",
- "followers": 11,
- "fetched": "2026-12-23T03:22:12.653895Z",
+ "followers": 10,
+ "fetched": "2026-12-24T03:25:46.158493Z",
  "reels": [
+  {
+   "id": "17949955362382469",
+   "timestamp": "2026-12-23T14:43:01+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhS3HgWh6yt/",
+   "caption": "Flip over that plastic tub. The triangle looks like a promise. What does it actually say? ",
+   "views": 117,
+   "reach": 104,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6933,
+   "ig_reels_video_view_total_time": 714132
+  },
   {
    "id": "17974126083208567",
    "timestamp": "2026-12-22T14:43:01+0000",
@@ -11,13 +26,13 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DhQSIioOFhw/",
    "caption": "The bag says one hundred fifty calories. Now show me the whole bag. Some labels give a per",
-   "views": 34,
-   "reach": 24,
+   "views": 54,
+   "reach": 43,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4918,
-   "ig_reels_video_view_total_time": 137729
+   "ig_reels_avg_watch_time": 5957,
+   "ig_reels_video_view_total_time": 274065
   },
   {
    "id": "17969268219252676",

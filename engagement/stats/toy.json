@@ -1,8 +1,8 @@
 {
  "account": "TOY",
  "username": "toyboxtheory",
- "followers": 22,
- "fetched": "2026-12-23T03:22:48.078436Z",
+ "followers": 21,
+ "fetched": "2026-12-24T03:26:29.687644Z",
  "reels": [
   {
    "id": "17981603196179091",
@@ -11,28 +11,28 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhPjzEoB5OS/",
    "caption": "The builder used every brick except one. His daughter put it under the table leg. The buil",
-   "views": 753,
-   "reach": 600,
+   "views": 768,
+   "reach": 611,
    "saved": 0,
    "shares": 0,
    "total_interactions": 13,
-   "ig_reels_avg_watch_time": 8823,
-   "ig_reels_video_view_total_time": 5311916
+   "ig_reels_avg_watch_time": 8795,
+   "ig_reels_video_view_total_time": 5400148
   },
   {
    "id": "18128933953932170",
    "timestamp": "2026-12-21T07:13:01+0000",
-   "like_count": 26,
+   "like_count": 27,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhM35SeNur8/",
    "caption": "He won an award for never taking a day off. Inside the trophy was a tiny clock. It told hi",
-   "views": 1980,
-   "reach": 1275,
+   "views": 1982,
+   "reach": 1277,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 28,
-   "ig_reels_avg_watch_time": 11800,
-   "ig_reels_video_view_total_time": 15316995
+   "total_interactions": 29,
+   "ig_reels_avg_watch_time": 11784,
+   "ig_reels_video_view_total_time": 15319274
   },
   {
    "id": "18123161725794789",
@@ -71,13 +71,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhFQJ5wBrXX/",
    "caption": "His welcome mat took its job too seriously. One day he got locked outside. The mat said ma",
-   "views": 218,
-   "reach": 158,
+   "views": 219,
+   "reach": 159,
    "saved": 0,
    "shares": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 8556,
-   "ig_reels_video_view_total_time": 1394695
+   "ig_reels_avg_watch_time": 8524,
+   "ig_reels_video_view_total_time": 1397975
   },
   {
    "id": "18227319229358087",
@@ -536,13 +536,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgEz_-0AoSu/",
    "caption": "Kami-Shirataki in Hokkaido had basically one regular passenger. The railway kept it runnin",
-   "views": 1587,
-   "reach": 1411,
+   "views": 1589,
+   "reach": 1413,
    "saved": 1,
    "shares": 0,
    "total_interactions": 47,
-   "ig_reels_avg_watch_time": 11958,
-   "ig_reels_video_view_total_time": 16634333
+   "ig_reels_avg_watch_time": 11974,
+   "ig_reels_video_view_total_time": 16680325
   },
   {
    "id": "18111661148298025",
@@ -1462,7 +1462,7 @@
   {
    "id": "18108710345338835",
    "timestamp": "2026-11-03T07:00:01+0000",
-   "like_count": 52,
+   "like_count": 51,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfQ8Zj_DOcF/",
    "caption": "True story. In WW2 a secret US unit called the Ghost Army used inflatable tanks, sound tru",
@@ -1470,7 +1470,7 @@
    "reach": 1910,
    "saved": 2,
    "shares": 0,
-   "total_interactions": 55,
+   "total_interactions": 54,
    "ig_reels_avg_watch_time": 13107,
    "ig_reels_video_view_total_time": 25205582
   },
@@ -1552,7 +1552,7 @@
   {
    "id": "18101421257426050",
    "timestamp": "2026-11-01T07:00:01+0000",
-   "like_count": 81,
+   "like_count": 80,
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfLy9P-GOj9/",
    "caption": "True story. In WWII the Polish army put a bear on the payroll. He carried real artillery s",
@@ -1560,7 +1560,7 @@
    "reach": 1787,
    "saved": 0,
    "shares": 57,
-   "total_interactions": 141,
+   "total_interactions": 140,
    "ig_reels_avg_watch_time": 10471,
    "ig_reels_video_view_total_time": 18985440
   },
@@ -1582,7 +1582,7 @@
   {
    "id": "17877383388582048",
    "timestamp": "2026-10-31T15:00:01+0000",
-   "like_count": 34,
+   "like_count": 33,
    "comments_count": 16,
    "permalink": "https://www.instagram.com/reel/DfKCF2vnfFG/",
    "caption": "Parody. 🍲 The food taster deserved a raise.\nWhose dish was it? Wrong answers only 👇\n\n#paro",
@@ -1590,7 +1590,7 @@
    "reach": 1789,
    "saved": 1,
    "shares": 1,
-   "total_interactions": 53,
+   "total_interactions": 52,
    "ig_reels_avg_watch_time": 14624,
    "ig_reels_video_view_total_time": 26864320
   },
