@@ -2,8 +2,23 @@
  "account": "GG",
  "username": "thoughtbubble.pov",
  "followers": 15,
- "fetched": "2026-12-24T03:27:21.180671Z",
+ "fetched": "2026-12-25T03:26:08.652340Z",
  "reels": [
+  {
+   "id": "18493021843113874",
+   "timestamp": "2026-12-24T10:23:36+0000",
+   "like_count": 1,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhU-nF5A_ft/",
+   "caption": "12 missed calls. From Mum. I'm already dead.\nCall her back.\n\n#thoughtbubble #relatable #co",
+   "views": 201,
+   "reach": 154,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 12343,
+   "ig_reels_video_view_total_time": 1900906
+  },
   {
    "id": "18090442544574113",
    "timestamp": "2026-12-22T10:24:11+0000",
@@ -172,7 +187,7 @@
   {
    "id": "18062569229572285",
    "timestamp": "2026-12-11T01:10:57+0000",
-   "like_count": 11,
+   "like_count": 10,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgyhD2Zhspx/",
    "caption": "Suitcase band. Zip abhi bhi khuli.\n\n#thoughtbubble #desi #lifeisagame #animation #comedy",
@@ -180,7 +195,7 @@
    "reach": 900,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 12,
+   "total_interactions": 11,
    "ig_reels_avg_watch_time": 13245,
    "ig_reels_video_view_total_time": 12132721
   },
@@ -1372,7 +1387,7 @@
   {
    "id": "18104883440561181",
    "timestamp": "2026-11-03T02:00:01+0000",
-   "like_count": 24,
+   "like_count": 23,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfQfBWYidix/",
    "caption": "Six hours of screen time. Two hundred unlocks. One percent battery. 📱\nHow many old phones ",
@@ -1380,7 +1395,7 @@
    "reach": 1458,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 25,
+   "total_interactions": 24,
    "ig_reels_avg_watch_time": 12391,
    "ig_reels_video_view_total_time": 18290082
   },
@@ -1481,13 +1496,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfKB9aMgR-3/",
    "caption": "The puppies were screaming 'pick me'. The old dog didn't even stand up. 🐶\nThree weeks late",
-   "views": 1502,
-   "reach": 1182,
+   "views": 1503,
+   "reach": 1183,
    "saved": 1,
    "shares": 0,
    "total_interactions": 50,
-   "ig_reels_avg_watch_time": 18037,
-   "ig_reels_video_view_total_time": 21050128
+   "ig_reels_avg_watch_time": 18022,
+   "ig_reels_video_view_total_time": 21050835
   },
   {
    "id": "18072722462764693",

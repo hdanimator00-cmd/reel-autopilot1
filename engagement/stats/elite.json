@@ -2,8 +2,23 @@
  "account": "ELITE",
  "username": "elitesendgame",
  "followers": 10,
- "fetched": "2026-12-24T03:25:46.158493Z",
+ "fetched": "2026-12-25T03:24:30.150020Z",
  "reels": [
+  {
+   "id": "17949684732381334",
+   "timestamp": "2026-12-24T14:43:01+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhVbkORCkFx/",
+   "caption": "50% off, then 20% more. You didn't save 70%.\nThe extra 20% comes off the sale price: $100,",
+   "views": 46,
+   "reach": 32,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 11573,
+   "ig_reels_video_view_total_time": 381928
+  },
   {
    "id": "17949955362382469",
    "timestamp": "2026-12-23T14:43:01+0000",
@@ -11,13 +26,13 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DhS3HgWh6yt/",
    "caption": "Flip over that plastic tub. The triangle looks like a promise. What does it actually say? ",
-   "views": 117,
-   "reach": 104,
+   "views": 118,
+   "reach": 105,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6933,
-   "ig_reels_video_view_total_time": 714132
+   "ig_reels_avg_watch_time": 6932,
+   "ig_reels_video_view_total_time": 720933
   },
   {
    "id": "17974126083208567",

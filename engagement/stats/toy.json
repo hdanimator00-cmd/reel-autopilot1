@@ -2,8 +2,23 @@
  "account": "TOY",
  "username": "toyboxtheory",
  "followers": 21,
- "fetched": "2026-12-24T03:26:29.687644Z",
+ "fetched": "2026-12-25T03:25:16.482843Z",
  "reels": [
+  {
+   "id": "18380381863244651",
+   "timestamp": "2026-12-24T07:52:56+0000",
+   "like_count": 16,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhUtaLmhSrN/",
+   "caption": "Kids called Santa. A war room picked up.\nDecember 1955: calls from a newspaper ad reached ",
+   "views": 1530,
+   "reach": 1123,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 18,
+   "ig_reels_avg_watch_time": 18222,
+   "ig_reels_video_view_total_time": 20153535
+  },
   {
    "id": "17981603196179091",
    "timestamp": "2026-12-22T07:52:26+0000",
@@ -536,13 +551,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DgEz_-0AoSu/",
    "caption": "Kami-Shirataki in Hokkaido had basically one regular passenger. The railway kept it runnin",
-   "views": 1589,
-   "reach": 1413,
+   "views": 1590,
+   "reach": 1414,
    "saved": 1,
    "shares": 0,
    "total_interactions": 47,
-   "ig_reels_avg_watch_time": 11974,
-   "ig_reels_video_view_total_time": 16680325
+   "ig_reels_avg_watch_time": 11983,
+   "ig_reels_video_view_total_time": 16704692
   },
   {
    "id": "18111661148298025",
@@ -1252,7 +1267,7 @@
   {
    "id": "17974478592174517",
    "timestamp": "2026-11-07T19:30:02+0000",
-   "like_count": 34,
+   "like_count": 33,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/Dfcj_0QkdVL/",
    "caption": "A broke man declared himself Emperor of the USA 👑\nWait for the ending 👀\n\nTrue story. In 18",
@@ -1260,7 +1275,7 @@
    "reach": 2075,
    "saved": 0,
    "shares": 3,
-   "total_interactions": 39,
+   "total_interactions": 38,
    "ig_reels_avg_watch_time": 14105,
    "ig_reels_video_view_total_time": 28958804
   },
@@ -1477,7 +1492,7 @@
   {
    "id": "18112812335152873",
    "timestamp": "2026-11-03T00:30:01+0000",
-   "like_count": 57,
+   "like_count": 56,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfQO-avDEcA/",
    "caption": "True story. In 897 a pope had his dead predecessor dug up and put on trial. The corpse los",
@@ -1485,7 +1500,7 @@
    "reach": 2464,
    "saved": 3,
    "shares": 7,
-   "total_interactions": 69,
+   "total_interactions": 68,
    "ig_reels_avg_watch_time": 14176,
    "ig_reels_video_view_total_time": 35399731
   },
@@ -1567,17 +1582,17 @@
   {
    "id": "18121107233084414",
    "timestamp": "2026-11-01T00:30:01+0000",
-   "like_count": 28,
+   "like_count": 27,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfLEhAjH9Tc/",
    "caption": "True story. In 1932 the Australian army went to war against emus. The emus did not care. 🐦",
-   "views": 2206,
+   "views": 2207,
    "reach": 1820,
    "saved": 0,
    "shares": 1,
-   "total_interactions": 31,
-   "ig_reels_avg_watch_time": 16988,
-   "ig_reels_video_view_total_time": 30816489
+   "total_interactions": 30,
+   "ig_reels_avg_watch_time": 16980,
+   "ig_reels_video_view_total_time": 30819850
   },
   {
    "id": "17877383388582048",
