@@ -8,7 +8,7 @@ Folder: [`toy-reels/`](toy-reels/)
 
 | Video | Title | Status |
 |---|---|---|
-| [267-kids-called-santa](toy-reels/267-kids-called-santa.mp4) | Kids called Santa. A war room picked up. | Waiting to post |
+| [267-kids-called-santa](toy-reels/267-kids-called-santa.mp4) | Kids called Santa. A war room picked up. | Posted (Instagram + YouTube) |
 | [268-christmas-truce](toy-reels/268-christmas-truce.mp4) | They stopped shooting. For Christmas. | Waiting to post |
 | [269-wet-phone](toy-reels/269-wet-phone.mp4) | It's wet. Don't put it in yet. | Waiting to post |
 | [270-stop-at-eighty](toy-reels/270-stop-at-eighty.mp4) | How to last longer: stop at 80% | Waiting to post |
