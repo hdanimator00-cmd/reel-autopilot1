@@ -2,8 +2,23 @@
  "account": "TOY",
  "username": "toyboxtheory",
  "followers": 21,
- "fetched": "2026-12-25T03:25:16.482843Z",
+ "fetched": "2026-12-26T03:19:19.235616Z",
  "reels": [
+  {
+   "id": "18081008942726266",
+   "timestamp": "2026-12-25T07:55:25+0000",
+   "like_count": 0,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhXScl-O7fh/",
+   "caption": "They stopped shooting. For Christmas.\nIn 1914, some British and German soldiers sang, met ",
+   "views": 37,
+   "reach": 32,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 7461,
+   "ig_reels_video_view_total_time": 238775
+  },
   {
    "id": "18380381863244651",
    "timestamp": "2026-12-24T07:52:56+0000",
@@ -11,13 +26,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhUtaLmhSrN/",
    "caption": "Kids called Santa. A war room picked up.\nDecember 1955: calls from a newspaper ad reached ",
-   "views": 1530,
-   "reach": 1123,
+   "views": 1536,
+   "reach": 1129,
    "saved": 1,
    "shares": 0,
    "total_interactions": 18,
-   "ig_reels_avg_watch_time": 18222,
-   "ig_reels_video_view_total_time": 20153535
+   "ig_reels_avg_watch_time": 18235,
+   "ig_reels_video_view_total_time": 20241168
   },
   {
    "id": "17981603196179091",

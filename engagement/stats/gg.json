@@ -2,8 +2,23 @@
  "account": "GG",
  "username": "thoughtbubble.pov",
  "followers": 15,
- "fetched": "2026-12-25T03:26:08.652340Z",
+ "fetched": "2026-12-26T03:20:18.499261Z",
  "reels": [
+  {
+   "id": "18114293996304145",
+   "timestamp": "2026-12-25T10:22:56+0000",
+   "like_count": 2,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhXjSsoiF_r/",
+   "caption": "I know this gift. I gave it to him last year.\nSame candle. Same box. Same dent in the corn",
+   "views": 206,
+   "reach": 154,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 16434,
+   "ig_reels_video_view_total_time": 2613055
+  },
   {
    "id": "18493021843113874",
    "timestamp": "2026-12-24T10:23:36+0000",
@@ -11,13 +26,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhU-nF5A_ft/",
    "caption": "12 missed calls. From Mum. I'm already dead.\nCall her back.\n\n#thoughtbubble #relatable #co",
-   "views": 201,
-   "reach": 154,
+   "views": 266,
+   "reach": 206,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 12343,
-   "ig_reels_video_view_total_time": 1900906
+   "ig_reels_avg_watch_time": 11629,
+   "ig_reels_video_view_total_time": 2418866
   },
   {
    "id": "18090442544574113",
@@ -1211,13 +1226,13 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfaBHd5ihNe/",
    "caption": "\"I've known you six years. You have never once woken up on the first ring.\" ⏰\nWatch the en",
-   "views": 1345,
-   "reach": 1154,
+   "views": 1346,
+   "reach": 1155,
    "saved": 0,
    "shares": 0,
    "total_interactions": 26,
-   "ig_reels_avg_watch_time": 13547,
-   "ig_reels_video_view_total_time": 15431080
+   "ig_reels_avg_watch_time": 13537,
+   "ig_reels_video_view_total_time": 15432237
   },
   {
    "id": "18048624011684767",
