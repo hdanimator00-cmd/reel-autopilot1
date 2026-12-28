@@ -2,8 +2,23 @@
  "account": "TOY",
  "username": "toyboxtheory",
  "followers": 21,
- "fetched": "2026-12-27T03:24:04.167898Z",
+ "fetched": "2026-12-28T03:27:14.089553Z",
  "reels": [
+  {
+   "id": "18150761734594902",
+   "timestamp": "2026-12-27T07:39:58+0000",
+   "like_count": 36,
+   "comments_count": 2,
+   "permalink": "https://www.instagram.com/reel/DhcaTuYNooH/",
+   "caption": "How to last longer: stop at 80%. Your phone battery, of course.\nA battery ages faster when",
+   "views": 1383,
+   "reach": 1121,
+   "saved": 1,
+   "shares": 1,
+   "total_interactions": 41,
+   "ig_reels_avg_watch_time": 12689,
+   "ig_reels_video_view_total_time": 14364517
+  },
   {
    "id": "18346728199272251",
    "timestamp": "2026-12-26T07:40:30+0000",
@@ -11,13 +26,13 @@
    "comments_count": 3,
    "permalink": "https://www.instagram.com/reel/DhZ1mQnB91s/",
    "caption": "It's wet. Don't put it in yet.\nCharging a wet phone can rust the pins. Skip the rice. Tap ",
-   "views": 1451,
-   "reach": 1099,
+   "views": 1454,
+   "reach": 1103,
    "saved": 4,
    "shares": 24,
    "total_interactions": 83,
-   "ig_reels_avg_watch_time": 18147,
-   "ig_reels_video_view_total_time": 19962730
+   "ig_reels_avg_watch_time": 18074,
+   "ig_reels_video_view_total_time": 19972212
   },
   {
    "id": "18081008942726266",
@@ -26,13 +41,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhXScl-O7fh/",
    "caption": "They stopped shooting. For Christmas.\nIn 1914, some British and German soldiers sang, met ",
-   "views": 40,
-   "reach": 34,
+   "views": 41,
+   "reach": 35,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 7185,
-   "ig_reels_video_view_total_time": 244304
+   "ig_reels_avg_watch_time": 6996,
+   "ig_reels_video_view_total_time": 244892
   },
   {
    "id": "18380381863244651",
@@ -86,13 +101,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhKYfIYshH1/",
    "caption": "He put a decoy cookie on the plate. His brother walked straight to the box. The decoy was ",
-   "views": 1482,
+   "views": 1483,
    "reach": 1043,
    "saved": 1,
    "shares": 0,
    "total_interactions": 16,
-   "ig_reels_avg_watch_time": 10314,
-   "ig_reels_video_view_total_time": 11366754
+   "ig_reels_avg_watch_time": 10309,
+   "ig_reels_video_view_total_time": 11371739
   },
   {
    "id": "18118341407610279",
@@ -1297,7 +1312,7 @@
   {
    "id": "17974478592174517",
    "timestamp": "2026-11-07T19:30:02+0000",
-   "like_count": 33,
+   "like_count": 32,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/Dfcj_0QkdVL/",
    "caption": "A broke man declared himself Emperor of the USA 👑\nWait for the ending 👀\n\nTrue story. In 18",
@@ -1305,7 +1320,7 @@
    "reach": 2075,
    "saved": 0,
    "shares": 3,
-   "total_interactions": 38,
+   "total_interactions": 37,
    "ig_reels_avg_watch_time": 14105,
    "ig_reels_video_view_total_time": 28958804
   },

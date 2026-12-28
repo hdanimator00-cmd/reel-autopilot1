@@ -2,8 +2,23 @@
  "account": "ELITE",
  "username": "elitesendgame",
  "followers": 10,
- "fetched": "2026-12-27T03:23:22.067835Z",
+ "fetched": "2026-12-28T03:26:18.031327Z",
  "reels": [
+  {
+   "id": "18138937558689960",
+   "timestamp": "2026-12-27T14:43:01+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhdIZ2nCwuW/",
+   "caption": "Say nothing. Get a better deal.\nIn recorded negotiations, breakthroughs were more likely a",
+   "views": 181,
+   "reach": 134,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 16917,
+   "ig_reels_video_view_total_time": 2283891
+  },
   {
    "id": "18083197244440042",
    "timestamp": "2026-12-26T14:43:01+0000",
@@ -11,13 +26,13 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DhajTxuTyoC/",
    "caption": "A box came. You never ordered it. Don't scan the code.\nIt can open a fake page or install ",
-   "views": 314,
-   "reach": 236,
+   "views": 357,
+   "reach": 264,
    "saved": 0,
    "shares": 6,
    "total_interactions": 11,
-   "ig_reels_avg_watch_time": 13307,
-   "ig_reels_video_view_total_time": 3153973
+   "ig_reels_avg_watch_time": 13797,
+   "ig_reels_video_view_total_time": 3670076
   },
   {
    "id": "18064147673802790",

@@ -2,22 +2,37 @@
  "account": "GG",
  "username": "thoughtbubble.pov",
  "followers": 15,
- "fetched": "2026-12-27T03:24:56.132198Z",
+ "fetched": "2026-12-28T03:28:20.234987Z",
  "reels": [
+  {
+   "id": "18497672281129329",
+   "timestamp": "2026-12-27T10:12:50+0000",
+   "like_count": 0,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhcrzcWo8O_/",
+   "caption": "Little more... little more... STOP!\nMy left, or your left?\n\n#thoughtbubble #relatable #com",
+   "views": 161,
+   "reach": 144,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 10819,
+   "ig_reels_video_view_total_time": 1547197
+  },
   {
    "id": "18137997586785156",
    "timestamp": "2026-12-26T10:09:49+0000",
-   "like_count": 5,
+   "like_count": 7,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhaGqRsB8vU/",
    "caption": "You left for 5 minutes. He waited 5 years.\nSay hello to him properly today.\n\n#thoughtbubbl",
-   "views": 199,
-   "reach": 155,
+   "views": 233,
+   "reach": 180,
    "saved": 1,
    "shares": 0,
-   "total_interactions": 7,
-   "ig_reels_avg_watch_time": 15212,
-   "ig_reels_video_view_total_time": 2418780
+   "total_interactions": 9,
+   "ig_reels_avg_watch_time": 15158,
+   "ig_reels_video_view_total_time": 2789114
   },
   {
    "id": "18114293996304145",
@@ -776,13 +791,13 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfxtKnPxRAZ/",
    "caption": "Level 1 spice. Level 1000 alien 🌶️👽\nTag who can't handle spice 👇\n\nFollow for a new one eve",
-   "views": 1405,
-   "reach": 1198,
+   "views": 1406,
+   "reach": 1200,
    "saved": 0,
    "shares": 0,
    "total_interactions": 21,
-   "ig_reels_avg_watch_time": 12946,
-   "ig_reels_video_view_total_time": 15872342
+   "ig_reels_avg_watch_time": 12943,
+   "ig_reels_video_view_total_time": 15881437
   },
   {
    "id": "18124039217072206",
