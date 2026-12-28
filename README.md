@@ -11,7 +11,7 @@ Folder: [`toy-reels/`](toy-reels/)
 | [267-kids-called-santa](toy-reels/267-kids-called-santa.mp4) | Kids called Santa. A war room picked up. | Posted (Instagram + YouTube) |
 | [268-christmas-truce](toy-reels/268-christmas-truce.mp4) | They stopped shooting. For Christmas. | Posted (Instagram + YouTube) |
 | [269-wet-phone](toy-reels/269-wet-phone.mp4) | It's wet. Don't put it in yet. | Posted (Instagram + YouTube) |
-| [270-stop-at-eighty](toy-reels/270-stop-at-eighty.mp4) | How to last longer: stop at 80% | Waiting to post |
+| [270-stop-at-eighty](toy-reels/270-stop-at-eighty.mp4) | How to last longer: stop at 80% | Posted (Instagram + YouTube) |
 | [271-soft-in-the-cold](toy-reels/271-soft-in-the-cold.mp4) | It goes soft in the cold | Waiting to post |
 | [272-stuck-ring](toy-reels/272-stuck-ring.mp4) | It's stuck. Stop pulling. | Waiting to post |
 | [273-number-379-said-no](toy-reels/273-number-379-said-no.mp4) | 378 people paid for a stranger. Number 379 said no. | Waiting to post |
