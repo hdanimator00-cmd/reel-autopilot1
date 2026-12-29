@@ -2,8 +2,23 @@
  "account": "GG",
  "username": "thoughtbubble.pov",
  "followers": 15,
- "fetched": "2026-12-28T03:28:20.234987Z",
+ "fetched": "2026-12-29T04:48:21.308548Z",
  "reels": [
+  {
+   "id": "18135421873854773",
+   "timestamp": "2026-12-28T10:28:27+0000",
+   "like_count": 0,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhfSYntAMv6/",
+   "caption": "It won't fit. Turn it. No, the other way!\nTwo people. One sofa. Eleven stairs.\n\n#thoughtbu",
+   "views": 140,
+   "reach": 123,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 9049,
+   "ig_reels_video_view_total_time": 1122119
+  },
   {
    "id": "18497672281129329",
    "timestamp": "2026-12-27T10:12:50+0000",
@@ -11,13 +26,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhcrzcWo8O_/",
    "caption": "Little more... little more... STOP!\nMy left, or your left?\n\n#thoughtbubble #relatable #com",
-   "views": 161,
-   "reach": 144,
+   "views": 163,
+   "reach": 145,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 10819,
-   "ig_reels_video_view_total_time": 1547197
+   "ig_reels_avg_watch_time": 10681,
+   "ig_reels_video_view_total_time": 1548880
   },
   {
    "id": "18137997586785156",

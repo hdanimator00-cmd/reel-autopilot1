@@ -1,23 +1,38 @@
 {
  "account": "TOY",
  "username": "toyboxtheory",
- "followers": 21,
- "fetched": "2026-12-28T03:27:14.089553Z",
+ "followers": 22,
+ "fetched": "2026-12-29T04:47:18.172076Z",
  "reels": [
+  {
+   "id": "18127334164980729",
+   "timestamp": "2026-12-28T07:13:01+0000",
+   "like_count": 16,
+   "comments_count": 2,
+   "permalink": "https://www.instagram.com/reel/Dhe5OusK1Ft/",
+   "caption": "It goes soft in the cold. Your tire.\nEvery 10°F colder, you lose about 1 to 2 PSI. Check i",
+   "views": 1253,
+   "reach": 1056,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 19,
+   "ig_reels_avg_watch_time": 9596,
+   "ig_reels_video_view_total_time": 10115075
+  },
   {
    "id": "18150761734594902",
    "timestamp": "2026-12-27T07:39:58+0000",
-   "like_count": 36,
+   "like_count": 37,
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DhcaTuYNooH/",
    "caption": "How to last longer: stop at 80%. Your phone battery, of course.\nA battery ages faster when",
-   "views": 1383,
-   "reach": 1121,
+   "views": 1386,
+   "reach": 1126,
    "saved": 1,
    "shares": 1,
-   "total_interactions": 41,
-   "ig_reels_avg_watch_time": 12689,
-   "ig_reels_video_view_total_time": 14364517
+   "total_interactions": 42,
+   "ig_reels_avg_watch_time": 12687,
+   "ig_reels_video_view_total_time": 14399895
   },
   {
    "id": "18346728199272251",
@@ -26,13 +41,13 @@
    "comments_count": 3,
    "permalink": "https://www.instagram.com/reel/DhZ1mQnB91s/",
    "caption": "It's wet. Don't put it in yet.\nCharging a wet phone can rust the pins. Skip the rice. Tap ",
-   "views": 1454,
-   "reach": 1103,
+   "views": 1456,
+   "reach": 1105,
    "saved": 4,
    "shares": 24,
    "total_interactions": 83,
-   "ig_reels_avg_watch_time": 18074,
-   "ig_reels_video_view_total_time": 19972212
+   "ig_reels_avg_watch_time": 18049,
+   "ig_reels_video_view_total_time": 19980574
   },
   {
    "id": "18081008942726266",
