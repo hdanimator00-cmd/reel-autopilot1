@@ -2,8 +2,23 @@
  "account": "TOY",
  "username": "toyboxtheory",
  "followers": 22,
- "fetched": "2026-12-29T04:47:18.172076Z",
+ "fetched": "2026-12-30T03:26:59.485939Z",
  "reels": [
+  {
+   "id": "18141823162820337",
+   "timestamp": "2026-12-29T07:13:01+0000",
+   "like_count": 5,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhhfNcIt-Jr/",
+   "caption": "It's stuck. Stop pulling. The ring on your finger.\nCold water, hand up high, then soap. St",
+   "views": 1539,
+   "reach": 1242,
+   "saved": 1,
+   "shares": 1,
+   "total_interactions": 8,
+   "ig_reels_avg_watch_time": 9976,
+   "ig_reels_video_view_total_time": 12491130
+  },
   {
    "id": "18127334164980729",
    "timestamp": "2026-12-28T07:13:01+0000",
@@ -26,13 +41,13 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DhcaTuYNooH/",
    "caption": "How to last longer: stop at 80%. Your phone battery, of course.\nA battery ages faster when",
-   "views": 1386,
-   "reach": 1126,
+   "views": 1388,
+   "reach": 1127,
    "saved": 1,
    "shares": 1,
    "total_interactions": 42,
-   "ig_reels_avg_watch_time": 12687,
-   "ig_reels_video_view_total_time": 14399895
+   "ig_reels_avg_watch_time": 12680,
+   "ig_reels_video_view_total_time": 14417867
   },
   {
    "id": "18346728199272251",
@@ -116,13 +131,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhKYfIYshH1/",
    "caption": "He put a decoy cookie on the plate. His brother walked straight to the box. The decoy was ",
-   "views": 1483,
+   "views": 1484,
    "reach": 1043,
    "saved": 1,
    "shares": 0,
    "total_interactions": 16,
-   "ig_reels_avg_watch_time": 10309,
-   "ig_reels_video_view_total_time": 11371739
+   "ig_reels_avg_watch_time": 10302,
+   "ig_reels_video_view_total_time": 11374040
   },
   {
    "id": "18118341407610279",
@@ -1792,7 +1807,7 @@
   {
    "id": "18118001260823753",
    "timestamp": "2026-10-29T00:30:01+0000",
-   "like_count": 61,
+   "like_count": 60,
    "comments_count": 7,
    "permalink": "https://www.instagram.com/reel/DfDXMhMlUEc/",
    "caption": "🔥 Hell's customer service is exactly as bad as you'd hope.\nWho else deserves the basement?",
@@ -1800,7 +1815,7 @@
    "reach": 4227,
    "saved": 2,
    "shares": 1,
-   "total_interactions": 73,
+   "total_interactions": 72,
    "ig_reels_avg_watch_time": 20276,
    "ig_reels_video_view_total_time": 85950162
   },

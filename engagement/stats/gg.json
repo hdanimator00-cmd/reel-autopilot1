@@ -2,8 +2,23 @@
  "account": "GG",
  "username": "thoughtbubble.pov",
  "followers": 15,
- "fetched": "2026-12-29T04:48:21.308548Z",
+ "fetched": "2026-12-30T03:27:38.191889Z",
  "reels": [
+  {
+   "id": "17885790135547333",
+   "timestamp": "2026-12-29T10:26:30+0000",
+   "like_count": 0,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/Dhh29AUBozF/",
+   "caption": "3 a.m. Your brain: remember this?\nPeople notice us much less than we think. It's called th",
+   "views": 124,
+   "reach": 102,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 11471,
+   "ig_reels_video_view_total_time": 1204466
+  },
   {
    "id": "18135421873854773",
    "timestamp": "2026-12-28T10:28:27+0000",
