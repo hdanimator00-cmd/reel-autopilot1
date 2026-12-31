@@ -2,8 +2,23 @@
  "account": "TOY",
  "username": "toyboxtheory",
  "followers": 22,
- "fetched": "2026-12-30T03:26:59.485939Z",
+ "fetched": "2026-12-31T03:27:35.507250Z",
  "reels": [
+  {
+   "id": "18004413810019257",
+   "timestamp": "2026-12-30T07:54:03+0000",
+   "like_count": 31,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhkKVYOMKzz/",
+   "caption": "378 people paid for a stranger. Number 379 said no.\nFlorida, 2014: a coffee drive-through ",
+   "views": 1531,
+   "reach": 1103,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 32,
+   "ig_reels_avg_watch_time": 18554,
+   "ig_reels_video_view_total_time": 20076112
+  },
   {
    "id": "18141823162820337",
    "timestamp": "2026-12-29T07:13:01+0000",
@@ -11,13 +26,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhhfNcIt-Jr/",
    "caption": "It's stuck. Stop pulling. The ring on your finger.\nCold water, hand up high, then soap. St",
-   "views": 1539,
+   "views": 1540,
    "reach": 1242,
    "saved": 1,
    "shares": 1,
    "total_interactions": 8,
-   "ig_reels_avg_watch_time": 9976,
-   "ig_reels_video_view_total_time": 12491130
+   "ig_reels_avg_watch_time": 9970,
+   "ig_reels_video_view_total_time": 12493027
   },
   {
    "id": "18127334164980729",
@@ -37,17 +52,17 @@
   {
    "id": "18150761734594902",
    "timestamp": "2026-12-27T07:39:58+0000",
-   "like_count": 37,
+   "like_count": 38,
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DhcaTuYNooH/",
    "caption": "How to last longer: stop at 80%. Your phone battery, of course.\nA battery ages faster when",
-   "views": 1388,
-   "reach": 1127,
+   "views": 1389,
+   "reach": 1129,
    "saved": 1,
    "shares": 1,
-   "total_interactions": 42,
-   "ig_reels_avg_watch_time": 12680,
-   "ig_reels_video_view_total_time": 14417867
+   "total_interactions": 43,
+   "ig_reels_avg_watch_time": 12663,
+   "ig_reels_video_view_total_time": 14423892
   },
   {
    "id": "18346728199272251",

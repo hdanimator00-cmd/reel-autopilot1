@@ -2,8 +2,23 @@
  "account": "GG",
  "username": "thoughtbubble.pov",
  "followers": 15,
- "fetched": "2026-12-30T03:27:38.191889Z",
+ "fetched": "2026-12-31T03:28:21.926052Z",
  "reels": [
+  {
+   "id": "18662173699000830",
+   "timestamp": "2026-12-30T10:22:17+0000",
+   "like_count": 2,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhkbJzHnQzL/",
+   "caption": "He typed for 9 minutes. Then sent: I'm fine.\nSomeone sent you that today. Call them.\n\n#tho",
+   "views": 124,
+   "reach": 107,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 10205,
+   "ig_reels_video_view_total_time": 1143041
+  },
   {
    "id": "17885790135547333",
    "timestamp": "2026-12-29T10:26:30+0000",
@@ -1612,7 +1627,7 @@
   {
    "id": "18118731496805156",
    "timestamp": "2026-10-30T15:00:01+0000",
-   "like_count": 71,
+   "like_count": 70,
    "comments_count": 8,
    "permalink": "https://www.instagram.com/reel/DfHdtsPlTlX/",
    "caption": "Day 1: your cat plans which part of you to eat first. 🐱\nThen the worst day of your life...",
@@ -1620,7 +1635,7 @@
    "reach": 1967,
    "saved": 0,
    "shares": 1,
-   "total_interactions": 80,
+   "total_interactions": 79,
    "ig_reels_avg_watch_time": 19962,
    "ig_reels_video_view_total_time": 39225355
   },
