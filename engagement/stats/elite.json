@@ -2,8 +2,23 @@
  "account": "ELITE",
  "username": "elitesendgame",
  "followers": 10,
- "fetched": "2026-12-31T03:26:55.450486Z",
+ "fetched": "2027-01-01T03:26:47.756575Z",
  "reels": [
+  {
+   "id": "18114343532205337",
+   "timestamp": "2026-12-31T14:43:01+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhndmpKgXMa/",
+   "caption": "Start with the small one. It works better.\nIn a study of about 6,000 people in debt, those",
+   "views": 178,
+   "reach": 138,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 12733,
+   "ig_reels_video_view_total_time": 1757262
+  },
   {
    "id": "18247406206316648",
    "timestamp": "2026-12-30T14:43:01+0000",
@@ -11,13 +26,13 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/Dhk4zAzBoNT/",
    "caption": "You're paying for something you forgot.\nIn one 2022 survey, people guessed they spend $86 ",
-   "views": 24,
-   "reach": 20,
+   "views": 42,
+   "reach": 33,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6874,
-   "ig_reels_video_view_total_time": 137488
+   "ig_reels_avg_watch_time": 8785,
+   "ig_reels_video_view_total_time": 289908
   },
   {
    "id": "18053757752827116",

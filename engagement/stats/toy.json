@@ -2,8 +2,23 @@
  "account": "TOY",
  "username": "toyboxtheory",
  "followers": 22,
- "fetched": "2026-12-31T03:27:35.507250Z",
+ "fetched": "2027-01-01T03:27:19.142749Z",
  "reels": [
+  {
+   "id": "18140570839668796",
+   "timestamp": "2026-12-31T07:56:40+0000",
+   "like_count": 11,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhmvZiWh-xd/",
+   "caption": "Don't let it go off in your face. The cork.\nIt can fly at up to 50 miles an hour. Chill th",
+   "views": 1588,
+   "reach": 1236,
+   "saved": 0,
+   "shares": 1,
+   "total_interactions": 13,
+   "ig_reels_avg_watch_time": 12789,
+   "ig_reels_video_view_total_time": 16511395
+  },
   {
    "id": "18004413810019257",
    "timestamp": "2026-12-30T07:54:03+0000",
@@ -11,13 +26,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhkKVYOMKzz/",
    "caption": "378 people paid for a stranger. Number 379 said no.\nFlorida, 2014: a coffee drive-through ",
-   "views": 1531,
-   "reach": 1103,
+   "views": 1539,
+   "reach": 1110,
    "saved": 0,
    "shares": 0,
    "total_interactions": 32,
-   "ig_reels_avg_watch_time": 18554,
-   "ig_reels_video_view_total_time": 20076112
+   "ig_reels_avg_watch_time": 18526,
+   "ig_reels_video_view_total_time": 20120315
   },
   {
    "id": "18141823162820337",
@@ -26,28 +41,28 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhhfNcIt-Jr/",
    "caption": "It's stuck. Stop pulling. The ring on your finger.\nCold water, hand up high, then soap. St",
-   "views": 1540,
-   "reach": 1242,
+   "views": 1544,
+   "reach": 1243,
    "saved": 1,
    "shares": 1,
    "total_interactions": 8,
-   "ig_reels_avg_watch_time": 9970,
-   "ig_reels_video_view_total_time": 12493027
+   "ig_reels_avg_watch_time": 9972,
+   "ig_reels_video_view_total_time": 12526065
   },
   {
    "id": "18127334164980729",
    "timestamp": "2026-12-28T07:13:01+0000",
-   "like_count": 16,
+   "like_count": 17,
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/Dhe5OusK1Ft/",
    "caption": "It goes soft in the cold. Your tire.\nEvery 10°F colder, you lose about 1 to 2 PSI. Check i",
-   "views": 1253,
-   "reach": 1056,
+   "views": 1260,
+   "reach": 1058,
    "saved": 1,
    "shares": 0,
-   "total_interactions": 19,
-   "ig_reels_avg_watch_time": 9596,
-   "ig_reels_video_view_total_time": 10115075
+   "total_interactions": 20,
+   "ig_reels_avg_watch_time": 9626,
+   "ig_reels_video_view_total_time": 10175472
   },
   {
    "id": "18150761734594902",
@@ -56,13 +71,13 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DhcaTuYNooH/",
    "caption": "How to last longer: stop at 80%. Your phone battery, of course.\nA battery ages faster when",
-   "views": 1389,
+   "views": 1394,
    "reach": 1129,
    "saved": 1,
    "shares": 1,
    "total_interactions": 43,
-   "ig_reels_avg_watch_time": 12663,
-   "ig_reels_video_view_total_time": 14423892
+   "ig_reels_avg_watch_time": 12718,
+   "ig_reels_video_view_total_time": 14511698
   },
   {
    "id": "18346728199272251",
@@ -71,13 +86,13 @@
    "comments_count": 3,
    "permalink": "https://www.instagram.com/reel/DhZ1mQnB91s/",
    "caption": "It's wet. Don't put it in yet.\nCharging a wet phone can rust the pins. Skip the rice. Tap ",
-   "views": 1456,
-   "reach": 1105,
+   "views": 1458,
+   "reach": 1106,
    "saved": 4,
    "shares": 24,
    "total_interactions": 83,
-   "ig_reels_avg_watch_time": 18049,
-   "ig_reels_video_view_total_time": 19980574
+   "ig_reels_avg_watch_time": 18063,
+   "ig_reels_video_view_total_time": 20014368
   },
   {
    "id": "18081008942726266",
@@ -86,13 +101,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhXScl-O7fh/",
    "caption": "They stopped shooting. For Christmas.\nIn 1914, some British and German soldiers sang, met ",
-   "views": 41,
-   "reach": 35,
+   "views": 42,
+   "reach": 36,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6996,
-   "ig_reels_video_view_total_time": 244892
+   "ig_reels_avg_watch_time": 7180,
+   "ig_reels_video_view_total_time": 258514
   },
   {
    "id": "18380381863244651",
@@ -101,13 +116,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhUtaLmhSrN/",
    "caption": "Kids called Santa. A war room picked up.\nDecember 1955: calls from a newspaper ad reached ",
-   "views": 1537,
-   "reach": 1130,
+   "views": 1539,
+   "reach": 1131,
    "saved": 1,
    "shares": 0,
    "total_interactions": 18,
-   "ig_reels_avg_watch_time": 18223,
-   "ig_reels_video_view_total_time": 20246842
+   "ig_reels_avg_watch_time": 18269,
+   "ig_reels_video_view_total_time": 20315145
   },
   {
    "id": "17981603196179091",
@@ -672,7 +687,7 @@
    "permalink": "https://www.instagram.com/reel/DgCPJpXHAc9/",
    "caption": "Mehran Karimi Nasseri lived at Charles de Gaulle from 1988 to 2006. His story inspired The",
    "views": 1494,
-   "reach": 1299,
+   "reach": 1301,
    "saved": 3,
    "shares": 0,
    "total_interactions": 28,
@@ -1762,7 +1777,7 @@
   {
    "id": "17900320194608125",
    "timestamp": "2026-10-30T00:30:01+0000",
-   "like_count": 51,
+   "like_count": 50,
    "comments_count": 7,
    "permalink": "https://www.instagram.com/reel/DfF8MBuErW4/",
    "caption": "🎨 History fixed itself. With one tiny side effect.\nWould you still press the button? 👇\n\n#e",
@@ -1770,7 +1785,7 @@
    "reach": 2696,
    "saved": 5,
    "shares": 1,
-   "total_interactions": 68,
+   "total_interactions": 67,
    "ig_reels_avg_watch_time": 16856,
    "ig_reels_video_view_total_time": 46018444
   },

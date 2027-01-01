@@ -2,8 +2,23 @@
  "account": "GG",
  "username": "thoughtbubble.pov",
  "followers": 15,
- "fetched": "2026-12-31T03:28:21.926052Z",
+ "fetched": "2027-01-01T03:27:58.540955Z",
  "reels": [
+  {
+   "id": "18133579828884643",
+   "timestamp": "2026-12-31T10:24:19+0000",
+   "like_count": 0,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhnAOGYzHoK/",
+   "caption": "10 seconds to midnight. Who do you text?\nGo. Text them.\n\n#thoughtbubble #relatable #comedy",
+   "views": 139,
+   "reach": 113,
+   "saved": 0,
+   "shares": 2,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 12647,
+   "ig_reels_video_view_total_time": 1416533
+  },
   {
    "id": "18662173699000830",
    "timestamp": "2026-12-30T10:22:17+0000",
@@ -11,13 +26,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhkbJzHnQzL/",
    "caption": "He typed for 9 minutes. Then sent: I'm fine.\nSomeone sent you that today. Call them.\n\n#tho",
-   "views": 124,
-   "reach": 107,
+   "views": 125,
+   "reach": 108,
    "saved": 0,
    "shares": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 10205,
-   "ig_reels_video_view_total_time": 1143041
+   "ig_reels_avg_watch_time": 10345,
+   "ig_reels_video_view_total_time": 1169083
   },
   {
    "id": "17885790135547333",
@@ -1346,13 +1361,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfXd07dnBKO/",
    "caption": "\"Where is my mum?\" 🥺🐶\nThe first night with your puppy... and what happens when you pick he",
-   "views": 1609,
-   "reach": 1264,
+   "views": 1610,
+   "reach": 1266,
    "saved": 1,
    "shares": 0,
    "total_interactions": 54,
-   "ig_reels_avg_watch_time": 16252,
-   "ig_reels_video_view_total_time": 21356013
+   "ig_reels_avg_watch_time": 16240,
+   "ig_reels_video_view_total_time": 21356782
   },
   {
    "id": "17940152406391877",
@@ -1492,7 +1507,7 @@
   {
    "id": "18126996742808221",
    "timestamp": "2026-11-02T15:00:01+0000",
-   "like_count": 38,
+   "like_count": 37,
    "comments_count": 3,
    "permalink": "https://www.instagram.com/reel/DfPN_Q5gGbA/",
    "caption": "Day 1: your car roasts your parking. 🚗\nYear 10: you try to sell it... 👇\n\n#pov #car #cars #",
@@ -1500,7 +1515,7 @@
    "reach": 1243,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 42,
+   "total_interactions": 41,
    "ig_reels_avg_watch_time": 13378,
    "ig_reels_video_view_total_time": 16602247
   },
