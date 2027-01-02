@@ -2,8 +2,23 @@
  "account": "GG",
  "username": "thoughtbubble.pov",
  "followers": 15,
- "fetched": "2027-01-01T03:27:58.540955Z",
+ "fetched": "2027-01-02T03:19:49.072689Z",
  "reels": [
+  {
+   "id": "18395054317229324",
+   "timestamp": "2027-01-01T10:28:00+0000",
+   "like_count": 0,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhplaQXx1fh/",
+   "caption": "The new me lasted until lunch.\nThe new you is the one who starts again after lunch.\n\n#thou",
+   "views": 21,
+   "reach": 17,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6854,
+   "ig_reels_video_view_total_time": 116526
+  },
   {
    "id": "18133579828884643",
    "timestamp": "2026-12-31T10:24:19+0000",
@@ -1601,13 +1616,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DfKB9aMgR-3/",
    "caption": "The puppies were screaming 'pick me'. The old dog didn't even stand up. 🐶\nThree weeks late",
-   "views": 1503,
-   "reach": 1183,
+   "views": 1504,
+   "reach": 1184,
    "saved": 1,
    "shares": 0,
    "total_interactions": 50,
-   "ig_reels_avg_watch_time": 18022,
-   "ig_reels_video_view_total_time": 21050835
+   "ig_reels_avg_watch_time": 18009,
+   "ig_reels_video_view_total_time": 21052545
   },
   {
    "id": "18072722462764693",

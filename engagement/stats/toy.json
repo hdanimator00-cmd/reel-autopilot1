@@ -2,8 +2,23 @@
  "account": "TOY",
  "username": "toyboxtheory",
  "followers": 22,
- "fetched": "2027-01-01T03:27:19.142749Z",
+ "fetched": "2027-01-02T03:19:04.621890Z",
  "reels": [
+  {
+   "id": "18132094651924768",
+   "timestamp": "2027-01-01T07:13:01+0000",
+   "like_count": 5,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhpMIPzSe8q/",
+   "caption": "He swallowed it. Then he won a Nobel Prize.\nBarry Marshall drank bacteria to show a germ m",
+   "views": 358,
+   "reach": 286,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 6,
+   "ig_reels_avg_watch_time": 14242,
+   "ig_reels_video_view_total_time": 4158948
+  },
   {
    "id": "18140570839668796",
    "timestamp": "2026-12-31T07:56:40+0000",
@@ -11,13 +26,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhmvZiWh-xd/",
    "caption": "Don't let it go off in your face. The cork.\nIt can fly at up to 50 miles an hour. Chill th",
-   "views": 1588,
-   "reach": 1236,
+   "views": 1593,
+   "reach": 1240,
    "saved": 0,
    "shares": 1,
    "total_interactions": 13,
-   "ig_reels_avg_watch_time": 12789,
-   "ig_reels_video_view_total_time": 16511395
+   "ig_reels_avg_watch_time": 12764,
+   "ig_reels_video_view_total_time": 16529956
   },
   {
    "id": "18004413810019257",
@@ -56,13 +71,13 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/Dhe5OusK1Ft/",
    "caption": "It goes soft in the cold. Your tire.\nEvery 10°F colder, you lose about 1 to 2 PSI. Check i",
-   "views": 1260,
+   "views": 1262,
    "reach": 1058,
    "saved": 1,
    "shares": 0,
    "total_interactions": 20,
-   "ig_reels_avg_watch_time": 9626,
-   "ig_reels_video_view_total_time": 10175472
+   "ig_reels_avg_watch_time": 9610,
+   "ig_reels_video_view_total_time": 10177454
   },
   {
    "id": "18150761734594902",
@@ -1301,13 +1316,13 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DffrafBCZUj/",
    "caption": "What if you invented everything in the stone age? 🦣\nWait for step 7 💀\nWhat would you inven",
-   "views": 2165,
-   "reach": 1521,
+   "views": 2167,
+   "reach": 1524,
    "saved": 0,
    "shares": 0,
    "total_interactions": 35,
-   "ig_reels_avg_watch_time": 14821,
-   "ig_reels_video_view_total_time": 22454239
+   "ig_reels_avg_watch_time": 14811,
+   "ig_reels_video_view_total_time": 22454348
   },
   {
    "id": "17976042719947667",
@@ -1897,7 +1912,7 @@
   {
    "id": "17986675998086051",
    "timestamp": "2026-10-27T05:04:54+0000",
-   "like_count": 9,
+   "like_count": 8,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/De_EA1GSF1s/",
    "caption": "Steve vs. the Deep Ocean 🌊 Episode 3\n11 km down. 1,000× the pressure. One very flat Steve.",
@@ -1905,7 +1920,7 @@
    "reach": 754,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 10,
+   "total_interactions": 9,
    "ig_reels_avg_watch_time": 21040,
    "ig_reels_video_view_total_time": 15675387
   },

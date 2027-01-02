@@ -2,8 +2,23 @@
  "account": "ELITE",
  "username": "elitesendgame",
  "followers": 10,
- "fetched": "2027-01-01T03:26:47.756575Z",
+ "fetched": "2027-01-02T03:18:24.437183Z",
  "reels": [
+  {
+   "id": "18123280193021922",
+   "timestamp": "2027-01-01T14:43:01+0000",
+   "like_count": 3,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhqCOKUB2Jy/",
+   "caption": "You're paying the gym to stay home.\nIn a study of three gyms, people on a monthly plan pai",
+   "views": 148,
+   "reach": 114,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 10942,
+   "ig_reels_video_view_total_time": 1302180
+  },
   {
    "id": "18114343532205337",
    "timestamp": "2026-12-31T14:43:01+0000",
@@ -11,13 +26,13 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DhndmpKgXMa/",
    "caption": "Start with the small one. It works better.\nIn a study of about 6,000 people in debt, those",
-   "views": 178,
-   "reach": 138,
+   "views": 194,
+   "reach": 154,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 12733,
-   "ig_reels_video_view_total_time": 1757262
+   "ig_reels_avg_watch_time": 12559,
+   "ig_reels_video_view_total_time": 1921592
   },
   {
    "id": "18247406206316648",
